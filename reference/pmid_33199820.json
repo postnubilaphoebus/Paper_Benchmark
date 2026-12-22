@@ -1,0 +1,903 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:33199820",
+  "measurements": [
+    {
+      "marker": "uric acid",
+      "property": "blood clinical laboratory test level",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Decreased in ME/CFS patients; identified among the 26 molecular differences.",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "evidence": [
+        "These included a decrease in uric acid12 and HDL43, and an increase in triglyceride13,43 for ME/CFS patients."
+      ],
+      "location": "Results, Molecular phenotyping",
+      "notes": "The paper reports the direction but not the numerical values in the available text; the cited prior studies are not treated as original measurements.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "HDL",
+      "property": "blood clinical laboratory test level",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Decreased in ME/CFS patients; identified among the 26 molecular differences.",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "evidence": [
+        "These included a decrease in uric acid12 and HDL43, and an increase in triglyceride13,43 for ME/CFS patients."
+      ],
+      "location": "Results, Molecular phenotyping",
+      "notes": "No numerical value is supplied in the available text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "triglyceride",
+      "property": "blood clinical laboratory test level",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Increased in ME/CFS patients; identified among the 26 molecular differences.",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "evidence": [
+        "These included a decrease in uric acid12 and HDL43, and an increase in triglyceride13,43 for ME/CFS patients."
+      ],
+      "location": "Results, Molecular phenotyping",
+      "notes": "No numerical value is supplied in the available text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "monocytes",
+      "property": "fraction within gated cells",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Increased in ME/CFS patients; identified among the 26 molecular differences.",
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "monocytes",
+      "assay": "FACS-based immunophenotyping",
+      "evidence": [
+        "An increase in monocyte number in ME/CFS patients were also identified in one study21 although several other studies did not find such difference44,45."
+      ],
+      "location": "Results, Molecular phenotyping",
+      "notes": "Authors describe monocyte number; methods say FACS fractions were used for analysis.",
+      "compartment": null,
+      "readout": "fraction of cells within gating scheme"
+    },
+    {
+      "marker": "Faecalibacterium",
+      "property": "relative abundance",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Decreased in ME/CFS patients; identified among the 26 molecular differences.",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "evidence": [
+        "Additionally, a decrease in Faecalibacterium46–48 and an increase in Coprobacillus46,48 were found in ME/CFS patients in previous studies as well as in our current study."
+      ],
+      "location": "Results, Molecular phenotyping",
+      "notes": "No numerical abundance is supplied in the available text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "Coprobacillus",
+      "property": "relative abundance",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Increased in ME/CFS patients; identified among the 26 molecular differences.",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "evidence": [
+        "Additionally, a decrease in Faecalibacterium46–48 and an increase in Coprobacillus46,48 were found in ME/CFS patients in previous studies as well as in our current study."
+      ],
+      "location": "Results, Molecular phenotyping",
+      "notes": "No numerical abundance is supplied in the available text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "microbiome alpha diversity",
+      "property": "alpha diversity",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "Alpha diversity did not significantly differ between patients and controls.",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "evidence": [
+        "For microbiome analysis, alpha diversity did not significantly differ between patients and controls (Fig. S3B)."
+      ],
+      "location": "Results, Molecular phenotyping",
+      "notes": "No numerical diversity value or p-value is supplied in the available text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CFS marker gene set",
+      "property": "derived gene-set enrichment",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "One gene set showed significant increase in ME/CFS patients compared to controls after false-discovery-rate adjustment to 0.20.",
+      "specimen": "whole blood",
+      "assay": "CAGE transcriptome analysis and Gene Set Enrichment Analysis",
+      "evidence": [
+        "One gene set showed significant increase in ME/CFS patients compared to controls after adjusting for false discovery rate to 0.20 (Fig. S4).",
+        "This gene set was previously found to be upregulated in chronic fatigue syndrome patients41."
+      ],
+      "location": "Results, Molecular phenotyping",
+      "notes": "The gene set was derived from a prior chronic fatigue syndrome study; the available text does not give its name or numerical expression values.",
+      "compartment": null,
+      "readout": "gene-set enrichment analysis"
+    },
+    {
+      "marker": "CFS marker gene set",
+      "property": "gene-set expression level",
+      "group": "ME/CFS patients taking antidepressants",
+      "comparator": "ME/CFS patients not taking antidepressants",
+      "direction": "higher",
+      "result": "Higher expression level in patients taking antidepressants than in patients not taking antidepressants.",
+      "specimen": "whole blood",
+      "assay": "CAGE transcriptome analysis and Gene Set Enrichment Analysis",
+      "sample_size": "antidepressant users n = 9; nonusers n = 36",
+      "evidence": [
+        "ME/CFS patients on antidepressants, when compared to patients not on antidepressants, showed higher expression level of the CFS marker gene set."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "The paper notes that the gene set may reflect antidepressant use rather than the syndrome itself.",
+      "compartment": null,
+      "readout": "geometric mean of core-enrichment gene expression"
+    },
+    {
+      "marker": "total cholesterol",
+      "property": "blood clinical laboratory test level",
+      "group": "ME/CFS patients taking sleeping pills",
+      "comparator": "ME/CFS patients not taking sleeping pills",
+      "direction": "lower",
+      "result": "Lower total cholesterol level in patients taking sleeping pills than in patients not taking sleeping pills.",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "sample_size": "sleeping-pill users n = 9; nonusers n = 36",
+      "evidence": [
+        "We also found that ME/CFS patients on sleeping pill (n = 9) showed lower total cholesterol level compared to patients not taking sleeping pill (n = 36) (Fig. S6C)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "No numerical cholesterol value is supplied in the available text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "Faecalibacterium",
+      "property": "relative abundance",
+      "group": "participants with available paired measurements",
+      "comparator": "number of awakenings during sleep",
+      "direction": "negative_association",
+      "result": "Strong negative correlation between Faecalibacterium abundance and number of awakenings during sleep.",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing and Spearman rank correlation",
+      "evidence": [
+        "We also observed strong negative correlation between Faecalibacterium abundance and number of awakening during sleep (Fig. 5B)."
+      ],
+      "location": "Results, Correlation network",
+      "notes": "The available text does not provide the correlation coefficient or p-value.",
+      "compartment": null,
+      "readout": "Spearman rank correlation"
+    },
+    {
+      "marker": "lipoprotein levels",
+      "property": "correlation with sleep disruption",
+      "group": "participants with available paired measurements",
+      "comparator": "number of awakenings during sleep",
+      "direction": "not_reported",
+      "result": "Lipoprotein levels most closely correlated with number of awakenings during sleep.",
+      "specimen": "plasma",
+      "assay": "1H-NMR metabolomics and Spearman rank correlation",
+      "evidence": [
+        "We found that lipoprotein levels most closely correlated with number of awakening during sleep while monocyte number most closely correlated with the length of sleep (Fig. 5B)."
+      ],
+      "location": "Results, Correlation network",
+      "notes": "The available text does not specify the direction or numerical correlation for each lipoprotein fraction.",
+      "compartment": null,
+      "readout": "Spearman rank correlation"
+    },
+    {
+      "marker": "monocytes",
+      "property": "fraction within gated cells",
+      "group": "participants with available paired measurements",
+      "comparator": "total sleep time",
+      "direction": "not_reported",
+      "result": "Monocyte number most closely correlated with the length of sleep.",
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "monocytes",
+      "assay": "FACS-based immunophenotyping and Spearman rank correlation",
+      "evidence": [
+        "We found that lipoprotein levels most closely correlated with number of awakening during sleep while monocyte number most closely correlated with the length of sleep (Fig. 5B)."
+      ],
+      "location": "Results, Correlation network",
+      "notes": "Authors describe monocyte number; methods say FACS fractions were used for analysis.",
+      "compartment": null,
+      "readout": "Spearman rank correlation"
+    },
+    {
+      "marker": "Coprobacillus",
+      "property": "correlation with cognitive performance",
+      "group": "participants with available paired measurements",
+      "comparator": "time to solve math problems",
+      "direction": "not_reported",
+      "result": "Coprobacillus showed strong correlation with time to solve math problems.",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing and Spearman rank correlation",
+      "evidence": [
+        "For cognitive performance (time to solve math problems), a different set of markers showed strong correlation compared to those correlated with sleep. These included Coprobacillus and gene set from prior chronic fatigue syndrome study."
+      ],
+      "location": "Results, Correlation network",
+      "notes": "The available text does not specify the direction or numerical correlation.",
+      "compartment": null,
+      "readout": "Spearman rank correlation"
+    },
+    {
+      "marker": "CFS marker gene set",
+      "property": "gene-set expression level",
+      "group": "participants with available paired measurements",
+      "comparator": "time to solve math problems",
+      "direction": "not_reported",
+      "result": "The gene set from a prior chronic fatigue syndrome study showed strong correlation with time to solve math problems.",
+      "specimen": "whole blood",
+      "assay": "CAGE transcriptome analysis and Spearman rank correlation",
+      "evidence": [
+        "For cognitive performance (time to solve math problems), a different set of markers showed strong correlation compared to those correlated with sleep. These included Coprobacillus and gene set from prior chronic fatigue syndrome study."
+      ],
+      "location": "Results, Correlation network",
+      "notes": "The available text does not specify the direction or numerical correlation.",
+      "compartment": null,
+      "readout": "Spearman rank correlation"
+    },
+    {
+      "marker": "urea nitrogen",
+      "property": "blood level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Decreased; numerical values not supplied in the available text.",
+      "specimen": "blood",
+      "assay": "clinical laboratory test",
+      "evidence": [
+        "In fact, several of the markers identified in our study are also markers of major depressive disorder including decreased uric acid, urea nitrogen, and total bilirubin53, and increased monocyte number54."
+      ],
+      "location": "Discussion",
+      "notes": "The authors note possible confounding by comorbid depression."
+    },
+    {
+      "marker": "total bilirubin",
+      "property": "blood level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Decreased; numerical values not supplied in the available text.",
+      "specimen": "blood",
+      "assay": "clinical laboratory test",
+      "evidence": [
+        "In fact, several of the markers identified in our study are also markers of major depressive disorder including decreased uric acid, urea nitrogen, and total bilirubin53, and increased monocyte number54."
+      ],
+      "location": "Discussion",
+      "notes": "The authors note possible confounding by comorbid depression."
+    },
+    {
+      "marker": "triglyceride",
+      "property": "level",
+      "compartment": null,
+      "readout": "Spearman rank correlation",
+      "group": "participants with available paired measurements",
+      "comparator": "LDL (metabolomics)",
+      "direction": "positive_association",
+      "result": "Correlation reported; coefficient not available in supplied text.",
+      "evidence": [
+        "We uncovered some of the expected correlations including positive correlation between triglyceride (clinical laboratory test) and LDL (metabolomics), negative correlation between HDL and LDL, and positive correlation between HDL from clinical laboratory test and HDL from 1H-NMR metabolomics."
+      ],
+      "location": "Results, Correlation network"
+    },
+    {
+      "marker": "HDL",
+      "property": "level",
+      "compartment": null,
+      "readout": "Spearman rank correlation",
+      "group": "participants with available paired measurements",
+      "comparator": "LDL",
+      "direction": "negative_association",
+      "result": "Correlation reported; coefficient not available in supplied text.",
+      "evidence": [
+        "We uncovered some of the expected correlations including positive correlation between triglyceride (clinical laboratory test) and LDL (metabolomics), negative correlation between HDL and LDL, and positive correlation between HDL from clinical laboratory test and HDL from 1H-NMR metabolomics."
+      ],
+      "location": "Results, Correlation network"
+    },
+    {
+      "marker": "HDL (clinical laboratory test)",
+      "property": "level",
+      "compartment": null,
+      "readout": "Spearman rank correlation",
+      "group": "participants with available paired measurements",
+      "comparator": "HDL (1H-NMR metabolomics)",
+      "direction": "positive_association",
+      "result": "Correlation reported; coefficient not available in supplied text.",
+      "evidence": [
+        "We uncovered some of the expected correlations including positive correlation between triglyceride (clinical laboratory test) and LDL (metabolomics), negative correlation between HDL and LDL, and positive correlation between HDL from clinical laboratory test and HDL from 1H-NMR metabolomics."
+      ],
+      "location": "Results, Correlation network"
+    },
+    {
+      "marker": "Coprobacillus",
+      "property": "relative abundance",
+      "compartment": null,
+      "readout": "Spearman rank correlation",
+      "group": "participants with available paired measurements",
+      "comparator": "Eggerthella relative abundance",
+      "direction": "positive_association",
+      "result": "Strong positive correlation; coefficient not available.",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "evidence": [
+        "We also identified strong positive correlation between Coprobacillus and Eggerthella from the microbiome platform."
+      ],
+      "location": "Results, Correlation network"
+    },
+    {
+      "marker": "monocytes",
+      "property": "fraction within gated cells",
+      "compartment": null,
+      "readout": "fraction of cells within gating scheme",
+      "group": "ME/CFS with illness duration ≤ 3 years",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "No significant change observed in short-duration illness.",
+      "specimen": "PBMC",
+      "assay": "FACS",
+      "evidence": [
+        "For monocyte number, we did not observe significant changes during the short-duration of illness (≤ 3 years)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Authors use number; FACS methods state fractions within gates."
+    },
+    {
+      "marker": "uric acid",
+      "property": "blood clinical laboratory test level",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "uric acid",
+      "property": "blood clinical laboratory test level",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "HDL",
+      "property": "blood clinical laboratory test level",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "HDL",
+      "property": "blood clinical laboratory test level",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "triglyceride",
+      "property": "blood clinical laboratory test level",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "triglyceride",
+      "property": "blood clinical laboratory test level",
+      "specimen": "blood",
+      "assay": "standard clinical laboratory tests",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "monocytes",
+      "property": "fraction within gated cells",
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "monocytes",
+      "assay": "FACS-based immunophenotyping",
+      "compartment": null,
+      "readout": "fraction of cells within gating scheme",
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "monocytes",
+      "property": "fraction within gated cells",
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "monocytes",
+      "assay": "FACS-based immunophenotyping",
+      "compartment": null,
+      "readout": "fraction of cells within gating scheme",
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "Faecalibacterium",
+      "property": "relative abundance",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "Faecalibacterium",
+      "property": "relative abundance",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "Coprobacillus",
+      "property": "relative abundance",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "Coprobacillus",
+      "property": "relative abundance",
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Only group-level statement for 25 markers; individual statistics not provided."
+    },
+    {
+      "marker": "Eggerthella",
+      "property": "relative abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "not_reported",
+      "result": "One of the markers that best distinguished patients from controls; direction and value are not stated in the available text.",
+      "evidence": [
+        "Among the 26 markers we identified, monocyte number, abundance of Coprobacillus, Eggerthella, and Blautia, and levels of triglyceride and VLDL performed best in distinguishing patients from controls (Fig. 3B)."
+      ],
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "location": "Results, Multi-marker analysis",
+      "notes": "The authors selected 26 molecular markers after FDR 0.20 per platform; the accessible text does not identify this marker’s numerical result."
+    },
+    {
+      "marker": "Blautia",
+      "property": "relative abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "not_reported",
+      "result": "One of the markers that best distinguished patients from controls; direction and value are not stated in the available text.",
+      "evidence": [
+        "Among the 26 markers we identified, monocyte number, abundance of Coprobacillus, Eggerthella, and Blautia, and levels of triglyceride and VLDL performed best in distinguishing patients from controls (Fig. 3B)."
+      ],
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "location": "Results, Multi-marker analysis",
+      "notes": "The authors selected 26 molecular markers after FDR 0.20 per platform; the accessible text does not identify this marker’s numerical result."
+    },
+    {
+      "marker": "VLDL",
+      "property": "lipoprotein level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "not_reported",
+      "result": "One of the markers that best distinguished patients from controls; direction and value are not stated in the available text.",
+      "evidence": [
+        "Among the 26 markers we identified, monocyte number, abundance of Coprobacillus, Eggerthella, and Blautia, and levels of triglyceride and VLDL performed best in distinguishing patients from controls (Fig. 3B)."
+      ],
+      "specimen": "plasma",
+      "assay": "1H-NMR metabolomics",
+      "location": "Results, Multi-marker analysis",
+      "notes": "The authors selected 26 molecular markers after FDR 0.20 per platform; the accessible text does not identify this marker’s numerical result."
+    },
+    {
+      "marker": "LDL",
+      "property": "lipoprotein level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Elevated LDL is described as one of the study’s top markers; no numerical result is stated.",
+      "evidence": [
+        "Interestingly, some of our top markers including elevated LDL were more closely correlated with sleep abnormality (sleep awakening) compared to cognitive performance."
+      ],
+      "specimen": "plasma",
+      "location": "Discussion",
+      "notes": "The text does not identify the individual LDL fraction or provide an individual statistic."
+    },
+    {
+      "marker": "HDL",
+      "property": "level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS with illness duration ≤ 3 years",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Decreased in early illness.",
+      "evidence": [
+        "However, molecular markers that were different during the early phase of illness (≤ 3 years), such as decreased HDL, were not part of markers previously identified in major depressive disorder."
+      ],
+      "specimen": "blood",
+      "location": "Discussion",
+      "notes": "The source does not identify a specific HDL assay or fraction for this early-illness statement."
+    },
+    {
+      "marker": "urea nitrogen",
+      "property": "blood level",
+      "compartment": null,
+      "readout": null,
+      "specimen": "blood",
+      "assay": "clinical laboratory test",
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05).",
+        "In fact, several of the markers identified in our study are also markers of major depressive disorder including decreased uric acid, urea nitrogen, and total bilirubin53, and increased monocyte number54."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "urea nitrogen",
+      "property": "blood level",
+      "compartment": null,
+      "readout": null,
+      "specimen": "blood",
+      "assay": "clinical laboratory test",
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill.",
+        "In fact, several of the markers identified in our study are also markers of major depressive disorder including decreased uric acid, urea nitrogen, and total bilirubin53, and increased monocyte number54."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "total bilirubin",
+      "property": "blood level",
+      "compartment": null,
+      "readout": null,
+      "specimen": "blood",
+      "assay": "clinical laboratory test",
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05).",
+        "In fact, several of the markers identified in our study are also markers of major depressive disorder including decreased uric acid, urea nitrogen, and total bilirubin53, and increased monocyte number54."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "total bilirubin",
+      "property": "blood level",
+      "compartment": null,
+      "readout": null,
+      "specimen": "blood",
+      "assay": "clinical laboratory test",
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill.",
+        "In fact, several of the markers identified in our study are also markers of major depressive disorder including decreased uric acid, urea nitrogen, and total bilirubin53, and increased monocyte number54."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "Eggerthella",
+      "property": "relative abundance",
+      "compartment": null,
+      "readout": null,
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05).",
+        "Among the 26 markers we identified, monocyte number, abundance of Coprobacillus, Eggerthella, and Blautia, and levels of triglyceride and VLDL performed best in distinguishing patients from controls (Fig. 3B)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "Eggerthella",
+      "property": "relative abundance",
+      "compartment": null,
+      "readout": null,
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill.",
+        "Among the 26 markers we identified, monocyte number, abundance of Coprobacillus, Eggerthella, and Blautia, and levels of triglyceride and VLDL performed best in distinguishing patients from controls (Fig. 3B)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "Blautia",
+      "property": "relative abundance",
+      "compartment": null,
+      "readout": null,
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05).",
+        "Among the 26 markers we identified, monocyte number, abundance of Coprobacillus, Eggerthella, and Blautia, and levels of triglyceride and VLDL performed best in distinguishing patients from controls (Fig. 3B)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "Blautia",
+      "property": "relative abundance",
+      "compartment": null,
+      "readout": null,
+      "specimen": "fecal sample",
+      "assay": "16S rRNA sequencing",
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill.",
+        "Among the 26 markers we identified, monocyte number, abundance of Coprobacillus, Eggerthella, and Blautia, and levels of triglyceride and VLDL performed best in distinguishing patients from controls (Fig. 3B)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "VLDL",
+      "property": "lipoprotein level",
+      "compartment": null,
+      "readout": null,
+      "specimen": "plasma",
+      "assay": "1H-NMR metabolomics",
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05).",
+        "Among the 26 markers we identified, monocyte number, abundance of Coprobacillus, Eggerthella, and Blautia, and levels of triglyceride and VLDL performed best in distinguishing patients from controls (Fig. 3B)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "VLDL",
+      "property": "lipoprotein level",
+      "compartment": null,
+      "readout": null,
+      "specimen": "plasma",
+      "assay": "1H-NMR metabolomics",
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill.",
+        "Among the 26 markers we identified, monocyte number, abundance of Coprobacillus, Eggerthella, and Blautia, and levels of triglyceride and VLDL performed best in distinguishing patients from controls (Fig. 3B)."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "LDL",
+      "property": "lipoprotein level",
+      "compartment": null,
+      "readout": null,
+      "specimen": "plasma",
+      "group": "ME/CFS taking antidepressants",
+      "comparator": "ME/CFS not taking antidepressants",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "Among the ME/CFS patients with information on medication, those taking antidepressants (n = 9) showed no significant difference in 25 of the molecular markers when compared to patients not taking antidepressants (n = 36) (Mann–Whitney U-test; P > 0.05).",
+        "Interestingly, some of our top markers including elevated LDL were more closely correlated with sleep abnormality (sleep awakening) compared to cognitive performance."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    },
+    {
+      "marker": "LDL",
+      "property": "lipoprotein level",
+      "compartment": null,
+      "readout": null,
+      "specimen": "plasma",
+      "group": "ME/CFS taking sleeping pills",
+      "comparator": "ME/CFS not taking sleeping pills",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported.",
+      "sample_size": "users n = 9; nonusers n = 36",
+      "evidence": [
+        "We did not observe differences in the remaining 25 molecular markers based on the use of sleeping pill.",
+        "Interestingly, some of our top markers including elevated LDL were more closely correlated with sleep abnormality (sleep awakening) compared to cognitive performance."
+      ],
+      "location": "Results, Medication and duration of illness",
+      "notes": "Group-level statement applies to the selected molecular markers, except the specified gene set for antidepressants or total cholesterol for sleeping pills; no marker-specific statistics were provided."
+    }
+  ],
+  "limitations": "Figure graphics and external supplements are unavailable; several individual panel features, marker directions and statistics are not identifiable from supplied text."
+}

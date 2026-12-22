@@ -1,0 +1,1383 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:34266470",
+  "measurements": [
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM)",
+      "comparator": "HC untreated NK cells (IL-2 control)",
+      "direction": "lower",
+      "result": "PCC = 0.365 vs 0.409; p = 0.007",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM",
+      "sample_size": "PregS n = 277 cells; control n = 260 cells",
+      "evidence": [
+        "There was a significant reduction in the overlap, or co-localisation of TRPM3 with the plasma membrane in PregS (30 µM) treated cells (PCC = 0.365, p = 0.007: MOC = 0.428, p=0.0004) and PregS (30 µM) + ononetin (3 µM) treated cells (PCC = 0.323, p = < 0.0001: MOC = 0.383, p = < 0.0001) compared with the untreated cells (PCC = 0.409: MOC = 0.471) (Fig. 1B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in HC following modulation with PregS and ononetin; Fig. 1B",
+      "notes": "The text describes this as co-localisation with the plasma membrane/actin; the figure caption identifies actin as the membrane marker. Printed p-value: 0.007; adjustment status is not clear from the reported contrast.",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient"
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM)",
+      "comparator": "HC untreated NK cells (IL-2 control)",
+      "direction": "lower",
+      "result": "MOC = 0.428 vs 0.471; p = 0.0004",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM",
+      "sample_size": "PregS n = 277 cells; control n = 260 cells",
+      "evidence": [
+        "There was a significant reduction in the overlap, or co-localisation of TRPM3 with the plasma membrane in PregS (30 µM) treated cells (PCC = 0.365, p = 0.007: MOC = 0.428, p=0.0004) and PregS (30 µM) + ononetin (3 µM) treated cells (PCC = 0.323, p = < 0.0001: MOC = 0.383, p = < 0.0001) compared with the untreated cells (PCC = 0.409: MOC = 0.471) (Fig. 1B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in HC following modulation with PregS and ononetin; Fig. 1B",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "notes": " Printed p-value: 0.0004; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "HC untreated NK cells (IL-2 control)",
+      "direction": "lower",
+      "result": "PCC = 0.323 vs 0.409; p < 0.0001",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM + ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 219 cells; control n = 260 cells",
+      "evidence": [
+        "There was a significant reduction in the overlap, or co-localisation of TRPM3 with the plasma membrane in PregS (30 µM) treated cells (PCC = 0.365, p = 0.007: MOC = 0.428, p=0.0004) and PregS (30 µM) + ononetin (3 µM) treated cells (PCC = 0.323, p = < 0.0001: MOC = 0.383, p = < 0.0001) compared with the untreated cells (PCC = 0.409: MOC = 0.471) (Fig. 1B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in HC following modulation with PregS and ononetin; Fig. 1B",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "notes": " Printed p-value: < 0.0001; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "HC untreated NK cells (IL-2 control)",
+      "direction": "lower",
+      "result": "MOC = 0.383 vs 0.471; p < 0.0001",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM + ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 219 cells; control n = 260 cells",
+      "evidence": [
+        "There was a significant reduction in the overlap, or co-localisation of TRPM3 with the plasma membrane in PregS (30 µM) treated cells (PCC = 0.365, p = 0.007: MOC = 0.428, p=0.0004) and PregS (30 µM) + ononetin (3 µM) treated cells (PCC = 0.323, p = < 0.0001: MOC = 0.383, p = < 0.0001) compared with the untreated cells (PCC = 0.409: MOC = 0.471) (Fig. 1B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in HC following modulation with PregS and ononetin; Fig. 1B",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "notes": " Printed p-value: < 0.0001; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "HC NK cells treated with PregS (30 µM)",
+      "direction": "lower",
+      "result": "PCC p = 0.0022",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM with or without ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 219 cells; PregS n = 277 cells",
+      "evidence": [
+        "Moreover, there was a significant reduction in co-localisation of TRPM3 with actin in PregS (30 µM) + ononetin (3 µM) treated cells compared with PregS treated cells (PCC, p = 0.0022: MOC, p = 0.0008)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in HC following modulation with PregS and ononetin; Fig. 1B",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "notes": " Printed p-value: 0.0022; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "HC NK cells treated with PregS (30 µM)",
+      "direction": "lower",
+      "result": "MOC p = 0.0008",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM with or without ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 219 cells; PregS n = 277 cells",
+      "evidence": [
+        "Moreover, there was a significant reduction in co-localisation of TRPM3 with actin in PregS (30 µM) + ononetin (3 µM) treated cells compared with PregS treated cells (PCC, p = 0.0022: MOC, p = 0.0008)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in HC following modulation with PregS and ononetin; Fig. 1B",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "notes": " Printed p-value: 0.0008; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells treated with PregS (30 µM)",
+      "comparator": "ME/CFS untreated NK cells (IL-2 control)",
+      "direction": "no_detected_difference",
+      "result": "PCC = 0.346; no significant difference reported",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM",
+      "sample_size": "PregS n = 193 cells; control n = 185 cells",
+      "evidence": [
+        "There was no significance reported in co-localisation values PCC and MOC for PregS (30 µM) (PCC = 0.346, MOC = 0.403) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.344, MOC = 0.404) treated cells (Fig. 2B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in ME/CFS patients following modulation with PregS and ononetin; Fig. 2B",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient"
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells treated with PregS (30 µM)",
+      "comparator": "ME/CFS untreated NK cells (IL-2 control)",
+      "direction": "no_detected_difference",
+      "result": "MOC = 0.403; no significant difference reported",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM",
+      "sample_size": "PregS n = 193 cells; control n = 185 cells",
+      "evidence": [
+        "There was no significance reported in co-localisation values PCC and MOC for PregS (30 µM) (PCC = 0.346, MOC = 0.403) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.344, MOC = 0.404) treated cells (Fig. 2B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in ME/CFS patients following modulation with PregS and ononetin; Fig. 2B",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient"
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "ME/CFS untreated NK cells (IL-2 control)",
+      "direction": "no_detected_difference",
+      "result": "PCC = 0.344; no significant difference reported",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM + ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 197 cells; control n = 185 cells",
+      "evidence": [
+        "There was no significance reported in co-localisation values PCC and MOC for PregS (30 µM) (PCC = 0.346, MOC = 0.403) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.344, MOC = 0.404) treated cells (Fig. 2B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in ME/CFS patients following modulation with PregS and ononetin; Fig. 2B",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient"
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "ME/CFS untreated NK cells (IL-2 control)",
+      "direction": "no_detected_difference",
+      "result": "MOC = 0.404; no significant difference reported",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM + ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 197 cells; control n = 185 cells",
+      "evidence": [
+        "There was no significance reported in co-localisation values PCC and MOC for PregS (30 µM) (PCC = 0.346, MOC = 0.403) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.344, MOC = 0.404) treated cells (Fig. 2B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 at the NK cell membrane in ME/CFS patients following modulation with PregS and ononetin; Fig. 2B",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient"
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM)",
+      "comparator": "HC untreated NK cells (IL-2 control)",
+      "direction": "lower",
+      "result": "PCC = 0.356; p = 0.0465",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM",
+      "sample_size": "PregS n = 292 cells; control n = 287 cells",
+      "evidence": [
+        "There was a significant reduction in the co-localisation of TRPM3 with PIP2 following PregS (30 µM) (PCC = 0.356, p = 0.0465: MOC = 0.408, p = 0.0447) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.337, p = 0.0126: MOC = 0.390, p = 0.0096) treated cells compared with untreated cells (Fig. 3B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 with PIP2 in healthy controls following modulation with PregS and ononetin; Fig. 3B",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "notes": " Printed p-value: 0.0465; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM)",
+      "comparator": "HC untreated NK cells (IL-2 control)",
+      "direction": "lower",
+      "result": "MOC = 0.408; p = 0.0447",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM",
+      "sample_size": "PregS n = 292 cells; control n = 287 cells",
+      "evidence": [
+        "There was a significant reduction in the co-localisation of TRPM3 with PIP2 following PregS (30 µM) (PCC = 0.356, p = 0.0465: MOC = 0.408, p = 0.0447) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.337, p = 0.0126: MOC = 0.390, p = 0.0096) treated cells compared with untreated cells (Fig. 3B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 with PIP2 in healthy controls following modulation with PregS and ononetin; Fig. 3B",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "notes": " Printed p-value: 0.0447; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "HC untreated NK cells (IL-2 control)",
+      "direction": "lower",
+      "result": "PCC = 0.337; p = 0.0126",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM + ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 237 cells; control n = 287 cells",
+      "evidence": [
+        "There was a significant reduction in the co-localisation of TRPM3 with PIP2 following PregS (30 µM) (PCC = 0.356, p = 0.0465: MOC = 0.408, p = 0.0447) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.337, p = 0.0126: MOC = 0.390, p = 0.0096) treated cells compared with untreated cells (Fig. 3B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 with PIP2 in healthy controls following modulation with PregS and ononetin; Fig. 3B",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "notes": " Printed p-value: 0.0126; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "group": "HC NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "HC untreated NK cells (IL-2 control)",
+      "direction": "lower",
+      "result": "MOC = 0.390; p = 0.0096",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM + ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 237 cells; control n = 287 cells",
+      "evidence": [
+        "There was a significant reduction in the co-localisation of TRPM3 with PIP2 following PregS (30 µM) (PCC = 0.356, p = 0.0465: MOC = 0.408, p = 0.0447) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.337, p = 0.0126: MOC = 0.390, p = 0.0096) treated cells compared with untreated cells (Fig. 3B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 with PIP2 in healthy controls following modulation with PregS and ononetin; Fig. 3B",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "notes": " Printed p-value: 0.0096; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "ME/CFS untreated NK cells (IL-2 control)",
+      "direction": "higher",
+      "result": "PCC = 0.376 vs 0.329; p = 0.0133",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM + ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 220 cells; control n = 214 cells",
+      "evidence": [
+        "There was a significant increase in the co-localisation of TRPM3 with PIP2 following PregS (30 µM) + ononetin (3 µM) treated cells (PCC = 0.376, p = 0.0133: MOC = 0.421, p = 0.0364) compared with untreated cells (PCC = 0.329, MOC = 0.382) (Fig. 4B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 with PIP2 in ME/CFS patients following modulation with PregS and ononetin; Fig. 4B",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "notes": " Printed p-value: 0.0133; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "ME/CFS untreated NK cells (IL-2 control)",
+      "direction": "higher",
+      "result": "MOC = 0.421 vs 0.382; p = 0.0364",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM + ononetin 3 µM",
+      "sample_size": "PregS + Ono n = 220 cells; control n = 214 cells",
+      "evidence": [
+        "There was a significant increase in the co-localisation of TRPM3 with PIP2 following PregS (30 µM) + ononetin (3 µM) treated cells (PCC = 0.376, p = 0.0133: MOC = 0.421, p = 0.0364) compared with untreated cells (PCC = 0.329, MOC = 0.382) (Fig. 4B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 with PIP2 in ME/CFS patients following modulation with PregS and ononetin; Fig. 4B",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "notes": " Printed p-value: 0.0364; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells, IL-2 control",
+      "comparator": "HC NK cells, IL-2 control",
+      "direction": "lower",
+      "result": "p = 0.0002",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml",
+      "sample_size": "ME/CFS control n = 185 cells; HC control n = 260 cells",
+      "evidence": [
+        "There was a significant decrease in co-localisation of TRPM3 with actin in control NK cells in ME/CFS patients compared with HC (PCC, p = 0.0002: MOC, p = < 0.0001) (Fig. 5A)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC; Fig. 5A",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "notes": " Printed p-value: 0.0002; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells, IL-2 control",
+      "comparator": "HC NK cells, IL-2 control",
+      "direction": "lower",
+      "result": "p < 0.0001",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml",
+      "sample_size": "ME/CFS control n = 185 cells; HC control n = 260 cells",
+      "evidence": [
+        "There was a significant decrease in co-localisation of TRPM3 with actin in control NK cells in ME/CFS patients compared with HC (PCC, p = 0.0002: MOC, p = < 0.0001) (Fig. 5A)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC; Fig. 5A",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "notes": " Printed p-value: < 0.0001; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells, IL-2 control",
+      "comparator": "HC NK cells, IL-2 control",
+      "direction": "lower",
+      "result": "p = 0.0018",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml",
+      "sample_size": "ME/CFS control n = 214 cells; HC control n = 287 cells",
+      "evidence": [
+        "There was a significant decrease in co-localisation values for TRPM3 with PIP2 in control NK cells in ME/CFS patients compared with HC (PCC, p = 0.0018: MOC, p = 0.0021) (Fig. 5B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC; Fig. 5B",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "notes": " Printed p-value: 0.0018; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells, IL-2 control",
+      "comparator": "HC NK cells, IL-2 control",
+      "direction": "lower",
+      "result": "p = 0.0021",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml",
+      "sample_size": "ME/CFS control n = 214 cells; HC control n = 287 cells",
+      "evidence": [
+        "There was a significant decrease in co-localisation values for TRPM3 with PIP2 in control NK cells in ME/CFS patients compared with HC (PCC, p = 0.0018: MOC, p = 0.0021) (Fig. 5B)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC; Fig. 5B",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "notes": " Printed p-value: 0.0021; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "group": "ME/CFS NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "comparator": "HC NK cells treated with PregS (30 µM) + ononetin (3 µM)",
+      "direction": "higher",
+      "result": "p = 0.0408",
+      "specimen": "isolated NK cells",
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence co-localisation",
+      "timepoint": "24 h",
+      "conditions": "IL-2 20 IU/ml; PregS 30 µM + ononetin 3 µM",
+      "sample_size": "ME/CFS PregS + Ono n = 220 cells; HC PregS + Ono n = 237 cells",
+      "evidence": [
+        "There was a significant increase in co-localisation values for TRPM3 with PIP2 in PregS (30 µM) + ononetin (3 µM) treated NK cells in ME/CFS patients compared with HC (PCC, p = 0.0408) (Fig. 6)."
+      ],
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC; Fig. 6",
+      "notes": "The text cites Fig. 6 for this co-localisation comparison, although the supplied Fig. 6 caption describes NK cell cytotoxicity. Printed p-value: 0.0408; adjustment status is not clear from the reported contrast.",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "group": "ME/CFS NK cells, baseline",
+      "comparator": "HC NK cells, baseline",
+      "direction": "lower",
+      "result": "Significant decrease at E:T 6.25:1; p = 0.0362",
+      "specimen": "isolated NK cells co-incubated with K562 cells",
+      "cell_population": "NK cells",
+      "assay": "flow cytometry cytotoxicity assay",
+      "timepoint": "4 h co-incubation",
+      "conditions": "E:T ratio 6.25:1; baseline without IL-2 stimulation",
+      "evidence": [
+        "A significant decrease in cytotoxicity was reported at 6.25:1 ratio in ME/CFS patients compared with HC (p = 0.0362) (Fig. 6A)."
+      ],
+      "location": "Results, Impaired baseline NK cell cytotoxicity in ME/CFS patients enhanced following IL-2 stimulation; Fig. 6A",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "notes": " Printed p-value: 0.0362; adjustment status is not clear from the reported contrast."
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "group": "ME/CFS NK cells, baseline",
+      "comparator": "HC NK cells, baseline",
+      "direction": "no_detected_difference",
+      "result": "No significant difference reported at E:T 12.5:1",
+      "specimen": "isolated NK cells co-incubated with K562 cells",
+      "cell_population": "NK cells",
+      "assay": "flow cytometry cytotoxicity assay",
+      "timepoint": "4 h co-incubation",
+      "conditions": "E:T ratio 12.5:1; baseline without IL-2 stimulation",
+      "evidence": [
+        "No other significance in cytotoxicity were reported between HC and ME/CFS patients."
+      ],
+      "location": "Results, Impaired baseline NK cell cytotoxicity in ME/CFS patients enhanced following IL-2 stimulation; Fig. 6A",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis"
+    },
+    {
+      "marker": "white cell count",
+      "property": "cell count per volume",
+      "compartment": null,
+      "readout": "cell count per volume",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "ME/CFS 6.07 ± 0.48 vs HC 5.40 ± 0.32 × 10⁹/L; p = 0.262",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R17C1-C4: Full blood count",
+        "R18C1: White cell count (× 109/L)",
+        "R18C2: 5.40 ± 0.32",
+        "R18C3: 6.07 ± 0.48",
+        "R18C4: 0.262"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 18",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "Lymphocytes",
+      "property": "cell count per volume",
+      "compartment": null,
+      "readout": "Lymphocytes (× 109/L)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "ME/CFS 1.88 ± 0.11; HC 1.76 ± 0.15; p = 0.517",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R19C1: Lymphocytes (× 109/L)",
+        "R19C2: 1.76 ± 0.15",
+        "R19C3: 1.88 ± 0.11",
+        "R19C4: 0.517"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 19",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "Neutrophils",
+      "property": "cell count per volume",
+      "compartment": null,
+      "readout": "Neutrophils (× 109/L)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "ME/CFS 3.51 ± 0.38; HC 3.07 ± 0.26; p = 0.345",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R20C1: Neutrophils (× 109/L)",
+        "R20C2: 3.07 ± 0.26",
+        "R20C3: 3.51 ± 0.38",
+        "R20C4: 0.345"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 20",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "Monocytes",
+      "property": "cell count per volume",
+      "compartment": null,
+      "readout": "Monocytes (× 109/L)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "ME/CFS 0.43 ± 0.04; HC 0.40 ± 0.03; p = 0.598",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R21C1: Monocytes (× 109/L)",
+        "R21C2: 0.40 ± 0.03",
+        "R21C3: 0.43 ± 0.04",
+        "R21C4: 0.598"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 21",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "Eosinophils",
+      "property": "cell count per volume",
+      "compartment": null,
+      "readout": "Eosinophils (× 109/L)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "ME/CFS 0.18 ± 0.02; HC 0.12 ± 0.02; p = 0.033",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R22C1: Eosinophils (× 109/L)",
+        "R22C2: 0.12 ± 0.02",
+        "R22C3: 0.18 ± 0.02",
+        "R22C4: 0.033"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 22",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "Basophils",
+      "property": "cell count per volume",
+      "compartment": null,
+      "readout": "Basophils (× 109/L)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "ME/CFS 0.04 ± 0.004; HC 0.04 ± 0.01; p = 0.631",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R23C1: Basophils (× 109/L)",
+        "R23C2: 0.04 ± 0.01",
+        "R23C3: 0.04 ± 0.004",
+        "R23C4: 0.631"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 23",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "Platelets",
+      "property": "cell count per volume",
+      "compartment": null,
+      "readout": "Platelets (× 109/L)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "ME/CFS 254.20 ± 11.10; HC 239.67 ± 14.59; p = 0.435",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R24C1: Platelets (× 109/L)",
+        "R24C2: 239.67 ± 14.59",
+        "R24C3: 254.20 ± 11.10",
+        "R24C4: 0.435"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 24",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "Red Cell Count",
+      "property": "cell count per volume",
+      "compartment": null,
+      "readout": "Red Cell Count (× 1012/L)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "ME/CFS 4.67 ± 0.10; HC 4.82 ± 0.13; p = 0.356",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R25C1: Red Cell Count (× 1012/L)",
+        "R25C2: 4.82 ± 0.13",
+        "R25C3: 4.67 ± 0.10",
+        "R25C4: 0.356"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 25",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "Haematocrit",
+      "property": "erythrocyte volume fraction",
+      "compartment": null,
+      "readout": "Haematocrit",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "ME/CFS 0.42 ± 0.01; HC 0.43 ± 0.01; p = 0.806",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R26C1: Haematocrit",
+        "R26C2: 0.43 ± 0.01",
+        "R26C3: 0.42 ± 0.01",
+        "R26C4: 0.806"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 26",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "Haemoglobin",
+      "property": "concentration",
+      "compartment": null,
+      "readout": "Haemoglobin (g/L)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "ME/CFS 141.0 ± 2.76; HC 143.07 ± 4.10; p = 0.680",
+      "evidence": [
+        "R1C2 [header]: HC",
+        "R1C3 [header]: ME/CFS",
+        "R1C4 [header]: P-value",
+        "R27C1: Haemoglobin (g/L)",
+        "R27C2: 143.07 ± 4.10",
+        "R27C3: 141.0 ± 2.76",
+        "R27C4: 0.680"
+      ],
+      "specimen": "whole blood",
+      "assay": "full blood count",
+      "location": "Table 2, row 27",
+      "notes": "Values are within laboratory reference ranges per Results; ± summary type not specified in table."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K1 contribution coefficient",
+      "group": "HC NK cells with PregS",
+      "comparator": "HC NK cells IL-2 control",
+      "direction": "lower",
+      "result": "K1 1.859 versus 1.98",
+      "evidence": [
+        "Using co-localisation coefficients K1 and K2 it showed the impact of TRPM3 contribution (K1) to co-localisation in comparison with actin (K2). The highest contribution to co-localisation by TRPM3 was reported in the control condition (K1 = 1.98). There was a slight decline reported in TRPM3 contribution to co-localisation following treatment with PregS (K1 = 1.859) and PregS + ononetin (K1 = 1.688) (Fig. 1B). The contribution to co-localisation by actin fluorescence was similar between the control (K2 = 0.220) and PregS (30 µM) condition (K2 = 0.237) with a decline following PregS (30 µM) + ononetin (3 µM) treatment (K2 = 0.183)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K1 contribution coefficient",
+      "group": "HC NK cells with PregS + ononetin",
+      "comparator": "HC NK cells IL-2 control",
+      "direction": "lower",
+      "result": "K1 1.688 versus 1.98",
+      "evidence": [
+        "Using co-localisation coefficients K1 and K2 it showed the impact of TRPM3 contribution (K1) to co-localisation in comparison with actin (K2). The highest contribution to co-localisation by TRPM3 was reported in the control condition (K1 = 1.98). There was a slight decline reported in TRPM3 contribution to co-localisation following treatment with PregS (K1 = 1.859) and PregS + ononetin (K1 = 1.688) (Fig. 1B). The contribution to co-localisation by actin fluorescence was similar between the control (K2 = 0.220) and PregS (30 µM) condition (K2 = 0.237) with a decline following PregS (30 µM) + ononetin (3 µM) treatment (K2 = 0.183)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K2 contribution coefficient",
+      "group": "HC NK cells with PregS",
+      "comparator": "HC NK cells IL-2 control",
+      "direction": "higher",
+      "result": "K2 0.237 versus 0.220",
+      "evidence": [
+        "Using co-localisation coefficients K1 and K2 it showed the impact of TRPM3 contribution (K1) to co-localisation in comparison with actin (K2). The highest contribution to co-localisation by TRPM3 was reported in the control condition (K1 = 1.98). There was a slight decline reported in TRPM3 contribution to co-localisation following treatment with PregS (K1 = 1.859) and PregS + ononetin (K1 = 1.688) (Fig. 1B). The contribution to co-localisation by actin fluorescence was similar between the control (K2 = 0.220) and PregS (30 µM) condition (K2 = 0.237) with a decline following PregS (30 µM) + ononetin (3 µM) treatment (K2 = 0.183)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K2 contribution coefficient",
+      "group": "HC NK cells with PregS + ononetin",
+      "comparator": "HC NK cells IL-2 control",
+      "direction": "lower",
+      "result": "K2 0.183 versus 0.220",
+      "evidence": [
+        "Using co-localisation coefficients K1 and K2 it showed the impact of TRPM3 contribution (K1) to co-localisation in comparison with actin (K2). The highest contribution to co-localisation by TRPM3 was reported in the control condition (K1 = 1.98). There was a slight decline reported in TRPM3 contribution to co-localisation following treatment with PregS (K1 = 1.859) and PregS + ononetin (K1 = 1.688) (Fig. 1B). The contribution to co-localisation by actin fluorescence was similar between the control (K2 = 0.220) and PregS (30 µM) condition (K2 = 0.237) with a decline following PregS (30 µM) + ononetin (3 µM) treatment (K2 = 0.183)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K1 contribution coefficient",
+      "group": "ME/CFS NK cells with PregS",
+      "comparator": "ME/CFS NK cells IL-2 control",
+      "direction": "lower",
+      "result": "K1 2.05 versus 2.25",
+      "evidence": [
+        "Inversely, the contribution of TRPM3 to co-localisation declined following PregS (30 µM) (K1 = 2.05) and PregS (30 µM) + ononetin (3 µM) (K1 = 1.52) treatments when compared with control (K1 = 2.25) (Fig. 2B). The contribution to co-localisation by actin fluorescence was similar between the control, (K2 = 0.145) and PregS (30 µM) condition (K2 = 0.84) followed by an incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.296)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K1 contribution coefficient",
+      "group": "ME/CFS NK cells with PregS + ononetin",
+      "comparator": "ME/CFS NK cells IL-2 control",
+      "direction": "lower",
+      "result": "K1 1.52 versus 2.25",
+      "evidence": [
+        "Inversely, the contribution of TRPM3 to co-localisation declined following PregS (30 µM) (K1 = 2.05) and PregS (30 µM) + ononetin (3 µM) (K1 = 1.52) treatments when compared with control (K1 = 2.25) (Fig. 2B). The contribution to co-localisation by actin fluorescence was similar between the control, (K2 = 0.145) and PregS (30 µM) condition (K2 = 0.84) followed by an incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.296)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K2 contribution coefficient",
+      "group": "ME/CFS NK cells with PregS",
+      "comparator": "ME/CFS NK cells IL-2 control",
+      "direction": "higher",
+      "result": "K2 0.84 versus 0.145",
+      "evidence": [
+        "Inversely, the contribution of TRPM3 to co-localisation declined following PregS (30 µM) (K1 = 2.05) and PregS (30 µM) + ononetin (3 µM) (K1 = 1.52) treatments when compared with control (K1 = 2.25) (Fig. 2B). The contribution to co-localisation by actin fluorescence was similar between the control, (K2 = 0.145) and PregS (30 µM) condition (K2 = 0.84) followed by an incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.296)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported. Source explicitly describes 0.145 and 0.84 as similar; figures unavailable."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K2 contribution coefficient",
+      "group": "ME/CFS NK cells with PregS + ononetin",
+      "comparator": "ME/CFS NK cells IL-2 control",
+      "direction": "higher",
+      "result": "K2 0.296 versus 0.145",
+      "evidence": [
+        "Inversely, the contribution of TRPM3 to co-localisation declined following PregS (30 µM) (K1 = 2.05) and PregS (30 µM) + ononetin (3 µM) (K1 = 1.52) treatments when compared with control (K1 = 2.25) (Fig. 2B). The contribution to co-localisation by actin fluorescence was similar between the control, (K2 = 0.145) and PregS (30 µM) condition (K2 = 0.84) followed by an incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.296)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported. Source explicitly describes 0.145 and 0.84 as similar; figures unavailable."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K1 contribution coefficient",
+      "group": "HC NK cells with PregS",
+      "comparator": "HC NK cells IL-2 control",
+      "direction": "higher",
+      "result": "K1 0.914 versus 0.877",
+      "evidence": [
+        "The contribution of TRPM3 to co-localisation yielded similar results following PregS (30 µM) (K1 = 0.914) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.818) treatments when compared with control condition (K1 = 0.877) (Fig. 3B). The contribution to co-localisation by PIP2 fluorescence was similar between the control (K2 = 0.365) and PregS (K2 = 0.340) conditions followed by a slight incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.382)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K1 contribution coefficient",
+      "group": "HC NK cells with PregS + ononetin",
+      "comparator": "HC NK cells IL-2 control",
+      "direction": "lower",
+      "result": "K1 0.818 versus 0.877",
+      "evidence": [
+        "The contribution of TRPM3 to co-localisation yielded similar results following PregS (30 µM) (K1 = 0.914) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.818) treatments when compared with control condition (K1 = 0.877) (Fig. 3B). The contribution to co-localisation by PIP2 fluorescence was similar between the control (K2 = 0.365) and PregS (K2 = 0.340) conditions followed by a slight incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.382)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K2 contribution coefficient",
+      "group": "HC NK cells with PregS",
+      "comparator": "HC NK cells IL-2 control",
+      "direction": "lower",
+      "result": "K2 0.340 versus 0.365",
+      "evidence": [
+        "The contribution of TRPM3 to co-localisation yielded similar results following PregS (30 µM) (K1 = 0.914) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.818) treatments when compared with control condition (K1 = 0.877) (Fig. 3B). The contribution to co-localisation by PIP2 fluorescence was similar between the control (K2 = 0.365) and PregS (K2 = 0.340) conditions followed by a slight incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.382)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K2 contribution coefficient",
+      "group": "HC NK cells with PregS + ononetin",
+      "comparator": "HC NK cells IL-2 control",
+      "direction": "higher",
+      "result": "K2 0.382 versus 0.365",
+      "evidence": [
+        "The contribution of TRPM3 to co-localisation yielded similar results following PregS (30 µM) (K1 = 0.914) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.818) treatments when compared with control condition (K1 = 0.877) (Fig. 3B). The contribution to co-localisation by PIP2 fluorescence was similar between the control (K2 = 0.365) and PregS (K2 = 0.340) conditions followed by a slight incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.382)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K1 contribution coefficient",
+      "group": "ME/CFS NK cells with PregS",
+      "comparator": "ME/CFS NK cells IL-2 control",
+      "direction": "lower",
+      "result": "K1 0.959 versus 0.996",
+      "evidence": [
+        "The contribution of TRPM3 to co-localisation slightly decreased following PregS (K1 = 0.959) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.850) treatments when compared with control condition (K1 = 0.996) (Fig. 4B). The contribution to co-localisation by PIP2 fluorescence increased after PregS (30 µM) (K2 = 0.378) and PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.390) in comparison with control condition (K2 = 0.253)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K1 contribution coefficient",
+      "group": "ME/CFS NK cells with PregS + ononetin",
+      "comparator": "ME/CFS NK cells IL-2 control",
+      "direction": "lower",
+      "result": "K1 0.850 versus 0.996",
+      "evidence": [
+        "The contribution of TRPM3 to co-localisation slightly decreased following PregS (K1 = 0.959) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.850) treatments when compared with control condition (K1 = 0.996) (Fig. 4B). The contribution to co-localisation by PIP2 fluorescence increased after PregS (30 µM) (K2 = 0.378) and PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.390) in comparison with control condition (K2 = 0.253)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K2 contribution coefficient",
+      "group": "ME/CFS NK cells with PregS",
+      "comparator": "ME/CFS NK cells IL-2 control",
+      "direction": "higher",
+      "result": "K2 0.378 versus 0.253",
+      "evidence": [
+        "The contribution of TRPM3 to co-localisation slightly decreased following PregS (K1 = 0.959) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.850) treatments when compared with control condition (K1 = 0.996) (Fig. 4B). The contribution to co-localisation by PIP2 fluorescence increased after PregS (30 µM) (K2 = 0.378) and PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.390) in comparison with control condition (K2 = 0.253)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "K2 contribution coefficient",
+      "group": "ME/CFS NK cells with PregS + ononetin",
+      "comparator": "ME/CFS NK cells IL-2 control",
+      "direction": "higher",
+      "result": "K2 0.390 versus 0.253",
+      "evidence": [
+        "The contribution of TRPM3 to co-localisation slightly decreased following PregS (K1 = 0.959) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.850) treatments when compared with control condition (K1 = 0.996) (Fig. 4B). The contribution to co-localisation by PIP2 fluorescence increased after PregS (30 µM) (K2 = 0.378) and PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.390) in comparison with control condition (K2 = 0.253)."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "conditions": "20 IU IL-2; PregS 30 µM; ononetin 3 µM when included",
+      "location": "Results, colocalisation",
+      "notes": "Direction compares printed values descriptively; significance not reported."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "group": "ME/CFS NK cells with PregS",
+      "comparator": "HC NK cells with PregS",
+      "direction": "no_detected_difference",
+      "result": "No other significant between-group differences reported.",
+      "evidence": [
+        "No other significance was reported between groups."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC",
+      "notes": "Figure graphics unavailable; statement reports remaining comparisons collectively."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "group": "ME/CFS NK cells with PregS",
+      "comparator": "HC NK cells with PregS",
+      "direction": "no_detected_difference",
+      "result": "No other significant between-group differences reported.",
+      "evidence": [
+        "No other significance was reported between groups."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC",
+      "notes": "Figure graphics unavailable; statement reports remaining comparisons collectively."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "group": "ME/CFS NK cells with PregS + ononetin",
+      "comparator": "HC NK cells with PregS + ononetin",
+      "direction": "no_detected_difference",
+      "result": "No other significant between-group differences reported.",
+      "evidence": [
+        "No other significance was reported between groups."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC",
+      "notes": "Figure graphics unavailable; statement reports remaining comparisons collectively."
+    },
+    {
+      "marker": "TRPM3–actin",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "group": "ME/CFS NK cells with PregS + ononetin",
+      "comparator": "HC NK cells with PregS + ononetin",
+      "direction": "no_detected_difference",
+      "result": "No other significant between-group differences reported.",
+      "evidence": [
+        "No other significance was reported between groups."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC",
+      "notes": "Figure graphics unavailable; statement reports remaining comparisons collectively."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "Pearson correlation coefficient",
+      "group": "ME/CFS NK cells with PregS",
+      "comparator": "HC NK cells with PregS",
+      "direction": "no_detected_difference",
+      "result": "No other significant between-group differences reported.",
+      "evidence": [
+        "No other significance was reported between groups."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC",
+      "notes": "Figure graphics unavailable; statement reports remaining comparisons collectively."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "group": "ME/CFS NK cells with PregS",
+      "comparator": "HC NK cells with PregS",
+      "direction": "no_detected_difference",
+      "result": "No other significant between-group differences reported.",
+      "evidence": [
+        "No other significance was reported between groups."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC",
+      "notes": "Figure graphics unavailable; statement reports remaining comparisons collectively."
+    },
+    {
+      "marker": "TRPM3–PIP2",
+      "property": "signal colocalisation",
+      "compartment": "cell surface",
+      "readout": "Mander's overlap coefficient",
+      "group": "ME/CFS NK cells with PregS + ononetin",
+      "comparator": "HC NK cells with PregS + ononetin",
+      "direction": "no_detected_difference",
+      "result": "No other significant between-group differences reported.",
+      "evidence": [
+        "No other significance was reported between groups."
+      ],
+      "cell_population": "NK cells",
+      "assay": "confocal immunofluorescence",
+      "location": "Results, Co-localisation of TRPM3 in ME/CFS compared with HC",
+      "notes": "Figure graphics unavailable; statement reports remaining comparisons collectively."
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "group": "HC NK cells after overnight IL-2 stimulation",
+      "comparator": "HC NK cells at baseline",
+      "direction": "higher",
+      "result": "Significant increase at E:T 12.5:1",
+      "specimen": "isolated NK cells co-incubated with K562 cells",
+      "cell_population": "NK cells",
+      "assay": "flow cytometry cytotoxicity assay",
+      "timepoint": "24 h IL-2 stimulation; 4 h co-incubation",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 12.5:1",
+      "evidence": [
+        "There was a significant increase in NK cell cytotoxicity in HC and ME/CFS patients following overnight stimulation with IL-2 across all E:T ratios."
+      ],
+      "location": "Results, Impaired baseline NK cell cytotoxicity in ME/CFS patients enhanced following IL-2 stimulation; Fig. 6B",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "group": "HC NK cells after overnight IL-2 stimulation",
+      "comparator": "HC NK cells at baseline",
+      "direction": "higher",
+      "result": "Significant increase at E:T 6.25:1",
+      "specimen": "isolated NK cells co-incubated with K562 cells",
+      "cell_population": "NK cells",
+      "assay": "flow cytometry cytotoxicity assay",
+      "timepoint": "24 h IL-2 stimulation; 4 h co-incubation",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 6.25:1",
+      "evidence": [
+        "There was a significant increase in NK cell cytotoxicity in HC and ME/CFS patients following overnight stimulation with IL-2 across all E:T ratios."
+      ],
+      "location": "Results, Impaired baseline NK cell cytotoxicity in ME/CFS patients enhanced following IL-2 stimulation; Fig. 6B",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells after overnight IL-2",
+      "comparator": "ME/CFS NK cells at baseline",
+      "direction": "higher",
+      "result": "Significant increase at E:T 12.5:1.",
+      "evidence": [
+        "There was a significant increase in NK cell cytotoxicity in HC and ME/CFS patients following overnight stimulation with IL-2 across all E:T ratios."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 12.5:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells after overnight IL-2",
+      "comparator": "ME/CFS NK cells at baseline",
+      "direction": "higher",
+      "result": "Significant increase at E:T 6.25:1.",
+      "evidence": [
+        "There was a significant increase in NK cell cytotoxicity in HC and ME/CFS patients following overnight stimulation with IL-2 across all E:T ratios."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 6.25:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "HC NK cells treated with PregS 30 µM and IL-2",
+      "comparator": "HC NK cells with IL-2 alone",
+      "direction": "no_detected_difference",
+      "result": "No significant difference at E:T 12.5:1.",
+      "evidence": [
+        "There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in HC across all E:T ratios (Fig. 7A)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 12.5:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "HC NK cells treated with PregS 30 µM and IL-2",
+      "comparator": "HC NK cells with IL-2 alone",
+      "direction": "no_detected_difference",
+      "result": "No significant difference at E:T 6.25:1.",
+      "evidence": [
+        "There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in HC across all E:T ratios (Fig. 7A)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 6.25:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "HC NK cells treated with PregS 30 µM + ononetin 3 µM and IL-2",
+      "comparator": "HC NK cells with IL-2 alone",
+      "direction": "no_detected_difference",
+      "result": "No significant difference at E:T 12.5:1.",
+      "evidence": [
+        "There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in HC across all E:T ratios (Fig. 7A)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 12.5:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "HC NK cells treated with PregS 30 µM + ononetin 3 µM and IL-2",
+      "comparator": "HC NK cells with IL-2 alone",
+      "direction": "no_detected_difference",
+      "result": "No significant difference at E:T 6.25:1.",
+      "evidence": [
+        "There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in HC across all E:T ratios (Fig. 7A)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 6.25:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells treated with PregS 30 µM and IL-2",
+      "comparator": "ME/CFS NK cells with IL-2 alone",
+      "direction": "no_detected_difference",
+      "result": "No significant difference at E:T 12.5:1.",
+      "evidence": [
+        "There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in ME/CFS patients across all E:T ratios (Fig. 7B)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 12.5:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells treated with PregS 30 µM and IL-2",
+      "comparator": "ME/CFS NK cells with IL-2 alone",
+      "direction": "no_detected_difference",
+      "result": "No significant difference at E:T 6.25:1.",
+      "evidence": [
+        "There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in ME/CFS patients across all E:T ratios (Fig. 7B)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 6.25:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells treated with PregS 30 µM + ononetin 3 µM and IL-2",
+      "comparator": "ME/CFS NK cells with IL-2 alone",
+      "direction": "no_detected_difference",
+      "result": "No significant difference at E:T 12.5:1.",
+      "evidence": [
+        "There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in ME/CFS patients across all E:T ratios (Fig. 7B)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 12.5:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells treated with PregS 30 µM + ononetin 3 µM and IL-2",
+      "comparator": "ME/CFS NK cells with IL-2 alone",
+      "direction": "no_detected_difference",
+      "result": "No significant difference at E:T 6.25:1.",
+      "evidence": [
+        "There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in ME/CFS patients across all E:T ratios (Fig. 7B)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 6.25:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells treated with PregS 30 µM and IL-2",
+      "comparator": "healthy control NK cells with same treatment",
+      "direction": "no_detected_difference",
+      "result": "Decrease did not reach significance.",
+      "evidence": [
+        "While a decrease in cytotoxicity was noted for ME/CFS patients, this did not reach significance (Fig. 7C)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 12.5:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells treated with PregS 30 µM and IL-2",
+      "comparator": "healthy control NK cells with same treatment",
+      "direction": "no_detected_difference",
+      "result": "Decrease did not reach significance.",
+      "evidence": [
+        "While a decrease in cytotoxicity was noted for ME/CFS patients, this did not reach significance (Fig. 7C)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 6.25:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells treated with PregS 30 µM + ononetin 3 µM and IL-2",
+      "comparator": "healthy control NK cells with same treatment",
+      "direction": "no_detected_difference",
+      "result": "Decrease did not reach significance.",
+      "evidence": [
+        "While a decrease in cytotoxicity was noted for ME/CFS patients, this did not reach significance (Fig. 7C)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 12.5:1"
+    },
+    {
+      "marker": "NK cells",
+      "property": "cytotoxic activity",
+      "compartment": null,
+      "readout": "percentage K562 target cell lysis",
+      "group": "ME/CFS NK cells treated with PregS 30 µM + ononetin 3 µM and IL-2",
+      "comparator": "healthy control NK cells with same treatment",
+      "direction": "no_detected_difference",
+      "result": "Decrease did not reach significance.",
+      "evidence": [
+        "While a decrease in cytotoxicity was noted for ME/CFS patients, this did not reach significance (Fig. 7C)."
+      ],
+      "location": "Results",
+      "assay": "flow cytometry",
+      "conditions": "IL-2 20 IU/mL when stated; E:T ratio 6.25:1"
+    }
+  ],
+  "limitations": "Figure graphics and supplementary files unavailable. The text contains inconsistent K2 wording and values and inconsistent figure numbering; numerical findings visible only in figures are not recoverable."
+}

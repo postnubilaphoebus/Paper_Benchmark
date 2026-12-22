@@ -1,0 +1,1541 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:42845473",
+  "measurements": [
+    {
+      "marker": "SARS-CoV-2 RNA",
+      "property": "viral RNA detection by any bulk or in-situ tissue method",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "12/44 (27%) of the LC group and 1/13 (7.7%) of the recovered group had evidence of SARS-CoV-2 persistence by any of the above bulk or in-situ tissue methods (p=0.26, Fisher exact test).",
+      "specimen": "colorectal tissue",
+      "assay": "bulk and in-situ tissue methods",
+      "nominal_p": "0.26",
+      "evidence": [
+        "A total of 12/44 (27%) of the LC group and 1/13 (7.7%) of the recovered group had evidence of SARS-CoV-2 persistence by any of the above bulk or in-situ tissue methods (p=0.26, Fisher exact test)."
+      ],
+      "location": "Results, SARS-CoV-2 detection in colorectal tissue",
+      "notes": "The direction reflects the higher observed proportion; the reported Fisher exact test p=0.26 does not indicate a statistically significant difference.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 single-stranded Spike RNA",
+      "property": "in-situ RNA detection",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Single-stranded Spike RNA was identified in colorectal tissue from 8 participants with LC (18.2%) and one recovered control.",
+      "specimen": "colorectal tissue",
+      "assay": "in-situ hybridization (RNAscope)",
+      "evidence": [
+        "We identified single-stranded Spike RNA in colorectal tissue from 8 participants with LC (18.2%) and one recovered control (Fig 1)."
+      ],
+      "location": "Results, In-situ detection of SARS-CoV-2",
+      "notes": "No p-value reported for this comparison.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 double-stranded ORF1A/B or Spike RNA",
+      "property": "in-situ RNA detection",
+      "group": "participants with single-stranded Spike RNA-positive colorectal tissue",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Seven of these nine samples, including the recovered sample, also contained detectable double-stranded ORF1A/B or Spike RNA.",
+      "specimen": "colorectal tissue",
+      "assay": "in-situ hybridization (RNAscope)",
+      "evidence": [
+        "Seven of these nine samples, including the recovered sample, also contained detectable double-stranded ORF1A/B or Spike RNA."
+      ],
+      "location": "Results, In-situ detection of SARS-CoV-2",
+      "notes": "The nine samples comprise eight from participants with LC and one recovered control.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 Spike protein",
+      "property": "immunohistochemical detection",
+      "group": "FFPE colorectal samples",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "We did not observe clear SARS-CoV-2 Spike protein IHC staining in any FFPE sample.",
+      "specimen": "FFPE colorectal tissue",
+      "assay": "immunohistochemistry (IHC)",
+      "evidence": [
+        "We did not observe clear SARS-CoV-2 Spike protein IHC staining in any FFPE sample, although this approach has known sensitivity and specificity issues18."
+      ],
+      "location": "Results, In-situ detection of SARS-CoV-2",
+      "notes": "The authors note known sensitivity and specificity issues with this approach.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 RNA",
+      "property": "viral RNA detection by mNGS with or without viral capture probe enrichment",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "SARS-CoV-2 RNA was detected by at least one of these approaches in tissue from five participants with LC (11.4%) but no recovered controls.",
+      "specimen": "colorectal tissue",
+      "assay": "metagenomic next-generation sequencing (mNGS) with and without viral capture probe enrichment",
+      "evidence": [
+        "SARS-CoV-2 RNA was detected by at least one of these approaches in tissue from five participants with LC (11.4%) but no recovered controls (Fig 1a,b)."
+      ],
+      "location": "Results, Metagenomic next-generation sequencing detection",
+      "notes": "No p-value reported.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 RNA",
+      "property": "targeted RNA detection",
+      "group": "colorectal tissue samples",
+      "comparator": "pre-pandemic colorectal RNA background and SARS-CoV-1 transcript counts",
+      "direction": "not_detected",
+      "result": "After establishing conservative positivity thresholds based on background colorectal RNA signal in pre-pandemic samples and on SARS-CoV-1 transcript counts, no definitive SARS-CoV-2 RNA signal was detected.",
+      "specimen": "colorectal tissue",
+      "assay": "custom nCounter assay",
+      "evidence": [
+        "After establishing conservative positivity thresholds based on background colorectal RNA signal in pre-pandemic samples and on SARS-CoV-1 transcript counts, no definitive SARS-CoV-2 RNA signal was detected."
+      ],
+      "location": "Results, Targeted viral RNA detection assays",
+      "notes": "The authors also report that RNA oversaturation produced false-positive signal and that input concentrations were controlled to avoid oversaturation.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 RNA",
+      "property": "qPCR detection",
+      "group": "rectosigmoid tissues",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "qPCR assays in rectosigmoid tissues were negative in all participants.",
+      "specimen": "rectosigmoid tissue",
+      "assay": "qPCR",
+      "evidence": [
+        "qPCR assays in rectosigmoid tissues were negative in all participants."
+      ],
+      "location": "Results, Targeted viral RNA detection assays",
+      "notes": "No comparator or p-value reported.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 Spike antigen",
+      "property": "plasma antigen detection",
+      "group": "Long COVID",
+      "comparator": null,
+      "direction": "detected",
+      "result": "We detected spike antigen in plasma from one participant with LC using the Meso Scale Discovery platform (MSD, Rockville, MD).",
+      "specimen": "plasma",
+      "assay": "Meso Scale Discovery (MSD) electrochemiluminescence immunoassay",
+      "evidence": [
+        "We detected spike antigen in plasma from one participant with LC using the Meso Scale Discovery platform (MSD, Rockville, MD)."
+      ],
+      "location": "Results, SARS-CoV-2 detection in peripheral blood",
+      "notes": "SARS-CoV-2 RNA was also detected by mNGS in the paired colorectal tissue sample from this participant.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 RNA",
+      "property": "viral RNA detection in PBMCs",
+      "group": "participants",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "SARS-CoV-2 RNA was not detected by nCounter or mNGS in peripheral blood mononuclear cells (PBMCs) from this or any participant.",
+      "specimen": "peripheral blood mononuclear cells (PBMCs)",
+      "assay": "nCounter and mNGS",
+      "evidence": [
+        "However, SARS-CoV-2 RNA was not detected by nCounter or mNGS in peripheral blood mononuclear cells (PBMCs) from this or any participant."
+      ],
+      "location": "Results, SARS-CoV-2 detection in peripheral blood",
+      "notes": "No comparator or p-value reported.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 RNA",
+      "property": "association of tissue detection with time since most recent infection",
+      "group": "study participants",
+      "comparator": "time since most recent infection",
+      "direction": "negative_association",
+      "result": "In univariate models, we identified a significant association between time since most recent infection and viral detection (p=0.045) but no other variable (all other p>0.05). Adjusted analyses including all factors in the model weakened the association between time since last infection and viral detection (adjusted p=0.077). Multivariable model p=0.077.",
+      "specimen": "colorectal tissue",
+      "assay": "univariate and multivariate logistic regression",
+      "nominal_p": "0.045",
+      "evidence": [
+        "In univariate models, we identified a significant association between time since most recent infection and viral detection (p=0.045) but no other variable (all other p>0.05).",
+        "Adjusted analyses including all factors in the model weakened the association between time since last infection and viral detection (adjusted p=0.077)."
+      ],
+      "location": "Results, Clinical correlates of SARS-CoV-2 detection",
+      "notes": "Univariate association p=0.045; multivariable model adjusted for clinical and demographic factors p=0.077. Lower median time among positive than negative participants; no regression coefficient was provided.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "host transcriptome",
+      "property": "differential gene expression and pathway enrichment",
+      "group": "Long COVID with detectable virus (n=12)",
+      "comparator": "Long COVID without detectable virus (n=32)",
+      "direction": "no_detected_difference",
+      "result": "There were no significantly differentially expressed genes or enriched pathways.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and differential expression analysis",
+      "sample_size": "n=12 with detectable virus; n=32 without detectable virus",
+      "evidence": [
+        "There were no significantly differentially expressed genes or enriched pathways, implying that changes in host immune response associated with LC occur independently of viral detection."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "No p-values reported for this comparison.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "host gene expression",
+      "property": "differential gene expression between hospitalized and non-hospitalized LC participants",
+      "group": "Long COVID participants hospitalized during acute infection (n=3)",
+      "comparator": "Long COVID participants not hospitalized during acute infection (n=41)",
+      "direction": "no_detected_difference",
+      "result": "A further comparison of LC participants who were hospitalized (n=3) vs those who were not hospitalized (n=41) during acute infection also revealed no significant findings.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and differential expression analysis",
+      "sample_size": "n=3 hospitalized; n=41 not hospitalized",
+      "evidence": [
+        "A further comparison of LC participants who were hospitalized (n=3) vs those who were not hospitalized (n=41) during acute infection also revealed no significant findings."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "No p-values reported.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CCL8",
+      "property": "RNA abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "CCL8 and CCL13 were the most strongly downregulated individual genes.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "CCL8 and CCL13 were the most strongly downregulated individual genes, but others such as CD16a/b (NK/nonclassical monocyte markers), CCL4/eotaxin (eosinophil recruitment and bowel inflammation), CCL7, TLR3 (mediates detection of viral double-stranded RNAs), granzyme A (cytotoxicity) were also markedly downregulated."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "No fold change or p-value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CCL13",
+      "property": "RNA abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "CCL8 and CCL13 were the most strongly downregulated individual genes.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "CCL8 and CCL13 were the most strongly downregulated individual genes, but others such as CD16a/b (NK/nonclassical monocyte markers), CCL4/eotaxin (eosinophil recruitment and bowel inflammation), CCL7, TLR3 (mediates detection of viral double-stranded RNAs), granzyme A (cytotoxicity) were also markedly downregulated."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "No fold change or p-value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD16a/b",
+      "property": "RNA abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "CD16a/b (NK/nonclassical monocyte markers) was markedly downregulated.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "CCL8 and CCL13 were the most strongly downregulated individual genes, but others such as CD16a/b (NK/nonclassical monocyte markers), CCL4/eotaxin (eosinophil recruitment and bowel inflammation), CCL7, TLR3 (mediates detection of viral double-stranded RNAs), granzyme A (cytotoxicity) were also markedly downregulated."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "No fold change or p-value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CCL4/eotaxin",
+      "property": "RNA abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "CCL4/eotaxin (eosinophil recruitment and bowel inflammation) was markedly downregulated.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "CCL8 and CCL13 were the most strongly downregulated individual genes, but others such as CD16a/b (NK/nonclassical monocyte markers), CCL4/eotaxin (eosinophil recruitment and bowel inflammation), CCL7, TLR3 (mediates detection of viral double-stranded RNAs), granzyme A (cytotoxicity) were also markedly downregulated."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "Source calls this CCL4/eotaxin; the inconsistent naming is retained without resolving the identity.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CCL7",
+      "property": "RNA abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "CCL7 was markedly downregulated.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "CCL8 and CCL13 were the most strongly downregulated individual genes, but others such as CD16a/b (NK/nonclassical monocyte markers), CCL4/eotaxin (eosinophil recruitment and bowel inflammation), CCL7, TLR3 (mediates detection of viral double-stranded RNAs), granzyme A (cytotoxicity) were also markedly downregulated."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "No fold change or p-value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "TLR3",
+      "property": "RNA abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "TLR3 (mediates detection of viral double-stranded RNAs) was markedly downregulated.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "CCL8 and CCL13 were the most strongly downregulated individual genes, but others such as CD16a/b (NK/nonclassical monocyte markers), CCL4/eotaxin (eosinophil recruitment and bowel inflammation), CCL7, TLR3 (mediates detection of viral double-stranded RNAs), granzyme A (cytotoxicity) were also markedly downregulated."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "No fold change or p-value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "granzyme A",
+      "property": "RNA abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "granzyme A (cytotoxicity) was markedly downregulated.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "CCL8 and CCL13 were the most strongly downregulated individual genes, but others such as CD16a/b (NK/nonclassical monocyte markers), CCL4/eotaxin (eosinophil recruitment and bowel inflammation), CCL7, TLR3 (mediates detection of viral double-stranded RNAs), granzyme A (cytotoxicity) were also markedly downregulated."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "No fold change or p-value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "IL1RN",
+      "property": "RNA abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "IL1RN and S100A12, which are associated with immune activation and bowel inflammation, were the most highly upregulated genes.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "In contrast, IL1RN and S100A12, which are associated with immune activation and bowel inflammation, were the most highly upregulated genes."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "No fold change or p-value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "S100A12",
+      "property": "RNA abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "IL1RN and S100A12, which are associated with immune activation and bowel inflammation, were the most highly upregulated genes.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "In contrast, IL1RN and S100A12, which are associated with immune activation and bowel inflammation, were the most highly upregulated genes."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "No fold change or p-value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "differentially expressed genes",
+      "property": "number of significant DEGs",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "not_applicable",
+      "result": "240 significant DEGs in colorectal tissues when comparing participants with LC to recovered controls.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "Overall, we observed 240 significant DEGs in colorectal tissues when comparing participants with LC to recovered controls (complete list of DEGs in Table S3), with tight clustering of LC and recovered samples by gene expression patterns."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "Count of differential genes for this contrast; not a between-group abundance difference.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "differentially expressed genes",
+      "property": "number of significant DEGs",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "not_applicable",
+      "result": "The same gene expression analysis in matched PBMCs yielded only 3 significant DEGs, all of which were upregulated.",
+      "specimen": "peripheral blood mononuclear cells (PBMCs)",
+      "assay": "nCounter targeted transcriptomics",
+      "evidence": [
+        "Importantly, the same gene expression analysis in matched PBMCs yielded only 3 significant DEGs, all of which were upregulated."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "Count of differential genes for this contrast; not a between-group abundance difference.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "differentially expressed genes",
+      "property": "number of significant DEGs",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "not_applicable",
+      "result": "We identified 4,757 DEGs between participants with LC and recovered controls (n=55 as two LC participants did not have data available; Fig 2d, Fig S1, Fig S2), with clear separation and clustering between groups.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing",
+      "sample_size": "n=55 participants with data available; two LC participants did not have data available",
+      "evidence": [
+        "We identified 4,757 DEGs between participants with LC and recovered controls (n=55 as two LC participants did not have data available; Fig 2d, Fig S1, Fig S2), with clear separation and clustering between groups."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Count of differential genes for this contrast; not a between-group abundance difference.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "plasma proteins",
+      "property": "differential protein abundance",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "We did not observe significant differences in protein expression between the overall LC and recovered cohorts.",
+      "specimen": "plasma",
+      "assay": "Olink Reveal plasma proteomics",
+      "evidence": [
+        "We did not observe significant differences in protein expression between the overall LC and recovered cohorts; when examining specific phenotypes, we observed only one individual protein (Cathepsin H) upregulated in people with LC experiencing ongoing smell/taste disturbance compared to recovered individuals (Fig S3)."
+      ],
+      "location": "Results, Plasma proteomics",
+      "notes": "No p-values reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "Cathepsin H",
+      "property": "plasma protein abundance",
+      "group": "Long COVID with ongoing smell/taste disturbance",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Only one individual protein (Cathepsin H) was upregulated in people with LC experiencing ongoing smell/taste disturbance compared to recovered individuals (Fig S3).",
+      "specimen": "plasma",
+      "assay": "Olink Reveal plasma proteomics",
+      "evidence": [
+        "We did not observe significant differences in protein expression between the overall LC and recovered cohorts; when examining specific phenotypes, we observed only one individual protein (Cathepsin H) upregulated in people with LC experiencing ongoing smell/taste disturbance compared to recovered individuals (Fig S3)."
+      ],
+      "location": "Results, Plasma proteomics",
+      "notes": "No fold change or p-value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "cell clusters",
+      "property": "cell frequency",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "Overall, there were no observed differences in the PCA cluster morphologies or recovered frequencies of cells within each cluster in LC versus recovered tissue groups (all p>0.05).",
+      "specimen": "colorectal tissue",
+      "assay": "single-cell RNA sequencing",
+      "sample_size": "n=9 LC and n=4 recovered controls",
+      "nominal_p": "all p>0.05",
+      "evidence": [
+        "Overall, there were no observed differences in the PCA cluster morphologies or recovered frequencies of cells within each cluster in LC versus recovered tissue groups (all p>0.05)."
+      ],
+      "location": "Results, Colorectal single-cell RNA transcriptomics",
+      "notes": "The reported p-value is a bound across clusters, not an exact value.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "ACE",
+      "property": "RNA abundance",
+      "group": "intestinal goblet cells from Long COVID participants",
+      "comparator": "intestinal goblet cells from recovered controls",
+      "direction": "higher",
+      "result": "ACE was significantly upregulated in intestinal goblet cells (1.7 Log2 fold change, Q=0.025).",
+      "specimen": "colorectal tissue",
+      "cell_population": "intestinal goblet cells",
+      "assay": "single-cell RNA sequencing",
+      "q_value": "Q=0.025",
+      "evidence": [
+        "Overall, there were only two significant DEGs within two distinct cell clusters that met individual FDR-adjusted statistical significance – ACE was significantly upregulated in intestinal goblet cells (1.7 Log2 fold change, Q=0.025) and Immunoglobulin J chain (JCHAIN) was significantly downregulated in macrophages (Fig S4)."
+      ],
+      "location": "Results, Colorectal single-cell RNA transcriptomics",
+      "notes": "The reported Q value is FDR-adjusted.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "Immunoglobulin J chain (JCHAIN)",
+      "property": "RNA abundance",
+      "group": "macrophages from Long COVID participants",
+      "comparator": "macrophages from recovered controls",
+      "direction": "lower",
+      "result": "Immunoglobulin J chain (JCHAIN) was significantly downregulated in macrophages (Fig S4).",
+      "specimen": "colorectal tissue",
+      "cell_population": "macrophages",
+      "assay": "single-cell RNA sequencing",
+      "evidence": [
+        "Overall, there were only two significant DEGs within two distinct cell clusters that met individual FDR-adjusted statistical significance – ACE was significantly upregulated in intestinal goblet cells (1.7 Log2 fold change, Q=0.025) and Immunoglobulin J chain (JCHAIN) was significantly downregulated in macrophages (Fig S4)."
+      ],
+      "location": "Results, Colorectal single-cell RNA transcriptomics",
+      "notes": "No fold change or Q value reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 reads",
+      "property": "viral read detection",
+      "group": "colorectal single-cell RNA sequencing samples",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "We identified no reads that aligned to SARS-CoV-2.",
+      "specimen": "colorectal tissue",
+      "assay": "single-cell RNA sequencing analyzed with SURPI mNGS pipeline",
+      "evidence": [
+        "In addition, we analyzed the single-cell RNAseq data using the clinically validated SURPI mNGS analysis pipeline for viral infection33 but identified no reads that aligned to SARS-CoV-2."
+      ],
+      "location": "Results, Colorectal single-cell RNA transcriptomics",
+      "notes": "No comparator or p-value reported.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD14+ classical monocytes",
+      "property": "percentage of colorectal cells",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Participants with LC had a significantly higher percentage of CD14+ classical monocytes in colorectal cells than recovered controls (p=0.036).",
+      "specimen": "colorectal tissue",
+      "cell_population": "CD14+ classical monocytes",
+      "assay": "27-plex spectral flow cytometry",
+      "nominal_p": "0.036",
+      "evidence": [
+        "Participants with LC had a significantly higher percentage of CD14+ classical monocytes in colorectal cells than recovered controls (p=0.036)."
+      ],
+      "location": "Results, Flow cytometric analysis of colorectal cells",
+      "notes": "No percentage values reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "PD1-expressing CD8+ T cells",
+      "property": "percentage of CD8+ T cells",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "We also observed a non-significant trend towards a higher percentage of PD1-expressing CD8+ T cells in the LC group (P=0.076; Fig 3d).",
+      "specimen": "colorectal tissue",
+      "cell_population": "PD1-expressing CD8+ T cells",
+      "assay": "27-plex spectral flow cytometry",
+      "nominal_p": "0.076",
+      "evidence": [
+        "We also observed a non-significant trend towards a higher percentage of PD1-expressing CD8+ T cells in the LC group (P=0.076; Fig 3d)."
+      ],
+      "location": "Results, Flow cytometric analysis of colorectal cells",
+      "notes": "The authors describe this as a non-significant trend.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "memory B/plasma cells expressing IgA",
+      "property": "cell frequency",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel.",
+      "specimen": "colorectal tissue",
+      "cell_population": "memory B/plasma cells expressing IgA",
+      "assay": "27-plex spectral flow cytometry",
+      "evidence": [
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "location": "Results, Flow cytometric analysis of colorectal cells",
+      "notes": "No p-values reported.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "MHC class I antigen processing",
+      "property": "Global Significance Scores (GSS) and Directed Global Significance Scores (DGSS)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics and gene set enrichment analysis",
+      "evidence": [
+        "Five nanoString-defined gene pathways had robust Global Significance Scores (GSS31; GSS of >3) containing 7 to 54 individual significant genes in each set were identified (Fig 2c).",
+        "Interestingly, all the top GSS pathways were downregulated overall (as defined by the Directed Global Significance Score; DGSS) and included major pathways associated with MHC class I antigen processing, mononuclear cell migration, lysosome activity, and phagocytosis."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "Derived pathway-level result; individual pathway names and scores are not fully reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "mononuclear cell migration",
+      "property": "Global Significance Scores (GSS) and Directed Global Significance Scores (DGSS)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics and gene set enrichment analysis",
+      "evidence": [
+        "Five nanoString-defined gene pathways had robust Global Significance Scores (GSS31; GSS of >3) containing 7 to 54 individual significant genes in each set were identified (Fig 2c).",
+        "Interestingly, all the top GSS pathways were downregulated overall (as defined by the Directed Global Significance Score; DGSS) and included major pathways associated with MHC class I antigen processing, mononuclear cell migration, lysosome activity, and phagocytosis."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "Derived pathway-level result; individual pathway names and scores are not fully reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "lysosome activity",
+      "property": "Global Significance Scores (GSS) and Directed Global Significance Scores (DGSS)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics and gene set enrichment analysis",
+      "evidence": [
+        "Five nanoString-defined gene pathways had robust Global Significance Scores (GSS31; GSS of >3) containing 7 to 54 individual significant genes in each set were identified (Fig 2c).",
+        "Interestingly, all the top GSS pathways were downregulated overall (as defined by the Directed Global Significance Score; DGSS) and included major pathways associated with MHC class I antigen processing, mononuclear cell migration, lysosome activity, and phagocytosis."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "Derived pathway-level result; individual pathway names and scores are not fully reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "phagocytosis",
+      "property": "Global Significance Scores (GSS) and Directed Global Significance Scores (DGSS)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "nCounter targeted transcriptomics and gene set enrichment analysis",
+      "evidence": [
+        "Five nanoString-defined gene pathways had robust Global Significance Scores (GSS31; GSS of >3) containing 7 to 54 individual significant genes in each set were identified (Fig 2c).",
+        "Interestingly, all the top GSS pathways were downregulated overall (as defined by the Directed Global Significance Score; DGSS) and included major pathways associated with MHC class I antigen processing, mononuclear cell migration, lysosome activity, and phagocytosis."
+      ],
+      "location": "Results, Targeted transcriptome analysis",
+      "notes": "Derived pathway-level result; individual pathway names and scores are not fully reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "MYC targets",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "MTORC1 signaling",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "PI3K-AKT-mTOR signaling",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "TNFα signaling",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "glycolysis",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "inflammatory response",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "complement",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "heme metabolism",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "adipogenesis",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "bile acid metabolism",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "oxidative phosphorylation",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Top significant upregulated Hallmark pathways in those with LC included MYC targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response, complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.",
+        "Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis, bile acid metabolism, and oxidative phosphorylation."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "mRNA surveillance",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Applying Kyoto Encyclopedia of Genes and Genomes (KEGG) to the GSEA to better understand various disease processes associated with the DEGs, we observed increased pathways including mRNA surveillance, TNF signaling, and EBV infection (among others as shown in Fig 2e).",
+        "Interestingly, the acute COVID-19 pathway was significantly downregulated in the LC versus recovered groups."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "TNF signaling",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Applying Kyoto Encyclopedia of Genes and Genomes (KEGG) to the GSEA to better understand various disease processes associated with the DEGs, we observed increased pathways including mRNA surveillance, TNF signaling, and EBV infection (among others as shown in Fig 2e).",
+        "Interestingly, the acute COVID-19 pathway was significantly downregulated in the LC versus recovered groups."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "EBV infection pathway",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Applying Kyoto Encyclopedia of Genes and Genomes (KEGG) to the GSEA to better understand various disease processes associated with the DEGs, we observed increased pathways including mRNA surveillance, TNF signaling, and EBV infection (among others as shown in Fig 2e).",
+        "Interestingly, the acute COVID-19 pathway was significantly downregulated in the LC versus recovered groups."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "acute COVID-19 pathway",
+      "property": "gene set enrichment analysis (GSEA)",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "colorectal tissue",
+      "assay": "bulk RNA sequencing and GSEA",
+      "evidence": [
+        "Applying Kyoto Encyclopedia of Genes and Genomes (KEGG) to the GSEA to better understand various disease processes associated with the DEGs, we observed increased pathways including mRNA surveillance, TNF signaling, and EBV infection (among others as shown in Fig 2e).",
+        "Interestingly, the acute COVID-19 pathway was significantly downregulated in the LC versus recovered groups."
+      ],
+      "location": "Results, Unbiased transcriptomic analysis of colorectal tissue",
+      "notes": "Derived pathway-level result; individual pathway statistics are not reported in the text.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "IFNα Hallmark signaling",
+      "property": "plasma protein pathway enrichment",
+      "group": "Long COVID with post-exertional malaise (PEM)",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "plasma",
+      "assay": "Olink Reveal plasma proteomics and preranked GSEA",
+      "evidence": [
+        "Interestingly, we observed downregulation of IFNα and IFNγ Hallmark signaling pathways in the subset of people with LC experiencing PEM compared to recovered controls (Fig 2f)."
+      ],
+      "location": "Results, Plasma proteomics",
+      "notes": "Derived pathway-level result; the figure caption states that the IFNα pathway was significantly downregulated in PEM versus recovered but no significance was observed when comparing the overall LC cohort or other individual LC phenotypes versus the recovered cohort.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "IFNγ Hallmark signaling",
+      "property": "plasma protein pathway enrichment",
+      "group": "Long COVID with post-exertional malaise (PEM)",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulated pathway.",
+      "specimen": "plasma",
+      "assay": "Olink Reveal plasma proteomics and preranked GSEA",
+      "evidence": [
+        "Interestingly, we observed downregulation of IFNα and IFNγ Hallmark signaling pathways in the subset of people with LC experiencing PEM compared to recovered controls (Fig 2f)."
+      ],
+      "location": "Results, Plasma proteomics",
+      "notes": "Derived pathway-level result; the figure caption states that the IFNα pathway was significantly downregulated in PEM versus recovered but no significance was observed when comparing the overall LC cohort or other individual LC phenotypes versus the recovered cohort.",
+      "compartment": null,
+      "readout": "derived pathway enrichment"
+    },
+    {
+      "marker": "SARS-CoV-2 single-stranded Spike RNA",
+      "property": "tissue localization",
+      "compartment": null,
+      "readout": "in-situ hybridization signal",
+      "group": "outermost epithelial layer",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Signal detected.",
+      "evidence": [
+        "First, single-stranded Spike RNA and double-stranded ORF1A/B RNA were detected within the outermost epithelial layer (Fig 1d)."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "in-situ hybridization",
+      "location": "Results, spatial distribution of SARS-CoV-2 RNA"
+    },
+    {
+      "marker": "SARS-CoV-2 double-stranded ORF1A/B RNA",
+      "property": "tissue localization",
+      "compartment": null,
+      "readout": "in-situ hybridization signal",
+      "group": "outermost epithelial layer",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Signal detected.",
+      "evidence": [
+        "First, single-stranded Spike RNA and double-stranded ORF1A/B RNA were detected within the outermost epithelial layer (Fig 1d)."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "in-situ hybridization",
+      "location": "Results, spatial distribution of SARS-CoV-2 RNA"
+    },
+    {
+      "marker": "SARS-CoV-2 single-stranded RNA",
+      "property": "tissue localization",
+      "compartment": null,
+      "readout": "in-situ hybridization signal",
+      "group": "sub-epithelium and lamina propria",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Signal detected.",
+      "evidence": [
+        "Second, single-stranded RNA was detected in the sub-epithelium and lamina propria, whereas double-stranded RNA was not observed in these regions."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "in-situ hybridization",
+      "location": "Results, spatial distribution of SARS-CoV-2 RNA"
+    },
+    {
+      "marker": "SARS-CoV-2 double-stranded RNA",
+      "property": "tissue localization",
+      "compartment": null,
+      "readout": "in-situ hybridization signal",
+      "group": "sub-epithelium and lamina propria",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "Signal not observed.",
+      "evidence": [
+        "Second, single-stranded RNA was detected in the sub-epithelium and lamina propria, whereas double-stranded RNA was not observed in these regions."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "in-situ hybridization",
+      "location": "Results, spatial distribution of SARS-CoV-2 RNA"
+    },
+    {
+      "marker": "ACE2",
+      "property": "expression and tissue localization",
+      "compartment": null,
+      "readout": null,
+      "group": "colorectal samples",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Low expression, localized to epithelium and non-epithelial cells in sub-epithelial and lamina propria regions.",
+      "evidence": [
+        "Overall, ACE2 expression was low, as would be expected in distal colon/rectum compared to small bowel20, but localized to epithelium as well as non-epithelial cells in the sub-epithelial and other lamina propria tissue regions (likely fibroblasts)."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "duplex staining",
+      "location": "Results, spatial distribution of SARS-CoV-2 RNA"
+    },
+    {
+      "marker": "CD68",
+      "property": "tissue localization",
+      "compartment": null,
+      "readout": null,
+      "group": "colorectal samples",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Sub-epithelial and lamina propria localization.",
+      "evidence": [
+        "We also observed two distinct patterns of CD68 (myeloid/macrophage staining) including sub-epithelial and lamina propria localization."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "duplex staining",
+      "location": "Results, spatial distribution of SARS-CoV-2 RNA"
+    },
+    {
+      "marker": "γδ T cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "naive CD8+ T cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "central memory CD8+ T cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "effector memory CD8+ T cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "terminally differentiated CD8+ T cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "naive CD4+ T cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "central memory CD4+ T cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "effector memory CD4+ T cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "terminally differentiated CD4+ T cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "IgM-producing memory B/plasma cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "immature cytokine producing NK cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "mature cytotoxic NK cells",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "non-classical monocytes",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "basophils",
+      "property": "cell frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in cell frequency was reported for the other panel cell types.",
+      "evidence": [
+        "This panel was designed to phenotype γδT cells, CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated), T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells, NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and basophils (complete gating strategy outlined in Fig S6-8).",
+        "We did not observe significant differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow panel."
+      ],
+      "specimen": "colorectal tissue",
+      "assay": "27-plex spectral flow cytometry",
+      "location": "Results, flow cytometry",
+      "notes": "The text gives a panel-wide null statement, not an individual p-value."
+    },
+    {
+      "marker": "EBV EBER1",
+      "property": "targeted RNA detection",
+      "group": "Long COVID",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Detected in one colorectal sample from a participant with LC.",
+      "specimen": "colorectal tissue",
+      "assay": "custom nCounter assay",
+      "evidence": [
+        "EBV EBER1 and EBER2 transcripts, which are highly abundant in latently infected cells, were detected in one colorectal sample from a participant with LC (Fig 1a)."
+      ],
+      "location": "Results, Targeted viral RNA detection assays",
+      "notes": "No comparator or p-value reported.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "EBV EBER2",
+      "property": "targeted RNA detection",
+      "group": "Long COVID",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Detected in one colorectal sample from a participant with LC.",
+      "specimen": "colorectal tissue",
+      "assay": "custom nCounter assay",
+      "evidence": [
+        "EBV EBER1 and EBER2 transcripts, which are highly abundant in latently infected cells, were detected in one colorectal sample from a participant with LC (Fig 1a)."
+      ],
+      "location": "Results, Targeted viral RNA detection assays",
+      "notes": "No comparator or p-value reported.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 nucleocapsid protein",
+      "property": "antigen abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "Long COVID and recovered controls",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "1261   known or reported infection (b) to colorectal biopsy are shown. These graphs summarize results from tissue quantitative PCR\n1262   (qPCR) for Spike (S) and Nucleocapsid (N) RNA, in-situ hybridization (RNAscope) of single-stranded (ss) and double-stranded (ds)\n1263   viral RNAs targeting the S and ORF1a/b genomic regions, metagenomic sequencing (mNGS) with and without viral capture probe\n1264   enrichment and nCounter, and circulating plasma S and N proteins. Panel (c) shows the sequence alignment locations of viral\n"
+      ],
+      "specimen": "plasma",
+      "location": "Figure 1 caption",
+      "notes": "The available text does not state an N-protein-specific finding."
+    },
+    {
+      "marker": "PD1+ central memory CD8+ T cells",
+      "property": "frequency of parent T-cell subset",
+      "compartment": null,
+      "readout": "percentage of T-cell subset",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "1304   Fig S4). The percent of classical CD14+ monocytes and non-classical CD16+ monocytes and the percentage of PD1+ cells of\n1305   various T cell subsets (total CD8+ T cells, central memory CD8+ T cells (Tcm) and Effector Memory CD8+ T cells (Tem) are show\n1306   in (c)."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "central memory CD8+ T cells",
+      "assay": "spectral flow cytometry",
+      "location": "Figure 3 caption",
+      "notes": "The individual result is present only in an unavailable figure."
+    },
+    {
+      "marker": "PD1+ effector memory CD8+ T cells",
+      "property": "frequency of parent T-cell subset",
+      "compartment": null,
+      "readout": "percentage of T-cell subset",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "1304   Fig S4). The percent of classical CD14+ monocytes and non-classical CD16+ monocytes and the percentage of PD1+ cells of\n1305   various T cell subsets (total CD8+ T cells, central memory CD8+ T cells (Tcm) and Effector Memory CD8+ T cells (Tem) are show\n1306   in (c)."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "effector memory CD8+ T cells",
+      "assay": "spectral flow cytometry",
+      "location": "Figure 3 caption",
+      "notes": "The individual result is present only in an unavailable figure."
+    },
+    {
+      "marker": "innate inflammatory pathways",
+      "property": "derived pathway enrichment",
+      "compartment": null,
+      "readout": "gene set enrichment",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulation; less extensive in fibroblasts.",
+      "evidence": [
+        "Single-cell analyses revealed robust upregulation of innate inflammatory pathways in macrophages, epithelial cells, and, to a lesser extent, fibroblasts, contrasting with a downregulation of lymphocyte signaling pathways and viral responses in plasma cells."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "macrophages",
+      "assay": "single-cell RNA sequencing and pathway analysis",
+      "location": "Discussion",
+      "notes": "The text summarizes the pathway class; no single-pathway statistics are supplied."
+    },
+    {
+      "marker": "innate inflammatory pathways",
+      "property": "derived pathway enrichment",
+      "compartment": null,
+      "readout": "gene set enrichment",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulation; less extensive in fibroblasts.",
+      "evidence": [
+        "Single-cell analyses revealed robust upregulation of innate inflammatory pathways in macrophages, epithelial cells, and, to a lesser extent, fibroblasts, contrasting with a downregulation of lymphocyte signaling pathways and viral responses in plasma cells."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "epithelial cells",
+      "assay": "single-cell RNA sequencing and pathway analysis",
+      "location": "Discussion",
+      "notes": "The text summarizes the pathway class; no single-pathway statistics are supplied."
+    },
+    {
+      "marker": "innate inflammatory pathways",
+      "property": "derived pathway enrichment",
+      "compartment": null,
+      "readout": "gene set enrichment",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Reported upregulation; less extensive in fibroblasts.",
+      "evidence": [
+        "Single-cell analyses revealed robust upregulation of innate inflammatory pathways in macrophages, epithelial cells, and, to a lesser extent, fibroblasts, contrasting with a downregulation of lymphocyte signaling pathways and viral responses in plasma cells."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "fibroblasts",
+      "assay": "single-cell RNA sequencing and pathway analysis",
+      "location": "Discussion",
+      "notes": "The text summarizes the pathway class; no single-pathway statistics are supplied."
+    },
+    {
+      "marker": "lymphocyte signaling pathways",
+      "property": "derived pathway enrichment",
+      "compartment": null,
+      "readout": "gene set enrichment",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulation in plasma cells.",
+      "evidence": [
+        "Single-cell analyses revealed robust upregulation of innate inflammatory pathways in macrophages, epithelial cells, and, to a lesser extent, fibroblasts, contrasting with a downregulation of lymphocyte signaling pathways and viral responses in plasma cells."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "plasma cells",
+      "assay": "single-cell RNA sequencing and pathway analysis",
+      "location": "Discussion",
+      "notes": "The text summarizes the pathway class; no single-pathway statistics are supplied."
+    },
+    {
+      "marker": "viral responses",
+      "property": "derived pathway enrichment",
+      "compartment": null,
+      "readout": "gene set enrichment",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "lower",
+      "result": "Reported downregulation in plasma cells.",
+      "evidence": [
+        "Single-cell analyses revealed robust upregulation of innate inflammatory pathways in macrophages, epithelial cells, and, to a lesser extent, fibroblasts, contrasting with a downregulation of lymphocyte signaling pathways and viral responses in plasma cells."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "plasma cells",
+      "assay": "single-cell RNA sequencing and pathway analysis",
+      "location": "Discussion",
+      "notes": "The text summarizes the pathway class; no single-pathway statistics are supplied."
+    },
+    {
+      "marker": "inflammatory signaling pathways",
+      "property": "derived spatial pathway activity",
+      "compartment": null,
+      "readout": "pathway activity score",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Upregulated signaling distributed throughout tissue rather than localized to sites of viral RNA.",
+      "evidence": [
+        "Finally, spatial transcriptomic analyses demonstrated that upregulation of inflammatory signaling in macrophages, epithelial cells, and fibroblasts was distributed throughout the colorectal tissue, rather than localized to the site of viral persistence."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "macrophages",
+      "assay": "Xenium spatial transcriptomics",
+      "sample_size": "4 Long COVID and 2 recovered participants",
+      "location": "Discussion",
+      "notes": "Substantial between-participant heterogeneity was reported; spatial activity is derived from measured transcripts."
+    },
+    {
+      "marker": "inflammatory signaling pathways",
+      "property": "derived spatial pathway activity",
+      "compartment": null,
+      "readout": "pathway activity score",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Upregulated signaling distributed throughout tissue rather than localized to sites of viral RNA.",
+      "evidence": [
+        "Finally, spatial transcriptomic analyses demonstrated that upregulation of inflammatory signaling in macrophages, epithelial cells, and fibroblasts was distributed throughout the colorectal tissue, rather than localized to the site of viral persistence."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "epithelial cells",
+      "assay": "Xenium spatial transcriptomics",
+      "sample_size": "4 Long COVID and 2 recovered participants",
+      "location": "Discussion",
+      "notes": "Substantial between-participant heterogeneity was reported; spatial activity is derived from measured transcripts."
+    },
+    {
+      "marker": "inflammatory signaling pathways",
+      "property": "derived spatial pathway activity",
+      "compartment": null,
+      "readout": "pathway activity score",
+      "group": "Long COVID",
+      "comparator": "recovered controls",
+      "direction": "higher",
+      "result": "Upregulated signaling distributed throughout tissue rather than localized to sites of viral RNA.",
+      "evidence": [
+        "Finally, spatial transcriptomic analyses demonstrated that upregulation of inflammatory signaling in macrophages, epithelial cells, and fibroblasts was distributed throughout the colorectal tissue, rather than localized to the site of viral persistence."
+      ],
+      "specimen": "colorectal tissue",
+      "cell_population": "fibroblasts",
+      "assay": "Xenium spatial transcriptomics",
+      "sample_size": "4 Long COVID and 2 recovered participants",
+      "location": "Discussion",
+      "notes": "Substantial between-participant heterogeneity was reported; spatial activity is derived from measured transcripts."
+    }
+  ],
+  "limitations": "This supplied version is a preprint. Figures and external supplementary tables and datasets are unavailable; individual results shown only in those materials and the full targeted-panel gene lists cannot be extracted from the available text."
+}

@@ -1,0 +1,735 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:35401523",
+  "measurements": [
+    {
+      "marker": "CD4+ T cells",
+      "property": "total peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No differences in total peripheral CD4+ T-cell levels were found between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "CD4+ T cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "We did not find differences in the levels of total peripheral CD4+ T cells (Figure 1A) or the composition of CD4+ memory subpopulations between both Long-COVID and Recovered groups (Figure 1B)."
+      ],
+      "location": "Results, Increased Levels of Tregs in the Long-COVID Group; Figure 1A",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD4+ T-cell memory subpopulations",
+      "property": "composition",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No differences in the composition of CD4+ memory subpopulations were found between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "CD4+ T-cell memory subpopulations",
+      "assay": "flow cytometry",
+      "evidence": [
+        "We did not find differences in the levels of total peripheral CD4+ T cells (Figure 1A) or the composition of CD4+ memory subpopulations between both Long-COVID and Recovered groups (Figure 1B)."
+      ],
+      "location": "Results, Increased Levels of Tregs in the Long-COVID Group; Figure 1B",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD3+PD-1+ T lymphocytes",
+      "property": "level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 1.5-fold in the Long-COVID group; difference nearly reached statistical significance (p = 0.0506).",
+      "specimen": "PBMCs",
+      "cell_population": "CD3+ T lymphocytes",
+      "assay": "flow cytometry",
+      "nominal_p": "0.0506",
+      "evidence": [
+        "The total level of lymphocytes (CD3+) expressing the immune exhaustion marker PD-1 on the cell surface was increased 1.5-fold in the Long-COVID group, and this difference nearly reached statistical significance (p = 0.0506) (Figure 1C)."
+      ],
+      "location": "Results, Increased Levels of Tregs in the Long-COVID Group; Figure 1C",
+      "notes": "The reported p-value is above the study's p < 0.05 significance threshold.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD4+CD25+CD127low Tregs",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 2.5-fold in the Long-COVID group (p = 0.0007).",
+      "specimen": "PBMCs",
+      "cell_population": "CD4+CD25+CD127low regulatory T cells",
+      "assay": "flow cytometry",
+      "nominal_p": "0.0007",
+      "evidence": [
+        "The level of regulatory T cells (Tregs) (CD4+CD25+CD127low) was significantly increased 2.5-fold in the individuals from the Long-COVID group (p = 0.0007), in comparison with the Recovered group (Figure 1D)."
+      ],
+      "location": "Results, Increased Levels of Tregs in the Long-COVID Group; Figure 1D",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD8+ T cells",
+      "property": "total peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 1.5-fold in the Long-COVID group (p = 0.0005).",
+      "specimen": "PBMCs",
+      "cell_population": "CD8+ T cells",
+      "assay": "flow cytometry",
+      "nominal_p": "0.0005",
+      "evidence": [
+        "Total levels of CD8+ T cells were increased 1.5-fold in the Long-COVID group, in comparison with the Recovered group (p = 0.0005) (Figure 2A)."
+      ],
+      "location": "Results, Changes in CD8+ T-Cell Subpopulations in the Long-COVID Group; Figure 2A",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD8+ TEMRA cells",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 1.4-fold in the Long-COVID group (p = 0.00487).",
+      "specimen": "PBMCs",
+      "cell_population": "CD8+ terminally differentiated effector memory (TEMRA) cells",
+      "assay": "flow cytometry",
+      "nominal_p": "0.00487",
+      "evidence": [
+        "We also observed changes in the distribution of CD8+ T-cell memory subpopulations, as the effector CD8+ TEMRA cells were increased 1.4-fold in the Long-COVID group (p = 0.00487), whereas the naïve CD8 T cells were reduced 1.4-fold, in comparison with the Recovered group (Figure 2B)."
+      ],
+      "location": "Results, Changes in CD8+ T-Cell Subpopulations in the Long-COVID Group; Figure 2B",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "naïve CD8 T cells",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "lower",
+      "result": "Reduced 1.4-fold in the Long-COVID group compared with the Recovered group.",
+      "specimen": "PBMCs",
+      "cell_population": "naïve CD8 T cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "We also observed changes in the distribution of CD8+ T-cell memory subpopulations, as the effector CD8+ TEMRA cells were increased 1.4-fold in the Long-COVID group (p = 0.00487), whereas the naïve CD8 T cells were reduced 1.4-fold, in comparison with the Recovered group (Figure 2B)."
+      ],
+      "location": "Results, Changes in CD8+ T-Cell Subpopulations in the Long-COVID Group; Figure 2B",
+      "notes": "No p-value was reported in the text for this comparison.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD8+TCRγδ+ cells",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 2.0-fold in the Long-COVID group (p = 0.049).",
+      "specimen": "PBMCs",
+      "cell_population": "CD8+TCRγδ+ T cells",
+      "assay": "flow cytometry",
+      "nominal_p": "0.049",
+      "evidence": [
+        "Regarding the highly cytotoxic CD3+ T cells with TCRγδ, both CD8+TCRγδ+ and CD8−TCRγδ+ populations were increased 2.0-fold (p = 0.049) and 2.2-fold (p = 0.005), respectively, in the Long-COVID group in comparison with the Recovered group (Figure 2C)."
+      ],
+      "location": "Results, Changes in CD8+ T-Cell Subpopulations in the Long-COVID Group; Figure 2C",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD8−TCRγδ+ cells",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 2.2-fold in the Long-COVID group (p = 0.005).",
+      "specimen": "PBMCs",
+      "cell_population": "CD8−TCRγδ+ T cells",
+      "assay": "flow cytometry",
+      "nominal_p": "0.005",
+      "evidence": [
+        "Regarding the highly cytotoxic CD3+ T cells with TCRγδ, both CD8+TCRγδ+ and CD8−TCRγδ+ populations were increased 2.0-fold (p = 0.049) and 2.2-fold (p = 0.005), respectively, in the Long-COVID group in comparison with the Recovered group (Figure 2C)."
+      ],
+      "location": "Results, Changes in CD8+ T-Cell Subpopulations in the Long-COVID Group; Figure 2C",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "IFNγ",
+      "property": "intracellular staining after stimulation",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No significant between-group difference after stimulation; the text describes release, while the assay used intracellular staining.",
+      "specimen": "PBMCs",
+      "cell_population": "CD3+CD8+ T cells",
+      "assay": "intracellular flow cytometry",
+      "conditions": "PBMCs stimulated for 4 h with PepMix SARS-CoV-2 (NCAP) nucleoprotein peptides in the presence of brefeldin A.",
+      "evidence": [
+        "Stimulation of PBMCs with a pool of nucleoprotein peptides from SARS-CoV-2 showed no significant differences in the capacity of CD8+ T cells to release pro-inflammatory cytokines such as IFNγ and TNFα, as well as the serine protease GZB, between individuals with Long-COVID and the Recovered participants (Figure 2D).",
+        "For intracellular staining of IFNγ, TNFα and granzyme B (GZB) in CD3+CD8+ T cells, PBMCs were treated for 4 h at 37°C with PepMix™ SARS-CoV-2 (NCAP) (JPT Peptide Technologies, Berlin, Germany), which contains 102 peptides derived from the Nucleoprotein of SARS-CoV-2, to stimulate the cytotoxic activity of CD8+ T cells, in the presence of brefeldin A (BD Biosciences). "
+      ],
+      "location": "Results, Changes in CD8+ T-Cell Subpopulations in the Long-COVID Group; Figure 2D",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": "intracellular",
+      "readout": null
+    },
+    {
+      "marker": "TNFα",
+      "property": "intracellular staining after stimulation",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No significant between-group difference after stimulation; the text describes release, while the assay used intracellular staining.",
+      "specimen": "PBMCs",
+      "cell_population": "CD3+CD8+ T cells",
+      "assay": "intracellular flow cytometry",
+      "conditions": "PBMCs stimulated for 4 h with PepMix SARS-CoV-2 (NCAP) nucleoprotein peptides in the presence of brefeldin A.",
+      "evidence": [
+        "Stimulation of PBMCs with a pool of nucleoprotein peptides from SARS-CoV-2 showed no significant differences in the capacity of CD8+ T cells to release pro-inflammatory cytokines such as IFNγ and TNFα, as well as the serine protease GZB, between individuals with Long-COVID and the Recovered participants (Figure 2D).",
+        "For intracellular staining of IFNγ, TNFα and granzyme B (GZB) in CD3+CD8+ T cells, PBMCs were treated for 4 h at 37°C with PepMix™ SARS-CoV-2 (NCAP) (JPT Peptide Technologies, Berlin, Germany), which contains 102 peptides derived from the Nucleoprotein of SARS-CoV-2, to stimulate the cytotoxic activity of CD8+ T cells, in the presence of brefeldin A (BD Biosciences). "
+      ],
+      "location": "Results, Changes in CD8+ T-Cell Subpopulations in the Long-COVID Group; Figure 2D",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": "intracellular",
+      "readout": null
+    },
+    {
+      "marker": "granzyme B (GZB)",
+      "property": "intracellular staining after stimulation",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No significant between-group difference after stimulation; the text describes release, while the assay used intracellular staining.",
+      "specimen": "PBMCs",
+      "cell_population": "CD3+CD8+ T cells",
+      "assay": "intracellular flow cytometry",
+      "conditions": "PBMCs stimulated for 4 h with PepMix SARS-CoV-2 (NCAP) nucleoprotein peptides in the presence of brefeldin A.",
+      "evidence": [
+        "Stimulation of PBMCs with a pool of nucleoprotein peptides from SARS-CoV-2 showed no significant differences in the capacity of CD8+ T cells to release pro-inflammatory cytokines such as IFNγ and TNFα, as well as the serine protease GZB, between individuals with Long-COVID and the Recovered participants (Figure 2D).",
+        "For intracellular staining of IFNγ, TNFα and granzyme B (GZB) in CD3+CD8+ T cells, PBMCs were treated for 4 h at 37°C with PepMix™ SARS-CoV-2 (NCAP) (JPT Peptide Technologies, Berlin, Germany), which contains 102 peptides derived from the Nucleoprotein of SARS-CoV-2, to stimulate the cytotoxic activity of CD8+ T cells, in the presence of brefeldin A (BD Biosciences). "
+      ],
+      "location": "Results, Changes in CD8+ T-Cell Subpopulations in the Long-COVID Group; Figure 2D",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": "intracellular",
+      "readout": null
+    },
+    {
+      "marker": "CD56+ NK cells",
+      "property": "total peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 1.7-fold in the Long-COVID group (p = 0.0005).",
+      "specimen": "PBMCs",
+      "cell_population": "CD56+ NK cells",
+      "assay": "flow cytometry",
+      "nominal_p": "0.0005",
+      "evidence": [
+        "The total levels of NK cells, characterized by the expression of the activation marker CD56, were increased 1.7-fold (p = 0.0005) in the Long-COVID group, in comparison with the Recovered group (Figure 3A)."
+      ],
+      "location": "Results, Increased Levels of NK Cells in the Long-COVID Group; Figure 3A",
+      "compartment": null,
+      "readout": null,
+      "notes": " Figure 3 caption describes CD56+ NK/NKT cells; Results calls them NK cells."
+    },
+    {
+      "marker": "PD-1",
+      "property": "expression on NK cells",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in PD-1 expression on NK cells between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "NK cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "No significant differences were found in the expression of the immune exhaustion marker PD-1 in NK cells between both groups (Figure 3B)."
+      ],
+      "location": "Results, Increased Levels of NK Cells in the Long-COVID Group; Figure 3B",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text. Figure 3 caption describes PD-1 in CD56+ T cells whereas Results describes NK cells; gating is ambiguous.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD3−CD56+CD16+ NK cells",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 1.7-fold in the Long-COVID group (p = 0.032).",
+      "specimen": "PBMCs",
+      "cell_population": "CD3−CD56+CD16+ NK cells",
+      "assay": "flow cytometry",
+      "nominal_p": "0.032",
+      "evidence": [
+        "The population of NK cells expressing CD16 marker on the surface (CD3−CD56+CD16+) was increased 1.7-fold (p = 0.032) in the Long-COVID group (Figure 3C, left graph), but no significant differences were found regarding the expression of the degranulation marker CD107a+ in this population (Figure 3C, right graph)."
+      ],
+      "location": "Results, Increased Levels of NK Cells in the Long-COVID Group; Figure 3C, left graph",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD107a",
+      "property": "expression on CD3−CD56+CD16+ NK cells",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in CD107a+ expression in the CD3−CD56+CD16+ population between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "CD3−CD56+CD16+ NK cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "The population of NK cells expressing CD16 marker on the surface (CD3−CD56+CD16+) was increased 1.7-fold (p = 0.032) in the Long-COVID group (Figure 3C, left graph), but no significant differences were found regarding the expression of the degranulation marker CD107a+ in this population (Figure 3C, right graph)."
+      ],
+      "location": "Results, Increased Levels of NK Cells in the Long-COVID Group; Figure 3C, right graph",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD3−CD56+CD16− NK cells",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant difference in NK cells not expressing CD16 between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "CD3−CD56+CD16− NK cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "There were no statistically significant differences either between both groups in NK cells not expressing CD16 marker (Figure 3D) or in NKT cell populations (Figures 3E, F)."
+      ],
+      "location": "Results, Increased Levels of NK Cells in the Long-COVID Group; Figure 3D",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD56+NKG2A−NKG2C+ NK cells",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 1.4-fold in the Long-COVID group (p = 0.0149).",
+      "specimen": "PBMCs",
+      "cell_population": "CD56+NKG2A−NKG2C+ NK cells",
+      "assay": "flow cytometry",
+      "nominal_p": "0.0149",
+      "evidence": [
+        "NK cell subpopulation expressing the activation marker NKG2C (CD56+NKG2A−NKG2C+) was increased 1.4-fold (p = 0.0149) in the Long-COVID group, in comparison with the Recovered group (Figure 4A, left graph), whereas no significant differences were found between both groups in the NK subpopulation with the inhibitory markers NKG2A (CD56+NKG2A+NKG2C−) (Figure 4A, middle graph) or KIR2DL5/CD158f (Figure 4A, right graph)."
+      ],
+      "location": "Results, Activation Markers of NK Cells in the Long-COVID Group; Figure 4A, left graph",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD56+NKG2A+NKG2C− NK cells",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in the NK subpopulation with NKG2A between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "CD56+NKG2A+NKG2C− NK cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "NK cell subpopulation expressing the activation marker NKG2C (CD56+NKG2A−NKG2C+) was increased 1.4-fold (p = 0.0149) in the Long-COVID group, in comparison with the Recovered group (Figure 4A, left graph), whereas no significant differences were found between both groups in the NK subpopulation with the inhibitory markers NKG2A (CD56+NKG2A+NKG2C−) (Figure 4A, middle graph) or KIR2DL5/CD158f (Figure 4A, right graph)."
+      ],
+      "location": "Results, Activation Markers of NK Cells in the Long-COVID Group; Figure 4A, middle graph",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "KIR2DL5/CD158f+ NK cells",
+      "property": "level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in the NK subpopulation with KIR2DL5/CD158f between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "NK cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "NK cell subpopulation expressing the activation marker NKG2C (CD56+NKG2A−NKG2C+) was increased 1.4-fold (p = 0.0149) in the Long-COVID group, in comparison with the Recovered group (Figure 4A, left graph), whereas no significant differences were found between both groups in the NK subpopulation with the inhibitory markers NKG2A (CD56+NKG2A+NKG2C−) (Figure 4A, middle graph) or KIR2DL5/CD158f (Figure 4A, right graph)."
+      ],
+      "location": "Results, Activation Markers of NK Cells in the Long-COVID Group; Figure 4A, right graph",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD57+ NK cells",
+      "property": "level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No differences in total levels of NK cells with CD57 between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "CD56+CD57+ NK cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "There were no differences in the total levels of NK cells with the memory marker CD57 between both groups (Figure 4B, left graph), but the population of activated memory NK cells (CD56+CD57+NKG2C+) was increased 1.5-fold (p = 0.044) in the Long-COVID group, in comparison with the Recovered group (Figure 4B, right graph)."
+      ],
+      "location": "Results, Activation Markers of NK Cells in the Long-COVID Group; Figure 4B, left graph",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD56+CD57+NKG2C+ NK cells",
+      "property": "peripheral blood level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 1.5-fold in the Long-COVID group (p = 0.044).",
+      "specimen": "PBMCs",
+      "cell_population": "CD56+CD57+NKG2C+ activated memory NK cells",
+      "assay": "flow cytometry",
+      "nominal_p": "0.044",
+      "evidence": [
+        "There were no differences in the total levels of NK cells with the memory marker CD57 between both groups (Figure 4B, left graph), but the population of activated memory NK cells (CD56+CD57+NKG2C+) was increased 1.5-fold (p = 0.044) in the Long-COVID group, in comparison with the Recovered group (Figure 4B, right graph)."
+      ],
+      "location": "Results, Activation Markers of NK Cells in the Long-COVID Group; Figure 4B, right graph",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "K562 target cells",
+      "property": "apoptosis",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 2.3-fold in the Long-COVID group (p < 0.0001).",
+      "specimen": "K562 target cells cocultured with participant PBMCs",
+      "cell_population": "K562 target cells",
+      "assay": "Annexin V flow cytometry after coculture with K562 cells",
+      "conditions": "PBMCs cocultured with K562 cells at 1:2 for 1 h.",
+      "nominal_p": "<0.0001",
+      "evidence": [
+        "The cytotoxic activity of PBMCs from the individuals of the Long-COVID group against the classical target of NK cells K562 was increased 2.3-fold (p < 0.0001), in comparison with the Recovered group (Figure 5A).",
+        "(A) Diagram (left) and dot plot graph (right) of the assay for the quantification by flow cytometry of Annexin V binding to K562 cells cocultured with PBMCs (1:2) from the Long-COVID and Recovered groups for 1 h"
+      ],
+      "location": "Results, Persistent Cytotoxic Activity in Peripheral Blood Mononuclear Cells From Individuals of the Long-COVID Group; Figure 5A",
+      "compartment": null,
+      "readout": "Annexin V binding by flow cytometry"
+    },
+    {
+      "marker": "caspase-3",
+      "property": "activation",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "higher",
+      "result": "Increased 1.7-fold in the monolayer cocultured with PBMCs from the Long-COVID group (p = 0.0092).",
+      "specimen": "Vero E6 monolayer cocultured with PBMCs",
+      "cell_population": "Vero E6 cells",
+      "assay": "Caspase-Glo 3/7 chemiluminescence assay",
+      "conditions": "Vero E6 cells infected with pseudotyped SARS-CoV-2 and cocultured with PBMCs at 1:2 for 1 h.",
+      "nominal_p": "0.0092",
+      "evidence": [
+        "The activation of caspase-3 was increased 1.7-fold (p = 0.0092) in the monolayer when they were cocultured with PBMCs from individuals of the Long-COVID group, in comparison with the Recovered group (Figure 5B).",
+        "(B) Diagram (left) and dot plot graph (right) of the assay for the quantification by chemiluminescence of caspase-3 activation in a monolayer of SARS-CoV-2-infected Vero E6 cells cocultured with PBMCs (1:2) from the Long-COVID and Recovered groups for 1 h"
+      ],
+      "location": "Results, Persistent Cytotoxic Activity in Peripheral Blood Mononuclear Cells From Individuals of the Long-COVID Group; Figure 5B",
+      "compartment": null,
+      "readout": "chemiluminescence"
+    },
+    {
+      "marker": "SARS-CoV-2 RNA",
+      "property": "detection in blood",
+      "group": "Long-COVID",
+      "comparator": null,
+      "direction": "detected",
+      "result": "RNA was detected in 1 of 30 Long-COVID participants (3.33%), with amplification at cycle threshold (CT) 32.97; all other Long-COVID participants showed no detection.",
+      "specimen": "blood",
+      "assay": "RT-qPCR",
+      "sample_size": "Long-COVID n = 30 participants",
+      "evidence": [
+        "All individuals from the Long-COVID group showed an absence of detection of RNA from SAR-CoV-2 in blood, except for one individual (Patient ID 26; see Supplementary Table 1) (3.33%) who showed amplification of RNA in blood at cycle threshold (CT) 32.97 (data not shown)."
+      ],
+      "location": "Results, Overall Aviremia in Individuals From the Long-COVID Group",
+      "notes": "The paper reports detection in one participant and absence of detection in the remaining Long-COVID participants; no Recovered-group result is reported in this section.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD3+CD56+CD16+ NKT cells",
+      "property": "level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences in NKT cell populations between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "CD3+CD56+CD16+ NKT cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "There were no statistically significant differences either between both groups in NK cells not expressing CD16 marker (Figure 3D) or in NKT cell populations (Figures 3E, F).",
+        "Analysis of NK and NKT cell subpopulations in PBMCs from the Long-COVID and Recovered groups. Total levels of CD56+ NK/NKT cells were analyzed by flow cytometry (A), as well as the expression of the exhaustion marker PD-1 in CD56+ T cells (B). Total levels of NK cell subpopulation CD56+CD16+ over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16+ (C) and total levels of NK cell subpopulation CD56+CD16− over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16− (D) were also analyzed by flow cytometry. Analysis by flow cytometry of the total levels of NKT cell subpopulation CD56+CD16+ over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16+ (E) and total levels of NKT cell subpopulation CD56+CD16− over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16− (F). Each dot in the graphs corresponds to one sample, and lines represent mean ± SEM. Statistical significance was calculated using non-parametric Mann–Whitney test. PBMCs, peripheral blood mononuclear cells."
+      ],
+      "location": "Results, Increased Levels of NK Cells in the Long-COVID Group; Figures 3E and 3F",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD3+CD56+CD16− NKT cells",
+      "property": "level",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences in NKT cell populations between groups.",
+      "specimen": "PBMCs",
+      "cell_population": "CD3+CD56+CD16− NKT cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "There were no statistically significant differences either between both groups in NK cells not expressing CD16 marker (Figure 3D) or in NKT cell populations (Figures 3E, F).",
+        "Analysis of NK and NKT cell subpopulations in PBMCs from the Long-COVID and Recovered groups. Total levels of CD56+ NK/NKT cells were analyzed by flow cytometry (A), as well as the expression of the exhaustion marker PD-1 in CD56+ T cells (B). Total levels of NK cell subpopulation CD56+CD16+ over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16+ (C) and total levels of NK cell subpopulation CD56+CD16− over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16− (D) were also analyzed by flow cytometry. Analysis by flow cytometry of the total levels of NKT cell subpopulation CD56+CD16+ over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16+ (E) and total levels of NKT cell subpopulation CD56+CD16− over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16− (F). Each dot in the graphs corresponds to one sample, and lines represent mean ± SEM. Statistical significance was calculated using non-parametric Mann–Whitney test. PBMCs, peripheral blood mononuclear cells."
+      ],
+      "location": "Results, Increased Levels of NK Cells in the Long-COVID Group; Figures 3E and 3F",
+      "notes": "Figure graphics were unavailable; no numerical result or p-value was reported in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD107a",
+      "property": "expression",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "not_reported",
+      "result": null,
+      "specimen": "PBMCs",
+      "cell_population": "CD3−CD56+CD16− cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "Analysis of NK and NKT cell subpopulations in PBMCs from the Long-COVID and Recovered groups. Total levels of CD56+ NK/NKT cells were analyzed by flow cytometry (A), as well as the expression of the exhaustion marker PD-1 in CD56+ T cells (B). Total levels of NK cell subpopulation CD56+CD16+ over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16+ (C) and total levels of NK cell subpopulation CD56+CD16− over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16− (D) were also analyzed by flow cytometry. Analysis by flow cytometry of the total levels of NKT cell subpopulation CD56+CD16+ over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16+ (E) and total levels of NKT cell subpopulation CD56+CD16− over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16− (F). Each dot in the graphs corresponds to one sample, and lines represent mean ± SEM. Statistical significance was calculated using non-parametric Mann–Whitney test. PBMCs, peripheral blood mononuclear cells."
+      ],
+      "location": "Results, Figure 3D",
+      "notes": "Measured in the figure; an individual result is not stated in the available text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD107a",
+      "property": "expression",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "not_reported",
+      "result": null,
+      "specimen": "PBMCs",
+      "cell_population": "CD3+CD56+CD16+ cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "Analysis of NK and NKT cell subpopulations in PBMCs from the Long-COVID and Recovered groups. Total levels of CD56+ NK/NKT cells were analyzed by flow cytometry (A), as well as the expression of the exhaustion marker PD-1 in CD56+ T cells (B). Total levels of NK cell subpopulation CD56+CD16+ over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16+ (C) and total levels of NK cell subpopulation CD56+CD16− over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16− (D) were also analyzed by flow cytometry. Analysis by flow cytometry of the total levels of NKT cell subpopulation CD56+CD16+ over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16+ (E) and total levels of NKT cell subpopulation CD56+CD16− over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16− (F). Each dot in the graphs corresponds to one sample, and lines represent mean ± SEM. Statistical significance was calculated using non-parametric Mann–Whitney test. PBMCs, peripheral blood mononuclear cells."
+      ],
+      "location": "Results, Figure 3E",
+      "notes": "Measured in the figure; an individual result is not stated in the available text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD107a",
+      "property": "expression",
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "not_reported",
+      "result": null,
+      "specimen": "PBMCs",
+      "cell_population": "CD3+CD56+CD16− cells",
+      "assay": "flow cytometry",
+      "evidence": [
+        "Analysis of NK and NKT cell subpopulations in PBMCs from the Long-COVID and Recovered groups. Total levels of CD56+ NK/NKT cells were analyzed by flow cytometry (A), as well as the expression of the exhaustion marker PD-1 in CD56+ T cells (B). Total levels of NK cell subpopulation CD56+CD16+ over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16+ (C) and total levels of NK cell subpopulation CD56+CD16− over CD3− population or with the degranulation marker CD107a over this population CD3−CD56+CD16− (D) were also analyzed by flow cytometry. Analysis by flow cytometry of the total levels of NKT cell subpopulation CD56+CD16+ over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16+ (E) and total levels of NKT cell subpopulation CD56+CD16− over CD3+ population or with the degranulation marker CD107a over this population CD3+CD56+CD16− (F). Each dot in the graphs corresponds to one sample, and lines represent mean ± SEM. Statistical significance was calculated using non-parametric Mann–Whitney test. PBMCs, peripheral blood mononuclear cells."
+      ],
+      "location": "Results, Figure 3F",
+      "notes": "Measured in the figure; an individual result is not stated in the available text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD4+ naïve T cells (CD45RA+CCR7+)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "CD4+ and CD8+ T-cell memory subpopulations were quantified after staining with CCR7-FITC and CD45RA-PE-Cy7 (BD Biosciences) as follows: naïve (CD45RA+CCR7+), central memory (TCM) (CD45RA−CCR7+), effector memory (TEM) (CD45RA−CCR7−), and terminally differentiated effector memory (TEMRA) (CD45RA+CCR7−) cells.",
+        "We did not find differences in the levels of total peripheral CD4+ T cells (Figure 1A) or the composition of CD4+ memory subpopulations between both Long-COVID and Recovered groups (Figure 1B)."
+      ],
+      "specimen": "PBMCs",
+      "cell_population": "CD4+ T cells",
+      "assay": "flow cytometry",
+      "location": "Methods, Antibodies and Flow Cytometry; Figure 1B",
+      "notes": "Individual comparison result is not stated in the supplied text; Figure graphics unavailable. The source reports no difference in overall CD4 memory composition."
+    },
+    {
+      "marker": "CD4+ central memory T cells (CD45RA−CCR7+)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "CD4+ and CD8+ T-cell memory subpopulations were quantified after staining with CCR7-FITC and CD45RA-PE-Cy7 (BD Biosciences) as follows: naïve (CD45RA+CCR7+), central memory (TCM) (CD45RA−CCR7+), effector memory (TEM) (CD45RA−CCR7−), and terminally differentiated effector memory (TEMRA) (CD45RA+CCR7−) cells.",
+        "We did not find differences in the levels of total peripheral CD4+ T cells (Figure 1A) or the composition of CD4+ memory subpopulations between both Long-COVID and Recovered groups (Figure 1B)."
+      ],
+      "specimen": "PBMCs",
+      "cell_population": "CD4+ T cells",
+      "assay": "flow cytometry",
+      "location": "Methods, Antibodies and Flow Cytometry; Figure 1B",
+      "notes": "Individual comparison result is not stated in the supplied text; Figure graphics unavailable. The source reports no difference in overall CD4 memory composition."
+    },
+    {
+      "marker": "CD4+ effector memory T cells (CD45RA−CCR7−)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "CD4+ and CD8+ T-cell memory subpopulations were quantified after staining with CCR7-FITC and CD45RA-PE-Cy7 (BD Biosciences) as follows: naïve (CD45RA+CCR7+), central memory (TCM) (CD45RA−CCR7+), effector memory (TEM) (CD45RA−CCR7−), and terminally differentiated effector memory (TEMRA) (CD45RA+CCR7−) cells.",
+        "We did not find differences in the levels of total peripheral CD4+ T cells (Figure 1A) or the composition of CD4+ memory subpopulations between both Long-COVID and Recovered groups (Figure 1B)."
+      ],
+      "specimen": "PBMCs",
+      "cell_population": "CD4+ T cells",
+      "assay": "flow cytometry",
+      "location": "Methods, Antibodies and Flow Cytometry; Figure 1B",
+      "notes": "Individual comparison result is not stated in the supplied text; Figure graphics unavailable. The source reports no difference in overall CD4 memory composition."
+    },
+    {
+      "marker": "CD4+ terminally differentiated effector memory T cells (CD45RA+CCR7−)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "CD4+ and CD8+ T-cell memory subpopulations were quantified after staining with CCR7-FITC and CD45RA-PE-Cy7 (BD Biosciences) as follows: naïve (CD45RA+CCR7+), central memory (TCM) (CD45RA−CCR7+), effector memory (TEM) (CD45RA−CCR7−), and terminally differentiated effector memory (TEMRA) (CD45RA+CCR7−) cells.",
+        "We did not find differences in the levels of total peripheral CD4+ T cells (Figure 1A) or the composition of CD4+ memory subpopulations between both Long-COVID and Recovered groups (Figure 1B)."
+      ],
+      "specimen": "PBMCs",
+      "cell_population": "CD4+ T cells",
+      "assay": "flow cytometry",
+      "location": "Methods, Antibodies and Flow Cytometry; Figure 1B",
+      "notes": "Individual comparison result is not stated in the supplied text; Figure graphics unavailable. The source reports no difference in overall CD4 memory composition."
+    },
+    {
+      "marker": "CD8+ central memory T cells (CD45RA−CCR7+)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "CD4+ and CD8+ T-cell memory subpopulations were quantified after staining with CCR7-FITC and CD45RA-PE-Cy7 (BD Biosciences) as follows: naïve (CD45RA+CCR7+), central memory (TCM) (CD45RA−CCR7+), effector memory (TEM) (CD45RA−CCR7−), and terminally differentiated effector memory (TEMRA) (CD45RA+CCR7−) cells.",
+        "Total levels of CD8+ T cells (A) and CD8+ T-cell memory subpopulations (B) were analyzed by flow cytometry."
+      ],
+      "specimen": "PBMCs",
+      "cell_population": "CD8+ T cells",
+      "assay": "flow cytometry",
+      "location": "Methods, Antibodies and Flow Cytometry; Figure 2B",
+      "notes": "Individual comparison result is not stated in the supplied text; Figure graphics unavailable."
+    },
+    {
+      "marker": "CD8+ effector memory T cells (CD45RA−CCR7−)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "Long-COVID",
+      "comparator": "Recovered",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "CD4+ and CD8+ T-cell memory subpopulations were quantified after staining with CCR7-FITC and CD45RA-PE-Cy7 (BD Biosciences) as follows: naïve (CD45RA+CCR7+), central memory (TCM) (CD45RA−CCR7+), effector memory (TEM) (CD45RA−CCR7−), and terminally differentiated effector memory (TEMRA) (CD45RA+CCR7−) cells.",
+        "Total levels of CD8+ T cells (A) and CD8+ T-cell memory subpopulations (B) were analyzed by flow cytometry."
+      ],
+      "specimen": "PBMCs",
+      "cell_population": "CD8+ T cells",
+      "assay": "flow cytometry",
+      "location": "Methods, Antibodies and Flow Cytometry; Figure 2B",
+      "notes": "Individual comparison result is not stated in the supplied text; Figure graphics unavailable."
+    },
+    {
+      "marker": "NK cells",
+      "property": "derived feature importance",
+      "compartment": null,
+      "readout": "Gini variable importance in random forest",
+      "group": "Long-COVID and recovered participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "NK cells was among the most important variables for assignment; numerical importance not reported.",
+      "evidence": [
+        "The Gini VIM method determined that clinical parameters such as lethargy, pleuritic chest pain, dermatological injuries, treatment with corticosteroids, immune factors (such as enhanced total levels of NK cells, CD8+ T lymphocytes, and Tregs), and increased cytotoxic activity were the most important variables to assign the individuals to the Long-COVID group (Figure 6C), whereas demographic parameters such as female gender and O+ blood type, or previous history of autoimmune disease, were within the variables with less importance."
+      ],
+      "location": "Results, Random Forest; Figure 6C",
+      "notes": "Derived classification feature importance, not a direct change in each individual marker."
+    },
+    {
+      "marker": "CD8+ T cells",
+      "property": "derived feature importance",
+      "compartment": null,
+      "readout": "Gini variable importance in random forest",
+      "group": "Long-COVID and recovered participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "CD8+ T cells was among the most important variables for assignment; numerical importance not reported.",
+      "evidence": [
+        "The Gini VIM method determined that clinical parameters such as lethargy, pleuritic chest pain, dermatological injuries, treatment with corticosteroids, immune factors (such as enhanced total levels of NK cells, CD8+ T lymphocytes, and Tregs), and increased cytotoxic activity were the most important variables to assign the individuals to the Long-COVID group (Figure 6C), whereas demographic parameters such as female gender and O+ blood type, or previous history of autoimmune disease, were within the variables with less importance."
+      ],
+      "location": "Results, Random Forest; Figure 6C",
+      "notes": "Derived classification feature importance, not a direct change in each individual marker."
+    },
+    {
+      "marker": "Tregs",
+      "property": "derived feature importance",
+      "compartment": null,
+      "readout": "Gini variable importance in random forest",
+      "group": "Long-COVID and recovered participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Tregs was among the most important variables for assignment; numerical importance not reported.",
+      "evidence": [
+        "The Gini VIM method determined that clinical parameters such as lethargy, pleuritic chest pain, dermatological injuries, treatment with corticosteroids, immune factors (such as enhanced total levels of NK cells, CD8+ T lymphocytes, and Tregs), and increased cytotoxic activity were the most important variables to assign the individuals to the Long-COVID group (Figure 6C), whereas demographic parameters such as female gender and O+ blood type, or previous history of autoimmune disease, were within the variables with less importance."
+      ],
+      "location": "Results, Random Forest; Figure 6C",
+      "notes": "Derived classification feature importance, not a direct change in each individual marker."
+    },
+    {
+      "marker": "PBMCs",
+      "property": "derived importance of cytotoxic activity for classification",
+      "compartment": null,
+      "readout": "Gini variable importance in random forest",
+      "group": "Long-COVID and recovered participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "cytotoxic activity was among the most important variables for assignment; numerical importance not reported.",
+      "evidence": [
+        "The Gini VIM method determined that clinical parameters such as lethargy, pleuritic chest pain, dermatological injuries, treatment with corticosteroids, immune factors (such as enhanced total levels of NK cells, CD8+ T lymphocytes, and Tregs), and increased cytotoxic activity were the most important variables to assign the individuals to the Long-COVID group (Figure 6C), whereas demographic parameters such as female gender and O+ blood type, or previous history of autoimmune disease, were within the variables with less importance."
+      ],
+      "location": "Results, Random Forest; Figure 6C",
+      "notes": "Derived classification feature importance, not a direct change in each individual marker."
+    }
+  ],
+  "limitations": "Figure graphics and supplementary figures are not included in the supplied text; exact per-subpopulation values and some comparisons are therefore unavailable."
+}

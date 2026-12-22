@@ -1,0 +1,520 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:32296708",
+  "measurements": [
+    {
+      "marker": "anti-PDC IgG",
+      "property": "plasma antibody reactivity",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Three ME/CFS-only samples had ELISA reactivity: #43 A=1.217, #69 A=0.406, #166 A=0.418 at 1:500; all were negative on immunoblot.",
+      "specimen": "plasma",
+      "assay": "in-house ELISA",
+      "conditions": "plasma diluted 1:500; positivity cutoff 0.370 nm for IgG anti-PDC",
+      "sample_size": "ME/CFS-only: C1 n=46, C2 n=61, C3 n=18",
+      "location": "Abstract; Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS; Figure 1",
+      "notes": "Screening reactivity is distinct from confirmed anti-PDC. The reported total 161 includes 36 ME/CFS+FM participants. Immunoblot detected IgG. Results cite Figure 2 for immunoblot, whereas the supplied captions place it in Figure 1B.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "PBC patient plasma samples were all positive for IgG, IgM, and IgA anti-PDC antibodies and hence presented with statistically significant differences (p < 0.0001). In repeated analyses, these samples remained positive down to dilutions of 1:105−1:106. In contrast to our hypothesis, ME/CFS samples were negative for autoantibodies against PDC, with the exception of three ME/CFS patients: #43 (A = 1.217 at 1:500); ME/CFS patient #69 (A = 0.406 at 1:500); ME/CFS patient #166 (A = 0.418 at 1:500); and #21, a ME/CFS patient with FM comorbidity (A =1.658 at 1:500) that was found weakly/intermediately positive. These plasma samples were tested additionally by immunoblot analysis for validation. Only sample from patient #21 (ME/CFS+FM) was positive, whereas the other samples were negative (Figure 2). ",
+        "Bound antibodies were detected using goat anti-human IgG peroxidase-conjugated antibodies",
+        "Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative."
+      ]
+    },
+    {
+      "marker": "anti-PDC IgG",
+      "property": "plasma antibody reactivity",
+      "group": "ME/CFS+FM patients",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Patient #21, a ME/CFS patient with FM comorbidity, had A = 1.658 at 1:500 and was found weakly/intermediately positive; immunoblot validation was positive.",
+      "specimen": "plasma",
+      "assay": "in-house ELISA; immunoblot validation",
+      "conditions": "plasma diluted 1:500; positivity cutoff 0.370 nm for IgG anti-PDC",
+      "sample_size": "ME/CFS+FM: C1 n=17 and C3 n=19",
+      "location": "Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS; Figure 1",
+      "notes": "ELISA screening and immunoblot confirmation were separate assays. Immunoblot detected IgG. Results cite Figure 2 for immunoblot, whereas the supplied captions place it in Figure 1B.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "PBC patient plasma samples were all positive for IgG, IgM, and IgA anti-PDC antibodies and hence presented with statistically significant differences (p < 0.0001). In repeated analyses, these samples remained positive down to dilutions of 1:105−1:106. In contrast to our hypothesis, ME/CFS samples were negative for autoantibodies against PDC, with the exception of three ME/CFS patients: #43 (A = 1.217 at 1:500); ME/CFS patient #69 (A = 0.406 at 1:500); ME/CFS patient #166 (A = 0.418 at 1:500); and #21, a ME/CFS patient with FM comorbidity (A =1.658 at 1:500) that was found weakly/intermediately positive. These plasma samples were tested additionally by immunoblot analysis for validation. Only sample from patient #21 (ME/CFS+FM) was positive, whereas the other samples were negative (Figure 2). ",
+        "Bound antibodies were detected using goat anti-human IgG peroxidase-conjugated antibodies",
+        "Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative."
+      ]
+    },
+    {
+      "marker": "anti-PDC IgG",
+      "property": "plasma antibody reactivity",
+      "group": "primary biliary cholangitis patients",
+      "comparator": null,
+      "direction": "detected",
+      "result": "All PBC patients (15/15) were positive for anti-PDC IgG by ELISA.",
+      "specimen": "plasma",
+      "assay": "in-house ELISA",
+      "conditions": "plasma diluted 1:500; positivity cutoff 0.370 nm for IgG anti-PDC",
+      "sample_size": "PBC patients n = 15",
+      "location": "Abstract; Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS; Figure 1",
+      "notes": "The source reports p < 0.0001 for PBC reactivity but does not identify a donor-specific pairwise comparison; repeated analyses remained positive down to dilutions of 1:105–1:106.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "PBC patient plasma samples were all positive for IgG, IgM, and IgA anti-PDC antibodies and hence presented with statistically significant differences (p < 0.0001). In repeated analyses, these samples remained positive down to dilutions of 1:105−1:106. In contrast to our hypothesis, ME/CFS samples were negative for autoantibodies against PDC, with the exception of three ME/CFS patients: #43 (A = 1.217 at 1:500); ME/CFS patient #69 (A = 0.406 at 1:500); ME/CFS patient #166 (A = 0.418 at 1:500); and #21, a ME/CFS patient with FM comorbidity (A =1.658 at 1:500) that was found weakly/intermediately positive. These plasma samples were tested additionally by immunoblot analysis for validation. Only sample from patient #21 (ME/CFS+FM) was positive, whereas the other samples were negative (Figure 2). "
+      ]
+    },
+    {
+      "marker": "anti-PDC IgM",
+      "property": "plasma antibody reactivity",
+      "group": "primary biliary cholangitis patients",
+      "comparator": null,
+      "direction": "detected",
+      "result": "All PBC patients (15/15) were positive for anti-PDC IgM by ELISA.",
+      "specimen": "plasma",
+      "assay": "in-house ELISA",
+      "conditions": "plasma diluted 1:500; positivity cutoff 0.211 nm for IgM anti-PDC",
+      "sample_size": "PBC patients n = 15",
+      "location": "Abstract; Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS; Figure 1",
+      "notes": "The source reports p < 0.0001 for PBC reactivity but does not identify a donor-specific pairwise comparison; repeated analyses remained positive down to dilutions of 1:105–1:106.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "PBC patient plasma samples were all positive for IgG, IgM, and IgA anti-PDC antibodies and hence presented with statistically significant differences (p < 0.0001). In repeated analyses, these samples remained positive down to dilutions of 1:105−1:106. In contrast to our hypothesis, ME/CFS samples were negative for autoantibodies against PDC, with the exception of three ME/CFS patients: #43 (A = 1.217 at 1:500); ME/CFS patient #69 (A = 0.406 at 1:500); ME/CFS patient #166 (A = 0.418 at 1:500); and #21, a ME/CFS patient with FM comorbidity (A =1.658 at 1:500) that was found weakly/intermediately positive. These plasma samples were tested additionally by immunoblot analysis for validation. Only sample from patient #21 (ME/CFS+FM) was positive, whereas the other samples were negative (Figure 2). "
+      ]
+    },
+    {
+      "marker": "anti-PDC IgA",
+      "property": "plasma antibody reactivity",
+      "group": "primary biliary cholangitis patients",
+      "comparator": null,
+      "direction": "detected",
+      "result": "All PBC patients (15/15) were positive for anti-PDC IgA by ELISA.",
+      "specimen": "plasma",
+      "assay": "in-house ELISA",
+      "conditions": "plasma diluted 1:500; positivity cutoff 0.0152 nm for IgA anti-PDC",
+      "sample_size": "PBC patients n = 15",
+      "location": "Abstract; Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS; Figure 1",
+      "notes": "The source reports p < 0.0001 for PBC reactivity but does not identify a donor-specific pairwise comparison; repeated analyses remained positive down to dilutions of 1:105–1:106.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "PBC patient plasma samples were all positive for IgG, IgM, and IgA anti-PDC antibodies and hence presented with statistically significant differences (p < 0.0001). In repeated analyses, these samples remained positive down to dilutions of 1:105−1:106. In contrast to our hypothesis, ME/CFS samples were negative for autoantibodies against PDC, with the exception of three ME/CFS patients: #43 (A = 1.217 at 1:500); ME/CFS patient #69 (A = 0.406 at 1:500); ME/CFS patient #166 (A = 0.418 at 1:500); and #21, a ME/CFS patient with FM comorbidity (A =1.658 at 1:500) that was found weakly/intermediately positive. These plasma samples were tested additionally by immunoblot analysis for validation. Only sample from patient #21 (ME/CFS+FM) was positive, whereas the other samples were negative (Figure 2). "
+      ]
+    },
+    {
+      "marker": "anti-PDC antibodies",
+      "property": "plasma antibody reactivity",
+      "group": "fibromyalgia patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "None of fibromyalgia patients (0/14) showed anti-PDC reactivity.",
+      "specimen": "plasma",
+      "assay": "in-house ELISA",
+      "sample_size": "fibromyalgia patients n = 14",
+      "location": "Abstract; Figure 1",
+      "notes": "The abstract reports 0/14 fibromyalgia patients; Figure 1 lists FM patients from cohort 1 (n = 11) and cohort 3 (n = 3).",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Metabolic profiling studies have recently indicated dysfunctional mitochondria in myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS). This includes an impaired function of pyruvate dehydrogenase complex (PDC), possibly driven by serum factor(s), which leads to inadequate adenosine triphosphate generation and excessive lactate accumulation. A reminiscent energy blockade is likely to occur in primary biliary cholangitis (PBC), caused by anti-PDC autoantibodies, as recently proposed. PBC is associated with fatigue and post-exertional malaise, also signifying ME/CFS. We herein have investigated whether ME/CFS patients have autoreactive antibodies that could interfere with mitochondrial function. We found that only 1 of 161 examined ME/CFS patients was positive for anti-PDC, while all PBC patients (15/15) presented significant IgM, IgG, and IgA anti-PDC reactivity, as previously shown. None of fibromyalgia patients (0/14), multiple sclerosis patients (0/29), and healthy blood donors (0/44) controls showed reactivities. Anti-mitochondrial autoantibodies (inner and outer membrane) were negative in ME/CFS cohort. Anti-cardiolipin antibody levels in patients did not differ significantly from healthy blood donors. In conclusion, the impaired mitochondrial/metabolic dysfunction, observed in ME/CFS, cannot be explained by presence of circulating autoantibodies against the tested mitochondrial epitopes."
+      ]
+    },
+    {
+      "marker": "anti-PDC antibodies",
+      "property": "plasma antibody reactivity",
+      "group": "multiple sclerosis patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "None of multiple sclerosis patients (0/29) showed anti-PDC reactivity.",
+      "specimen": "plasma",
+      "assay": "in-house ELISA",
+      "sample_size": "multiple sclerosis patients n = 29",
+      "location": "Abstract; Figure 1",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Metabolic profiling studies have recently indicated dysfunctional mitochondria in myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS). This includes an impaired function of pyruvate dehydrogenase complex (PDC), possibly driven by serum factor(s), which leads to inadequate adenosine triphosphate generation and excessive lactate accumulation. A reminiscent energy blockade is likely to occur in primary biliary cholangitis (PBC), caused by anti-PDC autoantibodies, as recently proposed. PBC is associated with fatigue and post-exertional malaise, also signifying ME/CFS. We herein have investigated whether ME/CFS patients have autoreactive antibodies that could interfere with mitochondrial function. We found that only 1 of 161 examined ME/CFS patients was positive for anti-PDC, while all PBC patients (15/15) presented significant IgM, IgG, and IgA anti-PDC reactivity, as previously shown. None of fibromyalgia patients (0/14), multiple sclerosis patients (0/29), and healthy blood donors (0/44) controls showed reactivities. Anti-mitochondrial autoantibodies (inner and outer membrane) were negative in ME/CFS cohort. Anti-cardiolipin antibody levels in patients did not differ significantly from healthy blood donors. In conclusion, the impaired mitochondrial/metabolic dysfunction, observed in ME/CFS, cannot be explained by presence of circulating autoantibodies against the tested mitochondrial epitopes."
+      ]
+    },
+    {
+      "marker": "anti-mitochondrial autoantibodies (AMA)",
+      "property": "plasma antibody detection against inner and outer mitochondrial membrane and other structures",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "The ME/CFS patient group did not exhibit AMAs against inner and outer mitochondrial membrane, nor antibodies against other mitochondrial structures, nor other structures (nuclear, smooth muscle, gastric parietal cell).",
+      "specimen": "plasma",
+      "assay": "Multi-spot slides with fixed rat stomach, liver, and kidney tissue sections",
+      "sample_size": "29 randomly selected ME/CFS patients",
+      "location": "Methods, Detection of Anti-mitochondrial Autoantibodies (AMA); Results, AMA and ACA Not Detected in ME/CFS Patients",
+      "notes": "No healthy comparator was reported for this assay.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The ME/CFS patient group did not exhibit AMAs, against inner and outer mitochondrial membrane, nor antibodies against other mitochondrial structures, nor other structures (nuclear, smooth muscle, gastric parietal cell). Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2)."
+      ]
+    },
+    {
+      "marker": "anti-cardiolipin IgG",
+      "property": "plasma antibody level",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences were noted.",
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgG fluoro-enzyme-immunoassay",
+      "sample_size": "ME/CFS patients n = 39; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2",
+      "notes": "Values <10 U/mL were considered negative, 10–40 weak positive, and >40 positive.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Anti-cardiolipin (ACA) antibody levels of IgG (A), IgM (B), and IgA (C) subclasses in the plasma of healthy blood donors and patients in cohort 1. For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients. For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients. ",
+        "No statistically significant differences were noted."
+      ]
+    },
+    {
+      "marker": "anti-cardiolipin IgM",
+      "property": "plasma antibody level",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences were noted.",
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgM fluoro-enzyme-immunoassay",
+      "sample_size": "ME/CFS patients n = 39; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2",
+      "notes": "Values <10 U/mL were considered negative, 10–40 weak positive, and >40 positive.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Anti-cardiolipin (ACA) antibody levels of IgG (A), IgM (B), and IgA (C) subclasses in the plasma of healthy blood donors and patients in cohort 1. For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients. For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients. ",
+        "No statistically significant differences were noted."
+      ]
+    },
+    {
+      "marker": "anti-cardiolipin IgA",
+      "property": "plasma antibody level",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences were noted.",
+      "specimen": "plasma",
+      "assay": "Inova QUANTA Lite ACA IgA III ELISA",
+      "sample_size": "ME/CFS patients n = 39; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2",
+      "notes": "Values <12 U/mL were considered negative.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Anti-cardiolipin (ACA) antibody levels of IgG (A), IgM (B), and IgA (C) subclasses in the plasma of healthy blood donors and patients in cohort 1. For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients. For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients. ",
+        "No statistically significant differences were noted."
+      ]
+    },
+    {
+      "marker": "anti-cardiolipin IgG",
+      "property": "plasma antibody level",
+      "group": "ME/CFS+FM patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences were noted.",
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgG fluoro-enzyme-immunoassay",
+      "sample_size": "ME/CFS+FM patients n = 8; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2",
+      "notes": "Values <10 U/mL were considered negative, 10–40 weak positive, and >40 positive.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Anti-cardiolipin (ACA) antibody levels of IgG (A), IgM (B), and IgA (C) subclasses in the plasma of healthy blood donors and patients in cohort 1. For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients. For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients. ",
+        "No statistically significant differences were noted."
+      ]
+    },
+    {
+      "marker": "anti-cardiolipin IgM",
+      "property": "plasma antibody level",
+      "group": "ME/CFS+FM patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences were noted.",
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgM fluoro-enzyme-immunoassay",
+      "sample_size": "ME/CFS+FM patients n = 8; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2",
+      "notes": "Values <10 U/mL were considered negative, 10–40 weak positive, and >40 positive.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Anti-cardiolipin (ACA) antibody levels of IgG (A), IgM (B), and IgA (C) subclasses in the plasma of healthy blood donors and patients in cohort 1. For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients. For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients. ",
+        "No statistically significant differences were noted."
+      ]
+    },
+    {
+      "marker": "anti-cardiolipin IgA",
+      "property": "plasma antibody level",
+      "group": "ME/CFS+FM patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences were noted.",
+      "specimen": "plasma",
+      "assay": "Inova QUANTA Lite ACA IgA III ELISA",
+      "sample_size": "ME/CFS+FM patients n = 9; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2",
+      "notes": "Values <12 U/mL were considered negative.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Anti-cardiolipin (ACA) antibody levels of IgG (A), IgM (B), and IgA (C) subclasses in the plasma of healthy blood donors and patients in cohort 1. For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients. For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients. ",
+        "No statistically significant differences were noted."
+      ]
+    },
+    {
+      "marker": "anti-cardiolipin IgG",
+      "property": "plasma antibody level",
+      "group": "fibromyalgia patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences were noted.",
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgG fluoro-enzyme-immunoassay",
+      "sample_size": "fibromyalgia patients n = 8; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2",
+      "notes": "Values <10 U/mL were considered negative, 10–40 weak positive, and >40 positive.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Anti-cardiolipin (ACA) antibody levels of IgG (A), IgM (B), and IgA (C) subclasses in the plasma of healthy blood donors and patients in cohort 1. For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients. For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients. ",
+        "No statistically significant differences were noted."
+      ]
+    },
+    {
+      "marker": "anti-cardiolipin IgM",
+      "property": "plasma antibody level",
+      "group": "fibromyalgia patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences were noted.",
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgM fluoro-enzyme-immunoassay",
+      "sample_size": "fibromyalgia patients n = 8; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2",
+      "notes": "Values <10 U/mL were considered negative, 10–40 weak positive, and >40 positive.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Anti-cardiolipin (ACA) antibody levels of IgG (A), IgM (B), and IgA (C) subclasses in the plasma of healthy blood donors and patients in cohort 1. For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients. For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients. ",
+        "No statistically significant differences were noted."
+      ]
+    },
+    {
+      "marker": "anti-cardiolipin IgA",
+      "property": "plasma antibody level",
+      "group": "fibromyalgia patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant differences were noted.",
+      "specimen": "plasma",
+      "assay": "Inova QUANTA Lite ACA IgA III ELISA",
+      "sample_size": "fibromyalgia patients n = 8; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2",
+      "notes": "Values <12 U/mL were considered negative.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Anti-cardiolipin (ACA) antibody levels of IgG (A), IgM (B), and IgA (C) subclasses in the plasma of healthy blood donors and patients in cohort 1. For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients. For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients. ",
+        "No statistically significant differences were noted."
+      ]
+    },
+    {
+      "marker": "anti-PDC IgM",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": "ELISA absorbance",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "(A) Anti-pyruvate dehydrogenase complex (anti-PDC) IgG antibody levels in the plasma of healthy blood donors (BD, n = 44), primary biliary cholangitis patients (PBC, n = 15), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) patients (cohort 1: C1, n = 46, cohort 2: C2, n = 61 and cohort 3: C3, n = 18), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM) (cohort 1: C1, n = 17 and cohort 3: C3, n = 19), fibromyalgia (FM) patients (cohort 1: C1, n = 11 and cohort 3: C3, n = 3), age-matched healthy blood donors (BD3, n = 15) from cohort 3, and multiple sclerosis (MS) patients (cohort1: C1, n = 29). (B) Immunoblot analysis against human extracted pyruvate dehydrogenase of pooled primary biliary cholangitis (PBC) serum (lanes 1–3), plasma sample from patient #21 with myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM patient (lanes: 4–6), and plasma sample from patient #43 with myalgic encephalomyelitis/chronic fatigue syndrome patient (lanes: 7–9). Samples were found positive for anti-PDC antibodies using the anti-PDC ELISA. Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative. (C,D) Anti-PDC antibody levels of IgM and IgA subclass in the same samples as in panel (A). Dotted line represents cut-off levels for each Immunoglobulin subclass. Data are represented as individual points for each subject, overlaid by a horizontal mean group value ± SEM. Multiple group comparisons were analyzed by one-way ANOVA. Statistically significant differences are indicated (p < 0.0001)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Figure 1 caption",
+      "notes": "Measured in the same samples as IgG; the text does not report an isotype-specific finding."
+    },
+    {
+      "marker": "anti-PDC IgA",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": "ELISA absorbance",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "(A) Anti-pyruvate dehydrogenase complex (anti-PDC) IgG antibody levels in the plasma of healthy blood donors (BD, n = 44), primary biliary cholangitis patients (PBC, n = 15), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) patients (cohort 1: C1, n = 46, cohort 2: C2, n = 61 and cohort 3: C3, n = 18), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM) (cohort 1: C1, n = 17 and cohort 3: C3, n = 19), fibromyalgia (FM) patients (cohort 1: C1, n = 11 and cohort 3: C3, n = 3), age-matched healthy blood donors (BD3, n = 15) from cohort 3, and multiple sclerosis (MS) patients (cohort1: C1, n = 29). (B) Immunoblot analysis against human extracted pyruvate dehydrogenase of pooled primary biliary cholangitis (PBC) serum (lanes 1–3), plasma sample from patient #21 with myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM patient (lanes: 4–6), and plasma sample from patient #43 with myalgic encephalomyelitis/chronic fatigue syndrome patient (lanes: 7–9). Samples were found positive for anti-PDC antibodies using the anti-PDC ELISA. Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative. (C,D) Anti-PDC antibody levels of IgM and IgA subclass in the same samples as in panel (A). Dotted line represents cut-off levels for each Immunoglobulin subclass. Data are represented as individual points for each subject, overlaid by a horizontal mean group value ± SEM. Multiple group comparisons were analyzed by one-way ANOVA. Statistically significant differences are indicated (p < 0.0001)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Figure 1 caption",
+      "notes": "Measured in the same samples as IgG; the text does not report an isotype-specific finding."
+    },
+    {
+      "marker": "anti-PDC E2 antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS+FM patient #21",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Immunoblot positive.",
+      "evidence": [
+        "(A) Anti-pyruvate dehydrogenase complex (anti-PDC) IgG antibody levels in the plasma of healthy blood donors (BD, n = 44), primary biliary cholangitis patients (PBC, n = 15), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) patients (cohort 1: C1, n = 46, cohort 2: C2, n = 61 and cohort 3: C3, n = 18), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM) (cohort 1: C1, n = 17 and cohort 3: C3, n = 19), fibromyalgia (FM) patients (cohort 1: C1, n = 11 and cohort 3: C3, n = 3), age-matched healthy blood donors (BD3, n = 15) from cohort 3, and multiple sclerosis (MS) patients (cohort1: C1, n = 29). (B) Immunoblot analysis against human extracted pyruvate dehydrogenase of pooled primary biliary cholangitis (PBC) serum (lanes 1–3), plasma sample from patient #21 with myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM patient (lanes: 4–6), and plasma sample from patient #43 with myalgic encephalomyelitis/chronic fatigue syndrome patient (lanes: 7–9). Samples were found positive for anti-PDC antibodies using the anti-PDC ELISA. Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative. (C,D) Anti-PDC antibody levels of IgM and IgA subclass in the same samples as in panel (A). Dotted line represents cut-off levels for each Immunoglobulin subclass. Data are represented as individual points for each subject, overlaid by a horizontal mean group value ± SEM. Multiple group comparisons were analyzed by one-way ANOVA. Statistically significant differences are indicated (p < 0.0001)."
+      ],
+      "specimen": "plasma",
+      "assay": "immunoblot",
+      "location": "Figure 1 caption"
+    },
+    {
+      "marker": "anti-PDC E2 antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patient #43",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "Immunoblot negative.",
+      "evidence": [
+        "(A) Anti-pyruvate dehydrogenase complex (anti-PDC) IgG antibody levels in the plasma of healthy blood donors (BD, n = 44), primary biliary cholangitis patients (PBC, n = 15), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) patients (cohort 1: C1, n = 46, cohort 2: C2, n = 61 and cohort 3: C3, n = 18), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM) (cohort 1: C1, n = 17 and cohort 3: C3, n = 19), fibromyalgia (FM) patients (cohort 1: C1, n = 11 and cohort 3: C3, n = 3), age-matched healthy blood donors (BD3, n = 15) from cohort 3, and multiple sclerosis (MS) patients (cohort1: C1, n = 29). (B) Immunoblot analysis against human extracted pyruvate dehydrogenase of pooled primary biliary cholangitis (PBC) serum (lanes 1–3), plasma sample from patient #21 with myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM patient (lanes: 4–6), and plasma sample from patient #43 with myalgic encephalomyelitis/chronic fatigue syndrome patient (lanes: 7–9). Samples were found positive for anti-PDC antibodies using the anti-PDC ELISA. Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative. (C,D) Anti-PDC antibody levels of IgM and IgA subclass in the same samples as in panel (A). Dotted line represents cut-off levels for each Immunoglobulin subclass. Data are represented as individual points for each subject, overlaid by a horizontal mean group value ± SEM. Multiple group comparisons were analyzed by one-way ANOVA. Statistically significant differences are indicated (p < 0.0001)."
+      ],
+      "specimen": "plasma",
+      "assay": "immunoblot",
+      "location": "Figure 1 caption"
+    },
+    {
+      "marker": "anti-PDC E3BP antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS+FM patient #21",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Immunoblot positive.",
+      "evidence": [
+        "(A) Anti-pyruvate dehydrogenase complex (anti-PDC) IgG antibody levels in the plasma of healthy blood donors (BD, n = 44), primary biliary cholangitis patients (PBC, n = 15), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) patients (cohort 1: C1, n = 46, cohort 2: C2, n = 61 and cohort 3: C3, n = 18), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM) (cohort 1: C1, n = 17 and cohort 3: C3, n = 19), fibromyalgia (FM) patients (cohort 1: C1, n = 11 and cohort 3: C3, n = 3), age-matched healthy blood donors (BD3, n = 15) from cohort 3, and multiple sclerosis (MS) patients (cohort1: C1, n = 29). (B) Immunoblot analysis against human extracted pyruvate dehydrogenase of pooled primary biliary cholangitis (PBC) serum (lanes 1–3), plasma sample from patient #21 with myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM patient (lanes: 4–6), and plasma sample from patient #43 with myalgic encephalomyelitis/chronic fatigue syndrome patient (lanes: 7–9). Samples were found positive for anti-PDC antibodies using the anti-PDC ELISA. Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative. (C,D) Anti-PDC antibody levels of IgM and IgA subclass in the same samples as in panel (A). Dotted line represents cut-off levels for each Immunoglobulin subclass. Data are represented as individual points for each subject, overlaid by a horizontal mean group value ± SEM. Multiple group comparisons were analyzed by one-way ANOVA. Statistically significant differences are indicated (p < 0.0001)."
+      ],
+      "specimen": "plasma",
+      "assay": "immunoblot",
+      "location": "Figure 1 caption"
+    },
+    {
+      "marker": "anti-PDC E3BP antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patient #43",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "Immunoblot negative.",
+      "evidence": [
+        "(A) Anti-pyruvate dehydrogenase complex (anti-PDC) IgG antibody levels in the plasma of healthy blood donors (BD, n = 44), primary biliary cholangitis patients (PBC, n = 15), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) patients (cohort 1: C1, n = 46, cohort 2: C2, n = 61 and cohort 3: C3, n = 18), myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM) (cohort 1: C1, n = 17 and cohort 3: C3, n = 19), fibromyalgia (FM) patients (cohort 1: C1, n = 11 and cohort 3: C3, n = 3), age-matched healthy blood donors (BD3, n = 15) from cohort 3, and multiple sclerosis (MS) patients (cohort1: C1, n = 29). (B) Immunoblot analysis against human extracted pyruvate dehydrogenase of pooled primary biliary cholangitis (PBC) serum (lanes 1–3), plasma sample from patient #21 with myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM patient (lanes: 4–6), and plasma sample from patient #43 with myalgic encephalomyelitis/chronic fatigue syndrome patient (lanes: 7–9). Samples were found positive for anti-PDC antibodies using the anti-PDC ELISA. Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative. (C,D) Anti-PDC antibody levels of IgM and IgA subclass in the same samples as in panel (A). Dotted line represents cut-off levels for each Immunoglobulin subclass. Data are represented as individual points for each subject, overlaid by a horizontal mean group value ± SEM. Multiple group comparisons were analyzed by one-way ANOVA. Statistically significant differences are indicated (p < 0.0001)."
+      ],
+      "specimen": "plasma",
+      "assay": "immunoblot",
+      "location": "Figure 1 caption"
+    },
+    {
+      "marker": "antibodies against nuclear structures",
+      "property": "plasma antibody detection against inner and outer mitochondrial membrane and other structures",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "No reactivity detected.",
+      "specimen": "plasma",
+      "assay": "Multi-spot slides with fixed rat stomach, liver, and kidney tissue sections",
+      "sample_size": "29 randomly selected ME/CFS patients",
+      "location": "Methods, Detection of Anti-mitochondrial Autoantibodies (AMA); Results, AMA and ACA Not Detected in ME/CFS Patients",
+      "notes": "No healthy comparator was reported for this assay.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The ME/CFS patient group did not exhibit AMAs, against inner and outer mitochondrial membrane, nor antibodies against other mitochondrial structures, nor other structures (nuclear, smooth muscle, gastric parietal cell). Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2)."
+      ]
+    },
+    {
+      "marker": "antibodies against smooth muscle structures",
+      "property": "plasma antibody detection against inner and outer mitochondrial membrane and other structures",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "No reactivity detected.",
+      "specimen": "plasma",
+      "assay": "Multi-spot slides with fixed rat stomach, liver, and kidney tissue sections",
+      "sample_size": "29 randomly selected ME/CFS patients",
+      "location": "Methods, Detection of Anti-mitochondrial Autoantibodies (AMA); Results, AMA and ACA Not Detected in ME/CFS Patients",
+      "notes": "No healthy comparator was reported for this assay.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The ME/CFS patient group did not exhibit AMAs, against inner and outer mitochondrial membrane, nor antibodies against other mitochondrial structures, nor other structures (nuclear, smooth muscle, gastric parietal cell). Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2)."
+      ]
+    },
+    {
+      "marker": "antibodies against gastric parietal cell structures",
+      "property": "plasma antibody detection against inner and outer mitochondrial membrane and other structures",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "No reactivity detected.",
+      "specimen": "plasma",
+      "assay": "Multi-spot slides with fixed rat stomach, liver, and kidney tissue sections",
+      "sample_size": "29 randomly selected ME/CFS patients",
+      "location": "Methods, Detection of Anti-mitochondrial Autoantibodies (AMA); Results, AMA and ACA Not Detected in ME/CFS Patients",
+      "notes": "No healthy comparator was reported for this assay.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The ME/CFS patient group did not exhibit AMAs, against inner and outer mitochondrial membrane, nor antibodies against other mitochondrial structures, nor other structures (nuclear, smooth muscle, gastric parietal cell). Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2)."
+      ]
+    },
+    {
+      "marker": "anti-PDC IgG",
+      "property": "confirmed plasma antibody positivity",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients including ME/CFS+FM",
+      "comparator": null,
+      "direction": "detected",
+      "result": "The abstract reports 1/161 ME/CFS patients positive for anti-PDC; the single immunoblot-confirmed sample was patient #21 with FM comorbidity. Three other ME/CFS-only ELISA-reactive samples were negative on IgG immunoblot.",
+      "specimen": "plasma",
+      "assay": "in-house ELISA; immunoblot validation",
+      "sample_size": "ME/CFS including ME/CFS+FM n = 161 patients",
+      "location": "Abstract; Results, PDC autoantibodies; Figure 2",
+      "evidence": [
+        "We found that only 1 of 161 examined ME/CFS patients was positive for anti-PDC, while all PBC patients (15/15) presented significant IgM, IgG, and IgA anti-PDC reactivity, as previously shown. None of fibromyalgia patients (0/14), multiple sclerosis patients (0/29), and healthy blood donors (0/44) controls showed reactivities.",
+        "In contrast to our hypothesis, ME/CFS samples were negative for autoantibodies against PDC, with the exception of three ME/CFS patients: #43 (A = 1.217 at 1:500); ME/CFS patient #69 (A = 0.406 at 1:500); ME/CFS patient #166 (A = 0.418 at 1:500); and #21, a ME/CFS patient with FM comorbidity (A =1.658 at 1:500) that was found weakly/intermediately positive. These plasma samples were tested additionally by immunoblot analysis for validation. Only sample from patient #21 (ME/CFS+FM) was positive, whereas the other samples were negative (Figure 2).",
+        "Bound antibodies were detected using goat anti-human IgG peroxidase-conjugated antibodies",
+        "Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative."
+      ],
+      "notes": "Immunoblot detected IgG. Results cite Figure 2 for immunoblot, whereas the supplied captions place it in Figure 1B."
+    },
+    {
+      "marker": "anti-PDC antibodies",
+      "property": "plasma antibody reactivity",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy blood donors",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "0/44 healthy blood donors showed reactivity.",
+      "specimen": "plasma",
+      "assay": "in-house ELISA",
+      "sample_size": "healthy blood donors n = 44",
+      "location": "Abstract",
+      "evidence": [
+        "We found that only 1 of 161 examined ME/CFS patients was positive for anti-PDC, while all PBC patients (15/15) presented significant IgM, IgG, and IgA anti-PDC reactivity, as previously shown. None of fibromyalgia patients (0/14), multiple sclerosis patients (0/29), and healthy blood donors (0/44) controls showed reactivities."
+      ]
+    }
+  ],
+  "limitations": "Figure graphics and external supplementary information are unavailable."
+}

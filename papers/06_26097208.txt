@@ -1,0 +1,603 @@
+[PACKAGING NOTE: Text rendered from the downloaded JATS XML. Table coordinates and bracketed availability notes are packaging annotations. Cell spans are retained; blank cells are not inferred. Figure graphics and external supplementary files are not included.]
+
+# Gene expression factor analysis to differentiate pathways linked to fibromyalgia, chronic fatigue syndrome, and depression in a diverse patient sample
+
+Authors: IacobEli; LightAlan R.; DonaldsonGary W.; OkifujiAkiko; HughenRonald W.; WhiteAndrea T.; LightKathleen C.
+
+Source DOI: 10.1002/acr.22639
+
+## Abstract
+
+### Objective [source id: S1]
+
+To determine if independent candidate genes can be grouped into meaningful biological factors and if these factors are associated with the diagnosis of chronic fatigue syndrome (CFS) and fibromyalgia (FMS) while controlling for co-morbid depression, sex, and age.
+
+### Methods [source id: S2]
+
+We included leukocyte mRNA gene expression from a total of 261 individuals including healthy controls (n=61), patients with FMS only (n=15), CFS only (n=33), co-morbid CFS and FMS (n=79), and medication-resistant (n=42) or medication-responsive (n=31) depression. We used Exploratory Factor Analysis (EFA) on 34 candidate genes to determine factor scores and regression analysis to examine if these factors were associated with specific diagnoses.
+
+### Results [source id: S3]
+
+EFA resulted in four independent factors with minimal overlap of genes between factors explaining 51% of the variance. We labeled these factors by function as: 1) Purinergic and cellular modulators; 2) Neuronal growth and immune function; 3) Nociception and stress mediators; 4) Energy and mitochondrial function. Regression analysis predicting these biological factors using FMS, CFS, depression severity, age, and sex revealed that greater expression in Factors 1 and 3 was positively associated with CFS and negatively associated with depression severity (QIDS score), but not associated with FMS.
+
+### Conclusion [source id: S4]
+
+Expression of candidate genes can be grouped into meaningful clusters, and CFS and depression are associated with the same 2 clusters but in opposite directions when controlling for co-morbid FMS. Given high co-morbid disease and interrelationships between biomarkers, EFA may help determine patient subgroups in this population based on gene expression.
+
+## Introduction [source id: S5]
+
+Fibromyalgia syndrome (FMS) and Chronic Fatigue Syndrome/Myalgic Encephalomyelitis (CFS) affect 1–5 million Americans (1). Both conditions are multi-symptom syndromes with complaints including muscle and joint pain, fatigue, sleep disturbances, and mood dysfunction (2, 3). These two syndromes frequently co-occur; nearly 70% of individuals with FMS meet criteria for co-morbid CFS (4–6). Mood disorders also co-occur with FMS and CFS, with approximately 50% of patients reporting significant depression (7, 8).
+
+It is well documented that the presence of depression is associated with worsening of pain, functional impairment, poor sleep, and poor health outcomes in general (5). Although no conclusive causal relationships have been delineated, patients with a depression history are more likely to develop chronic pain and fatigue related conditions later in life and, conversely, those suffering from pain are more likely to develop depression (5, 9). Close association among CFS, FMS, and depression suggests the presence of shared mechanisms contributing to these conditions (10). Other evidence suggests, however, that FMS and CFS show peripheral dysfunction compared to healthy people in: pain levels (11), nerve and muscle fibers (12, 13), immune markers (14), and mRNA gene expression patterns(15, 16), which cannot be fully explained by depression.
+
+Leukocyte gene expression (mRNA) is one relatively non-invasive method to assess the functional status of multiple neural and immune pathways simultaneously from a blood sample. Our previous work indicated that following moderate exercise, gene expression is increased in CFS patients and FMS at baseline patients for one cytokine, IL10, together with acid sensing (ASIC3), transient vanilloid (TRPV1) and purinergic (P2RX4) ion channel genes (15, 16). In animal models, these same ASIC3, TRPV1 and P2RX4 receptors have been shown to work in concert, activated differentially by metabolites at levels that correspond to those evoked by fatiguing vs. painful exercise (17). Interestingly, several of the same genes altered in CFS following exercise were found to be upregulated in depressed people (18–20). Importantly, most prior studies examined expression of each gene individually rather than as gene groups, and studied CFS/FMS or depression groups separately, ignoring the effects of co-morbidity on gene expression.
+
+Investigation of gene expression associated with FMS, CFS, and depression may help us better understand what pathways these conditions share. There are many candidate genes, but examining a large number of genes poses analytical challenges, and makes the interpretation of the results cumbersome. Identification of coherent subgroups of genes should help lead to better understanding of the gene expressions that may play an important role in these conditions. In this paper, we present an alternative strategy using Exploratory Factor Analysis (EFA) based on the premise that a set of candidate genes can be grouped into a much simpler set of cluster factors. We can then apply conventional analysis to a small number of “super-variables” rather than a much larger set of individual genes with high variability. Our study aimed at examining two research questions: 1) Can candidate genes be separated into meaningful autonomous clusters using factor analysis? 2) Do FMS, CFS, and depression severity have unique or overlapping associations with specific gene expression clusters or factors when controlling for co-morbidities?
+
+## Methods [source id: S6]
+
+### Participants [source id: S7]
+
+This is a cross-sectional study examining leukocyte mRNA gene expression from several concurrent case-control studies. Characteristics of the groups are listed in Table 1. Participants were recruited via flyers and physician referrals and included both males and non-pregnant females between the ages of 18–73 years old. These include 33 individuals with CFS using Center for Disease Control criteria (Fukuda 1994), 15 individuals with FMS using American College Rheumatology criteria (Wolfe 1990), 79 with comorbid CFS and FMS (meet both criteria), 31 with medication responsive depression (RESP) (Prior practitioner diagnosis, symptoms currently controlled by medications), 42 with medication refractory depression (REF) (Prior practitioner diagnosis, currently in a refractory depressive state and not responding to medications), and 61 healthy controls (CON) with no prior diagnosis of pain, fatigue, or depression. Inclusion and exclusion criteria for these individuals have been previously described (15,16,18). Exclusion criteria included active viral or upper respiratory infections, chronic cardiovascular or pulmonary disorders, or other chronic conditions such as anemia or cancer.
+
+### Assessments [source id: S8]
+
+Participants provided basic medical information including health history, co-morbidities, and current medications. Depression severity was assessed using the Quick Inventory of Depression Symptomatology (QIDS) self-report, which is a validated 16 item questionnaire (21). For the participants in the REF group, the Hamilton Rating Scale of Depression (HRSD)-24 was also obtained and scored by a psychiatrist or trained staff during the clinical consult (22). For those REF participants where QIDS was not obtained (n=9), we used patients that had both QIDS and HRSD (n=29) scores to determine a regression equation to impute the missing QIDS values. Results matched those suggested by http://www.ids-qids.org/index2.html#table1 when matching depression test scores, including the QIDS and HRSD tests.
+
+### mRNA leukocyte gene expression [source id: S9]
+
+All samples were obtained and processed from January 2011 –March 2014, with the majority of samples (88%) processed during 2012–2013. Blood was collected, processed, and analyzed using real time quantitative polymerase chain reaction (qPCR) as previously described(18). Briefly, blood was collected in EDTA tubes, centrifuged at 3200 rpm for 12 minutes, plasma was removed, and the white layer (leukocytes) was carefully collected in RLT + β-mercapto-ethanol, quickly frozen using a methanol dry ice slurry, and stored at −80°C. RNA was extracted using RNeasy mini kits (Qiagen, Valencia, CA) and converted to cDNA library using the ABI High capacity cDNA Archive Kit (Applied Biosystems/Life Technologies, Inc., Foster City, CA). The cDNA libraries were analyzed using the ABI quantitative real-time PCR system on the ABI Prism 7900 Sequence Detection System (SDS) 2.4.1 (Applied Biosystems, Inc., Foster City, CA), using ABI TaqMan Master Mix (Applied Biosystems, Inc., Foster City, CA). Primer-probes and gene descriptions for the 34candidate and TF2B reference control gene are listed in Supplemental Table 1. Each targeted gene was run in duplicate with TF2B standards run in quadruplicate. qPCR data was processed using the SDS program 2.4.1 (Applied Biosystems, Inc., Foster City, CA) with count values for genes computed in the curve log-linear range using a standard 0.2 threshold. Gene expression amounts were determined using the 2−ΔTmethod, where ΔT is the count difference of the candidate gene from TF2B.Gene expression data was log10 transformed with genes displaying acceptable Q-Q plots and non-significant swilk tests. To avoid list-wise deletion, we imputed missing gene expression values with the population mean. Of the 261 individual vales per gene, 21 genes had no missing value, 12 had two or less, and PPARA had 12 missing. Because gene variables have different scales, we conducted Factor Analysis using standardized z scores for each gene.
+
+### Statistical Methods [source id: S10]
+
+We used ANOVAS for continuous variables and chi square tests for dichotomous variables to examine demographic group differences. Based on significant differences in age and sex, these variables were retained in all regression analysis.
+
+#### Factor Analysis [source id: S11]
+
+Exploratory Factor Analysis (EFA) permits examination of how unmeasured latent variables (factors) summarize patterns of correlations found in the measured relationships between genes. The Pearson correlation matrix (data not shown) revealed that many of the 34 genes have significant intercorrelations. EFA has four steps 1) Extraction of factors such that the minimal number of uncorrelated latent factors explains the greatest proportion of common variance among these (34×33)/2 pairwise correlations. A scree plot of eigenvalues (factor variances) versus number extracted provides a guide. 2) “Rotation” until each factor is defined by a relatively few variables with high “loadings” (large standardized regression coefficients of the gene on the factor), a mathematically equivalent simple structure that facilitates interpretation. 3) Biological interpretation of the factors based on the strength of the gene loadings. EFA was conducted using STATA 13.0. To assist with biological interpretation of the factors, we segregated genes based on factor loadings ≥|0.4| (i.e. at least 15% of shared variance between the variable and summary factor). We restricted consideration to models that had at least four genes per factor with a minimal occurrence of non-unique genes. 4) Estimating the latent factors by means of the factor score regression procedure which calculates scores from a linear composite of all 34 genes. The factor score determinacy coefficient, the theoretical correlation between score and factor, yields the reliability and validity of the scores as measures. Coefficients greater than .9 indicate excellent agreement.
+
+#### Linear Regression [source id: S12]
+
+Once the factors were established by the EFA, we used multivariate linear regression models to see if the factors could be predicted by demographic/diagnostic variables. Models simultaneously included 1) FMS diagnosis, 2) CFS diagnosis, 3) standardized QIDS depression severity, 4) standardized age, and 5) sex. We conducted linear regression analysis for the entire sample set and sample set obtained by removing the REF group. For this exploratory analysis, we chose p<0.05 as the significance level in order to minimize Type II errors. More stringent criteria should be used when doing a confirmatory FA.
+
+## Results [source id: S13]
+
+### Sample description [source id: S14]
+
+Table 1 provides descriptors for the different population sample groups based on their primary diagnostic criteria. There were significant diagnostic group differences for age (F=2.55, p=0.03) and sex (χ2 =32.67, p<0.001); in general, those with CFM or FMS tended to be older and predominantly female. Therefore, both age and sex were retained as covariates. As expected, QIDS depression severity was significantly different between diagnostic groups (F= 122.24, p=0.00).
+
+The remainder of the study will consider individuals as a combination of binary and continuous variables rather than single diagnostic starting groups. For example, someone in the CFM co-morbid group would have two diagnoses, fibromyalgia as well as chronic fatigue syndrome, and a QIDS score indicating how severe his or her current depressive symptoms may be. For the purposes of this exploratory study, these variables were considered to be additive and interactions between variables were ignored.
+
+### Exploratory Factor Analysis Results [source id: S15]
+
+Factor Analysis uses gene-gene correlations to separate genes into relatively independent latent factors. Organizing genes by the factor grouping revealed that four factors for this data set was optimal by providing simple structure; loadings either high or near zero, at least four genes per factor, and a minimal number of genes with high loadings on multiple factors. Table 2 displays the simple structure EFA results for the four Factor model. The first factor accounts for 16% of the variance, with 2nd and 3rd adding 12.3%, and the fourth 10.3%. Cumulative variance for the four factors is therefore 50.7%.Seven genes had high (>|0.4| loadings) on 2 factors: HSPA2, PPARA, SULT1A1, LTA, SIRT1, TRPV1, and TLR4. There were 3 genes that did not load significantly (i.e. <|0.4|) on any factors: ADR2A, OXTR, SPARC
+
+### Factor Analysis Biological Groups [source id: S16]
+
+Factor 1 is characterized primarily by genes involved in Purinergic and cellular modulators pathways including purinergic ion channels P2RX4 and P2RX7 (both associated with neuropathic pain states) as well as cellular/immune modulators NFKB1, DBI, TNFA, and IL10. Factor 2 is characterized by top loading genes including glucocorticoid receptor NR3C1, neuregulin (NRG)-1, chemokine receptor CXCR4, amyloid precursor protein (APP), and Toll-Like receptor 4 (TLR4), all of which have roles in Neuronal growth and immune function. Factor 2 shares loadings for SULT1A1, LTA, SIRT1, and TLR4 with Factor 3 and HSPA2A with Factor 4. The ThirdFactor is characterized primarily by the ASIC3-TRPV1 complex, the NR3C2 mineralocorticoid receptor, and cytokines LTA and IL6, and therefore we classified this set as those belonging to Nociception and stress mediators. The Fourth Factor extracted is characterized by high loadings for genes important for mitochondrial function (HSPA2, NDUFS5, ATP5E, and COX5B), and the GPCR purinergic receptors P2RY1 and P2RY2 that respond to metabolites generated by the mitochondrial machinery and thus tentatively classified as those pertaining to Energy and mitochondrial function.
+
+### Relationship between factors and diagnostic characteristics using linear regression [source id: S17]
+
+Having identified four biologically meaningful factors from the gene expression data, we next computed factor scores which are a linear combination of all genes. Factor score determinacy coefficients all exceeded .95, indicating excellent reliability and validity for the factor scores as measures of latent factor. Because of the high co-morbidity of CFS, FMS, and depression, it is important to control for these variables simultaneously. We used linear regression with standardized β coefficients to predict the factor scores using FMS, CFS, depression severity, age, and sex.
+
+Furthermore, because the REF group members were in a state of extreme depression and with significantly higher QIDS scores than other patient groups, we also examined the same regression models in a reduced sample excluding the REF group. Results for both models are shown in Table 3.
+
+In the full sample set, we found that Factor 1, representing purinergic receptors and cellular modulators, had significant positive association for CFS (regression coefficient = 0.34, p=0.03), age (standardized regression coefficient = 0.16, p<0.01), and sex (coeff=0.56, p<0.01). Without the REF group, similar or strengthened associations were seen for CFS, age, and sex with a negative QIDS association (std coeff = −0.14, p=0.05). Factor 2, representing immune function and growth factors, had only a negative association for age (std coef = −0.20, p<0.01) with no differences when the REF group was removed. Factor 3 representing genes related to nociception and stress mediators had a negative association for age (std coef = −0.27, p<0.01). Without the REF group, there was also a positive association for CFS (coef = 0.39, p=0.02), negative association with QIDS (std coef = −0.17, p=0.02), and continued negative association with age. Finally, Factor 4, representing energy and mitochondrial function, showed a negative association for depression severity (std coef = −0.16, p=0.01). This relationship was abolished when the REF group was excluded. However, given the model’s low R2 value of 0.03, the association is likely spurious.
+
+Contrary to expectations, FMS was not significantly associated with any of the factors either in the full sample nor when the REF group was excluded.
+
+## Discussion [source id: S18]
+
+It is well documented that FMS and CFS often co-occur and co-morbid depression is common for both (4–6). Unfortunately, despite well documented patient heterogeneity within these diseases (6, 23–26), research has typically relied on simple group comparisons between patient group and healthy controls while ignoring patient co-morbidities. Given the sparsity of studies identifying biological factors associated with co-morbidities and patient heterogeneity, consideration of these factors is critical for the advancement of our knowledge about pathophysiology of these conditions.
+
+The mRNA genetic expression related to FMS, CFS, and depression is complex. These conditions may be maintained by the expression of very large numbers of genes, which almost certainly interact in complicated patterns to produce the diversity of phenotypic comorbidities. The conventional candidate gene approach regards such genes as largely independent and capable of modulating behavioral individually. However, even with the relatively small number of 34 candidate genes, total independence is biologically implausible and statistically impossible. The primary aim of the current exploratory study was to present an alternative strategy to examine if candidate genes from blood leukocytes could be grouped into meaningful biological clusters in a mixed population of FMS, CFS, depression, and healthy controls. The second aim was to examine whether the factors would segregate with diagnostic variables within this population.
+
+As shown in Figure 1, the data set used a gene panel of 34 genes representing elements from biological pathways previously implicated in pain, fatigue, and depression including: ion channels, mitochondrial function, immune/inflammation, monoamine receptors, transcription factors, and cellular signaling modulators. Using EFA, we identified four independent factors that account for 51% variance and we have classified these based on the top loaders of each group as having characteristics pertaining to Factor 1 (Purinergic and immune modulators), Factor 2 (Neuronal growth and immune function), Factor 3 (Nociception and stress mediators),and Factor 4 (Energy and mitochondrial function). Not surprisingly, genes from one family, for example IL10, IL6, TNFA, and LTA immune function, will appear in different factors. This simply relates to the fact that within the larger class of immune markers, certain subsets are correlated with genes from other families. We next examined if these factor scores were associated with diagnostic variables FMS and CFS, as well as depression severity. Therefore, in our analyses, we have in effect conducted analyses on four gene expression super-variables rather than 34 genes and thus less subject to capitalization on chance from multiple comparisons. At the present we may not fully understand these groupings and can only speculate at their possible relationships and biological significance. Below we briefly discuss the biological rationale for each factor and how that factor may be associated with clinical variables from our regression results.
+
+### Factor 1: Purinergic and immune modulators [source id: S19]
+
+The first factor extracted is characterized by the purinergic ion channels P2RX4 and P2RX7, and several cellular/immune modulators including TNFA, NFKB1, DBI, and IL10. The P2 ligand gated channels are opened by ATP and often form multimeric complexes. They are expressed in many cell types including immune, microglia, and glial cells and have roles in immune and inflammation pathways. Recent reviews describe the many functional roles that these receptors could play in mood disorders and pain in animals and humans (27, 28). Among the signaling targets are the transcription factor NFKB1 and downstream cytokines such as TNFA and IL10. These have all been implicated in FMS, CFS, and depression (29–32). Our results suggest an association of CFS for this factor when controlling for FMS and depression severity. Depression severity had a negative association in the reduced sample without the REF depression group. Our previous research in gene expression following exercise did not reveal differences for CFS at baseline (16). The current results suggest this super variable may be particularly important for CFS. This also may argue that CFS is a distinguishable disease entity from depression, although they may both share dysfunction in these genes, because higher expression was linked to presence of CFS but also to lower depression severity score. Furthermore, since several studies have shown that exercise is associated with abnormal changes in inflammatory pathways, future research should examine factor scores before and after an exercise challenge (15,16,33, 34).
+
+### Factor 2: Neuronal growth and immune function [source id: S20]
+
+Factor 2 has positive loadings for genes that are involved in neuronal growth and immune function. Compared to factor 1 that has immune cellular modulators including IL10 and NFKB1, the genes in this group have upstream roles in controlling these modulators and thereby immune cell growth and function. In both models with and without REF depression there was no association of Factor 2 with either CFS or FMS. Since growth factors may be altered following an insult or challenge, baseline levels may not show any differences thus highlighting the need for multiple timepoint studies.
+
+### Factor 3: Nociception and stress mediators [source id: S21]
+
+Factor 3 is characterized by positive loadings for the ion channel receptor complex TRPV1-ASIC3 and mineralocorticoid receptor (MR) NR3C2. As described previously, these receptors have important roles in the sensation of pain, inflammation, and fatigue (35, 36), and are associated with post-exertional pain and fatigue worsening in CFS patients (15, 16). They may also have roles in depression and anxiety (37–39). Blocking MR can decrease pain in animal models (40, 41) and may be involved in pain from diabetic neuropathy (42). Factor 3 also has loadings for LTA and IL6, inflammatory cytokines that are known to interact with the TRPV1, ASIC3, and MR receptors. Regression analysis suggests that diagnosis of CFS is positively associated with this factor showing a positive trend in the full sample and significant association when individuals with severe refractory depression are not included. Furthermore, QIDS score is negatively associated with this factor but only when the REF group is not included. Given the role of these receptors in pain, fatigue, and depression, these results suggest that CFS patients show dysfunction in this pathway (enhanced expression), and just as with the genes in Factor 1, depression is linked to a directionally opposite dysfunction than CFS in the same pathway (decreased expression).
+
+### Factor 4: Energy and mitochondrial function [source id: S22]
+
+Factor 4 was characterized by genes involved in Energy and mitochondrial function. This collection of genes was of great interest given their involvement in muscle function and fatigability in FMS and CFS (43, 44). Previous studies have also examined mitochondrial function gene expression in affective disorders (45–49). Despite its potential relevance, our regression models suggest that Factor 4 was unrelated to FMS or CFS diagnosis, and was associated with depression only when including patients with severe refractory depression. Rather than concluding that this factor is not dysregulated in CFS or FMS, however, we suggest instead that future studies should examine changes in expression following an energy-related challenge such as sustained exercise.
+
+Overall, the Factor Analysis results support the use of EFA to delineate a smaller set of super-variables using gene-gene intercorrelations from a larger number of individual genes. The current set of candidate genes was chosen based on previous literature documenting involvement in these disorders. These genes almost certainly do not represent the exhausted list of target genes relevant to the FMS and CFS populations. In fact, the current regression results suggest that at least at baseline, gene expression was related to CFS and depression severity in factors 1 and 3, with no relationship to FMS for any factors. Therefore, it is possible that these genes are more related to fatigue than FMS-pain which is supported by greater changes following an exercise challenge in the CFS but not FMS population (15). Future studies may consider the inclusion of other genes of interest that expand upon the nominal factor groupings. Furthermore, while this study focused on FMS-pain and CFS-fatigue, these individuals may also have other sources of pain. It is possible and likely that gene expression factors will differ for other pain conditions including arthritis, lower back pain, neuropathic pain, and cancer pain.
+
+Our study included the entire spectrum of healthy, depressed only, FMS/CFS only, and co-morbid groups. This is in contrast to previous studies that compared these disorders to non-depressed, non-medicated healthy controls (15,16,18, 19). Comparisons between patients with chronic pain/mood conditions and healthy controls are difficult to understand because of multiple confounders. Teasing out all potential confounders is a challenging task; however, future confirmatory analysis should include other factors that are likely important such as life-style fitness, obesity, sleep quality/quantity and disorders, and concurrent medications, all likely to contribute to disease severity and potentially gene expression changes.
+
+There are several noteworthy limitations to this study. First, the dataset is cross-sectional and represents only a single timepoint. Previous research has suggested that individuals with CFS expose their biological differences compared to controls following an experimental challenge (16). Therefore, it is not surprising that individuals at baseline may show fewer differences related to FMS, CFS, and depression compared to controls. It is critical that future studies examine these factors following an experimental challenge or treatment intervention known to induce symptom improvement. Secondly, this study began with the focus on high co-morbidity of CFS and FMS with depression. However, these conditions share high incidence of other disorders including irritable bowel system, restless leg syndrome, and temporomandibular joint disorders, among others. These co-morbidities contribute to disease heterogeneity and may have obscured possible relationships of gene expression with FMS or CFS. Thirdly, we have chosen to name the factors based on the characteristics of the top loading genes. However, these classifiers do not encompass the diverse functions of all the contained genes. Future studies that expand on the candidate genes and in a confirmatory factor analysis setting would benefit from using gene ontology tools to further investigate gene commonalities.
+
+The objective of this study was to identify clusters of genes that displayed functional autonomy at a statistical and measurement level (high correlations within clusters but low correlations across clusters). Capturing this exploratory objective faithfully in a confirmatory setting is challenging (50). When our data is considered in an exploratory structural equation model (confirmatory) context, however, the fit produced is acceptable (Root Mean Square Error of Approximation = .067, 90% CI = .060, 075). RMSEAs less than .07 are generally considered acceptable. Other confirmatory indices (Comparative Fit Index = .944, Standardized Root Mean Residual = .024) were also consistent with acceptable fit. This in no way demonstrates the clusters identified are uniquely accurate, merely that they provide an acceptable approximation of the correlations among the 34 genes sampled in this study.
+
+## Conclusion [source id: S23]
+
+The results of this Exploratory Factor Analysis study support the notion that gene expression relevant to FMS, CFS, and depression can be grouped into biologically coherent and meaningful categories. Because the groupings are based on gene-gene correlations and combine genes that are in multiple overlapping pathways, future research studies should further examine the nature of the grouping relationships by using confirmatory factor analysis on a longitudinal data set. We also examined if gene factors, rather than individual genes, would segregate with specific symptoms. Preliminary exploratory results suggest that CFS and depression severity, but not FMS, are associated with the factor scores when controlling for age, sex, and co-morbid symptoms, but that CFS is linked to increased expression while depression is linked to decreased expression of the clustered genes. As research continues to better understand complex disorders including pain and fatigue, it is critical to better understand heterogeneous populations and how co-morbid conditions can modulate physiology. Given that clinical interventions for CFS and FMS often require multi-modal treatments, similarly, research studies should treat these populations as a combination of diseases and symptom presentations rather than singular classifications.
+
+## Supplementary Material [source id: SM]
+
+[Supplementary material pointer; external file not included]
+Supp TableS1
+Source link or filename: NIHMS702243-supplement-Supp_TableS1.docx
+
+## Acknowledgments [source id: S24]
+
+This work was supported by NIH NIAMS R01 AR060336 and Department of Anesthesiology Intramural Funds.
+
+The authors declare that they have no competing interests.
+
+## References — cited literature, not original study results
+
+[R1] 1LawrenceRCFelsonDTHelmickCGArnoldLMChoiHDeyoRAEstimates of the prevalence of arthritis and other rheumatic conditions in the United StatesPart II. Arthritis and rheumatism200858126351816349710.1002/art.23176PMC3266664
+
+[R2] 2FukudaKStrausSEHickieISharpeMCDobbinsJGKomaroffAThe chronic fatigue syndrome: a comprehensive approach to its definition, study International Chronic Fatigue Syndrome Study GroupAnn Intern Med199412112953959797872210.7326/0003-4819-121-12-199412150-00009
+
+[R3] 3WolfeFSmytheHAYunusMBBennettRMBombardierCGoldenbergDLThe American College of Rheumatology 1990 Criteria for the Classification of Fibromyalgia Report of the Multicenter Criteria CommitteeArthritis and rheumatism1990332160172230628810.1002/art.1780330203
+
+[R4] 4AaronLABuchwaldDChronic diffuse musculoskeletal pain, fibromyalgia and co-morbid unexplained clinical conditionsBest practice & research Clinical rheumatology20031745635741284971210.1016/s1521-6942(03)00033-0
+
+[R5] 5BairMJRobinsonRLKatonWKroenkeKDepression and pain comorbidity: a literature reviewArchives of internal medicine200316320243324451460978010.1001/archinte.163.20.2433
+
+[R6] 6ThiemeKTurkDCFlorHComorbid depression and anxiety in fibromyalgia syndrome: relationship to somatic and psychosocial variablesPsychosomatic medicine20046668378441556434710.1097/01.psy.0000146329.63158.40
+
+[R7] 7CellaMWhitePDSharpeMChalderTCognitions, behaviours and co-morbid psychiatric diagnoses in patients with chronic fatigue syndromePsychol Med20134323753802257180610.1017/S0033291712000979
+
+[R8] 8SkapinakisPLewisGMavreasVUnexplained fatigue syndromes in a multinational primary care sample: specificity of definition and prevalence and distinctiveness from depression and generalized anxietyThe American journal of psychiatry200316047857871266837110.1176/appi.ajp.160.4.785
+
+[R9] 9HarveySBWadsworthMWesselySHotopfMThe relationship between prior psychiatric disorder and chronic fatigue: evidence from a national birth cohort studyPsychol Med20083879339401797625210.1017/S0033291707001900PMC3196526
+
+[R10] 10MaleticVRaisonCLNeurobiology of depression, fibromyalgia and neuropathic painFrontiers in bioscience2009145291533810.2741/359819482616
+
+[R11] 11StaudRWeylEERileyJL3rdFillingimRBSlow temporal summation of pain for assessment of central pain sensitivity and clinical pain of fibromyalgia patientsPloS one201492e890862455847510.1371/journal.pone.0089086PMC3928405
+
+[R12] 12CaroXJWinterEFEvidence of abnormal epidermal nerve fiber density in fibromyalgia: clinical and immunologic implicationsArthritis & rheumatology2014667194519542471939510.1002/art.38662
+
+[R13] 13SprottHSalemiSGayREBradleyLAAlarconGSOhSJIncreased DNA fragmentation and ultrastructural changes in fibromyalgic muscle fibresAnnals of the rheumatic diseases20046332452511496295710.1136/ard.2002.004762PMC1754917
+
+[R14] 14FengJZhangZLiWShenXSongWYangCMissense mutations in the MEFV gene are associated with fibromyalgia syndrome and correlate with elevated IL-1beta plasma levelsPloS one2009412e84802004115010.1371/journal.pone.0008480PMC2794536
+
+[R15] 15LightARBatemanLJoDHughenRWVanhaitsmaTAWhiteATGene expression alterations at baseline and following moderate exercise in patients with Chronic Fatigue Syndrome and Fibromyalgia SyndromeJ Intern Med2012271164812161580710.1111/j.1365-2796.2011.02405.xPMC3175315
+
+[R16] 16LightARWhiteATHughenRWLightKCModerate exercise increases expression for sensory, adrenergic, and immune genes in chronic fatigue syndrome patients but not in normal subjectsJ Pain20091010109911121964749410.1016/j.jpain.2009.06.003PMC2757484
+
+[R17] 17LightARHughenRWZhangJRainierJLiuZLeeJDorsal root ganglion neurons innervating skeletal muscle respond to physiological combinations of protons, ATP, and lactate mediated by ASIC, P2X, and TRPV1J Neurophysiol20081003118412011850907710.1152/jn.01344.2007PMC6195653
+
+[R18] 18IacobELightKCTadlerSCWeeksHRWhiteATHughenRWDysregulation of leukocyte gene expression in women with medication-refractory depression versus healthy non-depressed controlsBMC psychiatry2013132732414387810.1186/1471-244X-13-273PMC4015603
+
+[R19] 19BelzeauxRFormisano-TrezinyCLoundouABoyerLGabertJSamuelianJCClinical variations modulate patterns of gene expression and define blood biomarkers in major depressionJournal of psychiatric research20104416120512132047103410.1016/j.jpsychires.2010.04.011
+
+[R20] 20IgaJUenoSOhmoriTMolecular assessment of depression from mRNAs in the peripheral leukocytesAnnals of medicine20084053363421848434510.1080/07853890802082088
+
+[R21] 21RushAJTrivediMHIbrahimHMCarmodyTJArnowBKleinDNThe 16-Item Quick Inventory of Depressive Symptomatology (QIDS), clinician rating (QIDS-C), and self-report (QIDS-SR): a psychometric evaluation in patients with chronic major depressionBiological psychiatry20035455735831294688610.1016/s0006-3223(02)01866-8
+
+[R22] 22HamiltonMA rating scale for depressionJ Neurol Neurosurg Psychiatry19602356621439927210.1136/jnnp.23.1.56PMC495331
+
+[R23] 23GieseckeTWilliamsDAHarrisRECuppsTRTianXTianTXSubgrouping of fibromyalgia patients on the basis of pressure-pain thresholds and psychological factorsArthritis and rheumatism20034810291629221455809810.1002/art.11272
+
+[R24] 24DocampoEColladoAEscaramisGCarbonellJRiveraJVidalJCluster analysis of clinical data identifies fibromyalgia subgroupsPloS one201389e748732409867410.1371/journal.pone.0074873PMC3787018
+
+[R25] 25VerraMLAngstFBrioschiRLehmannSKeefeFJStaalJBDoes classification of persons with fibromyalgia into Multidimensional Pain Inventory subgroups detect differences in outcome after a standard chronic pain management program?Pain research & management : the journal of the Canadian Pain Society = journal de la societe canadienne pour le traitement de la douleur200914644545310.1155/2009/137901PMC280777220011715
+
+[R26] 26AuvinetBChaleilDCabaneJDumolardAHatronPJuvinRThe interest of gait markers in the identification of subgroups among fibromyalgia patientsBMC musculoskeletal disorders2011122582207800210.1186/1471-2474-12-258PMC3261114
+
+[R27] 27OrtizRUlrichHZarateCAJrMachado-VieiraRPurinergic system dysfunction in mood disorders: a key target for developing improved therapeuticsProgress in neuro-psychopharmacology & biological psychiatry2015571171312544506310.1016/j.pnpbp.2014.10.016PMC4262688
+
+[R28] 28PuchalowiczKTarnowskiMBaranowska-BosiackaIChlubekDDziedziejkoVP2X and P2Y receptors-role in the pathophysiology of the nervous systemInternational journal of molecular sciences2014151223672237042553061810.3390/ijms151223672PMC4284787
+
+[R29] 29MillerAHMaleticVRaisonCLInflammation and its discontents: the role of cytokines in the pathophysiology of major depressionBiological psychiatry20096597327411915005310.1016/j.biopsych.2008.11.029PMC2680424
+
+[R30] 30HarringtonMENeurobiological studies of fatigueProgress in neurobiology2012992931052284164910.1016/j.pneurobio.2012.07.004PMC3479364
+
+[R31] 31UceylerNHauserWSommerCSystematic review with meta-analysis: cytokines in fibromyalgia syndromeBMC musculoskeletal disorders2011122452203496910.1186/1471-2474-12-245PMC3234198
+
+[R32] 32MenziesVLyonDEIntegrated review of the association of cytokines with fibromyalgia and fibromyalgia core symptomsBiological research for nursing20101143873941993368310.1177/1099800409348328PMC3721357
+
+[R33] 33NijsJNeesAPaulLDe KooningMIckmansKMeeusMAltered immune response to exercise in patients with chronic fatigue syndrome/myalgic encephalomyelitis: a systematic literature reviewExercise immunology review2014209411624974723
+
+[R34] 34Torgrimson-OjerioBRossRLDieckmannNFAverySBennettRMJonesKDPreliminary evidence of a blunted anti-inflammatory response to exhaustive exercise in fibromyalgiaJournal of neuroimmunology20142771–21601672545784210.1016/j.jneuroim.2014.10.003PMC4314393
+
+[R35] 35BurnesLAKolkerSJDanielsonJFWalderRYSlukaKAEnhanced muscle fatigue occurs in male but not female ASIC3−/− miceAmerican journal of physiology Regulatory, integrative and comparative physiology20082944R1347R135510.1152/ajpregu.00687.2007PMC274666318305024
+
+[R36] 36PollakKASwensonJDVanhaitsmaTAHughenRWJoDWhiteATExogenously applied muscle metabolites synergistically evoke sensations of muscle fatigue and pain in human subjectsExperimental physiology20149923683802414245510.1113/expphysiol.2013.075812PMC3946674
+
+[R37] 37WemmieJACoryellMWAskwithCCLamaniELeonardASSigmundCDOverexpression of acid-sensing ion channel 1a in transgenic mice increases acquired fear-related behaviorProceedings of the National Academy of Sciences of the United States of America200410110362136261498850010.1073/pnas.0308753101PMC373512
+
+[R38] 38WuWLLinYWMinMYChenCCMice lacking Asic3 show reduced anxiety-like behavior on the elevated plus maze and reduced aggressionGenes, brain, and behavior20109660361410.1111/j.1601-183X.2010.00591.x20497234
+
+[R39] 39ChahlLATRP channels and psychiatric disordersAdv Exp Med Biol201170498710092129033710.1007/978-94-007-0265-3_51
+
+[R40] 40LiliusTOJokinenVNeuvonenMSVaananenAJNiemiMRauhalaPVThe mineralocorticoid receptor antagonist spironolactone enhances morphine antinociceptionEuropean journal of pain201310.1002/j.1532-2149.2013.00371.x23900882
+
+[R41] 41YeLXieWStrongJAZhangJMBlocking the mineralocorticoid receptor improves effectiveness of steroid treatment for low back pain in ratsAnesthesiology201412136326432478149610.1097/ALN.0000000000000277PMC4165848
+
+[R42] 42DongFHeXPro-nociceptive role of the activation of mineralocorticoid receptor in the pathogenesis of painful diabetic neuropathyMedical hypotheses20138134364382383059210.1016/j.mehy.2013.06.003
+
+[R43] 43CorderoMDDiaz-ParradoECarrionAMAlfonsiSSanchez-AlcazarJABullonPIs inflammation a mitochondrial dysfunction-dependent event in fibromyalgia?Antioxidants & redox signaling20131878008072293805510.1089/ars.2012.4892PMC3555092
+
+[R44] 44Castro-MarreroJCorderoMDSaez-FrancasNJimenez-GutierrezCAguilar-MontillaFJAlisteLCould mitochondrial dysfunction be a differentiating marker between chronic fatigue syndrome and fibromyalgia?Antioxidants & redox signaling20131915185518602360089210.1089/ars.2013.5346
+
+[R45] 45BeechRDLowthertLLeffertJJMasonPNTaylorMMUmlaufSIncreased peripheral blood expression of electron transport chain genes in bipolar depressionBipolar disorders20101288138242117602810.1111/j.1399-5618.2010.00882.xPMC3076072
+
+[R46] 46KlempanTASequeiraACanettiLLalovicAErnstCffrench-MullenJAltered expression of genes involved in ATP biosynthesis and GABAergic neurotransmission in the ventral prefrontal cortex of suicides with and without major depressionMolecular psychiatry20091421751891793863310.1038/sj.mp.4002110
+
+[R47] 47BiliciMEfeHKorogluMAUyduHABekarogluMDegerOAntioxidative enzyme activities and lipid peroxidation in major depression: alterations by antidepressant treatmentsJournal of affective disorders200164143511129251910.1016/s0165-0327(00)00199-3
+
+[R48] 48GardnerABolesRGBeyond the serotonin hypothesis: mitochondria, inflammation and neurodegeneration in major depression and affective spectrum disordersProgress in neuro-psychopharmacology & biological psychiatry20113537307432069174410.1016/j.pnpbp.2010.07.030
+
+[R49] 49ManjiHKatoTDi ProsperoNANessSBealMFKramsMImpaired mitochondrial function in psychiatric disordersNature reviews Neuroscience201210.1038/nrn322922510887
+
+[R50] 50AsparouhovTMuthénBExploratory Structural Equation ModelingStructural Equation Modeling: A Multidisciplinary Journal2009163397438
+
+## Floating figures and tables
+
+[Figure 1; source id: F1]
+
+Exploratory Factor Analysis (EFA) ProcessOn the far left is shown the overlap of three major diagnostic groups (fibromyalgia (FMS), chronic fatigue syndrome (CFS), and depression (DEP)). Data from 34 candidate genes for each of 261 individuals were incorporated into the EFA. The EFA uses the gene-gene correlations to determine a set of functional autonomies where the elements within a factor are highly correlated but are distinct from those in other factors. We used conventional criteria to determine the number of optimal factors: only loadings of >|0.4| are considered significant, at least four genes per factor, and minimize factor models with genes that load onto multiple factors. Results from the EFA resulted in four uncorrelated factors, the top loaders of which are shown in the figure. Based on the composition of each group, the biological interpretation of the factor is listed.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Table 1; source id: T1]
+
+Demographic and Descriptive Parameters for Sample Population
+
+R1C1 [header]: Variables
+R1C2 [header]: CON / (n=61)
+R1C3 [header]: RESP / (n=31)
+R1C4 [header]: REF / (n=42)
+R1C5 [header]: CFS / (n=33)
+R1C6 [header]: FMS / (n=15)
+R1C7 [header]: CFM / (n=79)
+R2C1: Sex F (%)
+R2C2: 33 (54.1)
+R2C3: 22 (71.0)
+R2C4: 23 (54.8)
+R2C5: 14 (42.4)
+R2C6: 15 (100)
+R2C7: 65 (82.3)
+R3C1: Age yrs.(±SD)
+R3C2: 40.8±14.5
+R3C3: 39.5±12.3
+R3C4: 44.1±14.5
+R3C5: 44.7±13.9
+R3C6: 44.2±14.5
+R3C7: 48.1±13.4
+R4C1: Depression
+R4C2: 0 (0)
+R4C3: 31 (100)
+R4C4: 42 (100)
+R4C5: 22(66.7)
+R4C6: 7(46.7)
+R4C7: 42(53.2)
+R5C1: QIDS (±SD)
+R5C2: 2.3±2.2
+R5C3: 5.16±3.5
+R5C4: 19.2±4.0
+R5C5: 5.5±2.8
+R5C6: 8.8±6.3
+R5C7: 6.7±3.6
+R6C1: None<5
+R6C2: 56 (91.8)
+R6C3: 19 (61.3)
+R6C4: 0 (0)
+R6C5: 20 (60.6)
+R6C6: 6 (40)
+R6C7: 35 (44.3)
+R7C1: Mild 6–10
+R7C2: 5 (8.2)
+R7C3: 8 (25.8)
+R7C4: 0 (0)
+R7C5: 4 (12.1)
+R7C6: 4 (26.7)
+R7C7: 25 (31.6)
+R8C1: Moderate 11–15
+R8C2: 0 (0)
+R8C3: 4 (12.9)
+R8C4: 7 (16.7)
+R8C5: 9 (27.3)
+R8C6: 2 (13.3)
+R8C7: 19 (24.1)
+R9C1: Severe 16–20
+R9C2: 0 (0)
+R9C3: 0 (0)
+R9C4: 21 (50.0)
+R9C5: 0 (0)
+R9C6: 2 (13.3)
+R9C7: 0 (0)
+R10C1: Very severe>20
+R10C2: 0 (0)
+R10C3: 0 (0)
+R10C4: 14 (33.3)
+R10C5: 0 (0)
+R10C6: 1 (6.7)
+R10C7: 0 (0)
+R11C1: Medications
+R11C2: [empty cell]
+R11C3: [empty cell]
+R11C4: [empty cell]
+R11C5: [empty cell]
+R11C6: [empty cell]
+R11C7: [empty cell]
+R12C1: Anti-Depressants
+R12C2: 0 (0)
+R12C3: 23 (74.2)
+R12C4: 33 (78.6)
+R12C5: 15 (45.5)
+R12C6: 6 (40.0)
+R12C7: 52 (65.8)
+R13C1: Anti-Convulsants
+R13C2: 1 (1.6)
+R13C3: 8 (25.8)
+R13C4: 33 (78.6)
+R13C5: 7 (21.2)
+R13C6: 7 (46.7)
+R13C7: 35 (44.3)
+R14C1: Pain opiates
+R14C2: 1 (1.6)
+R14C3: 3 (9.7)
+R14C4: 7 (16.7)
+R14C5: 1 (3)
+R14C6: 1 (6.7)
+R14C7: 22 (27.8)
+R15C1: Sleep meds
+R15C2: 2 (3.2)
+R15C3: 6 (19.4)
+R15C4: 16 (38.1)
+R15C5: 14 ( 42.4)
+R15C6: 4 (26.7)
+R15C7: 31 (39.2)
+
+Unless otherwise indicated, all values are number of individuals and percentage in parentheses. CON, healthy controls; RESP, medication-responsive depression group; REF, medication refractory depression group; CFS, chronic fatigue syndrome; FMS, fibromyalgia; CFM (meeting criteria for both CFS and FMS;QIDS, quick inventory of depression symptomatology; SD, standard deviation.
+
+[Table 2; source id: T2]
+
+Results of Exploratory Factor Analysis: Factors and Factor Loadings
+
+R1C1: [graphic not represented as text]
+
+Factor Loadings for 34 genes using Exploratory Factor Analysis from a mixed population of 261 subjects. Genes are organized based on decreasing loading magnitude with large boxes demarcating simple structure by inclusion of gene loadings of > |0.4|. Several genes displayed high loadings on two factors. Loadings <0.25 are left blank for ease of interpretation. Genes ADR2A, OXTR, SPARC, in italics, did not load significantly (< |0.4|) on any factors. Total variance and cumulative variance are listed on the bottom.
+
+[Table 3; source id: T3]
+
+Regression Analysis Results of Factor Scores with demographic characteristics as predictor variables
+
+R1C1 [header]: [empty cell]
+R1C2 [header]: [empty cell]
+R1C3-C5 [header]: Full Sample (n=261)
+R1C6 [header]: [empty cell]
+R1C7-C9 [header]: Without REF (n=219)
+R1C10 [header]: [empty cell]
+R2C1-C10 [header]: [empty cell]
+R3C1 [header]: [empty cell]
+R3C2 [header]: [empty cell]
+R3C3 [header]: Coef
+R3C4 [header]: Std
+R3C5 [header]: p
+R3C6 [header]: R2
+R3C7 [header]: Coef
+R3C8 [header]: Std
+R3C9 [header]: p
+R3C10 [header]: R2
+R4C1: F1
+R4C2: FMS
+R4C3: −0.17
+R4C4: [empty cell]
+R4C5: 0.28
+R4C6: 0.13
+R4C7: −0.02
+R4C8: [empty cell]
+R4C9: 0.93
+R4C10: 0.14
+R5C1: [empty cell]
+R5C2: CFS
+R5C3: 0.34
+R5C4: [empty cell]
+R5C5: 0.02*
+R5C6: [empty cell]
+R5C7: 0.34
+R5C8: [empty cell]
+R5C9: 0.04*
+R5C10: [empty cell]
+R6C1: [empty cell]
+R6C2: QIDS
+R6C3: −0.01
+R6C4: −0.09
+R6C5: 0.13
+R6C6: [empty cell]
+R6C7: −0.04
+R6C8: −0.14
+R6C9: 0.05*
+R6C10: [empty cell]
+R7C1: [empty cell]
+R7C2: Age
+R7C3: 0.01
+R7C4: 0.16
+R7C5: 0.01*
+R7C6: [empty cell]
+R7C7: 0.01
+R7C8: 0.14
+R7C9: 0.03*
+R7C10: [empty cell]
+R8C1: [empty cell]
+R8C2: Sex
+R8C3: 0.56
+R8C4: [empty cell]
+R8C5: 0.00*
+R8C6: [empty cell]
+R8C7: 0.67
+R8C8: [empty cell]
+R8C9: 0.00*
+R8C10: [empty cell]
+R9C1: F2
+R9C2: FMS
+R9C3: −0.04
+R9C4: [empty cell]
+R9C5: 0.80
+R9C6: 0.07
+R9C7: −0.10
+R9C8: [empty cell]
+R9C9: 0.62
+R9C10: 0.08
+R10C1: [empty cell]
+R10C2: CFS
+R10C3: −0.22
+R10C4: [empty cell]
+R10C5: 0.17
+R10C6: [empty cell]
+R10C7: −0.23
+R10C8: [empty cell]
+R10C9: 0.19
+R10C10: [empty cell]
+R11C1: [empty cell]
+R11C2: QIDS
+R11C3: −0.02
+R11C4: −0.10
+R11C5: 0.09
+R11C6: [empty cell]
+R11C7: −0.01
+R11C8: −0.04
+R11C9: 0.54
+R11C10: [empty cell]
+R12C1: [empty cell]
+R12C2: Age
+R12C3: −0.01
+R12C4: −0.20
+R12C5: 0.00**
+R12C6: [empty cell]
+R12C7: −0.02
+R12C8: −0.20
+R12C9: 0.00**
+R12C10: [empty cell]
+R13C1: [empty cell]
+R13C2: Sex
+R13C3: −0.15
+R13C4: [empty cell]
+R13C5: 0.28
+R13C6: [empty cell]
+R13C7: −0.20
+R13C8: [empty cell]
+R13C9: 0.23
+R13C10: [empty cell]
+R14C1: F3
+R14C2: FMS
+R14C3: −0.24
+R14C4: [empty cell]
+R14C5: 0.16
+R14C6: 0.08
+R14C7: −0.06
+R14C8: [empty cell]
+R14C9: 0.73
+R14C10: 0.11
+R15C1: [empty cell]
+R15C2: CFS
+R15C3: 0.25
+R15C4: [empty cell]
+R15C5: 0.11
+R15C6: [empty cell]
+R15C7: 0.39
+R15C8: [empty cell]
+R15C9: 0.02*
+R15C10: [empty cell]
+R16C1: [empty cell]
+R16C2: QIDS
+R16C3: 0.01
+R16C4: 0.04
+R16C5: 0.48
+R16C6: [empty cell]
+R16C7: −0.04
+R16C8: −0.17
+R16C9: 0.02*
+R16C10: [empty cell]
+R17C1: [empty cell]
+R17C2: Age
+R17C3: −0.02
+R17C4: −0.27
+R17C5: 0.00**
+R17C6: [empty cell]
+R17C7: −0.02
+R17C8: −0.27
+R17C9: 0.00**
+R17C10: [empty cell]
+R18C1: [empty cell]
+R18C2: Sex
+R18C3: −0.13
+R18C4: [empty cell]
+R18C5: 0.35
+R18C6: [empty cell]
+R18C7: −0.16
+R18C8: [empty cell]
+R18C9: 0.29
+R18C10: [empty cell]
+R19C1: F4
+R19C2: FMS
+R19C3: 0.07
+R19C4: [empty cell]
+R19C5: 0.68
+R19C6: 0.03
+R19C7: 0.00
+R19C8: [empty cell]
+R19C9: 0.99
+R19C10: 0.01
+R20C1: [empty cell]
+R20C2: CFS
+R20C3: −0.00
+R20C4: [empty cell]
+R20C5: 1.00
+R20C6: [empty cell]
+R20C7: −0.07
+R20C8: [empty cell]
+R20C9: 0.70
+R20C10: [empty cell]
+R21C1: [empty cell]
+R21C2: QIDS
+R21C3: −0.02
+R21C4: −0.16
+R21C5: 0.01*
+R21C6: [empty cell]
+R21C7: 0.00
+R21C8: 0.00
+R21C9: 1.00
+R21C10: [empty cell]
+R22C1: [empty cell]
+R22C2: Age
+R22C3: 0.00
+R22C4: 0.00
+R22C5: 0.99
+R22C6: [empty cell]
+R22C7: 0.00
+R22C8: −0.02
+R22C9: 0.82
+R22C10: [empty cell]
+R23C1: [empty cell]
+R23C2: Sex
+R23C3: −0.16
+R23C4: [empty cell]
+R23C5: 0.25
+R23C6: [empty cell]
+R23C7: −0.14
+R23C8: [empty cell]
+R23C9: 0.40
+R23C10: [empty cell]
+
+Linear regression analysis models with Factor scores (F1-F4) as the dependent variable and inclusion of FMS, CFS, QIDS, age, and sex as the predictor variables. Full sample includes all individuals (n=261); Without REF sample excludes medication refractory depression group (n=219). Coefficients and standardized coefficients for continuous variables with p values are shown next to each predictor variable.
+
+*p <=0.05,
+
+**p<0.01.
+
+The R2 for each model is also included.
+
+Significance and Innovation
+
+Differences between groups can be examined by mRNA gene expression for clusters of intercorrelated candidate genes related to immune function, pain, and fatigue.
+
+Exploratory Factor Analysis revealed that expression of 34 genes clustered into four meaningful biological factors, and higher expression of these factors was associated with specific aspects of disease including CFS diagnosis and lower depression severity, but not FMS.
+
+Future studies should examine if factors, and not independent genes, are altered in these populations following experimental challenge such as exercise or a treatment intervention.

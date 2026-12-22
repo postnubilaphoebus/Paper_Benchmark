@@ -1,0 +1,1895 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:38359836",
+  "measurements": [
+    {
+      "marker": "C1s-C1INH complex",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "1.25 versus 1.09 µg/ml, respectively; p = 0.0089",
+      "evidence": [
+        "The C1s-C1INH complex, a product of classical pathway activation, was significantly elevated in cases versus controls (1.25 versus 1.09 µg/ml, respectively, p = 0.0089)"
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.0089",
+      "location": "Results, Complement activation products are elevated in patients with long COVID",
+      "notes": "Mean values reported in Table 1; unpaired t-test."
+    },
+    {
+      "marker": "MASP1-C1INH complex",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (ng/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "no_detected_difference",
+      "result": "65.0 versus 56.8 ng/ml, respectively; p = 0.15",
+      "evidence": [
+        "whereas no such differences were observed for the mannose-associated serine protease 1 (MASP1)-C1INH complex, generated during lectin pathway activation (65.0 versus 56.8 ng/ml, respectively, p = 0.15)"
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.15",
+      "location": "Results, Complement activation products are elevated in patients with long COVID",
+      "notes": "Mean values reported in Table 1; unpaired t-test."
+    },
+    {
+      "marker": "iC3b",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "20.7 versus 14.4 µg/ml, respectively; p < 0.0001",
+      "evidence": [
+        "The fragments iC3b and Ba, which indicate alternative pathway activation, were also significantly elevated in cases versus controls (iC3b, 20.7 versus 14.4 µg/ml, respectively, p < 0.0001; Ba, 0.39 versus 0.22 µg/ml, respectively, p < 0.001)"
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "<0.0001",
+      "location": "Results, Complement activation products are elevated in patients with long COVID",
+      "notes": "Mean values reported in Table 1; unpaired t-test."
+    },
+    {
+      "marker": "Ba",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "0.39 versus 0.22 µg/ml, respectively; p < 0.001",
+      "evidence": [
+        "The fragments iC3b and Ba, which indicate alternative pathway activation, were also significantly elevated in cases versus controls (iC3b, 20.7 versus 14.4 µg/ml, respectively, p < 0.0001; Ba, 0.39 versus 0.22 µg/ml, respectively, p < 0.001)"
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "<0.001",
+      "location": "Results, Complement activation products are elevated in patients with long COVID",
+      "notes": "Mean values reported in Table 1; unpaired t-test."
+    },
+    {
+      "marker": "C5a",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (ng/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "7.45 versus 5.09 ng/ml, respectively; p < 0.02",
+      "evidence": [
+        "In addition, C5a and the terminal complement complex (TCC), which demarcate terminal pathway activation, were both significantly elevated in cases versus controls, with the latter demonstrating a substantial increase (C5a, 7.45 versus 5.09 ng/ml, respectively, p < 0.02; TCC, 5.56 versus 3.55 µg/ml, respectively, p < 0.0001)"
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "<0.02",
+      "location": "Results, Complement activation products are elevated in patients with long COVID",
+      "notes": "Mean values reported in Table 1; unpaired t-test."
+    },
+    {
+      "marker": "TCC",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "5.56 versus 3.55 µg/ml, respectively; p < 0.0001",
+      "evidence": [
+        "In addition, C5a and the terminal complement complex (TCC), which demarcate terminal pathway activation, were both significantly elevated in cases versus controls, with the latter demonstrating a substantial increase (C5a, 7.45 versus 5.09 ng/ml, respectively, p < 0.02; TCC, 5.56 versus 3.55 µg/ml, respectively, p < 0.0001)"
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "<0.0001",
+      "location": "Results, Complement activation products are elevated in patients with long COVID",
+      "notes": "Mean values reported in Table 1; unpaired t-test."
+    },
+    {
+      "marker": "C1s-C1INH complex",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "plasma concentration (µg/ml)",
+      "group": "long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma C1s-C1INH was higher in long COVID than controls; figure significance marker ** (p < 0.01).",
+      "evidence": [
+        "C1s-C1INH",
+        "Plasma concentration μg/ml",
+        "Long COVID Control",
+        "**",
+        "Figure 1. Plasma concentrations of complement activation products in healthy convalescent individuals and patients with long COVID. (A–F) Dot plots showing plasma concentrations of C1s-C1INH (A), MASP1-C1INH (B), iC3b (C), Ba (D), C5a (E), and TCC (F) in healthy convalescent individuals (n = 79) and patients with long COVID (n = 166). Horizontal bars represent mean values. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "long COVID n = 166; healthy convalescent controls n = 79",
+      "location": "Figure 1A and caption",
+      "notes": "Figure significance marker ** corresponds to p < 0.01 by unpaired t-test; exact p value not given in the owned range."
+    },
+    {
+      "marker": "MASP1-C1INH complex",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "plasma concentration (µg/ml)",
+      "group": "long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_reported",
+      "result": "No significance marker is shown for MASP1-C1INH in Figure 1B.",
+      "evidence": [
+        "MASP1-C1INH",
+        "Plasma concentration μg/ml",
+        "Long COVID Control",
+        "Figure 1. Plasma concentrations of complement activation products in healthy convalescent individuals and patients with long COVID. (A–F) Dot plots showing plasma concentrations of C1s-C1INH (A), MASP1-C1INH (B), iC3b (C), Ba (D), C5a (E), and TCC (F) in healthy convalescent individuals (n = 79) and patients with long COVID (n = 166). Horizontal bars represent mean values. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "long COVID n = 166; healthy convalescent controls n = 79",
+      "location": "Figure 1B and caption",
+      "notes": "The owned figure range shows no significance marker for this comparison; no exact result is reported in the owned range."
+    },
+    {
+      "marker": "iC3b",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "plasma concentration (µg/ml)",
+      "group": "long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma iC3b was higher in long COVID than controls; figure significance marker **** (p < 0.0001).",
+      "evidence": [
+        "iC3b",
+        "Plasma concentration μg/ml",
+        "Long COVID Control",
+        "****",
+        "Figure 1. Plasma concentrations of complement activation products in healthy convalescent individuals and patients with long COVID. (A–F) Dot plots showing plasma concentrations of C1s-C1INH (A), MASP1-C1INH (B), iC3b (C), Ba (D), C5a (E), and TCC (F) in healthy convalescent individuals (n = 79) and patients with long COVID (n = 166). Horizontal bars represent mean values. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "long COVID n = 166; healthy convalescent controls n = 79",
+      "location": "Figure 1C and caption",
+      "notes": "Figure significance marker **** corresponds to p < 0.0001 by unpaired t-test; exact p value not given in the owned range."
+    },
+    {
+      "marker": "Ba",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "plasma concentration (µg/ml)",
+      "group": "long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma Ba was higher in long COVID than controls; figure significance marker *** (p < 0.001).",
+      "evidence": [
+        "Ba",
+        "Plasma concentration μg/ml",
+        "Long COVID Control",
+        "***",
+        "Figure 1. Plasma concentrations of complement activation products in healthy convalescent individuals and patients with long COVID. (A–F) Dot plots showing plasma concentrations of C1s-C1INH (A), MASP1-C1INH (B), iC3b (C), Ba (D), C5a (E), and TCC (F) in healthy convalescent individuals (n = 79) and patients with long COVID (n = 166). Horizontal bars represent mean values. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "long COVID n = 166; healthy convalescent controls n = 79",
+      "location": "Figure 1D and caption",
+      "notes": "Figure significance marker *** corresponds to p < 0.001 by unpaired t-test; exact p value not given in the owned range."
+    },
+    {
+      "marker": "C5a",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "plasma concentration (ng/ml)",
+      "group": "long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma C5a was higher in long COVID than controls; figure significance marker * (p < 0.05).",
+      "evidence": [
+        "C5a",
+        "Plasma concentration ng/ml",
+        "Long COVID Control",
+        "*",
+        "Figure 1. Plasma concentrations of complement activation products in healthy convalescent individuals and patients with long COVID. (A–F) Dot plots showing plasma concentrations of C1s-C1INH (A), MASP1-C1INH (B), iC3b (C), Ba (D), C5a (E), and TCC (F) in healthy convalescent individuals (n = 79) and patients with long COVID (n = 166). Horizontal bars represent mean values. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "long COVID n = 166; healthy convalescent controls n = 79",
+      "location": "Figure 1E and caption",
+      "notes": "Figure significance marker * corresponds to p < 0.05 by unpaired t-test; exact p value not given in the owned range."
+    },
+    {
+      "marker": "TCC",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "plasma concentration (µg/ml)",
+      "group": "long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma TCC was higher in long COVID than controls; figure significance marker **** (p < 0.0001).",
+      "evidence": [
+        "TCC",
+        "Plasma concentration μg/ml",
+        "Long COVID Control",
+        "****",
+        "Figure 1. Plasma concentrations of complement activation products in healthy convalescent individuals and patients with long COVID. (A–F) Dot plots showing plasma concentrations of C1s-C1INH (A), MASP1-C1INH (B), iC3b (C), Ba (D), C5a (E), and TCC (F) in healthy convalescent individuals (n = 79) and patients with long COVID (n = 166). Horizontal bars represent mean values. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "long COVID n = 166; healthy convalescent controls n = 79",
+      "location": "Figure 1F and caption",
+      "notes": "Figure significance marker **** corresponds to p < 0.0001 by unpaired t-test; exact p value not given in the owned range."
+    },
+    {
+      "marker": "C1q",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "lower",
+      "result": "109.2 versus 130 µg/ml, respectively; p < 0.05 (Table 1 p = 0.0312).",
+      "evidence": [
+        "C1q, the trigger for classical pathway activation, was significantly lower in cases versus controls (109.2 versus 130 µg/ml, respectively, p < 0.05), likely reflecting consumption (Figure 2A).",
+        "C1q                          µg/ml           130                       109.2                     0.0312"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.0312",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Table 1",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "C3",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (mg/ml in text; µg/ml in Table 1)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "0.89 versus 0.83 mg/ml, respectively; p < 0.01 (Table 1: 893.3 versus 830.2 µg/ml, p = 0.0102).",
+      "evidence": [
+        "C3, C5, and C9 were all significantly elevated in cases versus controls (C3, 0.89 versus 0.83 mg/ml, respectively, p < 0.01; C5, 198.4 versus 174.5 µg/ml, respectively, p < 0.005; C9, 92.5 versus 83.2 µg/ml, respectively, p < 0.01) (Figure 2 D–F).",
+        "C3                           µg/ml           830.2                     893.3                     0.0102"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.0102",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Table 1",
+      "notes": "Text reports mg/ml; Table 1 reports µg/ml. Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "C5",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "198.4 versus 174.5 µg/ml, respectively; p < 0.005 (Table 1 p = 0.0037).",
+      "evidence": [
+        "C3, C5, and C9 were all significantly elevated in cases versus controls (C3, 0.89 versus 0.83 mg/ml, respectively, p < 0.01; C5, 198.4 versus 174.5 µg/ml, respectively, p < 0.005; C9, 92.5 versus 83.2 µg/ml, respectively, p < 0.01) (Figure 2 D–F).",
+        "C5                           µg/ml           174.5                     198.4                     0.0037"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.0037",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Table 1",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "C9",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "92.5 versus 83.2 µg/ml, respectively; p < 0.01 (Table 1: 92.52 versus 83.2 µg/ml, p = 0.0103).",
+      "evidence": [
+        "C3, C5, and C9 were all significantly elevated in cases versus controls (C3, 0.89 versus 0.83 mg/ml, respectively, p < 0.01; C5, 198.4 versus 174.5 µg/ml, respectively, p < 0.005; C9, 92.5 versus 83.2 µg/ml, respectively, p < 0.01) (Figure 2 D–F).",
+        "C9                           µg/ml           83.2                      92.52                     0.0103"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.0103",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Table 1",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "C4",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "no_detected_difference",
+      "result": "477.8 versus 511.8 µg/ml, respectively; p = 0.1341 (described as higher in cases but not significantly).",
+      "evidence": [
+        "Levels of C4 and factor B (FB) were also higher in cases versus controls, albeit not significantly (Figure 2 B, C).",
+        "C4                           µg/ml           511.8                     477.8                     0.1341"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.1341",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Table 1",
+      "notes": "Table 1 reports mean values and unpaired t-test p values; the text describes C4 as higher but not significantly different."
+    },
+    {
+      "marker": "factor B (FB)",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "no_detected_difference",
+      "result": "268.7 versus 279.7 µg/ml, respectively; p = 0.5314 (described as higher in cases but not significantly).",
+      "evidence": [
+        "Levels of C4 and factor B (FB) were also higher in cases versus controls, albeit not significantly (Figure 2 B, C).",
+        "FB                           µg/ml           279.7                     268.7                     0.5314"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.5314",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Table 1",
+      "notes": "Table 1 reports mean values and unpaired t-test p values; the text describes FB as higher but not significantly different."
+    },
+    {
+      "marker": "C1s-C1INH complex",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "1.255 versus 1.088 µg/ml, respectively; p = 0.0089.",
+      "evidence": [
+        "C1s-C1INH                    µg/ml           1.088                     1.255                     0.0089"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.0089",
+      "location": "Table 1, Activation products",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "MASP1-C1INH complex",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (ng/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "no_detected_difference",
+      "result": "65.03 versus 56.75 ng/ml, respectively; p = 0.154.",
+      "evidence": [
+        "MASP1-C1INH                  ng/ml           56.75                     65.03                     0.154"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.154",
+      "location": "Table 1, Activation products",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "Ba",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "0.3871 versus 0.2172 µg/ml, respectively; p = 0.0007.",
+      "evidence": [
+        "Ba                           µg/ml           0.2172                    0.3871                    0.0007"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.0007",
+      "location": "Table 1, Activation products",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "iC3b",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "20.72 versus 14.36 µg/ml, respectively; p < 0.0001.",
+      "evidence": [
+        "iC3b                         µg/ml           14.36                     20.72                     <0.0001"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "<0.0001",
+      "location": "Table 1, Activation products",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "C5a",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (ng/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "7.454 versus 5.090 ng/ml, respectively; p = 0.0135.",
+      "evidence": [
+        "C5a                          ng/ml           5.090                     7.454                     0.0135"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.0135",
+      "location": "Table 1, Activation products",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "TCC",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "5.559 versus 3.551 µg/ml, respectively; p < 0.0001.",
+      "evidence": [
+        "TCC                          µg/ml           3.551                     5.559                     <0.0001"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "<0.0001",
+      "location": "Table 1, Activation products",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "C1INH",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "113.7 versus 100.9 µg/ml, respectively; p = 0.0011 (text p < 0.001).",
+      "evidence": [
+        "Most of the complement regulators selected for measurement were also significantly elevated in cases versus controls, including C1INH, the key regulator of classical and lectin pathway activation (113.7 versus 100.9 µg/ml, respectively, p < 0.001) (Figure 3A), factor D (FD), factor H (FH), and properdin, which are involved in regulation of alternative pathway activation (FD, 0.92 versus 0.70 µg/ml, respectively, p < 0.0001; FH, 263.4 versus 232.3 µg/ml,",
+        "C1INH                        µg/ml           100.9                     113.7                     0.0011"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.0011",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Table 1, Regulators",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "factor H (FH)",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "263.4 versus 232.3 µg/ml, respectively; p = 0.079 in Table 1 (text describes FH as significantly elevated, p < 0.01).",
+      "evidence": [
+        "Most of the complement regulators selected for measurement were also significantly elevated in cases versus controls, including C1INH, the key regulator of classical and lectin pathway activation (113.7 versus 100.9 µg/ml, respectively, p < 0.001) (Figure 3A), factor D (FD), factor H (FH), and properdin, which are involved in regulation of alternative pathway activation (FD, 0.92 versus 0.70 µg/ml, respectively, p < 0.0001; FH, 263.4 versus 232.3 µg/ml,",
+        "FH                           µg/ml           232.3                     263.4                     0.079"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.079",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Table 1, Regulators",
+      "notes": "The text describes FH as significantly elevated (p < 0.01), whereas Table 1 reports p = 0.079; the discrepancy is retained as reported."
+    },
+    {
+      "marker": "FHR125",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "no_detected_difference",
+      "result": "113.9 versus 101.7 µg/ml, respectively; p = 0.2866.",
+      "evidence": [
+        "FHR125                       µg/ml           101.7                     113.9                     0.2866"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.2866",
+      "location": "Table 1, Regulators",
+      "notes": "Table 1 reports mean values and unpaired t-test p values; FHR125 denotes FH-related proteins 1, 2, and 5."
+    },
+    {
+      "marker": "FHR4",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "no_detected_difference",
+      "result": "3.883 versus 3.879 µg/ml, respectively; p = 0.9824.",
+      "evidence": [
+        "FHR4                         µg/ml           3.879                     3.883                     0.9824"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.9824",
+      "location": "Table 1, Regulators",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "sCR1",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (ng/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "no_detected_difference",
+      "result": "6.436 versus 6.759 ng/ml, respectively; p = 0.2141.",
+      "evidence": [
+        "sCR1                         ng/ml           6.759                     6.436                     0.2141"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.2141",
+      "location": "Table 1, Regulators",
+      "notes": "Table 1 reports mean values and unpaired t-test p values; sCR1 denotes soluble complement receptor 1."
+    },
+    {
+      "marker": "properdin",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "3.878 versus 2.994 µg/ml, respectively; p < 0.0001.",
+      "evidence": [
+        "Properdin                    µg/ml           2.994                     3.878                     <0.0001"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "<0.0001",
+      "location": "Table 1, Regulators",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "factor D (FD)",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "0.922 versus 0.6977 µg/ml, respectively; p < 0.0001 (text 0.92 versus 0.70 µg/ml).",
+      "evidence": [
+        "Most of the complement regulators selected for measurement were also significantly elevated in cases versus controls, including C1INH, the key regulator of classical and lectin pathway activation (113.7 versus 100.9 µg/ml, respectively, p < 0.001) (Figure 3A), factor D (FD), factor H (FH), and properdin, which are involved in regulation of alternative pathway activation (FD, 0.92 versus 0.70 µg/ml, respectively, p < 0.0001; FH, 263.4 versus 232.3 µg/ml,",
+        "FD                           µg/ml           0.6977                    0.922                     <0.0001"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "<0.0001",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Table 1, Regulators",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "factor I (FI)",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "no_detected_difference",
+      "result": "56.53 versus 54.17 µg/ml, respectively; p = 0.2468.",
+      "evidence": [
+        "FI                           µg/ml           54.17                     56.53                     0.2468"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.2468",
+      "location": "Table 1, Regulators",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "clusterin",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "145.6 versus 130.6 µg/ml, respectively; p = 0.043.",
+      "evidence": [
+        "Clusterin                    µg/ml           130.6                     145.6                     0.043"
+      ],
+      "specimen": "EDTA plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 79",
+      "nominal_p": "0.043",
+      "location": "Table 1, Regulators",
+      "notes": "Table 1 reports mean values and unpaired t-test p values."
+    },
+    {
+      "marker": "properdin",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "Mean plasma properdin was 3.88 µg/ml in cases versus 2.99 µg/ml in controls (p < 0.0001).",
+      "evidence": [
+        "respectively, p < 0.01; properdin, 3.88 versus 2.99 µg/ml, respectively, p < 0.0001) (Figure 3"
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "nominal_p": "<0.0001",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Figure 3D",
+      "notes": "Mean values; unpaired t-test. Figure 3 caption reports controls n = 78–79."
+    },
+    {
+      "marker": "clusterin",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "Mean plasma clusterin was 145.6 µg/ml in cases versus 130.6 µg/ml in controls (p < 0.05).",
+      "evidence": [
+        "B–D), and clusterin, a regulator of the terminal pathway (145.6 versus 130.6 µg/ml,",
+        "respectively, p < 0.05) (Figure 3E)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "nominal_p": "<0.05",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Figure 3E",
+      "notes": "Mean values; unpaired t-test. Figure 3 caption reports controls n = 78–79."
+    },
+    {
+      "marker": "factor I (FI)",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in plasma factor I between cases and controls.",
+      "evidence": [
+        "Plasma levels of the key alternative pathway regulator",
+        "factor I (FI), the soluble form of complement receptor 1 (sCR1), and the FH-related (FHR)",
+        "proteins (FHR4 and FHR125) were not significantly different between healthy convalescent",
+        "individuals and patients with long COVID (Figure 3F, Supplementary Figure 1 A–C)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Figure 3F",
+      "notes": "Table 1 reports mean 56.53 µg/ml in cases versus 54.17 µg/ml in controls, p = 0.2468; the owned passage reports only the nonsignificant comparison."
+    },
+    {
+      "marker": "soluble complement receptor 1 (sCR1)",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (ng/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in plasma sCR1 between cases and controls.",
+      "evidence": [
+        "factor I (FI), the soluble form of complement receptor 1 (sCR1), and the FH-related (FHR)",
+        "proteins (FHR4 and FHR125) were not significantly different between healthy convalescent",
+        "individuals and patients with long COVID (Figure 3F, Supplementary Figure 1 A–C)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Supplementary Figure 1A",
+      "notes": "Table 1 reports mean 6.436 ng/ml in cases versus 6.759 ng/ml in controls, p = 0.2141; the owned passage reports only the nonsignificant comparison."
+    },
+    {
+      "marker": "FHR4",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in plasma FHR4 between cases and controls.",
+      "evidence": [
+        "proteins (FHR4 and FHR125) were not significantly different between healthy convalescent",
+        "individuals and patients with long COVID (Figure 3F, Supplementary Figure 1 A–C)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Supplementary Figure 1B",
+      "notes": "Table 1 reports mean 3.883 µg/ml in cases versus 3.879 µg/ml in controls, p = 0.9824; the owned passage reports only the nonsignificant comparison."
+    },
+    {
+      "marker": "FHR125",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in plasma FHR125 between cases and controls.",
+      "evidence": [
+        "proteins (FHR4 and FHR125) were not significantly different between healthy convalescent",
+        "individuals and patients with long COVID (Figure 3F, Supplementary Figure 1 A–C)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Supplementary Figure 1C",
+      "notes": "Table 1 reports mean 113.9 µg/ml in cases versus 101.7 µg/ml in controls, p = 0.2866; the owned passage reports only the nonsignificant comparison."
+    },
+    {
+      "marker": "classical pathway haemolytic activity",
+      "property": "haemolytic activity",
+      "compartment": null,
+      "readout": "CH50 (50% classical haemolytic dilution)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "no_detected_difference",
+      "result": "No difference in plasma haemolytic activity between cases and controls.",
+      "evidence": [
+        "note, there were also no differences in plasma haemolytic activity or anti-SARS-CoV-2 spike"
+      ],
+      "specimen": "plasma",
+      "assay": "classical pathway haemolytic assay using sheep erythrocytes sensitized with rabbit anti-sheep erythrocyte antiserum",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Supplementary Figure 1D",
+      "notes": "No numerical values or p-value are reported in the owned passage."
+    },
+    {
+      "marker": "anti-SARS-CoV-2 spike protein receptor-binding domain (RBD) IgG",
+      "property": "antibody titer",
+      "compartment": null,
+      "readout": "ELISA absorbance at 492 nm",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "no_detected_difference",
+      "result": "No difference in anti-SARS-CoV-2 spike protein RBD antibody titers between cases and controls.",
+      "evidence": [
+        "note, there were also no differences in plasma haemolytic activity or anti-SARS-CoV-2 spike",
+        "protein receptor-binding domain (RBD) antibody titers between healthy convalescent",
+        "individuals and patients with long COVID (Supplementary Figure 1 D, E)."
+      ],
+      "specimen": "plasma",
+      "assay": "direct ELISA with recombinant RBD protein and donkey anti-human IgG F(ab’)2-HRP",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "location": "Results, Complement components and regulators are altered in patients with long COVID; Supplementary Figure 1E",
+      "notes": "No numerical values or p-value are reported in the owned passage."
+    },
+    {
+      "marker": "C1q",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "lower",
+      "result": "Figure 2A shows lower plasma C1q in long COVID cases than controls, marked * (p < 0.05).",
+      "evidence": [
+        "C1q (A), factor B (B), C4 (C), C3 (D), C9 (E), and C5 (F) in healthy convalescent",
+        "individuals (n = 78–79) and patients with long COVID (n = 166). Horizontal bars represent",
+        "mean values. *p < 0.05, **p < 0.01 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "nominal_p": "<0.05",
+      "location": "Figure 2A and caption",
+      "notes": "Figure 2A is a dot plot; the owned range contains the axis and significance marker but not a numerical mean. Table 1 reports 109.2 versus 130 µg/ml, p = 0.0312."
+    },
+    {
+      "marker": "factor B (FB)",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "no_detected_difference",
+      "result": "Figure 2B shows plasma factor B in long COVID cases and controls with no significance marker.",
+      "evidence": [
+        "C1q (A), factor B (B), C4 (C), C3 (D), C9 (E), and C5 (F) in healthy convalescent",
+        "individuals (n = 78–79) and patients with long COVID (n = 166). Horizontal bars represent",
+        "mean values. *p < 0.05, **p < 0.01 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "location": "Figure 2B and caption",
+      "notes": "Figure 2B is a dot plot; the owned range contains the axis but not a numerical mean. Table 1 reports 268.7 versus 279.7 µg/ml, p = 0.5314."
+    },
+    {
+      "marker": "C4",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "no_detected_difference",
+      "result": "Figure 2C shows plasma C4 in long COVID cases and controls with no significance marker.",
+      "evidence": [
+        "C1q (A), factor B (B), C4 (C), C3 (D), C9 (E), and C5 (F) in healthy convalescent",
+        "individuals (n = 78–79) and patients with long COVID (n = 166). Horizontal bars represent",
+        "mean values. *p < 0.05, **p < 0.01 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "location": "Figure 2C and caption",
+      "notes": "Figure 2C is a dot plot; the owned range contains the axis but not a numerical mean. Table 1 reports 477.8 versus 511.8 µg/ml, p = 0.1341."
+    },
+    {
+      "marker": "C3",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "Figure 2D shows higher plasma C3 in long COVID cases than controls, marked * (p < 0.05).",
+      "evidence": [
+        "C1q (A), factor B (B), C4 (C), C3 (D), C9 (E), and C5 (F) in healthy convalescent",
+        "individuals (n = 78–79) and patients with long COVID (n = 166). Horizontal bars represent",
+        "mean values. *p < 0.05, **p < 0.01 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "nominal_p": "<0.05",
+      "location": "Figure 2D and caption",
+      "notes": "Figure 2D is a dot plot; the owned range contains the axis and significance marker but not a numerical mean. Table 1 reports 893.3 versus 830.2 µg/ml, p = 0.0102."
+    },
+    {
+      "marker": "C9",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "Figure 2E shows higher plasma C9 in long COVID cases than controls, marked * (p < 0.05).",
+      "evidence": [
+        "C1q (A), factor B (B), C4 (C), C3 (D), C9 (E), and C5 (F) in healthy convalescent",
+        "individuals (n = 78–79) and patients with long COVID (n = 166). Horizontal bars represent",
+        "mean values. *p < 0.05, **p < 0.01 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "nominal_p": "<0.05",
+      "location": "Figure 2E and caption",
+      "notes": "Figure 2E is a dot plot; the owned range contains the axis and significance marker but not a numerical mean. Table 1 reports 92.52 versus 83.2 µg/ml, p = 0.0103."
+    },
+    {
+      "marker": "C5",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent individuals",
+      "direction": "higher",
+      "result": "Figure 2F shows higher plasma C5 in long COVID cases than controls, marked ** (p < 0.01).",
+      "evidence": [
+        "C1q (A), factor B (B), C4 (C), C3 (D), C9 (E), and C5 (F) in healthy convalescent",
+        "individuals (n = 78–79) and patients with long COVID (n = 166). Horizontal bars represent",
+        "mean values. *p < 0.05, **p < 0.01 (unpaired t-test)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "cases n = 166; controls n = 78–79",
+      "nominal_p": "<0.01",
+      "location": "Figure 2F and caption",
+      "notes": "Figure 2F is a dot plot; the owned range contains the axis and significance marker but not a numerical mean. Table 1 reports 198.4 versus 174.5 µg/ml, p = 0.0037."
+    },
+    {
+      "marker": "C1INH",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Mean plasma C1INH was 113.7 µg/ml in cases versus 100.9 µg/ml in controls; p < 0.001.",
+      "evidence": [
+        "Plasma concentration μg/ml",
+        "Long COVID Control",
+        "**"
+      ],
+      "specimen": "EDTA plasma",
+      "cell_population": null,
+      "assay": "ELISA",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "controls n = 78–79; cases n = 166",
+      "nominal_p": "<0.001",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Figure 3A and caption",
+      "notes": "Figure 3 caption reports unpaired t-test; the figure shows ** for C1INH. The prose reports p < 0.001."
+    },
+    {
+      "marker": "Factor D",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Mean plasma factor D was 0.92 µg/ml in cases versus 0.70 µg/ml in controls; p < 0.0001.",
+      "evidence": [
+        "Factor D",
+        "****",
+        "Plasma concentration μg/ml",
+        "Long COVID Control"
+      ],
+      "specimen": "EDTA plasma",
+      "cell_population": null,
+      "assay": "ELISA",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "controls n = 78–79; cases n = 166",
+      "nominal_p": "<0.0001",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Figure 3B and caption",
+      "notes": "Figure 3 caption reports unpaired t-test; the figure shows **** for factor D."
+    },
+    {
+      "marker": "Factor H",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Mean plasma factor H was 263.4 µg/ml in cases versus 232.3 µg/ml in controls; p < 0.01.",
+      "evidence": [
+        "Factor H",
+        "**",
+        "Plasma concentration μg/ml",
+        "Long COVID Control"
+      ],
+      "specimen": "EDTA plasma",
+      "cell_population": null,
+      "assay": "ELISA",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "controls n = 78–79; cases n = 166",
+      "nominal_p": "<0.01",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Figure 3C and caption",
+      "notes": "Figure 3 caption reports unpaired t-test; the figure shows ** for factor H."
+    },
+    {
+      "marker": "Properdin",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Mean plasma properdin was 3.88 µg/ml in cases versus 2.99 µg/ml in controls; p < 0.0001.",
+      "evidence": [
+        "Properdin",
+        "****",
+        "Plasma concentration μg/ml",
+        "Long COVID Control"
+      ],
+      "specimen": "EDTA plasma",
+      "cell_population": null,
+      "assay": "ELISA",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "controls n = 78–79; cases n = 166",
+      "nominal_p": "<0.0001",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Figure 3D and caption",
+      "notes": "Figure 3 caption reports unpaired t-test; the figure shows **** for properdin."
+    },
+    {
+      "marker": "Clusterin",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Mean plasma clusterin was 145.6 µg/ml in cases versus 130.6 µg/ml in controls; p < 0.05.",
+      "evidence": [
+        "Clusterin",
+        "*",
+        "Plasma concentration μg/ml",
+        "Long COVID Control"
+      ],
+      "specimen": "EDTA plasma",
+      "cell_population": null,
+      "assay": "ELISA",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "controls n = 78–79; cases n = 166",
+      "nominal_p": "<0.05",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Figure 3E and caption",
+      "notes": "Figure 3 caption reports unpaired t-test; the figure shows * for clusterin."
+    },
+    {
+      "marker": "Factor I",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in mean plasma factor I between cases and controls; no numerical values or p-value are shown in the owned figure.",
+      "evidence": [
+        "Factor I",
+        "Plasma concentration μg/ml",
+        "Long COVID Control"
+      ],
+      "specimen": "EDTA plasma",
+      "cell_population": null,
+      "assay": "ELISA",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "controls n = 78–79; cases n = 166",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Figure 3F and caption",
+      "notes": "Figure 3F shows no significance annotation for factor I; the caption states unpaired t-test."
+    },
+    {
+      "marker": "C1INH",
+      "property": "predictive discrimination for long COVID",
+      "compartment": null,
+      "readout": "area under the receiver operating characteristic curve (AUC)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "detected",
+      "result": "C1INH was the most predictive single marker, with an AUC of 0.746.",
+      "evidence": [
+        "The most predictive single marker was C1INH, with an AUC of 0.746",
+        "(Figure 6B)."
+      ],
+      "specimen": "EDTA plasma",
+      "cell_population": null,
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "timepoint": null,
+      "conditions": "single-marker model",
+      "sample_size": "controls n = 78–79; cases n = 166",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Results, Complement biomarker sets identify patients with long COVID",
+      "notes": "The owned text reports the AUC but not its confidence interval or adjustment status."
+    },
+    {
+      "marker": "TCC + Ba + C1q + C4 + C5 + C1INH + FD + properdin",
+      "property": "predictive discrimination of long COVID (derived multivariable model)",
+      "compartment": null,
+      "readout": "area under the receiver operating characteristic curve (AUC)",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "detected",
+      "result": "Best stepAIC model had an overall AUC of 0.825 and an Akaike Information Criterion (AIC) of 141.85.",
+      "evidence": [
+        "The best model contained TCC, Ba, C1q, C4, C5, C1INH, FD, and properdin, with an overall AUC of 0.825 and an Akaike Information Criterion (AIC) of 141.85 (Figure 6C)."
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis with stepAIC model selection",
+      "conditions": "protein levels adjusted for age, sex, and BMI and standardized; data split 70/30 into training and test sets",
+      "location": "Results, Complement biomarker sets identify patients with long COVID",
+      "notes": "Derived multivariable predictive model, not a direct measurement of a single analyte."
+    },
+    {
+      "marker": "iC3b + TCC + Ba + C5a",
+      "property": "predictive discrimination of long COVID (derived multivariable model)",
+      "compartment": null,
+      "readout": "area under the receiver operating characteristic curve (AUC)",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "iC3b alone",
+      "direction": "higher",
+      "result": "Combination of iC3b, TCC, Ba, and C5a increased the AUC from 0.729 to 0.785 relative to iC3b alone.",
+      "evidence": [
+        "In a second analysis focused on activation markers, the combination of iC3b, TCC, Ba, and C5a increased the AUC (0.729 to 0.785) relative to iC3b"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis",
+      "conditions": "activation-marker combination analysis; protein levels adjusted for age, sex, and BMI and standardized",
+      "location": "Results, Complement biomarker sets identify patients with long COVID",
+      "notes": "Derived multivariable predictive model; the comparator is the single-marker iC3b model."
+    },
+    {
+      "marker": "C3",
+      "property": "contribution to principal component 1 (derived PCA)",
+      "compartment": null,
+      "readout": "percentage contribution to PC1",
+      "group": "long COVID cases and healthy convalescent controls combined",
+      "comparator": "other measured complement analytes",
+      "direction": "not_applicable",
+      "result": "C3 made the greatest contribution to PC1 (17.27%), followed by C9 (12.7%) and C5 (11.21%).",
+      "evidence": [
+        "C3 made the greatest contribution to PC1 (17.27%), followed by C9 (12.7%) and C5 (11.21%) (Supplementary Figure 3D)"
+      ],
+      "specimen": "plasma",
+      "assay": "principal component analysis of scaled complement protein measurements",
+      "location": "Results, page 11",
+      "notes": "Derived PCA statistic, not a direct concentration measurement."
+    },
+    {
+      "marker": "C9",
+      "property": "contribution to principal component 1 (derived PCA)",
+      "compartment": null,
+      "readout": "percentage contribution to PC1",
+      "group": "long COVID cases and healthy convalescent controls combined",
+      "comparator": "other measured complement analytes",
+      "direction": "not_applicable",
+      "result": "C9 contributed 12.7% to PC1, second after C3 (17.27%).",
+      "evidence": [
+        "C3 made the greatest contribution to PC1 (17.27%), followed by C9 (12.7%) and C5 (11.21%) (Supplementary Figure 3D)"
+      ],
+      "specimen": "plasma",
+      "assay": "principal component analysis of scaled complement protein measurements",
+      "location": "Results, page 11",
+      "notes": "Derived PCA statistic, not a direct concentration measurement."
+    },
+    {
+      "marker": "C5",
+      "property": "contribution to principal component 1 (derived PCA)",
+      "compartment": null,
+      "readout": "percentage contribution to PC1",
+      "group": "long COVID cases and healthy convalescent controls combined",
+      "comparator": "other measured complement analytes",
+      "direction": "not_applicable",
+      "result": "C5 contributed 11.21% to PC1, third after C3 (17.27%) and C9 (12.7%).",
+      "evidence": [
+        "C3 made the greatest contribution to PC1 (17.27%), followed by C9 (12.7%) and C5 (11.21%) (Supplementary Figure 3D)"
+      ],
+      "specimen": "plasma",
+      "assay": "principal component analysis of scaled complement protein measurements",
+      "location": "Results, page 11",
+      "notes": "Derived PCA statistic, not a direct concentration measurement."
+    },
+    {
+      "marker": "Ba",
+      "property": "contribution to principal component 2 (derived PCA)",
+      "compartment": null,
+      "readout": "percentage contribution to PC2",
+      "group": "long COVID cases and healthy convalescent controls combined",
+      "comparator": "other measured complement analytes",
+      "direction": "not_applicable",
+      "result": "Ba made the greatest contribution to PC2 (9.74%), followed by C1INH (9.05%) and FHR-125 (9.03%).",
+      "evidence": [
+        "Ba made the greatest contribution to PC2 (9.74%), followed by C1INH (9.05%) and FHR-125 (9.03%) (Supplementary Figure 3E)."
+      ],
+      "specimen": "plasma",
+      "assay": "principal component analysis of scaled complement protein measurements",
+      "location": "Results, page 11",
+      "notes": "Derived PCA statistic, not a direct concentration measurement."
+    },
+    {
+      "marker": "C1INH",
+      "property": "contribution to principal component 2 (derived PCA)",
+      "compartment": null,
+      "readout": "percentage contribution to PC2",
+      "group": "long COVID cases and healthy convalescent controls combined",
+      "comparator": "other measured complement analytes",
+      "direction": "not_applicable",
+      "result": "C1INH contributed 9.05% to PC2, second after Ba (9.74%).",
+      "evidence": [
+        "Ba made the greatest contribution to PC2 (9.74%), followed by C1INH (9.05%) and FHR-125 (9.03%) (Supplementary Figure 3E)."
+      ],
+      "specimen": "plasma",
+      "assay": "principal component analysis of scaled complement protein measurements",
+      "location": "Results, page 11",
+      "notes": "Derived PCA statistic, not a direct concentration measurement."
+    },
+    {
+      "marker": "FHR-125",
+      "property": "contribution to principal component 2 (derived PCA)",
+      "compartment": null,
+      "readout": "percentage contribution to PC2",
+      "group": "long COVID cases and healthy convalescent controls combined",
+      "comparator": "other measured complement analytes",
+      "direction": "not_applicable",
+      "result": "FHR-125 contributed 9.03% to PC2, third after Ba (9.74%) and C1INH (9.05%).",
+      "evidence": [
+        "Ba made the greatest contribution to PC2 (9.74%), followed by C1INH (9.05%) and FHR-125 (9.03%) (Supplementary Figure 3E)."
+      ],
+      "specimen": "plasma",
+      "assay": "principal component analysis of scaled complement protein measurements",
+      "location": "Results, page 11",
+      "notes": "Derived PCA statistic, not a direct concentration measurement."
+    },
+    {
+      "marker": "iC3b",
+      "property": "predictive discrimination of long COVID (derived GLM ROC AUC)",
+      "compartment": null,
+      "readout": "AUC with 95% confidence interval (2000 bootstrap replicates)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "unadjusted single-analyte generalized linear model",
+      "direction": "not_applicable",
+      "result": "Unadjusted iC3b AUC 0.728 (0.604–0.850); age-, gender- and BMI-adjusted AUC 0.729 (0.600–0.848).",
+      "evidence": [
+        "AUC: 0.728 (0.604–0.850)              iC3b                                                  AUC: 0.729 (0.600–0.848)          iC3b"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Figure 6A–B",
+      "notes": "Figure 6A shows unadjusted and Figure 6B age-, gender- and BMI-adjusted models; test-set AUCs from 70/30 stratified split."
+    },
+    {
+      "marker": "TCC",
+      "property": "predictive discrimination of long COVID (derived GLM ROC AUC)",
+      "compartment": null,
+      "readout": "AUC with 95% confidence interval (2000 bootstrap replicates)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "unadjusted single-analyte generalized linear model",
+      "direction": "not_applicable",
+      "result": "Unadjusted TCC AUC 0.683 (0.547–0.814); age-, gender- and BMI-adjusted AUC 0.689 (0.557–0.820).",
+      "evidence": [
+        "AUC: 0.683 (0.547–0.814)              TCC                                                   AUC: 0.689 (0.557–0.820)          TCC"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Figure 6A–B",
+      "notes": "Figure 6A unadjusted; Figure 6B adjusted for age, gender and BMI."
+    },
+    {
+      "marker": "Ba",
+      "property": "predictive discrimination of long COVID (derived GLM ROC AUC)",
+      "compartment": null,
+      "readout": "AUC with 95% confidence interval (2000 bootstrap replicates)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "unadjusted single-analyte generalized linear model",
+      "direction": "not_applicable",
+      "result": "Unadjusted Ba AUC 0.678 (0.535–0.792); age-, gender- and BMI-adjusted AUC 0.653 (0.520–0.776).",
+      "evidence": [
+        "AUC: 0.678 (0.535–0.792)              Ba                                                    AUC: 0.653 (0.520–0.776)          Ba"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Figure 6A–B",
+      "notes": "Figure 6A unadjusted; Figure 6B adjusted for age, gender and BMI."
+    },
+    {
+      "marker": "C3",
+      "property": "predictive discrimination of long COVID (derived GLM ROC AUC)",
+      "compartment": null,
+      "readout": "AUC with 95% confidence interval (2000 bootstrap replicates)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "unadjusted single-analyte generalized linear model",
+      "direction": "not_applicable",
+      "result": "Unadjusted C3 AUC 0.663 (0.513–0.788); age-, gender- and BMI-adjusted AUC 0.669 (0.520–0.791).",
+      "evidence": [
+        "AUC: 0.663 (0.513–0.788)              C3                                                    AUC: 0.669 (0.520–0.791)          C3"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Figure 6A–B",
+      "notes": "Figure 6A unadjusted; Figure 6B adjusted for age, gender and BMI."
+    },
+    {
+      "marker": "C9",
+      "property": "predictive discrimination of long COVID (derived GLM ROC AUC)",
+      "compartment": null,
+      "readout": "AUC with 95% confidence interval (2000 bootstrap replicates)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "unadjusted single-analyte generalized linear model",
+      "direction": "not_applicable",
+      "result": "Unadjusted C9 AUC 0.625 (0.480–0.765); age-, gender- and BMI-adjusted AUC 0.642 (0.493–0.781).",
+      "evidence": [
+        "AUC: 0.625 (0.480–0.765)              C9                                                    AUC: 0.642 (0.493–0.781)          C9"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Figure 6A–B",
+      "notes": "Figure 6A unadjusted; Figure 6B adjusted for age, gender and BMI."
+    },
+    {
+      "marker": "C1INH",
+      "property": "predictive discrimination of long COVID (derived GLM ROC AUC)",
+      "compartment": null,
+      "readout": "AUC with 95% confidence interval (2000 bootstrap replicates)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "unadjusted single-analyte generalized linear model",
+      "direction": "not_applicable",
+      "result": "Unadjusted C1INH AUC 0.733 (0.608–0.856); age-, gender- and BMI-adjusted AUC 0.746 (0.623–0.866).",
+      "evidence": [
+        "AUC: 0.733 (0.608–0.856)              C1INH                                                 AUC: 0.746 (0.623–0.866)          C1INH"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Figure 6A–B",
+      "notes": "Figure 6A unadjusted; Figure 6B adjusted for age, gender and BMI."
+    },
+    {
+      "marker": "FH",
+      "property": "predictive discrimination of long COVID (derived GLM ROC AUC)",
+      "compartment": null,
+      "readout": "AUC with 95% confidence interval (2000 bootstrap replicates)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "unadjusted single-analyte generalized linear model",
+      "direction": "not_applicable",
+      "result": "Unadjusted FH AUC 0.647 (0.496–0.773); age-, gender- and BMI-adjusted AUC 0.638 (0.485–0.767).",
+      "evidence": [
+        "AUC: 0.647 (0.496–0.773)              FH                                                    AUC: 0.638 (0.485–0.767)          FH"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Figure 6A–B",
+      "notes": "Figure 6A unadjusted; Figure 6B adjusted for age, gender and BMI."
+    },
+    {
+      "marker": "FD",
+      "property": "predictive discrimination of long COVID (derived GLM ROC AUC)",
+      "compartment": null,
+      "readout": "AUC with 95% confidence interval (2000 bootstrap replicates)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "unadjusted single-analyte generalized linear model",
+      "direction": "not_applicable",
+      "result": "Unadjusted FD AUC 0.708 (0.569–0.834); age-, gender- and BMI-adjusted AUC 0.686 (0.549–0.816).",
+      "evidence": [
+        "AUC: 0.708 (0.569–0.834)              FD                                                    AUC: 0.686 (0.549–0.816)          FD"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Figure 6A–B",
+      "notes": "Figure 6A unadjusted; Figure 6B adjusted for age, gender and BMI."
+    },
+    {
+      "marker": "Properdin",
+      "property": "predictive discrimination of long COVID (derived GLM ROC AUC)",
+      "compartment": null,
+      "readout": "AUC with 95% confidence interval (2000 bootstrap replicates)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "unadjusted single-analyte generalized linear model",
+      "direction": "not_applicable",
+      "result": "Unadjusted properdin AUC 0.623 (0.463–0.747); age-, gender- and BMI-adjusted AUC 0.654 (0.498–0.785).",
+      "evidence": [
+        "AUC: 0.623 (0.463–0.747)              Properdin                                             AUC: 0.654 (0.498–0.785)          Properdin"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Figure 6A–B",
+      "notes": "Figure 6A unadjusted; Figure 6B adjusted for age, gender and BMI."
+    },
+    {
+      "marker": "TCC + Ba + C1q + C4 + C5 + C1INH + FD + Properdin",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.825 (95% CI 0.699–0.912) for the stepAIC-selected eight-protein model.",
+      "evidence": [
+        "AUC: 0.825 (0.699–0.912)",
+        "TCC + Ba + C1q + C4 + C5 + C1INH + FD + Properdin"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "proteins adjusted for age, gender, and BMI; stepAIC-selected model",
+      "location": "Figure 6C",
+      "notes": "Derived model-level statistic, not a direct measurement of any individual protein."
+    },
+    {
+      "marker": "TCC + Ba + C1q + C4 + C5 + C1INH + FD + Properdin + sCR1",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.832 (95% CI 0.714–0.914).",
+      "evidence": [
+        "AUC: 0.832 (0.714–0.914)",
+        "TCC + Ba + C1q + C4 + C5 + C1INH + FD + Properdin + sCR1"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "proteins adjusted for age, gender, and BMI; sequential regressive step from the stepAIC model",
+      "location": "Figure 6C",
+      "notes": "Derived model-level statistic."
+    },
+    {
+      "marker": "TCC + Ba + C1q + C4 + C5 + C1INH + FH + FD + Properdin + sCR1",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.831 (95% CI 0.713–0.909).",
+      "evidence": [
+        "AUC: 0.831 (0.713–0.909)",
+        "TCC + Ba + C1q + C4 + C5 + C1INH + FH + FD + Properdin + sCR1"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "proteins adjusted for age, gender, and BMI; sequential regressive step from the stepAIC model",
+      "location": "Figure 6C",
+      "notes": "Derived model-level statistic."
+    },
+    {
+      "marker": "TCC + Ba + C1q + C4 + C5 + C9 + C1INH + FH + FD + Properdin + sCR1",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.847 (95% CI 0.726–0.924).",
+      "evidence": [
+        "AUC: 0.847 (0.726–0.924)",
+        "TCC + Ba + C1q + C4 + C5 + C9 + C1INH + FH + FD + Properdin + sCR1"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "proteins adjusted for age, gender, and BMI; sequential regressive step from the stepAIC model",
+      "location": "Figure 6C",
+      "notes": "Derived model-level statistic."
+    },
+    {
+      "marker": "iC3b",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.729 (95% CI 0.600–0.848).",
+      "evidence": [
+        "AUC: 0.729 (0.600–0.848)",
+        "iC3b"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "protein adjusted for age, gender, and BMI",
+      "location": "Figure 6D",
+      "notes": "Derived model-level statistic."
+    },
+    {
+      "marker": "iC3b + TCC",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.730 (95% CI 0.594–0.849).",
+      "evidence": [
+        "AUC: 0.730 (0.594–0.849)",
+        "iC3b + TCC"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "proteins adjusted for age, gender, and BMI",
+      "location": "Figure 6D",
+      "notes": "Derived model-level statistic."
+    },
+    {
+      "marker": "iC3b + TCC + Ba",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.775 (95% CI 0.637–0.884).",
+      "evidence": [
+        "AUC: 0.775 (0.637–0.884)",
+        "iC3b + TCC + Ba"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "proteins adjusted for age, gender, and BMI",
+      "location": "Figure 6D",
+      "notes": "Derived model-level statistic."
+    },
+    {
+      "marker": "iC3b + TCC + Ba + C5a",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.785 (95% CI 0.662–0.888).",
+      "evidence": [
+        "AUC: 0.785 (0.662–0.888)",
+        "iC3b + TCC + Ba + C5a"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "proteins adjusted for age, gender, and BMI",
+      "location": "Figure 6D",
+      "notes": "Derived model-level statistic."
+    },
+    {
+      "marker": "iC3b + TCC + Ba + C5a + C1s-C1INH",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.794 (95% CI 0.669–0.889).",
+      "evidence": [
+        "AUC: 0.794 (0.669–0.889)",
+        "iC3b + TCC + Ba + C5a + C1s-C1INH"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "proteins adjusted for age, gender, and BMI",
+      "location": "Figure 6D",
+      "notes": "Derived model-level statistic."
+    },
+    {
+      "marker": "iC3b + TCC + Ba + C5a + C1s-C1INH + MASP1-C1INH",
+      "property": "derived predictive discrimination (AUC) for long COVID",
+      "compartment": null,
+      "readout": "AUC with 95% CI from generalized linear model",
+      "group": "patients with long COVID versus healthy convalescent controls",
+      "comparator": "healthy convalescent controls",
+      "direction": "not_applicable",
+      "result": "AUC 0.798 (95% CI 0.674–0.892).",
+      "evidence": [
+        "AUC: 0.798 (0.674–0.892)",
+        "iC3b + TCC + Ba + C5a + C1s-C1INH + MASP1-C1INH"
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model ROC analysis; 95% CI from 2000 bootstrap replicates",
+      "conditions": "proteins adjusted for age, gender, and BMI",
+      "location": "Figure 6D",
+      "notes": "Derived model-level statistic."
+    },
+    {
+      "marker": "C1s-C1INH",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Significantly elevated in long COVID cases versus controls (1.25 versus 1.09 µg/ml; p = 0.0089).",
+      "evidence": [
+        "We found that markers of complement activation spanning the classical (C1s-C1INH), alternative (iC3b, Ba), and terminal pathways (C5a, TCC), but not the lectin pathway (MASP1-C1INH), were all significantly elevated in patients with long COVID compared with healthy convalescent controls infected during the same “wave” of SARS-CoV-2."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, p. 15",
+      "notes": "Discussion restatement of the primary comparison reported in Results/Table 1."
+    },
+    {
+      "marker": "iC3b",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Significantly elevated in long COVID cases versus controls (20.7 versus 14.4 µg/ml; p < 0.0001).",
+      "evidence": [
+        "We found that markers of complement activation spanning the classical (C1s-C1INH), alternative (iC3b, Ba), and terminal pathways (C5a, TCC), but not the lectin pathway (MASP1-C1INH), were all significantly elevated in patients with long COVID compared with healthy convalescent controls infected during the same “wave” of SARS-CoV-2."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, p. 15",
+      "notes": "Discussion restatement of the primary comparison reported in Results/Table 1."
+    },
+    {
+      "marker": "Ba",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Significantly elevated in long COVID cases versus controls (0.39 versus 0.22 µg/ml; p < 0.001).",
+      "evidence": [
+        "We found that markers of complement activation spanning the classical (C1s-C1INH), alternative (iC3b, Ba), and terminal pathways (C5a, TCC), but not the lectin pathway (MASP1-C1INH), were all significantly elevated in patients with long COVID compared with healthy convalescent controls infected during the same “wave” of SARS-CoV-2."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, p. 15",
+      "notes": "Discussion restatement of the primary comparison reported in Results/Table 1."
+    },
+    {
+      "marker": "C5a",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (ng/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Significantly elevated in long COVID cases versus controls (7.45 versus 5.09 ng/ml; p < 0.02).",
+      "evidence": [
+        "We found that markers of complement activation spanning the classical (C1s-C1INH), alternative (iC3b, Ba), and terminal pathways (C5a, TCC), but not the lectin pathway (MASP1-C1INH), were all significantly elevated in patients with long COVID compared with healthy convalescent controls infected during the same “wave” of SARS-CoV-2."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, p. 15",
+      "notes": "Discussion restatement of the primary comparison reported in Results/Table 1."
+    },
+    {
+      "marker": "TCC",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Significantly elevated in long COVID cases versus controls (5.56 versus 3.55 µg/ml; p < 0.0001).",
+      "evidence": [
+        "We found that markers of complement activation spanning the classical (C1s-C1INH), alternative (iC3b, Ba), and terminal pathways (C5a, TCC), but not the lectin pathway (MASP1-C1INH), were all significantly elevated in patients with long COVID compared with healthy convalescent controls infected during the same “wave” of SARS-CoV-2."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, p. 15",
+      "notes": "Discussion restatement of the primary comparison reported in Results/Table 1."
+    },
+    {
+      "marker": "MASP1-C1INH",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (ng/ml)",
+      "group": "patients with long COVID",
+      "comparator": "healthy convalescent controls",
+      "direction": "no_detected_difference",
+      "result": "Not significantly different between long COVID cases and controls (65.0 versus 56.8 ng/ml; p = 0.15).",
+      "evidence": [
+        "We found that markers of complement activation spanning the classical (C1s-C1INH), alternative (iC3b, Ba), and terminal pathways (C5a, TCC), but not the lectin pathway (MASP1-C1INH), were all significantly elevated in patients with long COVID compared with healthy convalescent controls infected during the same “wave” of SARS-CoV-2."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, p. 15",
+      "notes": "Discussion restatement of the primary comparison reported in Results/Table 1."
+    },
+    {
+      "marker": "C1q",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "lower",
+      "result": "Plasma C1q concentrations were significantly lower in cases versus controls (109.2 versus 130 µg/ml, respectively; p < 0.05).",
+      "evidence": [
+        "In contrast, plasma concentrations of C1q, which is not an acute phase reactant, were significantly lower in cases versus controls, likely reflecting uncompensated consumption."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, page 15",
+      "notes": "The Discussion restates the comparison reported in Results and Table 1; no new measurement is introduced."
+    },
+    {
+      "marker": "C1INH",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma C1INH concentrations were relatively elevated in patients with long COVID.",
+      "evidence": [
+        "Moreover, we found that plasma concentrations of several complement regulators, namely C1INH, FD, properdin, FH, and clusterin, were relatively elevated in patients with long COVID."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, page 15",
+      "notes": "The Discussion summarizes the regulator comparison reported in Results and Table 1."
+    },
+    {
+      "marker": "FD",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma FD concentrations were relatively elevated in patients with long COVID.",
+      "evidence": [
+        "Moreover, we found that plasma concentrations of several complement regulators, namely C1INH, FD, properdin, FH, and clusterin, were relatively elevated in patients with long COVID."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, page 15",
+      "notes": "The Discussion summarizes the regulator comparison reported in Results and Table 1."
+    },
+    {
+      "marker": "properdin",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma properdin concentrations were relatively elevated in patients with long COVID.",
+      "evidence": [
+        "Moreover, we found that plasma concentrations of several complement regulators, namely C1INH, FD, properdin, FH, and clusterin, were relatively elevated in patients with long COVID."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, page 15",
+      "notes": "The Discussion summarizes the regulator comparison reported in Results and Table 1."
+    },
+    {
+      "marker": "FH",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma FH concentrations were relatively elevated in patients with long COVID.",
+      "evidence": [
+        "Moreover, we found that plasma concentrations of several complement regulators, namely C1INH, FD, properdin, FH, and clusterin, were relatively elevated in patients with long COVID."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, page 15",
+      "notes": "The Discussion summarizes the regulator comparison reported in Results and Table 1."
+    },
+    {
+      "marker": "clusterin",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Plasma clusterin concentrations were relatively elevated in patients with long COVID.",
+      "evidence": [
+        "Moreover, we found that plasma concentrations of several complement regulators, namely C1INH, FD, properdin, FH, and clusterin, were relatively elevated in patients with long COVID."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, page 15",
+      "notes": "The Discussion summarizes the regulator comparison reported in Results and Table 1."
+    },
+    {
+      "marker": "Ba",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Elevated plasma Ba concentrations highlighted alternative pathway activation in patients with long COVID.",
+      "evidence": [
+        "Activation of the alternative pathway nonetheless dominated in patients with long COVID, as highlighted by the elevated plasma concentrations of Ba and iC3b."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, page 15",
+      "notes": "The Discussion restates the activation-product comparison reported in Results and Table 1."
+    },
+    {
+      "marker": "iC3b",
+      "property": "plasma concentration",
+      "compartment": null,
+      "readout": "mean plasma concentration (µg/ml)",
+      "group": "long COVID cases",
+      "comparator": "healthy convalescent controls",
+      "direction": "higher",
+      "result": "Elevated plasma iC3b concentrations highlighted alternative pathway activation in patients with long COVID.",
+      "evidence": [
+        "Activation of the alternative pathway nonetheless dominated in patients with long COVID, as highlighted by the elevated plasma concentrations of Ba and iC3b."
+      ],
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "location": "Discussion, page 15",
+      "notes": "The Discussion restates the activation-product comparison reported in Results and Table 1."
+    },
+    {
+      "marker": "C1INH",
+      "property": "predictive discrimination for long COVID (AUC)",
+      "compartment": null,
+      "readout": "area under the receiver operating characteristic curve (AUC)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "chance discrimination (AUC 0.5)",
+      "direction": "higher",
+      "result": "C1INH was the most predictive single biomarker, with an AUC of 0.746.",
+      "evidence": [
+        "The most predictive single biomarker was C1INH, with an AUC of 0.746, and optimal prediction was enabled by a stepAIC-informed combination of biomarkers incorporating Ba, C1q, C4, C5, C1INH, FD, properdin, and TCC."
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Discussion, page 16",
+      "notes": "Derived predictive statistic; the Discussion restates the ROC analysis reported in Results and Figure 6."
+    },
+    {
+      "marker": "Ba + C1q + C4 + C5 + C1INH + FD + properdin + TCC",
+      "property": "predictive discrimination for long COVID (AUC)",
+      "compartment": null,
+      "readout": "area under the receiver operating characteristic curve (AUC)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "chance discrimination (AUC 0.5)",
+      "direction": "higher",
+      "result": "The stepAIC-informed combination of Ba, C1q, C4, C5, C1INH, FD, properdin, and TCC enabled optimal prediction.",
+      "evidence": [
+        "The most predictive single biomarker was C1INH, with an AUC of 0.746, and optimal prediction was enabled by a stepAIC-informed combination of biomarkers incorporating Ba, C1q, C4, C5, C1INH, FD, properdin, and TCC."
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis with stepAIC model selection",
+      "location": "Discussion, page 16",
+      "notes": "Derived predictive statistic; the Discussion restates the ROC analysis reported in Results and Figure 6."
+    },
+    {
+      "marker": "Ba + iC3b + C5a + TCC",
+      "property": "predictive discrimination for long COVID (AUC)",
+      "compartment": null,
+      "readout": "area under the receiver operating characteristic curve (AUC)",
+      "group": "long COVID cases versus healthy convalescent controls",
+      "comparator": "chance discrimination (AUC 0.5)",
+      "direction": "higher",
+      "result": "The four-activation-marker combination of Ba, iC3b, C5a, and TCC yielded an AUC of 0.785.",
+      "evidence": [
+        "A more clinically tractable combination of just four activation markers, namely Ba, iC3b, C5a, and TCC, yielded an AUC of 0.785."
+      ],
+      "specimen": "plasma",
+      "assay": "generalized linear model receiver operating characteristic analysis",
+      "location": "Discussion, page 16",
+      "notes": "Derived predictive statistic; the Discussion restates the ROC analysis reported in Results and Figure 6."
+    }
+  ],
+  "limitations": "Batched extraction; scientific accuracy and completeness have not been independently established. Batches with gaps (no automatic repair): {\"rejected\": 1}"
+}

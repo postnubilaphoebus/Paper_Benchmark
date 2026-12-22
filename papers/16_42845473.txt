@@ -1,0 +1,3290 @@
+[PACKAGING NOTE: Existing PDF-derived text; original spacing and OCR strings retained. Page boundaries are packaging annotations. Figure graphics and separate supplementary files are not included.]
+
+[EXTRACTED PDF PAGE 1]
+bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                   (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+ 1   Multiomic and Spatial Profiling of Colorectal Tissue Reveals Viral Persistence and Immune
+
+ 2   Dysregulation in Long COVID
+
+
+ 3   Brian LaFranchi1*, David P. Maison1*, Joanna Vinden1*, Antonio E. Rodriguez2*, Ali Tout1, Lilian Grimbert1,
+
+ 4   Emanuel Velazquez1, Urmila Vudali1, Belen Altamirano Poblano1, Thomas Dalhuisen2, Javier Cattle2, Tony
+
+ 5   R. Figueroa2, Yuki Fudotan2, Michael Luna2, Dylan Ryder1,2, Monika Deswal2, Brent S. Abel2, James Lynch2,
+
+ 6   Amanda Lipford1, Nabeel Razi1, Carly B. Steifman1, Henry N. McCann1, Nick Kataria1, Valerie Girling1,
+
+ 7   Reuben Thomas3, Chao Wang4, Amelia N. Deitchman4, Shreya Patel5, Michela Traglia3, Zian H. Tseng6,
+
+ 8   Gyula Szabo7, Zoltan Laszik7, Alex Farrow8, Nicolaas Zwart8, Nanami Sumimoto8, Venice Servellita8,
+
+ 9   Rebecca Hoh2, Emily A. Fehrman2, J. Daniel Kelly9, Jeffrey N. Martin9, Steven G. Deeks2, Charles Y. Chiu8,10,
+
+10   Ma Somsouk5, Michael J. Peluso2†, Timothy J. Henrich1†
+
+
+11   1
+         Division of Experimental Medicine, Department of Medicine, University of California, San Francisco, San
+
+12   Francisco, CA, USA
+
+
+13   2
+         Division of HIV, Infectious Diseases and Global Medicine, Department of Medicine, University of
+
+14   California, San Francisco, San Francisco, CA, USA
+
+
+15   3
+         Gladstone Institute of Data Science and Biotechnology, Gladstone Institutes, San Francisco, CA, USA
+
+
+16   4
+         Department of Clinical Pharmacy, School of Pharmacy, University of California, San Francisco, San
+
+17   Francisco, CA, USA
+
+
+18   5
+         Division of Gastroenterology, Department of Medicine, University of California, San Francisco, San
+
+19   Francisco, CA, USA
+
+
+20   6
+         Division of Cardiology, Department of Medicine, University of California, San Francisco, San Francisco,
+
+21   CA, USA
+
+
+22   7
+         Department of Pathology, University of California, San Francisco, San Francisco, CA, USA
+
+
+23   8
+         Department of Laboratory Medicine, University of California, San Francisco, San Francisco, CA, USA
+
+
+24   9
+         Department of Epidemiology and Biostatistics, University of California, San Francisco, San Francisco, CA,
+
+25   USA
+
+
+[EXTRACTED PDF PAGE 2]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+26   10
+          Division of Infectious Diseases, University of California, San Francisco, San Francisco, CA, USA
+
+
+27   *These authors contributed equally to this work.
+
+
+28   †Michael J. Peluso and Timothy J. Henrich jointly supervised this work.
+
+
+29   Correspondence:
+
+
+30   Michael J. Peluso: Division of HIV, Infectious Diseases and Global Medicine, University of California, San
+
+31   Francisco (michael.peluso@ucsf.edu)
+
+
+32   Timothy J. Henrich: Division of Experimental Medicine and Center for Infectious Disease Molecular
+
+33   Imaging, University of California, San Francisco (timothy.henrich@ucsf.edu)
+
+
+34
+
+
+35   Key Words: SARS-CoV-2; Long COVID; post-acute sequelae of SARS-CoV-2 (PASC); colorectal tissue;
+
+36   spatial profiling; colorectal biopsies
+
+
+37
+
+
+[EXTRACTED PDF PAGE 3]
+     bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+               (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+38   ABSTRACT
+
+
+39   Long COVID (LC) – a chronic condition characterized by persistent, debilitating symptoms following SARS-
+
+40   CoV-2 infection – has emerged as a major public health challenge. Although many interrelated
+
+41   mechanisms have been proposed as drivers of LC, the root causes have yet to be identified, posing
+
+42   significant challenges for therapeutic development. While many blood-based studies have been conducted,
+
+43   they have not yielded conclusive mechanistic insights into LC pathogenesis. Attention has therefore turned
+
+44   toward direct tissue investigation, with the gastrointestinal (GI) tract becoming a major focus due to
+
+45   evidence that virus or viral components can persist at this site for months to years following an episode of
+
+46   COVID-19. Here, we performed a high-dimensional characterization of colorectal tissue and peripheral
+
+47   blood in a highly characterized cohort of 44 people with LC and 13 recovered controls. We profiled SARS-
+
+48   CoV-2 persistence, host immune responses, and tissue inflammation using bulk and single-cell RNA
+
+49   sequencing, nCounter RNA probe hybridization, quantitative PCR, metagenomic next-generation
+
+50   sequencing, plasma proteomics, high-dimensional spectral flow cytometry, in situ-
+
+51   hybridization/immunohistochemistry, and single-cell digital spatial omics. Our results support a model in
+
+52   which LC is driven by long-term immune dysregulation and perturbations of the regulatory gut immune
+
+53   environment which imply ongoing viral persistence, although direct viral detection was only observed in a
+
+54   subset of participants. Specifically, we identify a tissue-based transcriptional environment in which SARS-
+
+55   CoV-2 activates innate myeloid immune signaling, driving chronic inflammation while simultaneously
+
+56   downregulating pathways responsible for immune-mediated clearance of infected cells, including antigen
+
+57   presentation, phagocytosis, cytotoxic immune cell trafficking, and granzyme production. Importantly,
+
+58   signatures in peripheral blood are considerably weaker than those observed in tissue. Together, these
+
+59   findings provide a direct biological rationale for therapeutic strategies in LC aimed at enhancing or
+
+60   redirecting cytotoxic immune function to overcome immune dysregulation and clear persistent viral
+
+61   reservoirs.
+
+
+62
+
+
+[EXTRACTED PDF PAGE 4]
+     bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+               (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+63   INTRODUCTION
+
+
+64   Long COVID (LC), a chronic condition characterized by persistent, debilitating symptoms for months to
+
+65   years following SARS-CoV-2 infection1, can lead to significant impairment in daily functioning and quality of
+
+66   life2. Multiple mechanisms, including SARS-CoV-2 persistence, autoimmunity, vascular inflammation, gut
+
+67   dysbiosis, and immune dysregulation, have been proposed as drivers of the condition3. However, the
+
+68   biology of LC remains incompletely understood3. This has hampered the design of clinical trials and the
+
+69   identification of potential therapeutics for the millions of individuals worldwide affected by the condition4,5.
+
+
+70   Most studies of LC have relied on measurements in easily accessible compartments such as peripheral
+
+71   blood or stool, which may not reflect the tissue-level processes driving the condition6. Direct tissue-based
+
+72   investigation has therefore been proposed as critical to understanding the underlying biology of LC4. The
+
+73   gastrointestinal (GI) tract has become a major focus of this effort, given evidence that virus or viral
+
+74   components can persist in this compartment for months to years following an episode of COVID-196–11. For
+
+75   example, we previously reported the presence of single- and double-stranded SARS-CoV-2 RNA in
+
+76   rectosigmoid tissue for two years following initial infection, in the absence of known interval reinfection12.
+
+77   Others have similarly reported viral RNA persistence in colorectal tissue months after infection6–11, including
+
+78   in people with inflammatory bowel disease12. However, tissue-based studies to date have been limited in
+
+79   size and scope, with small numbers of participants, confinement to specific phases of the pandemic, or a
+
+80   lack of comparable control groups of individuals who recovered following COVID-194.
+
+
+81   Here, we report findings from a highly characterized cohort of 44 people with LC and 13 recovered
+
+82   controls, longitudinally evaluated over a median of two years following initial SARS-CoV-2 infection across
+
+83   variant eras, in whom we performed deep, high-dimensional profiling of rectosigmoid tissue and peripheral
+
+84   blood using a combination of single-molecule, single-cell, and multiomic approaches. Overall, our findings
+
+85   reveal SARS-CoV-2 persistence in colorectal tissue predominantly but not exclusively in people with LC,
+
+86   accompanied by profound immune dysregulation in this tissue compartment that distinguishes LC from
+
+87   recovered individuals. Specifically, we identify a transcriptional environment in which SARS-CoV-2 –
+
+88   whether through direct viral infection or bystander viral effects – activates innate myeloid immune signaling,
+
+89   driving chronic inflammation while simultaneously downregulating pathways responsible for immune-
+
+90   mediated clearance of infected cells, including antigen presentation, phagocytosis, cytotoxic immune cell
+
+
+[EXTRACTED PDF PAGE 5]
+     bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+               (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+91   trafficking, and granzyme production. Importantly, blood signatures are considerably weaker than those
+
+92   observed in tissue, and SARS-CoV-2 detection in blood was rare. Collectively, these findings shed new
+
+93   light on the biological underpinnings of LC in tissue, with direct implications for the design of mechanism-
+
+94   based therapeutic trials for the condition.
+
+
+95
+
+
+[EXTRACTED PDF PAGE 6]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+ 96   RESULTS
+
+
+ 97   Clinical cohort. Rectosigmoid biopsies and peripheral blood were collected from 57 participants enrolled
+
+ 98   in the UCSF Long-term Impact of Infection with Novel Coronavirus (LIINC) program between October 2020
+
+ 99   and May 2025, including 44 individuals with LC and 13 recovered controls.
+
+
+100   Demographic characteristics, clinical features, and underlying medical conditions are summarized in Table
+
+101   1. The median age of the cohort was 45 years (IQR 38–57), 61% of participants were female, and the
+
+102   cohort was predominantly White (74%), with Asian (11%), Hispanic/Latino (11%), and Black/African
+
+103   American (3.5%) participants also represented. The most common comorbidities were pre-COVID-19 lung
+
+104   disease (i.e., asthma or COPD; 21%) and hypertension (14%). Notably, only four participants – all with LC
+
+105   – had required hospitalization during acute COVID-19. At the time of gut biopsy, a median of 689 days had
+
+106   elapsed since initial SARS-CoV-2 infection and a median of 536 days since the most recent known
+
+107   infection. In 30% of the cohort, the index infection occurred in the pre-Omicron era (ancestral through Delta
+
+108   variants, March 2020 to November 2021); in the remainder of cases, the index infection occurred during
+
+109   the Omicron era (after December 2021). The majority of participants (74%) had experienced their first
+
+110   episode of COVID-19 following completion of the SARS-CoV-2 primary vaccination series; all but two
+
+111   participants (both in the LC group) had completed the primary COVID-19 vaccination series prior to biopsy.
+
+
+112   As part of the parent cohort procedures, participants completed structured, interviewer-administered
+
+113   questionnaires to characterize the presence and severity of symptoms that newly emerged or worsened
+
+114   following SARS-CoV-2 infection. This enabled identification of participants meeting clinical criteria for LC
+
+115   consistent with the widely accepted case definitions put forth by the World Health Organization (WHO)13
+
+116   and the National Academies of Sciences, Engineering, and Medicine (NASEM)1, as well as their
+
+117   classification of LC into clinical domains. Among participants who met the case definition of LC, the most
+
+118   prevalent symptom domains were neurocognitive impairment (93%), fatigue (89%), post-exertional malaise
+
+119   (PEM; 66%), and sleep disturbance (61%); cardiopulmonary and gastrointestinal symptoms were reported
+
+120   by 41% and 48%, respectively. Symptom domains were not mutually exclusive. Participants with LC
+
+121   reported a median of 8 symptoms (IQR 5-10) at the time of sampling. The control group had recovered
+
+122   following SARS-CoV-2 infection and reported no residual symptoms. Overall health on a 100-point visual
+
+
+[EXTRACTED PDF PAGE 7]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+123   analog scale (VAS) was significantly lower in the LC group compared to the recovered control group
+
+124   (median 60 vs 82, p<0.001).
+
+
+125   Participants were followed longitudinally before and after colorectal tissue sampling by flexible
+
+126   sigmoidoscopy. Suspected or confirmed SARS-CoV-2 reinfections were systematically documented based
+
+127   on participant-reported symptoms and home or study-administered SARS-CoV-2 testing. In most cases
+
+128   (45/57, 78.9%), nasal SARS-CoV-2 PCR testing was performed on the day of the gut biopsy (n=32) or
+
+129   within 14 days before or after the procedure (n=13) to exclude occult or asymptomatic reinfection. In the 12
+
+130   cases preceding implementation of this systematic testing procedure, participants were screened to
+
+131   exclude intervening symptomatic illness or known COVID-19 exposures during the preceding 30 days.
+
+
+132   SARS-CoV-2 detection in colorectal tissue
+
+
+133   To assess the presence, frequency, and tissue distribution of persistent SARS-CoV-2, we applied a
+
+134   complementary set of sequencing-based, proteomic, and spatial detection methods to colorectal tissue. To
+
+135   help define the specificity of tissue-based assays, we incorporated orthogonal viral detection and
+
+136   quantitation assays. In addition, our analyses included tissue specimens collected prior to the emergence
+
+137   of the SARS-CoV-2 pandemic as experimental controls to better define assay specificity.
+
+
+138   First, using 5 µm thick formalin-fixed, paraffin embedded (FFPE) tissue sections, we performed multiplexed
+
+139   in-situ hybridization (ISH) and immunohistochemical (IHC) staining to detect SARS-CoV-2 single-stranded
+
+140   Spike and double-stranded ORF1A/B RNA, as well as SARS-CoV-2 Spike protein. We then co-extracted
+
+141   cellular RNA and DNA from cryopreserved bulk colorectal tissues and performed (1) unbiased
+
+142   metagenomic next-generation sequencing (mNGS) with and without enrichment using a viral capture probe
+
+143   panel (Twist Bioscience, South San Francisco, CA) targeting more than 1,000 eukaryotic viruses, including
+
+144   known human pathogens (2) multiplexed RNA probe hybridization quantitation (nCounter, nanoString
+
+145   Technologies, Seattle, WA) incorporating 807 human host-viral response transcripts and viral transcripts
+
+146   across multiple genomic regions of SARS-CoV-2, SARS-CoV-1, and Epstein-Barr Virus (EBV), a ubiquitous
+
+147   human herpesvirus that has been implicated in LC pathogenesis14–16 (complete list of genes included in the
+
+148   panel in Table S1); and (3) real-time PCR targeting the SARS-CoV-2 S1, S2, and N regions17.
+
+
+[EXTRACTED PDF PAGE 8]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+149   Results from this suite of assays are summarized in Fig 1 and described in detail below. A total of 12/44
+
+150   (27%) of the LC group and 1/13 (7.7%) of the recovered group had evidence of SARS-CoV-2 persistence
+
+151   by any of the above bulk or in-situ tissue methods (p=0.26, Fisher exact test).
+
+
+152   In-situ detection of SARS-CoV-2. For the first five colorectal samples collected in our initial pilot study, we
+
+153   used two monoplexed fluorescent panels to identify single- and double-stranded SARS-CoV-2 Spike RNA,
+
+154   as previously reported12. Because tissue autofluorescence complicated interpretation, we transitioned to a
+
+155   duplex chromogenic method that simultaneously detected single-stranded Spike and double-stranded
+
+156   ORF1A/B RNA. We applied this assay to all 57 colorectal samples from participants with LC or recovered
+
+157   controls, including the five previously reported pilot samples. Two additional SARS-CoV-2 uninfected, pre-
+
+158   COVID-19 samples were used as negative controls and to establish non-specific background signal in
+
+159   each assay. This approach enabled colocalization of single- and double-stranded viral RNA without
+
+160   autofluorescence or spectral overlap. Regardless of the method used, multiple sections were assayed
+
+161   from each colorectal sample.
+
+
+162   We identified single-stranded Spike RNA in colorectal tissue from 8 participants with LC (18.2%) and one
+
+163   recovered control (Fig 1). Seven of these nine samples, including the recovered sample, also contained
+
+164   detectable double-stranded ORF1A/B or Spike RNA. In the chromogenic assay, the frequency of positive
+
+165   ISH events was low, ranging from 28 to 245 counts per million nuclei, with a median of 59 counts per
+
+166   million.
+
+
+167   We did not observe clear SARS-CoV-2 Spike protein IHC staining in any FFPE sample, although this
+
+168   approach has known sensitivity and specificity issues18.
+
+
+169   Metagenomic next-generation sequencing detection. We next analyzed the colorectal tissues using
+
+170   highly sensitive, unbiased mNGS approach for virus detection19, both with and without viral capture probe
+
+171   enrichment. SARS-CoV-2 RNA was detected by at least one of these approaches in tissue from five
+
+172   participants with LC (11.4%) but no recovered controls (Fig 1a,b). SARS-CoV-2 sequence counts and
+
+173   alignments are shown in Fig 1c. The detected viral sequence fragments mapped to multiple regions
+
+174   spanning the SARS-CoV-2 genome. Additional attempts to perform targeted genomic sequencing of RNA-
+
+175   positive tissues were unsuccessful because PCR amplification failed.
+
+
+[EXTRACTED PDF PAGE 9]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+176   Targeted viral RNA detection assays. We next applied our custom nCounter assay for human immune
+
+177   response profiling. After establishing conservative positivity thresholds based on background colorectal
+
+178   RNA signal in pre-pandemic samples and on SARS-CoV-1 transcript counts, no definitive SARS-CoV-2
+
+179   RNA signal was detected. Importantly, we also found that RNA oversaturation of the assay produced false-
+
+180   positive signal. We therefore carefully controlled input concentrations to avoid assay oversaturation. EBV
+
+181   EBER1 and EBER2 transcripts, which are highly abundant in latently infected cells, were detected in one
+
+182   colorectal sample from a participant with LC (Fig 1a). qPCR assays in rectosigmoid tissues were negative
+
+183   in all participants.
+
+
+184   Spatial distribution of SARS-CoV-2 RNA in tissue. We observed two histological regions of SARS-CoV-
+
+185   2 RNA persistence in colorectal tissues. First, single-stranded Spike RNA and double-stranded ORF1A/B
+
+186   RNA were detected within the outermost epithelial layer (Fig 1d). Second, single-stranded RNA was
+
+187   detected in the sub-epithelium and lamina propria, whereas double-stranded RNA was not observed in
+
+188   these regions.
+
+
+189   In our prior work, SARS-CoV-2 RNA in the lamina propria was associated with CD68-expressing myeloid
+
+190   immune cells12. However, in the current study, viral RNA was not consistently detected on contiguous
+
+191   sections used for immunophenotyping, precluding definitive assignment of the observed lamina propria
+
+192   signal to a specific cell type. We performed duplex ISH staining, however, on separate gut FFPE sections
+
+193   for ACE2 and CD68 proteins. Overall, ACE2 expression was low, as would be expected in distal
+
+194   colon/rectum compared to small bowel20, but localized to epithelium as well as non-epithelial cells in the
+
+195   sub-epithelial and other lamina propria tissue regions (likely fibroblasts). We also observed two distinct
+
+196   patterns of CD68 (myeloid/macrophage staining) including sub-epithelial and lamina propria localization.
+
+197   (Fig 1e).
+
+
+198   SARS-CoV-2 detection in peripheral blood. Multiple prior studies have attempted to identify circulating
+
+199   SARS-CoV-2 in plasma or cells in the peripheral blood21–30. We detected spike antigen in plasma from one
+
+200   participant with LC using the Meso Scale Discovery platform (MSD, Rockville, MD). Notably, SARS-CoV-2
+
+201   RNA was also detected by mNGS in the paired colorectal tissue sample from this participant (Fig 1a,b).
+
+202   However, SARS-CoV-2 RNA was not detected by nCounter or mNGS in peripheral blood mononuclear
+
+203   cells (PBMCs) from this or any participant. The limited concordance across tissue- and blood-based assays
+
+
+[EXTRACTED PDF PAGE 10]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+204   may reflect differences in the biological material measured by each assay, as well as the spatial
+
+205   heterogeneity of and/or low abundance of viral material.
+
+
+206   Clinical correlates of SARS-CoV-2 detection
+
+
+207   The median age and sex distribution of those with versus without SARS-CoV-2 detection were similar (43
+
+208   vs 45 years, 20% of females and 27% of males (Table S2). The median time between the first known
+
+209   infection and colorectal sampling in those with SARS-CoV-2 detection by any method was 565 days (IQR
+
+210   275-764), versus 725 days (505-903) in those without viral detection. The median time between most
+
+211   recent known infection and colorectal sampling in those with SARS-CoV-2 detection by any method was
+
+212   275 days (IQR 188-728), versus 575 days (444-809) in those without viral detection. No clear pattern
+
+213   emerged in the clinical factors related to quality of life, LC symptom count, or specific LC symptoms. To
+
+214   further explore factors associated with detection of SARS-CoV-2 RNA in colorectal tissue, we performed
+
+215   univariate and multivariate logistic regression focused on the presence of LC and the following factors: (1)
+
+216   time since most recent SARS-CoV-2 infection, (2) sex, and (3) age (years). In univariate models, we
+
+217   identified a significant association between time since most recent infection and viral detection (p=0.045)
+
+218   but no other variable (all other p>0.05). Adjusted analyses including all factors in the model weakened the
+
+219   association between time since last infection and viral detection (adjusted p=0.077).
+
+
+220   Analysis of the host immune response in blood and colorectal tissue
+
+
+221   To assess the host immune response in LC compared to recovered participants, we performed differential
+
+222   expression analyses to a complementary set of sequencing-based, proteomic, and spatial methods to both
+
+223   colorectal tissue and paired PBMCs and plasma. In addition to the targeted transcriptomic panel described
+
+224   above (Ncounter), we employed (1) unbiased transcriptomic sequencing of colorectal tissue; (2) proteomic
+
+225   profiling of plasma samples using the Olink Reveal platform; (3) combined 5’ single-cell (sc)RNAseq with T-
+
+226   Cell Receptor (TCR)seq on a subset of 13 colorectal tissue samples; (4) high-dimensional 27-plex spectral
+
+227   flow cytometry on cryopreserved colorectal tissue; and (5) single cell spatial targeted transcriptomics
+
+228   (Xenium) on a subset of 6 FFPE colorectal tissue sections.
+
+
+229   As detailed below, results from bulk tissue demonstrated broad and heterogeneous transcriptional
+
+230   dysregulation in colorectal tissue in the LC group, characterized by persistent inflammatory, proliferative,
+
+
+[EXTRACTED PDF PAGE 11]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+231   and metabolic remodeling. Single-cell analyses revealed specific functional reprogramming in colorectal
+
+232   tissue, particularly within epithelial, macrophage, fibroblast, and plasma cell populations. However, minimal
+
+233   changes in cellular composition were observed and we did not detect SARS-CoV-2 reads by single-cell
+
+234   RNA sequencing. Spatial analyses confirmed cell type-specific upregulation of immune pathways in
+
+235   macrophage and epithelial cells, although heterogeneity in inflammatory and immune responses was
+
+236   observed among the representative LC samples.
+
+
+237   Targeted transcriptome analysis. We characterized host transcriptional responses in RNA isolated from
+
+238   stabilized colorectal biopsy tissue and paired PBMCs, comparing participants with LC and recovered
+
+239   controls using two complementary approaches. First, we applied our custom nCounter assay. Fig 2a,b
+
+240   shows volcano plots, heatmaps of significant differentially expressed genes (DEGs) after false discovery
+
+241   rate (FDR) adjustments, and gene set enrichment analyses (GSEA) significance scores. Overall, we
+
+242   observed 240 significant DEGs in colorectal tissues when comparing participants with LC to recovered
+
+243   controls (complete list of DEGs in Table S3), with tight clustering of LC and recovered samples by gene
+
+244   expression patterns. One major recovered cluster and two major LC clusters were visualized. Five
+
+245   nanoString-defined gene pathways had robust Global Significance Scores (GSS31; GSS of >3) containing 7
+
+246   to 54 individual significant genes in each set were identified (Fig 2c). Interestingly, all the top GSS
+
+247   pathways were downregulated overall (as defined by the Directed Global Significance Score; DGSS) and
+
+248   included major pathways associated with MHC class I antigen processing, mononuclear cell migration,
+
+249   lysosome activity, and phagocytosis. CCL8 and CCL13 were the most strongly downregulated individual
+
+250   genes, but others such as CD16a/b (NK/nonclassical monocyte markers), CCL4/eotaxin (eosinophil
+
+251   recruitment and bowel inflammation), CCL7, TLR3 (mediates detection of viral double-stranded RNAs),
+
+252   granzyme A (cytotoxicity) were also markedly downregulated. In contrast, IL1RN and S100A12, which are
+
+253   associated with immune activation and bowel inflammation, were the most highly upregulated genes.
+
+254   Overall, the DEG and GSE analyses all point towards a decrease in gene transcriptional activity that is
+
+255   required for the immune system to recognize and eliminate virus-infected cells, although some
+
+256   inflammatory cytokines and NFkB activity were overexpressed in LC.
+
+
+257   Importantly, the same gene expression analysis in matched PBMCs yielded only 3 significant DEGs, all of
+
+258   which were upregulated. These DEGs were not observed among those seen in the gut; Fig 2b, with no
+
+
+[EXTRACTED PDF PAGE 12]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+259   distinct clustering by disease phenotype. Furthermore, GSE analyses resulted in no robust pathways (GSS
+
+260   scores all <2.03). This suggests that biological differences using these analytic approaches may be more
+
+261   easily detectable in the tissues than in the peripheral blood.
+
+
+262   Unbiased transcriptomic analysis of colorectal tissue. Building on the targeted transcriptomic analyses
+
+263   using nCounter, we performed unbiased transcriptomic sequencing of colorectal biopsy samples to more
+
+264   comprehensively define the nature and extent of host gene responses. We identified 4,757 DEGs between
+
+265   participants with LC and recovered controls (n=55 as two LC participants did not have data available; Fig
+
+266   2d, Fig S1, Fig S2), with clear separation and clustering between groups. Unsupervised hierarchical
+
+267   analysis further identified four distinct transcriptional clusters within the LC group defined by distinct
+
+268   patterns of DEGs as determined by K-means clustering (Fig 2d). These transcriptional clusters were not
+
+269   clearly associated with clinical phenotypes, including the presence of gastrointestinal symptoms (Fig 2d).
+
+
+270   To further understand the unbiased RNAseq data, we again performed GSEA. We generated directional
+
+271   ridge plots to identify the top gene pathways and whether the genes in each pathway, taken together, were
+
+272   up or downregulated when comparing LC and recovered groups (Fig 2e, complete list of significant
+
+273   pathways in Table S4). Top significant upregulated Hallmark pathways in those with LC included MYC
+
+274   targets, MTORC1 and PI3K-AKT-mTOR signaling, TNFα signaling, glycolysis, inflammatory response,
+
+275   complement and several pathways involving cell cycling, metabolism and protein/hormonal responses.
+
+276   Significantly downregulated Hallmark pathways in those with LC included heme metabolism, adipogenesis,
+
+277   bile acid metabolism, and oxidative phosphorylation. Applying Kyoto Encyclopedia of Genes and Genomes
+
+278   (KEGG) to the GSEA to better understand various disease processes associated with the DEGs, we
+
+279   observed increased pathways including mRNA surveillance, TNF signaling, and EBV infection (among
+
+280   others as shown in Fig 2e). Interestingly, the acute COVID-19 pathway was significantly downregulated in
+
+281   the LC versus recovered groups.
+
+
+282   To further explore the relationship between SARS-CoV-2 detection and these immunologic changes, an
+
+283   additional differential expression analysis was performed comparing those with detectable virus (n=12) vs
+
+284   those without detectable virus (n=32) within the LC group. There were no significantly differentially
+
+285   expressed genes or enriched pathways, implying that changes in host immune response associated with
+
+286   LC occur independently of viral detection. A further comparison of LC participants who were hospitalized
+
+
+[EXTRACTED PDF PAGE 13]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+287   (n=3) vs those who were not hospitalized (n=41) during acute infection also revealed no significant
+
+288   findings.
+
+
+289   Together, these data demonstrate broad and heterogeneous transcriptional dysregulation in colorectal
+
+290   tissue in Long COVID, characterized by persistent inflammatory, proliferative, and metabolic remodeling.
+
+
+291   Plasma proteomics. We performed deep proteomic profiling of immune activation and inflammation using
+
+292   the Olink Reveal platform32, which simultaneously tests 1,034 plasma proteins, in LC and recovered
+
+293   controls. We did not observe significant differences in protein expression between the overall LC and
+
+294   recovered cohorts; when examining specific phenotypes, we observed only one individual protein
+
+295   (Cathepsin H) upregulated in people with LC experiencing ongoing smell/taste disturbance compared to
+
+296   recovered individuals (Fig S3). Interestingly, we observed downregulation of IFNα and IFNγ Hallmark
+
+297   signaling pathways in the subset of people with LC experiencing PEM compared to recovered controls (Fig
+
+298   2f).
+
+
+299   Colorectal single-cell RNA transcriptomics. To better understand the contribution of individual cell types
+
+300   within the rectosigmoid samples that may be leading to the bulk-transcriptome analyses, we performed
+
+301   combined 5’ single-cell (sc)RNAseq with T-Cell Receptor (TCR)seq on a subset of 13 participants including
+
+302   those with LC (n=9) and recovered controls (n=4) (Table S5). Among these 13 participants, we observed
+
+303   12 major cell clusters as defined by Seurat including T cells, B cells, macrophages, three distinct plasma
+
+304   cell clusters, fibroblasts, endothelial cells, enteroendocrine cells, goblet cells, tuft cells, and colonic transit
+
+305   amplifying cells (TACs, which are rapidly dividing differentiating cells that are often in high abundance given
+
+306   rapid turnover of gut epithelium) (Fig 3a). Overall, there were no observed differences in the PCA cluster
+
+307   morphologies or recovered frequencies of cells within each cluster in LC versus recovered tissue groups
+
+308   (all p>0.05). Overall, there were only two significant DEGs within two distinct cell clusters that met
+
+309   individual FDR-adjusted statistical significance – ACE was significantly upregulated in intestinal goblet cells
+
+310   (1.7 Log2 fold change, Q=0.025) and Immunoglobulin J chain (JCHAIN) was significantly downregulated in
+
+311   macrophages (Fig S4). We did observe, however, strongly significant gene ontologies as defined by
+
+312   Hallmark and KEGG (Fig 3b shows all significant Hallmark pathways and the top 40 significant KEGG
+
+313   pathways; all KEGG pathways are shown in Fig S5).
+
+
+[EXTRACTED PDF PAGE 14]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+314   We also identified upregulation of similar pathways in macrophages, which we previously demonstrated
+
+315   could harbor SARS-CoV-2 in the gut years after initial infection12, and to a lesser extent fibroblasts, which
+
+316   appear to express ACE2 in our IHC experiments (Fig 1e). Interestingly, B and T cells showed very little
+
+317   differences in any gene pathway and two of the three plasma cell clusters showed significant
+
+318   downregulation of pathways such as lymphocyte signaling pathways, coronavirus disease responses, and
+
+319   immunoglobin like cell adhesion. Of note, the absolute number of plasma cells and lymphocytes were
+
+320   higher than the number of myeloid immune cells and fibroblasts in colorectal tissue (Fig 3a), which may
+
+321   explain the bulk nCounter and RNAseq analyses showing downregulation of many adaptive and cytotoxic
+
+322   immune response genes as above.
+
+
+323   In addition, we analyzed the single-cell RNAseq data using the clinically validated SURPI mNGS analysis
+
+324   pipeline for viral infection33 but identified no reads that aligned to SARS-CoV-2. SURPI applies stringent
+
+325   filtering and taxonomic classification criteria to distinguish true viral sequences from spurious alignments
+
+326   and other causes of false-positive viral read detection that can confound other viral sequence alignment
+
+327   algorithms19,33–35.
+
+
+328   Together, these findings indicate that LC is associated with specific gene expression reprogramming in
+
+329   colorectal tissue, particularly within epithelial, macrophage, fibroblast, and plasma cell populations, despite
+
+330   minimal changes in cellular composition and no definitive detection of SARS-CoV-2 reads by single-cell
+
+331   RNA sequencing.
+
+
+332   Colorectal single-cell T cell receptor (TCR) sequencing. Complementarity-Determining Region 3
+
+333   (CDR3) is the most hypervariable loop of the TCR and the primary determinant of T cell antigen specificity.
+
+334   CDR3 sequences were obtained from single-cell TCRseq data to determine TCR landscapes of SARS-
+
+335   CoV-2-associated sequences between LC and recovered groups. Fig 3c shows the frequencies of CDR3
+
+336   sequences that have some association with SARS-CoV-2 infection, including those with some level of
+
+337   confidence that the CDR3 region is elicited by SARS-CoV-2 antigens. We observed one LC participant who
+
+338   had a high number of one CDR3 sequence compared to the remaining participants, but this sequence was
+
+339   also identified in the pre-COVID-19 controls, although to a lesser extent (Fig 3c).
+
+
+[EXTRACTED PDF PAGE 15]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+340   Flow cytometric analysis of colorectal cells. To characterize immune-cell phenotypes and protein
+
+341   expression in colorectal tissue, we performed high-dimensional 27-plex spectral flow cytometry on
+
+342   collagenase-digested, thawed cryopreserved tissue from participants with LC and recovered controls,
+
+343   including cells isolated from the intraepithelial and laminal propria fractions. Samples were selected based
+
+344   on the availability of sufficient bulk cryopreserved tissue, while maximizing overlap with participants who
+
+345   were included in the scRNAseq experiments (Table S6). This panel was designed to phenotype γδT cells,
+
+346   CD8+ and CD4+ T cell memory subsets (naive, central memory, effector memory, terminally differentiated),
+
+347   T cell activation and immune checkpoint [PD-1] markers, IgA- an IgM-producing memory B/plasma cells,
+
+348   NK cells (immature cytokine producing, mature cytotoxic), classical and non-classical monocytes, and
+
+349   basophils (complete gating strategy outlined in Fig S6-8).
+
+
+350   Participants with LC had a significantly higher percentage of CD14+ classical monocytes in colorectal cells
+
+351   than recovered controls (p=0.036). We also observed a non-significant trend towards a higher percentage
+
+352   of PD1-expressing CD8+ T cells in the LC group (P=0.076; Fig 3d). We did not observe significant
+
+353   differences in the frequencies of memory B/plasma cells expressing IgA or other cell types in the flow
+
+354   panel.
+
+
+355   Single-cell spatial profiling (Xenium) of colorectal tissues. To visualize gene expression data across
+
+356   space, we developed a custom Xenium (10X) panel to perform spatial RNA profiling in FFPE sections of
+
+357   colorectal tissues from 4 LC and 2 recovered controls (participant demographics are found in Table S7, all
+
+358   transcripts in the panel are found in Table S8). The four LC samples (2 males, 2 females) were chosen
+
+359   based on the presence of detectable SARS-CoV-2 by any method and the availability of sufficient tissue for
+
+360   additional analyses. One male and one female recovered control were also selected as comparators. We
+
+361   modified a human pan-tissue off-the-shelf panel to include custom human and SARS-CoV-2, EBV, and
+
+362   CMV transcripts across multiple viral genomic regions. Unique single cell clusters were defined based on
+
+363   transcripts detected within each individual cell across the entire tissue. We mapped the tissue distribution
+
+364   of gene expression pathways identified from the scRNAseq analyses with single cell resolution.
+
+365   Specifically, Pathway Activity Scores (PAS) were calculated for each individual cell and visualized spatially
+
+366   in 2-dimensions grouped by each unique cell cluster. Fig 4 shows a representation of these pathway
+
+367   activity scores in macrophages, epithelial cells, and fibroblasts. We observed substantial biological
+
+
+[EXTRACTED PDF PAGE 16]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+368   heterogeneity within the LC group, but two participants had clearly different intensity of PAS differential
+
+369   regulation compared to recovered controls. Interestingly, areas of upregulated and downregulated pathway
+
+370   activity were broadly distributed across whole tissue sections and did not show focal localization to areas
+
+371   around sites of detectable viral RNA.
+
+
+372
+
+
+[EXTRACTED PDF PAGE 17]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+373   DISCUSSION
+
+
+374   In this study, we performed high-dimensional profiling of colorectal tissue and peripheral blood from a
+
+375   deeply characterized cohort of 44 people with Long COVID and 13 recovered controls. Using
+
+376   complementary sequencing-based, proteomic, and spatial detection methods, we observed that SARS-
+
+377   CoV-2 persistence is enriched in LC compared to recovered participants, with higher prevalence in tissue
+
+378   than in blood. Host immune response analyses from bulk tissue showed a marked decrease in gene
+
+379   transcriptional activity required for viral clearance. Single-cell analyses revealed robust upregulation of
+
+380   innate inflammatory pathways in macrophages, epithelial cells, and, to a lesser extent, fibroblasts,
+
+381   contrasting with a downregulation of lymphocyte signaling pathways and viral responses in plasma cells.
+
+382   Finally, spatial transcriptomic analyses demonstrated that upregulation of inflammatory signaling in
+
+383   macrophages, epithelial cells, and fibroblasts was distributed throughout the colorectal tissue, rather than
+
+384   localized to the site of viral persistence. Overall, these findings suggest that Long COVID is defined by a
+
+385   tissue-based transcriptional environment in which SARS-CoV-2 activates innate myeloid immune signaling,
+
+386   driving chronic inflammation while leading to dysregulation of pathways responsible for immune-mediated
+
+387   clearance of infected cells.
+
+
+388   A key advance of this study is the coexistence of sustained innate immune activation with attenuation of the
+
+389   adaptive immune pathways required for effective elimination of virus-containing cells. Across transcriptional
+
+390   and spatial analyses, macrophages, other myeloid populations, and fibroblasts exhibited programs
+
+391   consistent with ongoing viral sensing and inflammatory signaling, including activation of TLR-, RIG-I- and
+
+392   TNF-associated pathways. At the same time, pathways involved in phagocytosis, antigen processing and
+
+393   presentation, and cytotoxic lymphocyte function were broadly downregulated in bulk tissue analyses. These
+
+394   abnormalities occurred with relatively limited changes in overall tissue cellular composition, indicating an
+
+395   altered cellular state rather than broad changes in immune cell abundance. The resulting picture suggests
+
+396   an uncoordinated immune response in which inflammatory sensing remains active while the mechanisms
+
+397   needed to identify and eliminate the source of that stimulation are impaired.
+
+
+398   Although immune dysregulation represents the most consistent finding of this study, the relationship
+
+399   between these abnormalities and viral persistence remains unresolved. We detected SARS-CoV-2 RNA in
+
+400   colorectal tissue from 12 of 44 participants with LC and 1 of 13 recovered controls, indicating that
+
+
+[EXTRACTED PDF PAGE 18]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+401   detectable viral persistence is enriched in LC but is neither universal nor entirely specific to the condition.
+
+402   Importantly, the prevalence of viral persistence is likely underestimated in this study, given that (1) the
+
+403   extremely low abundance of viral RNA relative to host transcripts makes detection technically challenging,
+
+404   and (2) endoscopic colorectal biopsies sample only a minute fraction of the extensive gastrointestinal tract.
+
+405   Viral reservoirs may be distributed focally, intermittently, or preferentially in anatomical sites that were not
+
+406   sampled. More comprehensive sampling across different regions of the gastrointestinal tract will be
+
+407   required to define the true distribution of persistent viral material.
+
+
+408   The histological localization of the detected viral RNA and host immune responses provide additional
+
+409   biological context. Single- and double-stranded viral RNA were detected within colorectal epithelial cells,
+
+410   which undergo rapid turnover on the order of several days36. In the absence of a new infection, this
+
+411   observation is suggestive of ongoing viral replication or re-seeding of epithelial cells. We also detected
+
+412   double-stranded viral RNA within the lamina propria, which we have previously demonstrated to be
+
+413   localized within CD68+ myeloid immune cells12. In contrast, we were unable to reliably assess viral protein
+
+414   because currently available immunohistochemical assays lacked sufficient specificity for inclusion in this
+
+415   study. Overall, these findings suggest ongoing active viral activity in colorectal tissues months to years after
+
+416   most recent known infection, although we cannot exclude the possibility of more recent, subclinical
+
+417   infection leading to some of these observations.
+
+
+418   Regardless of the detection of SARS-CoV-2 RNA, several explanations could account for the striking
+
+419   features of tissue-based immunologic pathways observed in LC. One possibility is that persistent virus,
+
+420   even if not detected on biopsy, directly drives chronic innate immune activation. This hypothesis is
+
+421   consistent with the observed enrichment of viral sensing pathways in specific cell types (macrophages,
+
+422   epithelial cells, and fibroblasts). Our spatial transcriptomic analyses demonstrate that the host viral
+
+423   responses identified in LC extend well beyond discrete sites of viral persistence, encompassing
+
+424   widespread alterations across the intestinal tissue microenvironment. An alternative theory is that other
+
+425   pathophysiologic processes, perhaps related to the severity of the initial infection, may lead to a higher
+
+426   tissue viral burden, which initiates long term immune dysfunction independent of viral persistence. Between
+
+427   these two models, our observation that innate immune activation is sustained months to years after the
+
+428   most recent infection implies the ongoing presence of immune stimuli, i.e. persistent virus, even if it cannot
+
+
+[EXTRACTED PDF PAGE 19]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+429   be readily detected. However, we also note that despite anecdotes suggesting improvement in LC with
+
+430   antiviral therapy37–41, randomized trials employing small molecule antivirals or monoclonal antibodies to
+
+431   date have not demonstrated a clear benefit among those with broadly defined LC42–44.
+
+
+432   The specialized immune environment of the gastrointestinal tract may help explain how viral persistence
+
+433   can exist alongside ongoing inflammation and ineffective clearance. The gastrointestinal tract is a uniquely
+
+434   tolerogenic immune environment that restrains adaptive immune activation while maintaining barrier
+
+435   homeostasis through IgA-producing plasma cells and other regulatory populations45. Our findings raise the
+
+436   possibility that SARS-CoV-2 exploits, or is inadvertently protected by, this tolerogenic environment. SARS-
+
+437   CoV-2 has been shown to use syncytia formation during acute infection to evade interferon- and antibody-
+
+438   mediated antiviral activity in vitro and in vivo,46 raising the possibility that persistent infection may be further
+
+439   facilitated by cell-to-cell spread through syncytia, which could reduce immune recognition while continuing
+
+440   to trigger local innate inflammatory signals. Plasma-cell-associated programs and other local signals may
+
+441   limit the recruitment, activation, or effector function of cytotoxic T cells and natural killer cells, allowing
+
+442   virus-containing cells to persist despite continued innate immune sensing. Spatial analyses further suggest
+
+443   that macrophages and fibroblasts may act as important organizers of this inflammatory niche, coordinating
+
+444   persistent innate activation within the surrounding tissue. This interpretation remains hypothetical, as the
+
+445   present data cannot establish causation. Nevertheless, the co-occurrence of regulatory immune programs
+
+446   with impaired antigen presentation and cytotoxic responses is a plausible tissue context in which mucosal
+
+447   immune homeostasis may come at the cost of inability to achieve full viral clearance.
+
+
+448   Although recent blood-based studies have identified persistent antigenemia and immune dysregulation in
+
+449   LC15,21–30, our findings demonstrate that these biological processes are considerably more pronounced
+
+450   within the colorectal tissue microenvironment than in the blood. These observations suggest that key
+
+451   mechanisms of LC may be anatomically compartmentalized and only weakly reflected in the circulation.
+
+452   This has important implications for studies that rely exclusively on blood-based measurements, which may
+
+453   underestimate persistent viral activity or fail to capture the immune processes operating within affected
+
+454   tissues. The lack of concordance between tissue and blood findings here underscores the urgency of
+
+455   efforts to relate blood- and tissue- based findings and develop non-invasive, scalable, methodologies for
+
+456   LC diagnostics, which are now underway.
+
+
+[EXTRACTED PDF PAGE 20]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+457   At the same time, it remains unclear how localized gastrointestinal persistence and immune dysregulation
+
+458   would produce the multisystem manifestations of LC. Potential mechanisms by which this could occur
+
+459   include generation of circulating inflammatory mediators, microbial or viral products released through
+
+460   impaired barrier function47,48, or neural signaling through vagal afferents49,50. Alternatively, gastrointestinal
+
+461   persistence may represent one component of a broader, anatomically distributed reservoir rather than the
+
+462   primary source of systemic disease. Determining whether the gut directly drives distant organ dysfunction,
+
+463   contributes indirectly through systemic immune or neural signaling, or serves as a marker of persistence
+
+464   elsewhere will require longitudinal studies linking tissue findings to circulating mediators, barrier integrity,
+
+465   autonomic signaling and organ-specific outcomes.
+
+
+466   We did not identify robust associations between biological endotypes in the colorectal tissue and LC clinical
+
+467   phenotypes. Although the modest sample size limited power to detect such relationships, this disconnect
+
+468   has important implications for disease classification and clinical trial design. A shared tissue process may
+
+469   produce heterogeneous manifestations depending on host susceptibility, involvement of other organs, and
+
+470   downstream inflammatory pathways. Conversely, similar symptoms may arise from distinct biological
+
+471   mechanisms. The clinical phenotype may therefore be an unreliable surrogate to predict who might
+
+472   respond to a mechanism-specific intervention. Whether symptom-defined subgroups necessarily represent
+
+473   distinct biological entities remains an open question. As LC trials increasingly enroll or stratify participants
+
+474   according to pre-defined symptom clusters, our findings support also the consideration of approaches that
+
+475   enroll or stratify participants based on biomarkers of viral persistence, tissue inflammation, or immune
+
+476   dysfunction.
+
+
+477   Although single-therapeutic trials targeting viral persistence have to date been negative42–44, our finding of
+
+478   innate immune activation and impaired cytotoxic clearance in colorectal tissue regardless of the presence
+
+479   of viral detection provides a rationale for interventions that address both the reservoir and the tissue
+
+480   immune environment that allows it to persist. Antiviral therapy may suppress replication or reduce the
+
+481   production of immunostimulatory viral material, but could be insufficient if there exists a long-lived reservoir
+
+482   of virus-containing cells that are not maintained by active replication51. Conversely, nonspecific immune
+
+483   stimulation could intensify inflammation without restoring coordinated antiviral activity4. Rational treatment
+
+484   strategies may therefore require approaches that focus on boosting infected cell recognition and clearance,
+
+
+[EXTRACTED PDF PAGE 21]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+485   perhaps via immunotherapeutic strategies that seek to improve antigen presentation, cytotoxic T-cell
+
+486   activity, or natural killer-cell function. These findings also raise potential preventive implications. Earlier
+
+487   treatment of acute infection and prompt treatment or prevention of reinfection could reduce the
+
+488   establishment or replenishment of tissue reservoirs52, providing a mechanistic hypothesis for the observed
+
+489   benefit of trials of early antiviral treatment53–55 that could be tested in prospective trials to prevent post-
+
+490   acute consequences following SARS-CoV-2 infection.
+
+
+491   Strengths of this study include its relatively large cohort for an invasive tissue-based investigation, deep
+
+492   clinical characterization, systematic assessment of intervening infections, and paired analysis of colorectal
+
+493   tissue and peripheral blood. The inclusion of carefully characterized individuals who had recovered after
+
+494   COVID-19 was particularly informative, revealing that gastrointestinal viral persistence is enriched in LC but
+
+495   is not entirely specific to symptomatic illness, thereby allowing a more nuanced assessment of its biological
+
+496   significance. Several limitations should be considered. This was a cross-sectional study, precluding
+
+497   assessment of the temporal relationships among viral persistence, tissue immune dysregulation, and
+
+498   clinical illness. The sample size remained modest for analyses relating tissue endotypes to clinical
+
+499   phenotypes, and much larger studies will be needed to test whether such relationships exist. Sampling was
+
+500   restricted to the colorectum, and persistence may involve other gastrointestinal regions or organs – a
+
+501   negative colorectal biopsy cannot establish the absence of viral persistence elsewhere in the GI tract or
+
+502   body. Detection of viral RNA or protein does not prove replication-competent virus, and low viral abundance
+
+503   limited the yields from amplification and genomic sequencing. Heterogeneity in the timing, number and
+
+504   variants of previous infections may also have contributed to biological variability. Finally, the observational
+
+505   design cannot establish that gastrointestinal persistence causes the associated immune abnormalities or
+
+506   systemic illness, and the transcriptomics results require functional validation.
+
+
+507   In summary, this study supports a model of LC characterized by a distinct tissue immune environment with
+
+508   sustained innate immune activation and dysfunction consistent with ongoing viral persistence. Despite
+
+509   direct viral detection in only a subset of participants, we identified broadly distributed single-cell
+
+510   transcriptional responses across the tissue distinguishing LC from recovery. Our findings suggest the need
+
+511   for the field to shift toward understanding not just in whom persistence can be detected but also how
+
+512   persistence interacts with tissue immune regulation and how that interaction may contribute to chronic
+
+
+[EXTRACTED PDF PAGE 22]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+513   disease. The observation that tissue-based viral persistence also occurs in some recovered individuals
+
+514   further reinforces that persistence alone is unlikely to be solely responsible for LC, and that host immune
+
+515   responses may determine whether persistence is tolerated or progresses to a clinically apparent disease
+
+516   state. These findings provide rationale for ongoing efforts to assess antiviral strategies but also support
+
+517   therapeutic approaches that restore or redirect cytotoxic immune surveillance, or treatment combinations
+
+518   targeting both the persistent reservoir and tissue-based immune dysfunction. Ultimately, such interventional
+
+519   studies will be required to establish whether these processes are causally related to LC and whether
+
+520   targeting these mechanisms can prevent or treat the condition.
+
+
+521
+
+
+[EXTRACTED PDF PAGE 23]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+522   FOOTNOTES
+
+
+523   Author Contributions: JDK, JNM, SGD, CYC, MS, MJP, and TJH conceived and designed the study. BL,
+
+524   DM, JV, TD, JC, CYC, MJP, and TJH developed the methodology and performed formal analyses. BL, JV,
+
+525   AER, AT, LG, EV, UV, BAP, TRF, YF, ML, DR, MD, BA, JL, AL, NR, CBS, HNM, CW, NK, RT, SP, MT, ZT,
+
+526   ZL, GS, AF, NS, VK, EAF, RH, JDK, JNM, SGD, CYC, MS, MJP, and TJH conducted the investigation. Data
+
+527   curation was performed by JV, AER, AT, LG, EV, UV, BAP, TRF, YF, ML, DR, MD, BA, JL, AL, NR, CBS,
+
+528   HNM, NK, VS, RT, SP, MT, ZT, GS, AF, NZ, NS, VK, EAF, RH, JNM, MJP, and TJH. Resources were
+
+529   provided by AER, YF, ML, DR, MD, JL, RH, JDK, JNM, SGD, CYC, MS, MJP, and TJH. BL, DM, JV, TD,
+
+530   JC, and TJH developed software and computational tools. Validation was performed by BL, JV, and TJH.
+
+531   Visualization was performed by BL, DM, JV, AT, TD, JC, CYC, MJP, and TJH. EAF and RH managed
+
+532   project administration. Funding was acquired by SGD, MJP, and TJH. JNM, SGD, CYC, MS, MJP, and TJH
+
+533   supervised the study. BL, DM, JV, AER, TD, JC, MJP, and TJH wrote the original draft of the manuscript. All
+
+534   authors reviewed, edited, and approved the final manuscript.
+
+
+535   Funding: PolyBio Research Foundation, NIH Common Fund U01AT012993, NINDS R01NS136197, NIAID
+
+536   R01AI93318. Research reported in this was also supported by the UCSF-Bay Area Center for AIDS
+
+537   Research, an NIH-funded program under award number P30AI027763 which is supported by the following
+
+538   NIH Institutes and Centers: NIAID, NCI, NIDA, NICHD, NHLBI, NIA, NIMHD, NINR, NIDDK, NIDCR.
+
+
+539   Disclosures: MJP has received consulting fees from Gilead Sciences, AstraZeneca, BioVie, Apellis
+
+540   Pharmaceuticals, BioNTech, and TechImmune, travel support from Invivyd, and research support from
+
+541   Aerium Therapeutics, Shionogi, ImmunityBio, and Enanta Pharmaceuticals, outside the submitted work.
+
+542   TJH receives research support from Shionogi and ImmunityBio and has consulted for ImmunityBio and
+
+543   Roche.
+
+
+544   Acknowledgements: We acknowledge the study participants, their caregivers, and their medical
+
+545   providers. We also thank Elnaz Eilkhani for regulatory support; Viva Tai for her general coordination of the
+
+546   research program; the UCSF LIINC and RECOVER teams for participant referral, recruitment, and study
+
+547   coordination; the San Francisco General Hospital Gastroenterology nurses for their assistance with
+
+548   colorectal tissue collection and participant care; and the UCSF Specimen Processing and Banking
+
+
+[EXTRACTED PDF PAGE 24]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+549   Subcore, including Salman Mahboob and Billy Huang, for overseeing biospecimen processing and storage.
+
+550   We further acknowledge the clinical and procedural teams involved in colorectal tissue collection, as well
+
+551   as the laboratory and core-facility personnel who supported tissue processing, imaging, sequencing, flow
+
+552   cytometry, and transcriptomic analyses. We are grateful to Amy Proal from PolyBio Research Foundation
+
+553   for her advice and input on the project. CYC is a co-founder of Delve Bio and on the scientific advisory
+
+554   board for Delve Bio and Romix Biosciences; he also receives research support from Delve Bio and Abbott
+
+555   Laboratories, Inc. and is an inventor on US patent 11380421, “Pathogen detection using next-generation
+
+556   sequencing”, under which algorithms for taxonomic classification, filtering and pathogen detection are used
+
+557   by SURPI+ software.
+
+
+558
+
+559
+
+
+[EXTRACTED PDF PAGE 25]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+560   METHODS
+
+561   1. Participants
+
+562   1.1 LIINC Cohort
+
+
+563   Participants were enrolled in the University of California, San Francisco (UCSF)-based Long-term Impact of
+
+564   Infection with Novel Coronavirus (LIINC) study (NCT04362150), an ongoing prospective cohort
+
+565   investigating the long-term clinical and biological consequences of SARS-CoV-2 infection. Adults with
+
+566   documented SARS-CoV-2 infection confirmed by antigen or nucleic acid testing were eligible for enrollment
+
+567   at least 14 days after symptom onset. Participants underwent standardized study visits approximately
+
+568   every four months that include interviewer-administered assessments of symptoms, quality of life, medical
+
+569   history, additional SARS-CoV-2 infections, vaccination history, and peripheral blood collection. Participants
+
+570   were asked to rate their overall health in the preceding 7 days on a 100-point visual analog scale (VAS),
+
+571   with 0 representing the worst and 100 the best health they could imagine. Procedures have been
+
+572   previously described in detail56.
+
+
+573   Within LIINC, LC is defined as one or more new or worsened symptoms beginning after SARS-CoV-2
+
+574   infection, persisting for at least 3 months, and not better explained by an alternative diagnosis. This
+
+575   definition is consistent with established LC case definitions, including those developed by the World Health
+
+576   Organization13 and the National Academies of Sciences, Engineering, and Medicine57. Recovered controls
+
+577   were LIINC participants who reported resolution of symptoms attributable to COVID-19 following their
+
+578   SARS-CoV-2 infection.
+
+
+579   LIINC participants were screened for eligibility for the gastrointestinal tissue substudy. Screening included
+
+580   review of medical history and laboratory testing to exclude conditions associated with increased procedural
+
+581   risk, including clinically significant coagulopathy, thrombocytopenia (platelet count <100,000µl⁻¹),
+
+582   neutropenia, current anticoagulant use, or inability to temporarily discontinue aspirin or non-steroidal anti-
+
+583   inflammatory drugs according to the study protocol.
+
+
+584   In addition to participants in whom an initial analysis of colorectal biopsy specimens using RNAscope was
+
+585   reported12, several participants provided colorectal tissue in relation to their participation clinical trials within
+
+586   our research program44. In such cases, samples for this study were either obtained prior to baseline
+
+
+[EXTRACTED PDF PAGE 26]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+587   colorectal sampling in the clinical trial (n=17; i.e., a sample taken prior to pre- and post-intervention
+
+588   biopsies) or from baseline, pre-intervention timepoints (n=14); no post-intervention biopsies were included
+
+589   in this analysis. There was minimal scientific overlap with analyses performed in the clinical trial settings
+
+590   and the analyses reported in this manuscript.
+
+
+591   1.2 Descriptive statistics
+
+
+592   Descriptive statistics are reported for the demographics of the cohort. Continuous variables were compared
+
+593   using the Wilcoxon rank-sum test. Categorical variables were compared using two-sided Pearson's chi-
+
+594   square or Fisher's exact tests, as appropriate. A p-value <0.05 was considered statistically significant.
+
+
+595   Clinical correlates of detection were assessed by Binary logistic regression analyses performed using
+
+596   SPSS (vs 32, IBM) including the constant in the model.
+
+
+597   1.3 Colorectal biopsies
+
+
+598   Following informed consent and screening procedures, participants self-administered two saline enemas
+
+599   approximately 2h before the procedure. Participants of childbearing potential underwent urine pregnancy
+
+600   testing prior to tissue collection; those with a positive pregnancy test were excluded from the study
+
+601   procedure. Flexible sigmoidoscopy was performed, and random rectosigmoid mucosal biopsies were
+
+602   collected approximately 30cm from the anal verge using 3.7mm disposable biopsy forceps. Collected
+
+603   tissue was placed in pre-labeled tubes containing either RPMI with 15% fetal bovine serum (R15) media for
+
+604   immediate transport to the laboratory for cryopreservation, nucleic acid stabilization or flash freezing for
+
+605   subsequent cellular analyses or freshly prepared paraformaldehyde for histological and spatial analyses.
+
+606   Participants included in this analysis underwent flexible sigmoidoscopy between October 2020 and May
+
+607   2025.
+
+
+608   1.4 Tissue Processing
+
+
+609   Rectosigmoid biopsy samples collected in paraformaldehyde were fixed for approximately 24h,
+
+610   dehydrated, and subsequently paraffin embedded. Samples collected in tissue culture medium were
+
+611   transported to the processing laboratory at 4°C and processed within 1 h of collection. Tissue designated
+
+612   for cellular analyses was cryopreserved in fetal bovine serum containing 20% dimethyl sulfoxide and stored
+
+
+[EXTRACTED PDF PAGE 27]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+613   in liquid nitrogen according to previously described methods15. Processing procedures specific to individual
+
+614   downstream assays are described below. RNA was extracted from rectal tissue using the AllPrep
+
+615   DNA/RNA Mini Kit (QIAGEN® 80204) per manufacturer instructions.
+
+
+616   1.5 Blood and nasopharyngeal swab collection
+
+
+617   On the day of sigmoidoscopy, participants underwent peripheral blood collection. Blood was processed as
+
+618   serum, plasma, and cryopreserved PBMCs. In most cases, participants provided a nasal swab for SARS-
+
+619   CoV-2 PCR testing to confirm the absence of nasopharyngeal shedding or occult re-infection at the time of
+
+620   gut biopsy.
+
+
+621   1.6 Ethics
+
+
+622   The LIINC study and gastrointestinal tissue sub study were approved by the UCSF Institutional Review
+
+623   Board. All participants provided written informed consent for the parent LIINC study and the gastrointestinal
+
+624   tissue sub study.
+
+
+625   2. RNAscope in-situ hybridization (ISH)
+
+626   For the initial 5 participants with colorectal samples collected, a fluorescent ISH assay was used for in situ
+
+627   detection of viral RNA as previously described12. Given issues with autofluorescence and spectral overlap
+
+628   in this first experiment, we decided to implement a chromogenic ISH assay which was performed on
+
+629   samples from all study participants. The manual RNAscope® 2.5 HD Duplex assay (Advanced Cell
+
+630   Diagnostics, catalog no. 322430) was used to identify SARS-CoV-2 single-stranded spike RNA [probe-V-
+
+631   nCoV2019-S (catalog no. 848561)] and double-stranded orf1ab RNA [V-nCoV2019-orf1ab-sense (catalog
+
+632   no. 859151-C2)] in situ. Paraffin-embedded tissue blocks were sectioned at 5 μm and mounted onto
+
+633   SuperFrost Plus slides, which were stored in a desiccant chamber prior to staining. A minimum of three
+
+634   FFPE rectosigmoid tissue biopsies from each participant were used for RNAscope® experiments, along
+
+635   with comparative uninfected tissue, and were mounted on the same slide to control for batch effects from
+
+636   processing, staining, microscopy, and image analysis. Slides were baked in a dry air oven at 60°C for 1
+
+637   hour, deparaffinized twice in 100% xylene (5 min), and dehydrated twice in 100% ethanol (1 min). To block
+
+638   endogenous peroxidase activity, slides were incubated with hydrogen peroxide for 10 minutes. Next, heat-
+
+
+[EXTRACTED PDF PAGE 28]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+639   induced epitope retrieval was performed for 18 minutes at 100°C using Target Retrieval Reagent (ACDBio).
+
+640   Protease digestion was accomplished by treatment with Protease Plus solution (ACDBio) for 30 min at
+
+641   40°C. Hybridization was then performed with a duplex cocktail of probe-V-nCoV2019-S (catalog no.
+
+642   848561, 1:1 dilution) and probe-V-nCoV2019-orf1ab-sense (catalog no. 859151-C2, 1:50 dilution) for 2
+
+643   hours at 40°C. Following hybridization, amplifications one through ten, as well as detection of the red and
+
+644   green channels, were performed according to the manufacturer’s original protocol. Following detection of
+
+645   the green channel, slides were counterstained with Gill’s Hematoxylin I (StatLab, catalog no. HXGHE1LT,
+
+646   1:2 dilution), blued with .02% ammonia water (Thermo Scientific Chemicals, catalog no. 1336-21-6), and
+
+647   mounted using VectaMount Permanent Mounting Medium (H-5600-60).
+
+
+648   Images were captured using the Keyence BZ-X810. FFPE rectal tissues from pre-pandemic participants,
+
+649   as well as FFPE lung tissue from SARS-CoV-2 infected K18-hACE2 mice, were run as negative and
+
+650   positive controls, respectively. Sections from all FFPE blocks were also stained with a human
+
+651   housekeeping gene cocktail (POL2RA, PPIB) to assess block RNA integrity and assay performance.
+
+
+652   3. Immunohistochemistry (IHC)
+
+653   3.1 Spike protein IHC.
+
+
+654   FFPE rectal biopsy specimens (n=36) were sectioned at 6 μm. Sections were incubated at 60°C for 1 h,
+
+655   then deparaffinized in xylene and rehydrated through graded ethanol to water. Antigen retrieval was
+
+656   omitted because preliminary optimization resulted in introducing nonspecific background without an
+
+657   apparent improvement in specific signal. IHC was performed using the ImmPRESS Excel Amplified
+
+658   Polymer Staining Kit (MP-7602-15, Vector Laboratories), according to the user guide with modifications.
+
+659   Endogenous peroxidase activity was quenched by incubating sections with BLOXALL Blocking Solution for
+
+660   10 min at room temperature, followed by washing with PBS. Sections were then incubated with 2.5%
+
+661   normal horse serum for 20 min at room temperature to reduce nonspecific antibody binding. Without
+
+662   washing, sections were incubated overnight at 4°C with a mouse-derived anti-SARS-CoV-2 spike
+
+663   polyclonal antibody (75870-168, VWR INTERNATIONAL) diluted 1:10,000 in 1% BSA. The following day,
+
+664   sections were washed with PBS, incubated with the Amplifier antibody for 15 min at room temperature,
+
+665   washed with PBS, and then incubated with the ImmPRESS Polymer Reagent for 30 min at room
+
+
+[EXTRACTED PDF PAGE 29]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+666   temperature. After a PBS wash, immunoreactivity was visualized using ImmPACT DAB EqV substrate
+
+667   diluted to 1:10 in PBS for 2 min. The reaction was terminated by washing with PBS. Sections were
+
+668   counterstained with Harris modified hematoxylin diluted 1:1 with water, rinsed under running distilled water
+
+669   for 1.5 min, dehydrated through graded ethanol, cleared in xylene, and then mounted.
+
+
+670   4. Metagenomic next-generation sequencing (mNGS)
+
+671   4.1 Library preparation and sequencing
+
+672   Simultaneous reverse transcription of purified RNA, containing added (“spiked”) ERCC RNA internal
+
+673   controls (cat # 4456740, Invitrogen, Waltham, MA), and ribosomal RNA (rRNA) depletion were carried out
+
+674   using the NEBNext® Ultra™ II RNA First Strand Synthesis Module (cat #s E7771S/ E7771L, New England
+
+675   Biolabs, Ipswich, MA) and QIAseq FastSelect-rRNA HMR Kit (cat # 334385, Qiagen, Germantown, MD),
+
+676   respectively, followed by second strand cDNA synthesis using Sequenase™ Version 2.0 DNA Polymerase
+
+677   (cat # 70775Z1000UN, Thermo Fisher Scientific, Waltham, MA) as previously described19. The positive
+
+678   control for each run consisted of a previously described mixture of six representative organisms, including
+
+679   cytomegalovirus, spiked into buffer (Miller, et al., 2019). The negative control consisted of buffer spiked with
+
+680   T1 bacteriophage (DNA) and MS2 bacteriophage (RNA), which served as internal controls to verify
+
+681   detection of DNA and RNA viruses, respectively. The negative control consisted of T1 and M2 phages
+
+682   spiked into buffer. Complementary DNA (cDNA) was purified using NEBNext® Sample Purification Beads
+
+683   (cat # E7767L, New England Biolabs, Ipswich, MA) and end-repair was performed using the NEBNext®
+
+684   Ultra™ II RNA End Prep Module (cat #s E7771S/ E7771L, New England Biolabs, Ipswich, MA). Adaptor
+
+685   ligation, barcoding, and amplification (25 cycles) were performed using the NEBNext® Multiplex Oligos for
+
+686   Illumina kit (cat #’s E6440S/E6442S/E6444S/E6446S/ E6448S, New England Biolabs, Ipswich, MA) with
+
+687   additional cleanups also using NEBNext® Sample Purification Beads. Libraries were quantified and
+
+688   normalized using the Qubit dsDNA HS Assay (cat # Q32854, Thermo Fisher Scientific, Waltham, MA) on
+
+689   the Qubit Flex spectrophotometer (Thermo Fisher Scientific, Waltham, MA). Viral probe capture was
+
+690   carried out on separate normalized library pools using Twist Biosciences Standard Hybridization Solution
+
+691   v2 (SKU 104446, Twist Biosciences, South San Francisco, CA) and Comprehensive Viral Research Panel
+
+692   (SKU 103547, Twist Biosciences, South San Francisco, CA). DNA concentration was performed using the
+
+693   Alternate Pre-Hybridization DNA Concentration Protocol, which utilizes Twist DNA purification beads
+
+
+[EXTRACTED PDF PAGE 30]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+694   instead of a vacuum centrifuge. Final pooled libraries were sequenced as single-end reads on either the
+
+695   Illumina (San Diego, CA) NextSeq 550 using the Mid-Output or High-Output Kit (150 cycles) or the Illumina
+
+696   NovaSeq X using the 10B flow cell (300 cycles) to target depths of 1 million and 10-20 million reads per
+
+697   sample for libraries with and without viral probe capture, respectively.
+
+698   4.2 Bioinformatics
+
+
+699   The SURPI+ computational pipeline, run as a container (research configuration, v1.0.13) on a secure local
+
+700   server, was used for agnostic identification of viral sequences from mNGS data. Reads were preprocessed
+
+701   by adapter trimming and removal of low-complexity and low-quality sequences, followed by computational
+
+702   subtraction of human reads using the Scalable Nucleotide Alignment Program58 (SNAP) nucleotide aligner
+
+703   with a maximum edit distance of 6. The SNAP aligner was then used to identify viral reads by aligning the
+
+704   remaining reads against microbial reference sequences in the National Center for Biotechnology
+
+705   Information (NCBI) nucleotide (NT) database (March 2019, with inclusion of the SARS-CoV-2 WuHan-Hu-1
+
+706   genome) with a maximum edit distance of 16, followed by filtering and taxonomic classification of candidate
+
+707   viral hits34. Coverage maps were generated by automated mapping of SURPI+ -classified viral reads to the
+
+708   most likely reference genome. To identify sequence-divergent viruses, the pipelines used SPAdes
+
+709   (v3.15.4)59 and DIAMOND (v2.0.15)60, for de novo assembly of reads into contiguous sequences (contigs)
+
+710   and translated nucleotide sequence alignment for identification of sequence-divergent viruses, respectively.
+
+711   Reads from potential sequence-divergent viruses were identified uding DIAMOND alignment against
+
+712   reference viral sequences in the NCBI non-redundant (NR) protein database at an e-value cutoff of 10-1,
+
+713   with candidate viral hits filtered using a second SIAMOND search against the full NR protein database at
+
+714   an e-value cutoff of 10-1. No sequence-divergent viruses were detected in any of the study samples.
+
+
+715   Quality control metrics for the mNGS libraries were based on those previously established for
+
+716   cerebrospinal fluid19, and include a minimum of 5 million preprocessed reads per sample, >75% of data
+
+717   with quality score >30 (Q > 30), and successful detection of the 6 organisms, including cytomegalovirus, in
+
+718   the positive control sample run in parallel. A positive viral detection was defined as the presence of ≥3 non-
+
+719   overlapping viral reads or contigs aligning to the target viral genome.
+
+
+720   We used a customized nCounter Host Immune Response RNA expression panel (nanoString) to determine
+
+721   differential expression of 807 human host-viral response transcripts and viral transcripts across multiple
+
+
+[EXTRACTED PDF PAGE 31]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+722   genomic regions of SARS-CoV-2, SARS-CoV-1, and Epstein-Barr Virus (EBV). Pre-COVID-19
+
+723   rectosigmoid tissue samples were used to identify false-positive signal and determine thresholds of
+
+724   positivity of SARS-CoV-2 transcript quantitation in the post-COVID samples.
+
+
+725   5. nanoString nCounter targeted transcriptomics
+
+726   nanoString ROSALIND software was used to perform differential gene expression analyses between LC
+
+727   and recovered participants. This approach selects the optimal subset of housekeeping probes for
+
+728   normalization using the geNorm algorithm, as implemented in the Bioconductor package. Differential
+
+729   expression between two groups of samples was calculated using the Generalized Linear Model (GLM) for
+
+730   count data assuming a negative binomial distribution and utilized the raw data and estimates of noise and
+
+731   dispersion across all samples in the experiment to calculate fold-change and p-value for each gene. Prior
+
+732   to DEG analyses, ROSALIND was used to remove genes/probes from differential expression analysis if
+
+733   they were expressed near or at background levels and then to normalize raw data. First, geometric mean
+
+734   of the selected housekeeping genes was calculated for each sample followed by geometric mean
+
+735   calculations across all sample-specific geometric means to generate a global geometric mean. Next, the
+
+736   global geometric mean was divided by the sample-specific geometric mean for each sample to generate a
+
+737   normalization factor for each sample followed by raw counts multiplied by of each gene by its sample-
+
+738   specific normalization factor.
+
+
+739   6. Real-time PCR targeting the SARS-CoV-2 S1, and N regions
+
+740   Quantitative PCR assays were performed using Integrated DNA Technology’s (IDT) SARS-CoV-2 RUO
+
+741   qPCR Primer & Probe Kits for S1, N, and RDRP (housekeeping transcript) detection (catalog no.
+
+742   10006713, 10006804, 10006805, and 10006806). Positive controls consisted of fragments of human
+
+743   RPP30 and SARS-CoV-2 isolate Wuhan-Hu-1 (GenBank: NC_045512.2) provided in each IDT kit.
+
+744   Quantitative PCR was performed with TaqPath 1-Step RT-qPCR Master Mix with the following conditions:
+
+745   95 °C 2 min, 95 °C 3 sec, 55 °C 30 sec using the StepOnePlus Real-Time PCR System. SARS-CoV-2 RNA
+
+746   was considered detectable for cycle threshold (ct) values <40. Positive and non-template controls were run
+
+747   for all samples tested. Each sample was run in duplicate wells. Spike qPCR was also performed on RNA
+
+748   extracted from cryopreserved rectal tissue pieces using Thermo Fisher’s single-tube TaqMan Microbe
+
+
+[EXTRACTED PDF PAGE 32]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+749   Detection SARS-CoV-2 S gene Assay (catalogue no. A50137, Assay ID Vi07918636_s1) to detect the S1
+
+750   domain of the spike protein. Thermo Fisher’s Comprehensive Microbiota Control (catalogue no. A50832), a
+
+751   multi-target plasmid pool containing the sequences for the S gene-specific assay, was used as a positive
+
+752   control. Quantitative PCR was run using TaqPath 1-Step RT-qPCR Master Mix with the following
+
+753   conditions: 50°C 2 min, 95°C 20 sec, 95°C 1 sec, 60°C 20 sec using the StepOnePlus Real-Time PCR
+
+754   System. SARS-CoV-2 RNA was considered detectable for cycle threshold (ct) values <40. Positive controls
+
+755   were run for all samples tested.
+
+
+756   7. Meso Scale Discovery (MSD) antigen detection
+
+757   Electrochemiluminescence immunoassays (S-PLEX SARS-CoV-2 Spike Kit & S-PLEX SARS-CoV-2 N Kit)
+
+758   were utilized to measure SARS-CoV-2 Spike and SARS-CoV-2 nucleocapsid in EDTA plasma from LIINC
+
+759   study participants. These S-PLEX assays have similar Recommended Protocols: (I) incubating (1 hour) the
+
+760   biotinylated antibody in the washed (three times, 150µL/well, gently tap all sides) S-PLEX 96-Well
+
+761   SECTOR or QuickPlex Plates that are streptavidin-coated, (II) incubating (1.5 hours) an equal volume
+
+762   (25µL) of sample/calibrator and Blocking Solution after washing the plate, (III) adding the TURBO-BOOST
+
+763   detection antibody solution after washing the plate then incubating (1 hour), (IV) incubating (30 mins) the
+
+764   washed plate with the MSD enhance solution, and (V) incubating (1 hour) the washed (three times,
+
+765   150µL/well, gently tap all sides) plate with the TURBO-TAG detection solution. (VI) To detect the TURBO-
+
+766   TAG solution, 150µL/well of MSD GOLD Read Buffer B was added to a washed (three times) plate and
+
+767   read on an MSD reader (MESO QuickPlex SQ instrument). All incubations were performed on a plate
+
+768   shaker (700 rpm) at room temperature, with the exception of the TURBO-TAG incubation, which was
+
+769   completed on a Jitterbug at 27°C. For the N Kit, the Calibrator dilutions in (II) were prepared using Diluent
+
+770   61 instead of Blocking Solution. All washes (performed manually) consisted of 2 plate washes with 150
+
+771   µL/well per wash, followed by gentle tapping.
+
+
+772   Spike positivity was defined using an empirical background-based threshold on the MSD assay. The
+
+773   maximum calculated concentration among samples classified as below the detection range was used to
+
+774   estimate background signal. Samples were considered positive if their calculated concentration exceeded
+
+775   five times this background value (≥5 × the maximum below-detection-range concentration).
+
+
+[EXTRACTED PDF PAGE 33]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+776   8. Bulk-RNA sequencing
+
+777   8.1 Library and data preparation
+
+
+778   RNA libraries, next-generation Illumina sequencing, quality control analysis, trimming and alignment were
+
+779   performed by Genewiz (Azenta). Briefly, following oligo dT enrichment, fragmentation and random priming,
+
+780   cDNA syntheses were completed. End repair, 5′ phosphorylation and dA-tailing were performed, followed
+
+781   by adaptor ligation, PCR enrichment and sequencing on an Illumina HiSeq platform using PE150 (paired-
+
+782   end sequencing, 150bp for reads 1 and 2). Raw reads were trimmed using Trimmomatic (version 0.36) to
+
+783   remove adapter sequences and poor-quality reads. Trimmed reads were mapped to Homo sapiens
+
+784   GRCh37 using star aligner (version 2.5.2b)61.
+
+
+785   8.2 Data processing
+
+
+786   Data was processed using nf-core/rnaseq v3.19.062 of the nf-core collection of workflows63, utilizing
+
+787   reproducible software environments from the Bioconda64 and Biocontainers65. The pipeline was executed
+
+788   with Nextflow v25.04.663. The sequence alignments were performed to a custom reference made up
+
+789   of human genome build hg38, HIV HIV1B and SARS-CoV-2 2018_SARS-CoV-2-wuhan-hu-1 sequences.
+
+790   The data were processed in two batches with a subset of samples in the second batch derived from the
+
+791   first batch. These repeated samples were reprocessed from the library preparation stage. Trim-galore66
+
+792   was used to remove contaminated adapters and low-quality regions and the sequence quality was
+
+793   calculated and controlled with FastQC67. The sequencing reads were aligned to the custom reference using
+
+794   STAR61, the transcript levels quantified using Salmon68 and summarized to gene-level counts using
+
+795   tximport69.
+
+
+796   Raw gene counts were assembled into a DGEList object using edgeR70 with associated gene and sample
+
+797   annotation. Low-expression genes were removed, retaining only genes with counts per million (CPM) > 0.5
+
+798   in at least 2 samples. Log2-CPM values were computed for the full filtered dataset, and principal
+
+799   component analysis (PCA) was performed on the 2,000 most variable genes (by row variance) to assess
+
+800   overall sample structure, batch effects, and outliers. Samples with extreme PC1 scores (< −10) were
+
+801   flagged and removed as outliers. PCA was regenerated on the outlier-excluded dataset and visualized by
+
+802   sequencing batch, matched-sample identity, DNA/RNA extraction batch, self-reported race/ethnicity, and
+
+
+[EXTRACTED PDF PAGE 34]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+803   sex to screen for technical or demographic confounding. Samples separated by their processing batch on
+
+804   the PCA plot.
+
+
+805   Batch-associated technical variation was estimated and corrected using RUVSeq71. Raw filtered counts
+
+806   were loaded into a SeqExpressionSet, upper-quartile between-lane normalization was applied. A set of
+
+807   empirical negative-control genes (the 2,000 genes with the lowest mean coefficient of variation, averaged
+
+808   across the two batches) was used to estimate one factor of unwanted variation (RUVg, k = 1). PCA plots
+
+809   before and after RUVSeq correction were generated and colored by batch, matched-sample identity, sex,
+
+810   race/ethnicity, and extraction batch to confirm that batch-associated structure was reduced with this choice
+
+811   of one factor of unwanted variation.
+
+
+812   8.3 Differential gene expression and gene set enrichment analysis
+
+
+813   Differential gene expression was tested using edgeR's quasi-likelihood negative binomial generalized linear
+
+814   model (GLM) framework, implemented per pairwise condition comparison. The design matrix modeled
+
+815   condition, the RUVSeq-derived factor of unwanted variation as a covariate, and sex. Differentially
+
+816   expressed genes (DEGs) were defined using an FDR threshold of 0.05 and an absolute log2 fold-change
+
+817   threshold of 0.25 (or 1, for selected downstream visualizations). Volcano plots showing the results of these
+
+818   association analyses were generated using the EnhancedVolcano bioconductor package72.
+
+
+819   For comparisons yielding more than 10 DEGs (FDR < 0.05, |log2FC| > 0.25), functional enrichment was
+
+820   performed using clusterProfiler73 using Over-representation analysis (ORA) and Gene set enrichment
+
+821   analysis (GSEA). Gene symbols were mapped to Entrez IDs. DEGs (filtered at the same FDR and fold-
+
+822   change thresholds) were tested for enrichment using against custom term-to-gene mapping databases
+
+823   (GO74, Hallmark gene sets75,76) and KEGG pathways77–79 using the set of all expressed genes (non-zero
+
+824   counts across samples) as the statistical background/universe. All tested genes were ranked by a signed
+
+825   statistic (sign of log2 fold change × −log10[nominal p-value]) and analyzed with clusterProfiler::GSEA
+
+826   against the same term databases (minimum gene set size 5, maximum 500). Enrichment results were
+
+827   exported as tables (CSV) and visualized as bar plots, dot plots, and (for GSEA) ridge plots per database,
+
+828   with pathway descriptions truncated for display.
+
+
+[EXTRACTED PDF PAGE 35]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+829   Batch-corrected normalized counts (RUVSeq output, log2-transformed) were mean-centered per gene and
+
+830   Winsorized at ±1 for visualization. The union of DEGs (FDR < 0.05) across all pairwise comparisons was
+
+831   used to define a gene set for heatmap display. Genes and samples were independently clustered by k-
+
+832   means (row k = 8, column k = 5 for the full DEG heatmap; row/column k = 3 for a top-N DEG heatmap
+
+833   restricted to the top 50 genes per comparison, ranked by p-value and filtered at FDR < 0.05 and |log2FC| >
+
+834   1), and results were visualized as static heatmaps (using pheatmap80) ordered by cluster membership,
+
+835   annotated by symptom-category membership, using a blue–white–red diverging color scale. Gene clusters
+
+836   from the k-means row clustering were additionally each submitted to ORA (as described above) to identify
+
+837   cluster-specific enriched pathways.
+
+
+838   Using the RUV-normalized, log2-transformed expression matrix restricted to a comparison of interest
+
+839   (LC≥1 vs. recovered), a signed gene co-expression network was constructed using the WGCNA package81.
+
+840   Genes and samples were quality-filtered using goodSamplesGenes. A soft-thresholding power was
+
+841   selected via pickSoftThreshold (powers 1–20, signed network) to approximate scale-free topology, and
+
+842   hierarchical clustering of samples (average linkage, Euclidean distance) was used to inspect for additional
+
+843   outliers. Network construction and module detection were performed using blockwiseModules (signed
+
+844   TOM, minimum module size = 30, module merge height = 0.35, maximum block size = 8,000 genes).
+
+845   Module eigengenes were computed (moduleEigengenes, ordered via orderMEs) and merged with sample
+
+846   metadata (condition, sex, batch). Differential module expression between conditions was tested using
+
+847   limma (lmFit/contrasts.fit/eBayes on module eigengenes), with contrasts and BH-adjusted p-values
+
+848   reported per module. Gene-module membership (kME, via signedKME) was used to rank genes within
+
+849   each module, and gene set enrichment analysis was performed against Hallmark, GO, WikiPathways, and
+
+850   PFOCR gene sets using fgsea82, with Ensembl-to-gene-symbol mapping via org.Hs.eg.db.
+
+
+851   9. OLINK plasma proteomics
+
+852   Plasma proteomics was performed using the Olink® Reveal platform, which uses next-generation
+
+853   sequencing (NGS) following their proximity extension assay (PEA). The workflow was completed according
+
+854   to the Olink™ Reveal Laboratory Instructions. The plasma samples and controls (4µL each) were diluted
+
+855   with Sample Buffer and incubated overnight (19 hours) in the Reveal Incubation Plate for antibody binding.
+
+
+[EXTRACTED PDF PAGE 36]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+856   The PCR Mix is then added to the Reveal Incubation Plate and placed into the thermocycler with the
+
+857   respective PCR Protocol initiated. These steps hybridize the oligonucleotides attached to the antibodies,
+
+858   allowing a unique sequence to be generated for each target protein. The library was purified using AMPure
+
+859   XP magnetic beads (Beckman Coulter). After illumina sequencing, ngs2counts (v6.2.0, Olink Proteomics)
+
+860   was used to generate protein levels expressed as NPX values, and NPX™ Map software (Olink
+
+861   Proteomics) was used to for plate normalization.
+
+
+862   Normalized data were analyzed in R version 4.5.2. Differential protein abundance was assessed separately
+
+863   for each clinical phenotype (LC1, LC5, fatigue, taste/smell, neurologic symptoms, cardiopulmonary
+
+864   symptoms, gastrointestinal symptoms, and post-exertional malaise) by comparing phenotype-positive
+
+865   participants with recovered (R) controls. Proteins with insufficient data (<5 non-missing observations) were
+
+866   excluded before analysis. Differential abundance was evaluated using linear models with empirical Bayes
+
+867   moderation implemented in limma83, and p values were adjusted for multiple testing using the Benjamini-
+
+868   Hochberg false discovery rate (FDR) method. To identify enriched biological pathways, proteins were
+
+869   ranked by signed statistical significance (sign[log2 fold change] × −log10[P value]) and subjected to
+
+870   preranked Gene Set Enrichment Analysis (GSEA) using clusterProfiler84 and the MSigDB85 Hallmark gene
+
+871   sets.
+
+
+872   10. Single cell RNA- and T cell receptor- (TCR) sequencing
+
+873   10.1     Library Preparation and data processing
+
+
+874   Droplet-based scRNA-seq libraries were prepared using the 10x GEM-X Single Cell 5’ GEX and TCR for
+
+875   16 frozen samples according to the manufacturer’s protocol. Libraries were sequenced at the Gladstone
+
+876   Institute Genomic Core using an Illumina NextSeq platform.
+
+
+877   The fastq files were aligned to the 10x Genomics a customized version of the pre-built GRCh38 reference
+
+878   genome including HIV and SARS-CoV-2 genes using the 10x Genomics Cell Ranger v.8.0.0 count pipeline
+
+879   including introns86. The 10x Genomics Cell Ranger v.8.0.0 vdj pipeline (chain = TR) was used to
+
+880   reconstructs full-length V(D)J immune receptor sequences (contigs) for each TRA and TRB chain from
+
+881   each individual immune cell for downstream integration and visualization with gene counts. The raw count
+
+882   matrices generated by the Cell Ranger count pipeline were used as input into CellBender87 to adjust counts
+
+
+[EXTRACTED PDF PAGE 37]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+883   for ambient RNA contamination; expected cells were chosen for each sample after inspecting the barcode
+
+884   rank plots. The R package DropletUtils v1.20.088,89 barcodeRanks function was used to identify the number
+
+885   of expected cells and the emptyDrops function was used to identify the empty droplet plateau. Following
+
+886   ambient RNA removal, each filtered count matrix was pre-processed as a Seurat v5.2.190 object. The top
+
+887   1% of cells per sample with a high number of unique genes and cells with≤200 unique genes. After
+
+888   observing a high proportion of mitochondrial genes, the cellswith ≥25% mitochondrial genes were filtered
+
+889   out. DoubletFinder91 was run with expected doublet formation rate to account for droplets containing more
+
+890   than one cell. Post quality control, individual Seurat objects were merged into a single Seurat object.
+
+891   Normalization and variance stabilization were performed using sctransform v292 selecting 15 principal
+
+892   components. Biological and technical variables were visualized using Seurat’s DimPlot function to assess
+
+893   the presence of batch effects in UMAPs. No cellular barcodes showing HIV and/or SARS-CoV-2 counts > 0
+
+894   were detected.
+
+
+895   10.2     Clustering and cell type annotation
+
+
+896   After excluding the highly expressed mitochondrial and TRC genes from the Variables Features list, the
+
+897   optimal clustering resolution parameters were determined using Random Forests93 and a silhouette score-
+
+898   based assessment of clustering validity and subject-wise cross-validation across multiple resolution
+
+899   parameters (0.02–1.2). This procedure is described in greater detail by George et al. 2022 and
+
+900   implemented in the clustOpt R package94. Graph-based clustering was performed using the Seurat v5.2.1
+
+901   functions FindNeighbors and FindClusters using the Louvain algorithm setting the optimal resolution to
+
+902   0.08 and using 15 principal components resulted in 13 distinct clusters. Marker genes for each cluster were
+
+903   identified using Seurat’s FindAllMarkers function with the Wilcoxon rank-sum test (minimum percentage of
+
+904   cells expressing a marker: 25%) Cell types were assigned to each cluster by providing the FindAllMarkers
+
+905   results for each cluster to cellKB online tool [ref 10], with gut wall and gut lymphoid tissue-specific genes
+
+906   sets. After annotation, sample 7425 specific-cluster 5 was excluded from the downstream analyses.
+
+
+907   10.3     Cell composition association with phenotype.
+
+
+908   Associations between cell type composition and phenotype (“Pre-COVID-19”,““Long-COVID”, “Recovered”)
+
+909   were assessed using the LODopt package95. LODopt estimates changes in absolute cell type composition
+
+
+[EXTRACTED PDF PAGE 38]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+910   while accounting for the compositional nature of single-cell data through log-odds ratio optimization. Cell
+
+911   counts were aggregated by cluster and sample. The method uses a generalized linear mixed-effects model
+
+912   (GLMM) framework with phenotype “Long-COVID” as the predictor variable and “Recovered” as the
+
+913   reference level. Normalization factors were optimized to minimize bias in log-odds ratio estimates.
+
+914   Statistical significance was assessed at p < 0.05.
+
+
+915   10.4     TCR and scRNAseq data integration.
+
+
+916   The sample-specific filtered contig annotations were integrated in Seurat object using combine TCR
+
+917   function implemented in scRepertoire96. The 2025 list of SARS-CoV-2 specific epitope were downloaded
+
+918   from VDJdb [vdjdb.cdr3.net]. Cellular barcodes expressing low to high confidence SARS-CoV-2 CDR3
+
+919   sequences (score >= 1) and high confidence (score > 2) were tagged in the Seurat object. Dimensional
+
+920   plots showing the distribution of entire repertoire of TCR, the low to high and high confidence SARS-CoV-2
+
+921   TCR by phenotype were generated.
+
+
+922   10.5     Pseudobulk differential expression (DE)
+
+
+923   Pseudobulk DE analysis was performed using the muscat R package97. Raw gene counts were aggregated
+
+924   across cells within each sample and cluster to generate a pseudo-bulked expression matrix. Only clusters
+
+925   with a median of at least 10 cells per sample were retained for downstream analysis. Differential
+
+926   expression was evaluated for phenotype as the sole predictor using the pbDS function from muscat with
+
+927   the edgeR method70. Design matrices included phenotype as the predictor variable. The comparisons of
+
+928   interest were (1) “Pre-COVID” vs ’Post-COVID” (combining “Long-COVID” and “Recovered”), and (2) “Long
+
+929   COVID” vs “Recovered”. The min_cells parameter in pbDS was set to 3 to ensure that each pseudobulk
+
+930   sample contained at least three cells. The pvalue were adjusted for multiple test comparison using BH
+
+931   method. The Seurat object was subset to extract the list of nCounter genes. The analyses was performed
+
+932   as above and adjusted for multiple comparisons. Differentially expressed genes were visualized using
+
+933   EnhancedVolcano R package72.
+
+
+934   10.6     Gene set enrichment analysis (GSEA)
+
+
+935   Differentially expressed genes (p-value < 0.0.5 and absolute log₂ fold change > 0.25) from the two
+
+936   comparisons were used for over-representation analysis (ORA) using the clusterProfiler package73. For
+
+
+[EXTRACTED PDF PAGE 39]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+937   GSEA, all genes were ranked by sign(log2FC) × –log₁₀(p-value) without filtering. Gene symbols were
+
+938   mapped to Entrez IDs using the bitr function from clusterProfiler. Enrichment analyses were performed
+
+939   using Gene Ontology Biological Processes74,98, KEGG99, WikiPathways100, and PFOCR101 databases with
+
+940   minimum and maximum gene set sizes of 5 and 500, respectively
+
+
+941   11. 27-plex Flow Cytometry
+
+942   The phenotype of GALT cells was characterized by flow cytometry using Cytek 25-plex
+
+943   immunophenotyping panel (Cytek Biosciences) with a modification by adding goat F(ab')2 anti-human IgA-
+
+944   Biotin (Southern Biotech) and BUV395 Streptavidin (BD Biosciences). During the panel development, each
+
+945   antibody utilized in the panel was titrated using PBMC to optimize concentration. Fluorescent minus one
+
+946   (FMO) staining for IgA was used to determine baseline expression level.
+
+
+947   GALT cells were stained with Zombie UV dye in PBS for 10 minutes at 25°C for live-cell gating followed by
+
+948   incubation with True-Stain Monocyte BlockerTM (Biolegend) for 10 min before adding surface staining
+
+949   markers in PBS+1%FBS with Brilliant Stain Buffer Plus (BD Biosciences) in a total volume of 75 ml for 20
+
+950   minutes at 25°C according to the manufacturer’s protocol. Following surface staining, samples were
+
+951   resuspended in PBS+1%PFA and stored at 4°C before acquiring on a Cytek 5L Aurora (Cytek Biosciences,
+
+952   Fremont, CA, USA) using SpectroFlo (v3.0.3). Compbead anti-mouse, -rat and -hamster particles (BD
+
+953   Biosciences) were stained as reference controls for unmixing except that heat-killed PBMCs were used as
+
+954   a Zombie UV staining unmixing reference. For each patient sample, one unstained control tube was
+
+955   prepared for autofluorescence reduction.
+
+
+956   Prior to data acquisition, instrument setup and quality control (QC) procedures were performed according
+
+957   to the manufacturer's recommendations. Data were acquired using the Cytek 25-color Immunoprofiling
+
+958   Assay (Cytek DOC-00300 Rev. B). Approximately 0.5 × 10 events were collected per sample. Single-
+
+959   stained BD™ CompBeads and PBMC controls were acquired with the unmixing matrix, and
+
+960   autofluorescence extraction was performed using SpectroFlo (v3.0.3) with the recommended reference
+
+961   controls (Table S9). Multicolor samples were subsequently acquired using the live unmixing function.
+
+962   Spillover adjustments were applied, as needed, to correct unmixing errors according to Cytek's
+
+963   recommendations.
+
+
+[EXTRACTED PDF PAGE 40]
+      bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+964   Flow cytometry data were analyzed using FlowJo software (v10.10.1; BD Life Sciences). Gating strategies
+
+965   are shown in Fig. S6-8. Population frequencies were exported for downstream statistical analysis and
+
+966   visualization in GraphPad Prism.
+
+
+967   12. Xenium Digital Spatial Profiling (DSP)
+
+968   12.1     Library preparation
+
+
+969   10X Genomics Xenium In-Situ Gene Expression assay was performed according to the manufacturer’s
+
+970   protocol using a human pan-tissue commercial base panel with 100 additional human and viral transcripts
+
+971   including extended colorectal tissue- and immune-related transcripts including SARS-CoV-2 RNA, EBV and
+
+972   CMV as in Table S8. Briefly, 5 um FFPE sections were mounted on Xenium slides and deparaffinized and
+
+973   decrosslinked. Next, slides were incubated overnight with the Xenium Human Colon Gene Expression
+
+974   Panel (10X Genomics, 1000642) and a custom add-on gene panel. Following probe hybridization, slides
+
+975   were treated with a post-hybridization wash, followed by ligation, amplification, and a post-amplification
+
+976   wash. Next, slides were incubated overnight with the multi-tissue cell segmentation stain mix. Finally,
+
+977   autofluorescence quenching and nuclei staining were performed. Following assay completion, slides were
+
+978   transferred to PBS-T and immediately scanned on the Xenium Analyzer. H&E staining was performed after
+
+979   Xenium Analyzer run.
+
+
+980   12.2     Cell segmentation
+
+
+981   Individual cell segmentation was determined using microscopic images of nuclear material,
+
+982   cytoplasmic RNA and cell wall staining from 5 µm tissue sections on the Xenium Explorer platform.
+
+983   Transcript counts from the Xenium run and spatial coordinates were then exported for further analysis in
+
+984   Python
+
+
+985   12.3     Clustering
+
+
+986   To generate robust and reproducible cell clusters, we employed negative binomial count splitting to partition
+
+987   the raw count matrix into statistically independent training and testing datasets, allowing cluster stability to
+
+988   be evaluated without introducing information leakage between model training and validation102.
+
+
+989   Gene expression counts were modeled as:
+
+
+[EXTRACTED PDF PAGE 41]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+ 990                                                                          ~  ,                                                              (1)
+
+
+ 991   where bj represents the gene-specific dispersion parameter. Independent count matrices were generated
+
+ 992   through Dirichlet–Multinomial thinning, such that
+
+
+ 993                                                       
+                                                                   |             ~    ,           , 1    
+                                                                                                                                                     (2)
+
+
+ 994   Because the true dispersion parameters were unknown, they were estimated for each gene using the
+
+ 995   method of moments,
+
+                                                                                             మ
+                                                                           
+                                                                                     ೕ
+ 996                                                                                                                                                  (3)
+                                                                                      ೕ ೕ ,
+
+
+
+
+ 997   The raw counts were then partitioned into 60% training data and 40% testing data. Given the large dataset
+
+ 998   size (277,202 cells), this allocation provided sufficient training data for model fitting while preserving an
+
+ 999   independent test set for validation.
+
+
+1000   The training data were used to fit an scVI model for dimensionality reduction and latent representation
+
+1001   learning103. The model consisted of two hidden layers with a 30-dimensional latent space and incorporated
+
+1002   plate information to correct for batch effects. A nearest-neighbor graph was then constructed using a
+
+1003   neighborhood size of 40, followed by UMAP for two-dimensional visualization104–106. The testing data were
+
+1004   projected into the pretrained scVI latent space without further model training.
+
+
+1005   Leiden clustering was performed independently on both the training and testing latent representations
+
+1006   across multiple resolution parameters107–109. Cluster agreement between the corresponding training and
+
+1007   testing cells was evaluated using the Adjusted Rand Index (ARI). The optimal clustering was obtained at a
+
+1008   Leiden resolution of 0.32 (ARI = 0.344). This parameter was subsequently applied to the complete dataset,
+
+1009   resulting in the final set of nine clusters.
+
+
+1010   12.4     Cell type annotation
+
+
+1011   Cell type annotation was performed using the clusters identified in the previous analysis. Cluster identities
+
+1012   were assigned by integrating multiple sources of evidence, including spatial localization, scVI differential
+
+1013   expression analysis, Scanpy differential expression rankings, and cluster-specific marker genes.
+
+
+1014   12.5     Pathway enrichment activity scores
+
+
+[EXTRACTED PDF PAGE 42]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1015   Pathway enrichment analysis was performed to identify biological pathways differentially represented
+
+1016   between LC and control groups within each annotated cell type.
+
+
+1017   Gene enrichment analysis was performed using the decoupler Python package on cell-area-normalized,
+
+1018   log-transformed data110. Pathway activities were inferred using the Univariate Linear Model (ULM) method
+
+1019   with PROGENy, MSigDB, KEGG, Hallmark, and CytoSig gene sets [10–12]76,111,112.
+
+
+1020   Pathways with fewer than five overlapping gene targets were excluded. Because the dataset contained
+
+1021   only 477 measured genes, pathway genes were not weighted according to lfcmean. Pathway activities
+
+1022   were ranked using a t-test with overestimated variance, producing adjusted p-values and mean-change
+
+1023   statistics.
+
+
+1024
+
+
+[EXTRACTED PDF PAGE 43]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1025   REFERENCES
+
+1026   1.       Ely, E. W., Brown, L. M. & Fineberg, H. V. Long Covid Defined. New England Journal of Medicine
+
+1027   391, 1746–1753 (2024).
+
+
+1028   2.       Davis, H. E. et al. Characterizing long COVID in an international cohort: 7 months of symptoms and
+
+1029   their impact. EClinicalMedicine 38, 101019 (2021).
+
+
+1030   3.       Davis, H. E., McCorkell, L., Vogel, J. M. & Topol, E. J. Long COVID: major findings, mechanisms
+
+1031   and recommendations. Nat Rev Microbiol 21, 133–146 (2023).
+
+
+1032   4.       Peluso, M. J. & Deeks, S. G. Mechanisms of long COVID and the path toward therapeutics. Cell
+
+1033   187, 5500–5529 (2024).
+
+
+1034   5.       Greenhalgh, T., Sivan, M., Perlowski, A. & Nikolich, J. Ž. Long COVID: a clinical update. The Lancet
+
+1035   404, 707–724 (2024).
+
+
+1036   6.       Proal, A. D. et al. SARS-CoV-2 reservoir in post-acute sequelae of COVID-19 (PASC). Nat Immunol
+
+1037   24, 1616–1627 (2023).
+
+
+1038   7.       Zuo, W. et al. The persistence of SARS-CoV-2 in tissues and its association with long COVID
+
+1039   symptoms: a cross-sectional cohort study in China. Lancet Infect Dis 24, 845–855 (2024).
+
+
+1040   8.       Cheung, C. C. L. et al. Residual SARS-CoV-2 viral antigens detected in GI and hepatic tissues from
+
+1041   five recovered patients with COVID-19. Gut 71, 226–229 (2022).
+
+
+1042   9.       Gaebler, C. et al. Evolution of antibody immunity to SARS-CoV-2. Nature 591, 639–644 (2021).
+
+
+1043   10.      Hany, M. et al. Lingering SARS-CoV-2 in Gastric and Gallbladder Tissues of Patients with Previous
+
+1044   COVID-19 Infection Undergoing Bariatric Surgery. Obes Surg 33, 139–148 (2023).
+
+
+1045   11.      Stein, S. R. et al. SARS-CoV-2 infection and persistence in the human body and brain at autopsy.
+
+1046   Nature 612, 758–763 (2022).
+
+
+1047   12.      Peluso, M. J. et al. Tissue-based T cell activation and viral RNA persist for up to 2 years after
+
+1048   SARS-CoV-2 infection. Sci Transl Med 16, eadk3295 (2024).
+
+
+[EXTRACTED PDF PAGE 44]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1049   13.       Soriano, J. B. et al. A clinical case definition of post-COVID-19 condition by a Delphi consensus.
+
+1050   Lancet Infect Dis 22, e102–e107 (2022).
+
+
+1051   14.       Peluso, M. J. et al. Chronic viral coinfections differentially affect the likelihood of developing long
+
+1052   COVID. J Clin Invest 133, e163669 (2023).
+
+
+1053   15.       Klein, J. et al. Distinguishing features of long COVID identified through immune profiling. Nature
+
+1054   623, 139–148 (2023).
+
+
+1055   16.       Su, Y. et al. Multiple early factors anticipate post-acute COVID-19 sequelae. Cell 185, 881-895.e20
+
+1056   (2022).
+
+
+1057   17.       Peluso, M. J. et al. Long-term SARS-CoV-2-specific immune and inflammatory responses in
+
+1058   individuals recovering from COVID-19 with and without post-acute symptoms. Cell Rep 36, 109518 (2021).
+
+
+1059   18.       Identification of Immunohistochemical Reagents...: Applied Immunohistochemistry & Molecular
+
+1060   Morphology. Ovid
+
+1061   https://www.ovid.com/jnls/appliedimmunohist/fulltext/10.1097/pai.0000000000000878~identification-of-
+
+1062   immunohistochemical-reagents-for-in-situ doi:10.1097/PAI.0000000000000878.
+
+
+1063   19.       Tan, J. K. et al. Laboratory validation of a clinical metagenomic next-generation sequencing assay
+
+1064   for respiratory virus detection and discovery. Nat Commun 15, 9016 (2024).
+
+
+1065   20.       Camargo, S. M. R., Vuille-Dit-Bille, R. N., Meier, C. F. & Verrey, F. ACE2 and gut amino acid
+
+1066   transport. Clin Sci (Lond) 134, 2823–2833 (2020).
+
+
+1067   21.       Rabe, D. C. et al. Ultrasensitive detection of intact SARS-CoV-2 particles in complex biofluids using
+
+1068   microfluidic affinity capture. Science Advances 11, eadh1167 (2025).
+
+
+1069   22.       Nguyen, K. T. et al. Integrated Antigenic and Nucleic Acid Detection in Single Virions and
+
+1070   Extracellular Vesicles with Viral Content. Adv Healthc Mater 14, e2400622 (2025).
+
+
+1071   23.       Swank, Z. et al. Persistent Circulating Severe Acute Respiratory Syndrome Coronavirus 2 Spike Is
+
+1072   Associated With Post-acute Coronavirus Disease 2019 Sequelae. Clin Infect Dis 76, e487–e490 (2023).
+
+
+[EXTRACTED PDF PAGE 45]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1073   24.       Schultheiß, C. et al. Liquid biomarkers of macrophage dysregulation and circulating spike protein
+
+1074   illustrate the biological heterogeneity in patients with post-acute sequelae of COVID-19. J Med Virol 95,
+
+1075   e28364 (2023).
+
+
+1076   25.       Peluso, M. J. et al. SARS-CoV-2 and Mitochondrial Proteins in Neural-Derived Exosomes of
+
+1077   COVID-19. Ann Neurol 91, 772–781 (2022).
+
+
+1078   26.       Menezes, S. M. et al. Blood transcriptomic analyses reveal persistent SARS-CoV-2 RNA and
+
+1079   candidate biomarkers in post-COVID-19 condition. Lancet Microbe 5, 100849 (2024).
+
+
+1080   27.       Kanberg, N. et al. COVID-19 Recovery: Consistent Absence of Cerebrospinal Fluid Biomarker
+
+1081   Abnormalities in Patients With Neurocognitive Post-COVID Complications. J Infect Dis 229, 493–501
+
+1082   (2024).
+
+
+1083   28.       Craddock, V. et al. Persistent circulation of soluble and extracellular vesicle-linked Spike protein in
+
+1084   individuals with postacute sequelae of COVID-19. J Med Virol 95, e28568 (2023).
+
+
+1085   29.       Swank, Z. et al. Measurement of circulating viral antigens post-SARS-CoV-2 infection in a
+
+1086   multicohort study. Clin Microbiol Infect 30, 1599–1605 (2024).
+
+
+1087   30.       Peluso, M. J. et al. Plasma-based antigen persistence in the post-acute phase of COVID-19. Lancet
+
+1088   Infect Dis 24, e345–e347 (2024).
+
+
+1089   31.       Sperber, H. S. et al. The hypoxia-regulated ectonucleotidase CD73 is a host determinant of HIV
+
+1090   latency. Cell Rep 42, 113285 (2023).
+
+
+1091   32.       Shraim, R. et al. A Method for Comparing Proteins Measured in Serum and Plasma by Olink
+
+1092   Proximity Extension Assay. Mol Cell Proteomics 24, 101000 (2025).
+
+
+1093   33.       Naccache, S. N. et al. A cloud-compatible bioinformatics pipeline for ultrarapid pathogen
+
+1094   identification from next-generation sequencing of clinical samples. Genome Res 24, 1180–1192 (2014).
+
+
+1095   34.       Miller, S. et al. Laboratory validation of a clinical metagenomic sequencing assay for pathogen
+
+1096   detection in cerebrospinal fluid. Genome Res 29, 831–842 (2019).
+
+
+[EXTRACTED PDF PAGE 46]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1097   35.       Benoit, P. et al. Seven-year performance of a clinical metagenomic next-generation sequencing test
+
+1098   for diagnosis of central nervous system infections. Nat Med 30, 3522–3533 (2024).
+
+
+1099   36.       van der Flier, L. G. & Clevers, H. Stem cells, self-renewal, and differentiation in the intestinal
+
+1100   epithelium. Annu Rev Physiol 71, 241–260 (2009).
+
+
+1101   37.       Scheppke, K. A. et al. Remission of severe forms of long COVID following monoclonal antibody
+
+1102   (MCA) infusions: A report of signal index cases and call for targeted research. Am J Emerg Med 75, 122–
+
+1103   127 (2024).
+
+
+1104   38.       Baratta, J. M., Jensen, K. A. & Cobb, C. Exploring the Effects of Pemivibart Monoclonal Antibody
+
+1105   Infusion in Long COVID: A Case Series Offering Initial Clinical Insights. Cureus 17, e96246.
+
+
+1106   39.       Peluso, M. J. et al. Effect of Oral Nirmatrelvir on Long COVID Symptoms: 4 Cases and Rationale for
+
+1107   Systematic Studies. Pathog Immun 7, 95–103 (2022).
+
+
+1108   40.       Geng, L. N., Bonilla, H. F., Shafer, R. W., Miglis, M. G. & Yang, P. C. The Use of Nirmatrelvir-
+
+1109   ritonavir in a Case of Breakthrough Long COVID. Exploratory Research and Hypothesis in Medicine 8,
+
+1110   394–396 (2023).
+
+
+1111   41.       Cohen, A. K. et al. Impact of extended-course oral nirmatrelvir/ritonavir in established Long COVID:
+
+1112   a case series. Commun Med (Lond) 4, 261 (2025).
+
+
+1113   42.       Geng, L. N. et al. Nirmatrelvir-Ritonavir and Symptoms in Adults With Postacute Sequelae of
+
+1114   SARS-CoV-2 Infection: The STOP-PASC Randomized Clinical Trial. JAMA Intern Med 184, 1024–1034
+
+1115   (2024).
+
+
+1116   43.       Sawano, M. et al. Nirmatrelvir-ritonavir versus placebo-ritonavir in individuals with long COVID in
+
+1117   the USA (PAX LC): a double-blind, randomised, placebo-controlled, phase 2, decentralised trial. Lancet
+
+1118   Infect Dis 25, 936–946 (2025).
+
+
+1119   44.       Peluso, M. J. et al. A phase 2a double-blind, placebo-controlled randomized trial of the SARS-CoV-
+
+1120   2-specific monoclonal antibody AER002 in people with Long COVID. 2026.03.07.26347857 Preprint at
+
+1121   https://doi.org/10.64898/2026.03.07.26347857 (2026).
+
+
+[EXTRACTED PDF PAGE 47]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1122   45.      Pelletier, N. et al. Plasma cells negatively regulate the follicular helper T cell program. Nat Immunol
+
+1123   11, 1110–1118 (2010).
+
+
+1124   46.      Li, T. et al. Viral syncytia evolve to resist interferon. Nat Commun https://doi.org/10.1038/s41467-
+
+1125   026-74676-8 (2026) doi:10.1038/s41467-026-74676-8.
+
+
+1126   47.      Giron, L. B. et al. Markers of fungal translocation are elevated during post-acute sequelae of SARS-
+
+1127   CoV-2 and induce NF-κB signaling. JCI Insight 7, (2022).
+
+
+1128   48.      Peluso, M. J., Abdel-Mohsen, M., Henrich, T. J. & Roan, N. R. Systems analysis of innate and
+
+1129   adaptive immunity in Long COVID. Semin Immunol 72, 101873 (2024).
+
+
+1130   49.      Rhee, S. H., Pothoulakis, C. & Mayer, E. A. Principles and clinical implications of the brain-gut-
+
+1131   enteric microbiota axis. Nat Rev Gastroenterol Hepatol 6, 306–314 (2009).
+
+
+1132   50.      Carabotti, M., Scirocco, A., Maselli, M. A. & Severi, C. The gut-brain axis: interactions between
+
+1133   enteric microbiota, central and enteric nervous systems. Ann Gastroenterol 28, 203–209 (2015).
+
+
+1134   51.      Proal, A. D. et al. Targeting the SARS-CoV-2 reservoir in long COVID. Lancet Infect Dis 25, e294–
+
+1135   e306 (2025).
+
+
+1136   52.      Kelly, J. D. & Peluso, M. J. Towards a long COVID prevention agenda. Lancet Infect Dis S1473-
+
+1137   3099(26)00361–0 (2026) doi:10.1016/S1473-3099(26)00361-0.
+
+
+1138   53.      Oppegaard, O. et al. Nirmatrelvir for acute COVID-19 to prevent long COVID (PANORAMIC
+
+1139   Norway): a double-blind, randomised, placebo-controlled trial. The Lancet Infectious Diseases 0, (2026).
+
+
+1140   54.      Xie, Y., Bowe, B. & Al-Aly, Z. Nirmatrelvir and risk of hospital admission or death in adults with
+
+1141   covid-19: emulation of a randomized target trial using electronic health records. BMJ 381, e073312 (2023).
+
+
+1142   55.      Harris, V. et al. Health outcomes 3 months and 6 months after molnupiravir treatment for COVID-19
+
+1143   for people at higher risk in the community (PANORAMIC): a randomised controlled trial. The Lancet
+
+1144   Infectious Diseases 25, 68–79 (2025).
+
+
+[EXTRACTED PDF PAGE 48]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1145   56.      Peluso, M. J. et al. Persistence, Magnitude, and Patterns of Postacute Symptoms and Quality of
+
+1146   Life Following Onset of SARS-CoV-2 Infection: Cohort Description and Approaches for Measurement.
+
+1147   Open Forum Infect Dis 9, ofab640 (2022).
+
+
+1148   57.      Long Covid Defined | New England Journal of Medicine.
+
+1149   https://www.nejm.org/doi/full/10.1056/NEJMsb2408466.
+
+
+1150   58.      Zaharia, M. et al. Faster and More Accurate Sequence Alignment with SNAP. Preprint at
+
+1151   https://doi.org/10.48550/arXiv.1111.5572 (2011).
+
+
+1152   59.      Bankevich, A. et al. SPAdes: A New Genome Assembly Algorithm and Its Applications to Single-Cell
+
+1153   Sequencing. J Comput Biol 19, 455–477 (2012).
+
+
+1154   60.      Buchfink, B., Xie, C. & Huson, D. H. Fast and sensitive protein alignment using DIAMOND. Nat
+
+1155   Methods 12, 59–60 (2015).
+
+
+1156   61.      Dobin, A. et al. STAR: ultrafast universal RNA-seq aligner. Bioinformatics 29, 15–21 (2013).
+
+
+1157   62.      Patel, H. et al. nf-core/rnaseq: nf-core/rnaseq v3.26.0 - Chromium Cuttlefish.
+
+1158   https://doi.org/10.5281/zenodo.20072251 (2026) doi:10.5281/zenodo.20072251.
+
+
+1159   63.      Ewels, P. A. et al. The nf-core framework for community-curated bioinformatics pipelines. Nat
+
+1160   Biotechnol 38, 276–278 (2020).
+
+
+1161   64.      Grüning, B. et al. Bioconda: sustainable and comprehensive software distribution for the life
+
+1162   sciences. Nat Methods 15, 475–476 (2018).
+
+
+1163   65.      da Veiga Leprevost, F. et al. BioContainers: an open-source and community-driven framework for
+
+1164   software standardization. Bioinformatics 33, 2580–2582 (2017).
+
+
+1165   66.      Babraham Bioinformatics - Trim Galore!
+
+1166   https://www.bioinformatics.babraham.ac.uk/projects/trim_galore/.
+
+
+1167   67.      Babraham Bioinformatics - FastQC A Quality Control tool for High Throughput Sequence Data.
+
+1168   https://www.bioinformatics.babraham.ac.uk/projects/fastqc/.
+
+
+[EXTRACTED PDF PAGE 49]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1169   68.      Patro, R., Duggal, G., Love, M. I., Irizarry, R. A. & Kingsford, C. Salmon provides fast and bias-
+
+1170   aware quantification of transcript expression. Nat Methods 14, 417–419 (2017).
+
+
+1171   69.      Soneson, C., Love, M. I. & Robinson, M. D. Differential analyses for RNA-seq: transcript-level
+
+1172   estimates improve gene-level inferences. F1000Res 4, 1521 (2015).
+
+
+1173   70.      Robinson, M. D., McCarthy, D. J. & Smyth, G. K. edgeR: a Bioconductor package for differential
+
+1174   expression analysis of digital gene expression data. Bioinformatics 26, 139–140 (2010).
+
+
+1175   71.      Risso, D., Ngai, J., Speed, T. P. & Dudoit, S. Normalization of RNA-seq data using factor analysis of
+
+1176   control genes or samples. Nat Biotechnol 32, 896–902 (2014).
+
+
+1177   72.      Blighe, K., Rana, S. & Lewis, M. EnhancedVolcano: Publication-Ready Volcano Plots with
+
+1178   Enhanced Colouring and Labeling. (2025).
+
+
+1179   73.      Xu, S. et al. Using clusterProfiler to characterize multiomics data. Nat Protoc 19, 3292–3320 (2024).
+
+
+1180   74.      The Gene Ontology Consortium et al. The Gene Ontology knowledgebase in 2023. Genetics 224,
+
+1181   iyad031 (2023).
+
+
+1182   75.      Liberzon, A. et al. The Molecular Signatures Database (MSigDB) hallmark gene set collection. Cell
+
+1183   Syst 1, 417–425 (2015).
+
+
+1184   76.      Subramanian, A. et al. Gene set enrichment analysis: a knowledge-based approach for interpreting
+
+1185   genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545–15550 (2005).
+
+
+1186   77.      Kanehisa, M. & Goto, S. KEGG: kyoto encyclopedia of genes and genomes. Nucleic Acids Res 28,
+
+1187   27–30 (2000).
+
+
+1188   78.      Kanehisa, M., Furumichi, M., Sato, Y., Matsuura, Y. & Ishiguro-Watanabe, M. KEGG: biological
+
+1189   systems database as a model of the real world. Nucleic Acids Res 53, D672–D677 (2025).
+
+
+1190   79.      Kanehisa, M. Toward understanding the origin and evolution of cellular organisms. Protein Sci 28,
+
+1191   1947–1951 (2019).
+
+
+1192   80.      Kolde, R. Pheatmap: Pretty Heatmaps. (2025). doi:10.32614/CRAN.package.pheatmap.
+
+
+[EXTRACTED PDF PAGE 50]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1193   81.      Langfelder, P. & Horvath, S. WGCNA: an R package for weighted correlation network analysis.
+
+1194   BMC Bioinformatics 9, 559 (2008).
+
+
+1195   82.      Korotkevich, G., Sukhov, V. & Sergushichev, A. Fast gene set enrichment analysis. bioRxiv
+
+1196   https://doi.org/10.1101/060012 (2019) doi:10.1101/060012.
+
+
+1197   83.      Ritchie, M. E. et al. limma powers differential expression analyses for RNA-sequencing and
+
+1198   microarray studies. Nucleic Acids Research 43, e47 (2015).
+
+
+1199   84.      Yu, G., Wang, L.-G., Han, Y. & He, Q.-Y. clusterProfiler: an R package for comparing biological
+
+1200   themes among gene clusters. OMICS: A Journal of Integrative Biology 16, 284–287 (2012).
+
+
+1201   85.      Dolgalev, I. Msigdbr: MSigDB Gene Sets for Multiple Organisms in a Tidy Data Format. (2026).
+
+1202   doi:10.32614/CRAN.package.msigdbr.
+
+
+1203   86.      Zheng, G. X. Y. et al. Massively parallel digital transcriptional profiling of single cells. Nat Commun
+
+1204   8, 14049 (2017).
+
+
+1205   87.      Fleming, S. J. et al. Unsupervised removal of systematic background noise from droplet-based
+
+1206   single-cell experiments using CellBender. Nat Methods 20, 1323–1335 (2023).
+
+
+1207   88.      Lun, A. T. L. et al. EmptyDrops: distinguishing cells from empty droplets in droplet-based single-cell
+
+1208   RNA sequencing data. Genome Biol 20, 63 (2019).
+
+
+1209   89.      Griffiths, J. A., Richard, A. C., Bach, K., Lun, A. T. L. & Marioni, J. C. Detection and removal of
+
+1210   barcode swapping in single-cell RNA-seq data. Nat Commun 9, 2667 (2018).
+
+
+1211   90.      Hao, Y. et al. Dictionary learning for integrative, multimodal and scalable single-cell analysis. Nat
+
+1212   Biotechnol 42, 293–304 (2024).
+
+
+1213   91.      McGinnis, C. S., Murrow, L. M. & Gartner, Z. J. DoubletFinder: Doublet Detection in Single-Cell
+
+1214   RNA Sequencing Data Using Artificial Nearest Neighbors. Cell Systems 8, 329-337.e4 (2019).
+
+
+1215   92.      Choudhary, S. & Satija, R. Comparison and evaluation of statistical error models for scRNA-seq.
+
+1216   Genome Biol 23, 27 (2022).
+
+
+1217   93.      Breiman, L. Random Forests. Machine Learning 45, 5–32 (2001).
+
+
+[EXTRACTED PDF PAGE 51]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1218   94.      Gill, N., Shin, M. G., Agrawal, A. & Thomas, R. clustOpt: Optimizing Clustering Resolution for Multi-
+
+1219   Subject Single Cell Studies. (2025).
+
+
+1220   95.      Thomas R, T. M., Agrawal A, Elphick N. LODopt: Cell Type Abundance Association Analysis for
+
+1221   Single Cell Data. (2025).
+
+
+1222   96.      Borcherding, N., Bormann, N. L. & Kraus, G. scRepertoire: An R-based toolkit for single-cell
+
+1223   immune receptor analysis. Preprint at https://doi.org/10.12688/f1000research.22139.2 (2020).
+
+
+1224   97.      Crowell, H. L. et al. On the discovery of subpopulation-specific state transitions from multi-sample
+
+1225   multi-condition single-cell RNA sequencing data. 713412 Preprint at https://doi.org/10.1101/713412 (2020).
+
+
+1226   98.      Ashburner, M. et al. Gene Ontology: tool for the unification of biology. Nat Genet 25, 25–29 (2000).
+
+
+1227   99.      Kanehisa, M., Sato, Y., Kawashima, M., Furumichi, M. & Tanabe, M. KEGG as a reference resource
+
+1228   for gene and protein annotation. Nucleic Acids Res 44, D457–D462 (2016).
+
+
+1229   100.     Agrawal, A. et al. WikiPathways 2024: next generation pathway database. Nucleic Acids Res 52,
+
+1230   D679–D689 (2024).
+
+
+1231   101.     Shin, M.-G. & Pico, A. R. Using published pathway figures in enrichment analysis and machine
+
+1232   learning. BMC Genomics 24, 713 (2023).
+
+
+1233   102.     Neufeld, A., Popp, J., Gao, L. L., Battle, A. & Witten, D. Negative binomial count splitting for single-
+
+1234   cell RNA sequencing data. Preprint at https://doi.org/10.48550/arXiv.2307.12985 (2023).
+
+
+1235   103.     Lopez, R., Regier, J., Cole, M. B., Jordan, M. I. & Yosef, N. Deep generative modeling for single-cell
+
+1236   transcriptomics. Nat Methods 15, 1053–1058 (2018).
+
+
+1237   104.     Ootomo, H. et al. CAGRA: Highly Parallel Graph Construction and Approximate Nearest Neighbor
+
+1238   Search for GPUs. in 4236–4247 (IEEE Computer Society, 2024). doi:10.1109/ICDE60146.2024.00323.
+
+
+1239   105.     McInnes, L., Healy, J. & Melville, J. UMAP: Uniform Manifold Approximation and Projection for
+
+1240   Dimension Reduction. Preprint at https://doi.org/10.48550/arXiv.1802.03426 (2020).
+
+
+1241   106.     Nolet, C. J. et al. Bringing UMAP Closer to the Speed of Light with GPU Acceleration. Proceedings
+
+1242   of the AAAI Conference on Artificial Intelligence 35, 418–426 (2021).
+
+
+[EXTRACTED PDF PAGE 52]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1243   107.      Traag, V. A., Waltman, L. & van Eck, N. J. From Louvain to Leiden: guaranteeing well-connected
+
+1244   communities. Sci Rep 9, 5233 (2019).
+
+
+1245   108.      Blondel, V. D., Guillaume, J.-L., Lambiotte, R. & Lefebvre, E. Fast unfolding of communities in large
+
+1246   networks. J. Stat. Mech. 2008, P10008 (2008).
+
+
+1247   109.      Pedregosa, F. et al. Scikit-learn: Machine Learning in Python. Journal of Machine Learning
+
+1248   Research 12, 2825–2830 (2011).
+
+
+1249   110.      Badia-I-Mompel, P. et al. decoupleR: ensemble of computational methods to infer biological
+
+1250   activities from omics data. Bioinform Adv 2, vbac016 (2022).
+
+
+1251   111.      Liberzon, A. et al. Molecular signatures database (MSigDB) 3.0. Bioinformatics 27, 1739–1740
+
+1252   (2011).
+
+
+1253   112.      Schubert, M. et al. Perturbation-response genes reveal signaling footprints in cancer gene
+
+1254   expression. Nat Commun 9, 20 (2018).
+
+
+1255
+
+
+[EXTRACTED PDF PAGE 53]
+           bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                     (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1256      TABLES AND FIGURES
+
+
+      Table 1: Participant demographics and clinical characteristics.
+  Characteristic                                                             Overall               Long COVID                Recovered                p-
+                                                                             N = 571                 N = 441                  N = 131                value
+  Age (years)                                                               45 (38, 57)             45 (38, 56)              39 (33, 58)              0.8
+  Sex                                                                                                                                                 0.5
+  Female                                                                     35 (61%)                 26 (59%)                  9 (69%)
+  Male                                                                       22 (39%)                 18 (41%)                  4 (31%)
+  Race/Ethnicity                                                                                                                                       0.8
+  American Indian or Alaska Native                                           1 (1.8%)                 1 (2.3%)                  0 (0%)
+  Asian                                                                       6 (11%)                  5 (11%)                 1 (7.7%)
+  Black/African American                                                     2 (3.5%)                 1 (2.3%)                 1 (7.7%)
+  Hispanic/Latino                                                             6 (11%)                  5 (11%)                 1 (7.7%)
+  White                                                                      42 (74%)                 32 (73%)                 10 (77%)
+  Medical comorbidities
+  Autoimmune disease                                                         7 (12%)                   5 (11%)                 2 (15%)                 0.7
+  Cancer2                                                                    1 (1.8%)                  0 (0%)                  1 (7.7%)                0.2
+  Diabetes                                                                   2 (3.5%)                 2 (4.5%)                  0 (0%)                >0.9
+  Hypertension                                                               8 (14%)                  8 (18%)                   0 (0%)                 0.2
+  Lung disease3                                                              12 (21%)                 11 (25%)                 1 (7.7%)                0.3
+  Body mass index (kg/m2)                                                                                                                              0.9
+  <25                                                                        29 (52%)                 23 (53%)                  6 (46%)
+  25-29.9                                                                    18 (32%)                 13 (30%)                  5 (38%)
+  >= 30                                                                      10 (18%)                 8 (18%)                   2 (15%)
+  Hospitalized for COVID-19                                                   4 (7.0%)                4 (9.1%)                  0 (0%)                 0.6
+  Antiviral treatment for acute COVID-194                                     9 (16%)                 7 (16%)                   2 (15%)               >0.9
+  First SVC2 infection era                                                                                                                             0.2
+  March 2020 – April 2021 (ancestral)                                        14 (25%)                 13 (30%)                   1 (8%)
+  May 2021 – November 2021 (Delta)                                           3 (5.3%)               3 (6.8%)                   0 (0%)
+  >December 2021 (Omicron)                                                   40 (70%)               28 (64%)                  12 (92%)
+  Time since first SCV2 infection (days)                                     689 (500,            725 (501, 878)            636 (487, 729)             0.4
+                                                                               863)
+  Time since most recent SCV2 infection (days)                               536 (361,            511 (315, 778)            636 (487, 729)             0.3
+                                                                               764)
+  Vaccinated prior to first SCV2 infection                                   42 (74%)                 30 (68%)                 12 (92%)               0.15
+  Vaccinated prior to colorectal biopsy5                                     55 (96%)                 42 (95%)                13 (100%)               >0.9
+                                        5,6
+  Quality of life by visual analog scale                                    65 (50, 75)              60 (49, 70)              82 (80, 85)            <0.001
+  Long COVID symptom count5                                                      -                    8 (5, 10)                    -                    -
+                            7
+  Symptoms reported
+  Fatigue                                                                         -                   39 (89%)                      -
+  Cardiopulmonary                                                                 -                   18 (41%)                      -
+  Gastrointestinal                                                                -                   21 (48%)                      -
+  Smell/Taste disturbance                                                         -                   7 (16%)                       -
+  Neurocognitive                                                                  -                   41 (93%)                      -
+  Post-Exertional Malaise                                                         -                   29 (66%)                      -
+  Sleep disturbance                                                               -                   27 (61%)                      -
+  1
+   n (%); Median (IQR). 2Cancer requiring treatment within the 2 years before COVID-19. 3Asthma, COPD, emphysema or bronchitis
+  experienced in the 5 years prior to COVID-19. 4nirmatrelvir/ritonavir, molnupiravir, or remdesivir. 5At time of biopsy. 6Data missing for one
+  participant.7Cardiopulmonary: cough, shortness of breath, heart palpitations, chest pain. Gastrointestinal: diarrhea, nausea, loss of
+  appetite, abdominal pain, vomiting, constipation. Neurocognitive: concentration problems, dizziness, balance problems, neuropathy,
+  vision problems.
+1257
+
+
+[EXTRACTED PDF PAGE 54]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+
+
+1258
+
+
+[EXTRACTED PDF PAGE 55]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1259   Fig 1. SARS-CoV-2 and Epstein-Barr Virus (EBV) detection in colorectal tissue and matched blood samples from participants with
+1260   Long COVID (LC) and recovered (R) controls. A summary of viral detection sorted by time from initial infection (a) and most recent
+1261   known or reported infection (b) to colorectal biopsy are shown. These graphs summarize results from tissue quantitative PCR
+1262   (qPCR) for Spike (S) and Nucleocapsid (N) RNA, in-situ hybridization (RNAscope) of single-stranded (ss) and double-stranded (ds)
+1263   viral RNAs targeting the S and ORF1a/b genomic regions, metagenomic sequencing (mNGS) with and without viral capture probe
+1264   enrichment and nCounter, and circulating plasma S and N proteins. Panel (c) shows the sequence alignment locations of viral
+1265   reads across the entire SARS-CoV-2 genome from each participant with a positive mGNS test. Panel (d) shows representative
+1266   single-stranded (green) and double-stranded (red) SARS-CoV-2 RNA in colorectal sections from LC and recovered participants.
+1267   Panel (e) shows example of duplexed ACE2 (red) and CD68 (yellow) fluorescent tissue immunohistochemical staining from
+1268   participant LC33. CD68+ immune cells were observed scattered throughout the lamina propria (LP) in addition to residing in the
+1269   sub-epithelium. ACE2 expression was low overall but was associated with epithelium and in subepithelial cells. PBMC = peripheral
+1270   blood mononuclear cells, ORF open reading frame, NSP = non-structural proteins.
+
+1271
+
+
+[EXTRACTED PDF PAGE 56]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1272
+
+
+
+
+1273
+
+
+[EXTRACTED PDF PAGE 57]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1274   Fig 2. Targeted and bulk transcriptomic analyses of colorectal and peripheral blood mononuclear cell (PBMC) RNA and deep
+1275   plasma proteomic profiling of Long COVID (LC) cases compared with recovered controls. Heat maps of significant differentially
+1276   expressed genes using the nCounter targeted panel comprised of 807 gene transcripts representing viral immune responses and
+1277   inflammation in colorectal tissue and PBMC are shown in (a). A list of all gene names included in the panel is shown in Table S1.
+1278   240 significant genes (DEG) were observed in tissue in two unique modules of genes (all significant gene names are shown in
+1279   Table S2). Red arrows denote samples with positive SARS-CoV-2 detection by any method as in Fig 1. Volcano plots with top
+1280   DEGs labeled (all significant after false discovery rate [FDR] adjustment) for colorectal tissue and PBMC are shown in (b). Global
+1281   and Directed Enrichment Scores (GES, DES) from nCounter-defined transcriptomic pathways are shown in (c). A heat map of all
+1282   4757 FDR-adjusted DEGs from colorectal bulk tissue whole-transcriptome polyA-RNAseq in people with LC and recovered controls
+1283   (n=55) is shown in (d). The top horizontal bars represent which participants experienced each LC symptom phenotype at the time
+1284   of tissue sampling (PEM = post exertional malaise; GI = gastrointestinal, taste = smell and taste disturbances; fatigue; neuro =
+1285   neurocognitive symptoms; LC>5 = participants experiencing greater than 5 LC symptoms, and LC>1 participants experiencing one
+1286   or more LC symptom). 8 distinct gene modules were identified by non-hierarchical K-means clustering (row groups separated by
+1287   white lines). A full list of significant DEGs is listed in Supplementary Data File S1 and a heatmap with only the top 50 DEGs
+1288   including gene names is shown in Fig S2. Red arrows denote samples in which SARS-CoV-2 was detected by any method. Panel
+1289   (e) shows ridgeplots of gene-set enrichment analyses (GSEA) pathways (KEGG and Hallmark) with adjusted P values and ranking
+1290   metrics on the x-axis defined by the signed log10 p-value. Results from deep plasma proteomic (Olink Reveal) analyses in people
+1291   with LC versus recovered controls are shown in (f). Ridgeplots of protein enrichment analysis are shown for LC>1 versus
+1292   recovered and PEM versus recovered controls are shown. The interferon-α (IFNα) pathway was significantly downregulated in
+1293   PEM vs recovered but no significance was observed when comparing the overall LC cohort or other individual LC phenotypes
+1294   versus the recovered cohort.
+
+
+[EXTRACTED PDF PAGE 58]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+
+
+1295
+
+
+[EXTRACTED PDF PAGE 59]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1296   Fig 3. Unbiased single-cell transcriptomics, T-cell receptor sequencing, and spectral flow cytometric analyses of colorectal tissues
+1297   in Long COVID participants and recovered controls. Uniform Manifold Approximation and Projections (UMAP) of unique cell
+1298   clusters are shown in (a). Overall, there were no significant differences in the frequencies of each cluster-identified cell type or
+1299   marked changes in overall UMAP morphologies between LC cases and recovered controls. Gene set enrichment analyses (GSEA;
+1300   Hallmark and KEGG) of top significant gene expression pathways for each unique cell cluster are summarized in heatmaps are
+1301   shown (b) shaded by Normalized Enrichment Scores (NES; upregulated in LC = red, downregulate in LC = blue). Significant
+1302   different NES from FDR-adjusted analyses are labeled with asterisks (*<= 0.05, ** <= 0.01. *** <= 0.001, etc.). All significant
+1303   Hallmark pathways are shown; KEGG pathways were filtered to only those with a p-value <= 0.01 (unfiltered version is shown in
+1304   Fig S4). The percent of classical CD14+ monocytes and non-classical CD16+ monocytes and the percentage of PD1+ cells of
+1305   various T cell subsets (total CD8+ T cells, central memory CD8+ T cells (Tcm) and Effector Memory CD8+ T cells (Tem) are show
+1306   in (c). P values were calculated by non-parametric two-tailed, Mann-Whiteny U tests. Bars and lines represent mean and 95%
+1307   confidence intervals. CDR3 T-cell receptor sequence counts with any confidence association with SARS-CoV-2 infection are shown
+1308   (d) for T cell clusters across all participants included in the scRNAseq analysis. Two pre-COVID-19 samples were also included to
+1309   understand the TCR landscape prior to infection (PRE).
+
+
+[EXTRACTED PDF PAGE 60]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+
+
+1310
+
+1311
+1312
+1313
+1314
+
+
+[EXTRACTED PDF PAGE 61]
+       bioRxiv preprint doi: https://doi.org/10.64898/2026.08.07.743616; this version posted August 10, 2026. The copyright holder for this preprint
+                 (which was not certified by peer review) is the author/funder. All rights reserved. No reuse allowed without permission.
+
+
+1315   Fig 4. Spatial mapping of gene pathway activity from spatial transcriptomic analyses. The Xenium (10X) platform was used to
+1316   visualize significant gene pathways of interest as identified in bulk and single-cell RNA sequencing experiments across a sub-set of
+1317   Long COVID (LC; n=4) and recovered (R; n=2) participants. A unique cell type (cluster) is assigned to each individual cell across
+1318   space using a combination of immunohistochemical staining for nuclei, cell wall material and intracellular RNA (a) as well as
+1319   individual transcripts shown as different colored pixels mapped to within each cell (representative example shown in b). A UMAP of
+1320   single cells, colored by condition. c). Cell type annotations across all cells in each tissue are shown (d) from the 4 LC and 2
+1321   recovered participants. Cell clusters included: 0 = T cells, 1 = Mast cells, 2= Macrophages, 3 = Epithelial cells, 4 = Smooth Muscle
+1322   Cells, 5 = Colonocytes, 6 = Fibroblasts, 7= Plasma Cells, 8 = Endothelial Cells. Gene Activity Scores (GAS) were calculated for
+1323   each individual cell using the Xenium transcript data for significant gene pathways identified from the single-cell RNAseq
+1324   experiments (Fig 3). Representative GAS scores of each cell for macrophages, epithelial cells and fibroblasts are also shown
+1325   across 2-dimensional space.

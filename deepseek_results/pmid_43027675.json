@@ -1,0 +1,3191 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:43027675",
+  "measurements": [
+    {
+      "marker": "Th17 cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "median [Q1–Q3] percentage of parent population",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Median [Q1–Q3] 0.73 [0.21–1.41] vs. 2.40 [1.15–3.55]; p = 0.003.",
+      "evidence": [
+        "The Th17 subset was decreased in both syndrome groups, reaching statistical significance only for LC compared to HC, median [Q1–Q3]: 0.73 [0.21–1.41] vs. 2.40 [1.15–3.55], p = 0.003."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age, BMI and sex included as covariates in Quade’s ANCOVA",
+      "nominal_p": "0.003",
+      "location": "Results 2.2, paragraph 2",
+      "notes": "The paper reports the Th17 subset as decreased in both syndrome groups, but statistical significance was reached only for LC versus HC."
+    },
+    {
+      "marker": "CD15s+CD161− effector regulatory T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "median [Q1–Q3] percentage of parent population",
+      "group": "long COVID",
+      "comparator": "ME/CFS",
+      "direction": "higher",
+      "result": "Median [Q1–Q3] 14.74 [10.27–18.73] vs. 9.87 [6.28–14.97]; p = 0.005.",
+      "evidence": [
+        "LC donors displayed a significantly increased CD15s+CD161-Treg subset: 14.74 [10.27–18.73] vs. 9.87 [6.28–14.97] for ME/CFS and 5.25 [4.28–9.10] for HC (p = 0.005; and p = 0.010, respectively)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age, BMI and sex included as covariates in Quade’s ANCOVA",
+      "nominal_p": "0.005",
+      "location": "Results 2.2, paragraph 2"
+    },
+    {
+      "marker": "CD15s+CD161− effector regulatory T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "median [Q1–Q3] percentage of parent population",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Median [Q1–Q3] 14.74 [10.27–18.73] vs. 5.25 [4.28–9.10]; p = 0.010.",
+      "evidence": [
+        "LC donors displayed a significantly increased CD15s+CD161-Treg subset: 14.74 [10.27–18.73] vs. 9.87 [6.28–14.97] for ME/CFS and 5.25 [4.28–9.10] for HC (p = 0.005; and p = 0.010, respectively)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age, BMI and sex included as covariates in Quade’s ANCOVA",
+      "nominal_p": "0.010",
+      "location": "Results 2.2, paragraph 2"
+    },
+    {
+      "marker": "GPX1",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. LC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "GPX1 was the leading discriminator of ME/CFS versus LC, with permutation importance ± SD of 0.188 ± 0.037, followed by MDA (0.080 ± 0.023), CD15s+CD161−eTreg (0.015 ± 0.012), Th17 (0.003 ± 0.006) and CD161+eTreg (0.000 ± 0.004).",
+      "evidence": [
+        "Conversely, GPX1 became the leading discriminator of ME/CFS versus LC, with an importance ± SD of 0.188 ± 0.037, followed by MDA (0.080 ± 0.023), CD15s+CD161-eTreg (0.015 ± 0.012), Th17 (0.003 ± 0.006) and CD161+eTreg (0.000 ± 0.004) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "serum",
+      "assay": "exploratory Random Forest classification with nested cross-validation and multiple imputation",
+      "sample_size": "214 participants",
+      "location": "Results 2.5, paragraph 3",
+      "notes": "Derived classification statistic, not a direct measurement of GPX1 abundance or activity."
+    },
+    {
+      "marker": "MDA",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. LC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "MDA permutation importance ± SD was 0.080 ± 0.023, ranking second after GPX1 (0.188 ± 0.037).",
+      "evidence": [
+        "Conversely, GPX1 became the leading discriminator of ME/CFS versus LC, with an importance ± SD of 0.188 ± 0.037, followed by MDA (0.080 ± 0.023), CD15s+CD161-eTreg (0.015 ± 0.012), Th17 (0.003 ± 0.006) and CD161+eTreg (0.000 ± 0.004) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "serum",
+      "assay": "exploratory Random Forest classification with nested cross-validation and multiple imputation",
+      "sample_size": "214 participants",
+      "location": "Results 2.5, paragraph 3",
+      "notes": "Derived classification statistic, not a direct measurement of MDA concentration."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. LC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "CD15s+CD161−eTreg permutation importance ± SD was 0.015 ± 0.012, ranking third.",
+      "evidence": [
+        "Conversely, GPX1 became the leading discriminator of ME/CFS versus LC, with an importance ± SD of 0.188 ± 0.037, followed by MDA (0.080 ± 0.023), CD15s+CD161-eTreg (0.015 ± 0.012), Th17 (0.003 ± 0.006) and CD161+eTreg (0.000 ± 0.004) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD15s+CD161− effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; exploratory Random Forest classification",
+      "sample_size": "214 participants",
+      "location": "Results 2.5, paragraph 3",
+      "notes": "Derived classification statistic; the T-cell subset was measured by flow cytometry."
+    },
+    {
+      "marker": "Th17",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. LC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "Th17 permutation importance ± SD was 0.003 ± 0.006, ranking fourth.",
+      "evidence": [
+        "Conversely, GPX1 became the leading discriminator of ME/CFS versus LC, with an importance ± SD of 0.188 ± 0.037, followed by MDA (0.080 ± 0.023), CD15s+CD161-eTreg (0.015 ± 0.012), Th17 (0.003 ± 0.006) and CD161+eTreg (0.000 ± 0.004) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "Th17 cells",
+      "assay": "multiparameter flow cytometry; exploratory Random Forest classification",
+      "sample_size": "214 participants",
+      "location": "Results 2.5, paragraph 3",
+      "notes": "Derived classification statistic; the T-cell subset was measured by flow cytometry."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. LC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "CD161+eTreg permutation importance ± SD was 0.000 ± 0.004, ranking fifth.",
+      "evidence": [
+        "Conversely, GPX1 became the leading discriminator of ME/CFS versus LC, with an importance ± SD of 0.188 ± 0.037, followed by MDA (0.080 ± 0.023), CD15s+CD161-eTreg (0.015 ± 0.012), Th17 (0.003 ± 0.006) and CD161+eTreg (0.000 ± 0.004) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD161+ effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; exploratory Random Forest classification",
+      "sample_size": "214 participants",
+      "location": "Results 2.5, paragraph 3",
+      "notes": "Derived classification statistic; the T-cell subset was measured by flow cytometry."
+    },
+    {
+      "marker": "MDA",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "LC vs. HC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "MDA had the highest permutation importance ± SD (0.095 ± 0.043), followed by CD15s+CD161−eTreg (0.037 ± 0.032), Th17 (0.033 ± 0.023), GPX1 (0.024 ± 0.021), and CD161+eTreg (0.006 ± 0.017).",
+      "evidence": [
+        "For LC versus HC, MDA had the highest permutation importance ± SD (0.095 ± 0.043), followed by CD15s+CD161−eTreg (0.037 ± 0.032), Th17 (0.033 ± 0.023), GPX1 (0.024 ± 0.021), and CD161+eTreg (0.006 ± 0.017) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "serum",
+      "assay": "exploratory Random Forest classification with nested cross-validation and multiple imputation",
+      "sample_size": "169 participants",
+      "location": "Results 2.5, paragraph 4",
+      "notes": "Derived classification statistic, not a direct measurement of MDA concentration."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "LC vs. HC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "CD15s+CD161−eTreg permutation importance ± SD was 0.037 ± 0.032, ranking second after MDA (0.095 ± 0.043).",
+      "evidence": [
+        "For LC versus HC, MDA had the highest permutation importance ± SD (0.095 ± 0.043), followed by CD15s+CD161−eTreg (0.037 ± 0.032), Th17 (0.033 ± 0.023), GPX1 (0.024 ± 0.021), and CD161+eTreg (0.006 ± 0.017) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD15s+CD161− effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; exploratory Random Forest classification",
+      "sample_size": "169 participants",
+      "location": "Results 2.5, paragraph 4",
+      "notes": "Derived classification statistic; the T-cell subset was measured by flow cytometry."
+    },
+    {
+      "marker": "Th17",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "LC vs. HC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "Th17 permutation importance ± SD was 0.033 ± 0.023, ranking third.",
+      "evidence": [
+        "For LC versus HC, MDA had the highest permutation importance ± SD (0.095 ± 0.043), followed by CD15s+CD161−eTreg (0.037 ± 0.032), Th17 (0.033 ± 0.023), GPX1 (0.024 ± 0.021), and CD161+eTreg (0.006 ± 0.017) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "Th17 cells",
+      "assay": "multiparameter flow cytometry; exploratory Random Forest classification",
+      "sample_size": "169 participants",
+      "location": "Results 2.5, paragraph 4",
+      "notes": "Derived classification statistic; the T-cell subset was measured by flow cytometry."
+    },
+    {
+      "marker": "GPX1",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "LC vs. HC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "GPX1 permutation importance ± SD was 0.024 ± 0.021, ranking fourth.",
+      "evidence": [
+        "For LC versus HC, MDA had the highest permutation importance ± SD (0.095 ± 0.043), followed by CD15s+CD161−eTreg (0.037 ± 0.032), Th17 (0.033 ± 0.023), GPX1 (0.024 ± 0.021), and CD161+eTreg (0.006 ± 0.017) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "serum",
+      "assay": "exploratory Random Forest classification with nested cross-validation and multiple imputation",
+      "sample_size": "169 participants",
+      "location": "Results 2.5, paragraph 4",
+      "notes": "Derived classification statistic, not a direct measurement of GPX1 abundance or activity."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "LC vs. HC binary Random Forest model",
+      "comparator": "other candidate biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "CD161+eTreg permutation importance ± SD was 0.006 ± 0.017, ranking fifth.",
+      "evidence": [
+        "For LC versus HC, MDA had the highest permutation importance ± SD (0.095 ± 0.043), followed by CD15s+CD161−eTreg (0.037 ± 0.032), Th17 (0.033 ± 0.023), GPX1 (0.024 ± 0.021), and CD161+eTreg (0.006 ± 0.017) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD161+ effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; exploratory Random Forest classification",
+      "sample_size": "169 participants",
+      "location": "Results 2.5, paragraph 4",
+      "notes": "Derived classification statistic; the T-cell subset was measured by flow cytometry."
+    },
+    {
+      "marker": "MDA",
+      "property": "independent predictor of ME/CFS vs. HC classification (derived logistic regression odds ratio)",
+      "compartment": null,
+      "readout": "odds ratio (95% CI)",
+      "group": "ME/CFS vs. HC logistic regression model",
+      "comparator": "HC reference class",
+      "direction": "positive_association",
+      "result": "MDA was an independent predictor of ME/CFS vs. HC (OR = 8.300, 95% CI [4.417–15.597]); the model χ2(2) = 123.38, p < 0.0001, Nagelkerke R2 = 0.670, and correctly classified 92.4% of cases.",
+      "evidence": [
+        "The ME/CFS vs. HC model was the strongest logistic regression model (χ2 (2) = 123.38, p <0.0001), with excellent discrimination.",
+        "Both MDA (OR = 8.300, 95% CI [4.417–15.597]) and GPX1 (OR = 1.719, 95% CI [1.089–2.713]) were independent predictors."
+      ],
+      "specimen": "serum",
+      "assay": "binary logistic regression using complete-case MDA and GPX1 measurements without imputation",
+      "location": "Results 2.5, paragraph 6",
+      "notes": "Derived model statistic; the model p-value is for the overall model, not the individual MDA coefficient."
+    },
+    {
+      "marker": "GPX1",
+      "property": "independent predictor of ME/CFS vs. HC classification (derived logistic regression odds ratio)",
+      "compartment": null,
+      "readout": "odds ratio (95% CI)",
+      "group": "ME/CFS vs. HC logistic regression model",
+      "comparator": "HC reference class",
+      "direction": "positive_association",
+      "result": "GPX1 was an independent predictor of ME/CFS vs. HC (OR = 1.719, 95% CI [1.089–2.713]).",
+      "evidence": [
+        "Both MDA (OR = 8.300, 95% CI [4.417–15.597]) and GPX1 (OR = 1.719, 95% CI [1.089–2.713]) were independent predictors."
+      ],
+      "specimen": "serum",
+      "assay": "binary logistic regression using complete-case MDA and GPX1 measurements without imputation",
+      "location": "Results 2.5, paragraph 6",
+      "notes": "Derived model statistic, not a direct measurement of GPX1 abundance or activity."
+    },
+    {
+      "marker": "MDA",
+      "property": "independent predictor of ME/CFS vs. LC classification (derived logistic regression odds ratio)",
+      "compartment": null,
+      "readout": "odds ratio (95% CI)",
+      "group": "ME/CFS vs. LC logistic regression model",
+      "comparator": "LC reference class",
+      "direction": "positive_association",
+      "result": "MDA was the only significant independent predictor of ME/CFS vs. LC (OR = 3.074, 95% CI [2.063–4.581]); the model χ2(2) = 50.82, p < 0.001, and correctly classified 75.9% of cases.",
+      "evidence": [
+        "The ME/CFS vs. LC model was significant but weaker than the ME/CFS vs. HC model (χ2 (2) = 50.82, p < 0.001) and correctly classified 75.9% of cases.",
+        "MDA was the only significant independent predictor (OR = 3.074, 95% CI [2.063–4.581]), whereas GPX1 (OR = 1.304, 95% CI [0.900–1.890]) was not significant."
+      ],
+      "specimen": "serum",
+      "assay": "binary logistic regression using complete-case MDA and GPX1 measurements without imputation",
+      "location": "Results 2.5, paragraph 6",
+      "notes": "Derived model statistic; the model p-value is for the overall model, not the individual MDA coefficient."
+    },
+    {
+      "marker": "GPX1",
+      "property": "independent predictor of ME/CFS vs. LC classification (derived logistic regression odds ratio)",
+      "compartment": null,
+      "readout": "odds ratio (95% CI)",
+      "group": "ME/CFS vs. LC logistic regression model",
+      "comparator": "LC reference class",
+      "direction": "not_detected",
+      "result": "GPX1 was not a significant independent predictor of ME/CFS vs. LC (OR = 1.304, 95% CI [0.900–1.890]).",
+      "evidence": [
+        "MDA was the only significant independent predictor (OR = 3.074, 95% CI [2.063–4.581]), whereas GPX1 (OR = 1.304, 95% CI [0.900–1.890]) was not significant."
+      ],
+      "specimen": "serum",
+      "assay": "binary logistic regression using complete-case MDA and GPX1 measurements without imputation",
+      "location": "Results 2.5, paragraph 6",
+      "notes": "Derived model statistic; no individual p-value was reported for GPX1."
+    },
+    {
+      "marker": "MDA",
+      "property": "independent predictor of LC vs. HC classification (derived logistic regression odds ratio)",
+      "compartment": null,
+      "readout": "odds ratio (95% CI)",
+      "group": "LC vs. HC logistic regression model",
+      "comparator": "HC reference class",
+      "direction": "positive_association",
+      "result": "MDA was an independent predictor of LC vs. HC (OR = 1.831, 95% CI [1.163–2.883]); the model χ2(2) = 12.65, p = 0.002, Nagelkerke R2 = 0.111, and correctly classified 57.7% of cases.",
+      "evidence": [
+        "Finally, the LC vs. HC model was significant (χ2 (2) = 12.65, p = 0.002) but weaker than the other two models.",
+        "The model explained approximately 11.1% of the variance (Nagelkerke R2 = 0.111) and correctly classified 57.7% of cases.",
+        "MDA (OR = 1.831, 95% CI [1.163–2.883]) was an independent predictor, whereas GPX1 (OR = 1.070, 95% CI [0.702–1.629]) was not significant."
+      ],
+      "specimen": "serum",
+      "assay": "binary logistic regression using complete-case MDA and GPX1 measurements without imputation",
+      "location": "Results 2.5, paragraph 6",
+      "notes": "Derived model statistic; the model p-value is for the overall model, not the individual MDA coefficient."
+    },
+    {
+      "marker": "GPX1",
+      "property": "independent predictor of LC vs. HC classification (derived logistic regression odds ratio)",
+      "compartment": null,
+      "readout": "odds ratio (95% CI)",
+      "group": "LC vs. HC logistic regression model",
+      "comparator": "HC reference class",
+      "direction": "not_detected",
+      "result": "GPX1 was not a significant independent predictor of LC vs. HC (OR = 1.070, 95% CI [0.702–1.629]).",
+      "evidence": [
+        "MDA (OR = 1.831, 95% CI [1.163–2.883]) was an independent predictor, whereas GPX1 (OR = 1.070, 95% CI [0.702–1.629]) was not significant."
+      ],
+      "specimen": "serum",
+      "assay": "binary logistic regression using complete-case MDA and GPX1 measurements without imputation",
+      "location": "Results 2.5, paragraph 6",
+      "notes": "Derived model statistic; no individual p-value was reported for GPX1."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "partial eta squared (ANCOVA group effect)",
+      "group": "LC",
+      "comparator": "ME/CFS and HC",
+      "direction": "lower",
+      "result": "Th17 displayed one of the largest ANCOVA age- and BMI-adjusted group effects of the five core biomarkers (partial η2 = 0.253 and 0.241), with a significant decrease in LC compared to ME/CFS and HC.",
+      "evidence": [
+        "In the present study, Th17 displayed one of the largest ANCOVA age- and BMI-adjusted group effects of all five core biomarkers (partial η2 = 0.253 and 0.241), with a significant decrease in LC compared to ME/CFS and HC."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells, Th17 subset",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age- and BMI-adjusted ANCOVA",
+      "location": "Discussion",
+      "notes": "The two partial eta-squared values are reported without explicit assignment to the age and BMI models."
+    },
+    {
+      "marker": "Treg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "LC",
+      "comparator": "ME/CFS and HC",
+      "direction": "no_detected_difference",
+      "result": "Total Treg frequencies did not differ significantly between LC, ME/CFS, and HC.",
+      "evidence": [
+        "A major finding of the present study is that total Treg frequencies did not differ significantly between LC, ME/CFS, and HC, whereas substantial alterations were detected within Treg subsets."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Discussion"
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "LC and ME/CFS",
+      "comparator": "HC",
+      "direction": "higher",
+      "result": "CD15s+CD161−eTreg was significantly increased in both pathologies, particularly in LC.",
+      "evidence": [
+        "The significantly increased CD15s+CD161−eTreg in both pathologies, particularly in LC, at the expense of CD161+eTreg, suggests an effort to counteract important and continuous activation signals that might affect plasticity and the capacity for prompt protective immune response to new stimuli."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Discussion",
+      "notes": "Direction is stated relative to HC in the Results; the Discussion passage does not restate the comparator."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": null,
+      "group": "LC and ME/CFS",
+      "comparator": "HC",
+      "direction": "lower",
+      "result": "CD161+eTreg was decreased in both pathologies at the expense of CD15s+CD161−eTreg.",
+      "evidence": [
+        "The significantly increased CD15s+CD161−eTreg in both pathologies, particularly in LC, at the expense of CD161+eTreg, suggests an effort to counteract important and continuous activation signals that might affect plasticity and the capacity for prompt protective immune response to new stimuli."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Discussion",
+      "notes": "Direction is stated relative to HC in the Results; the Discussion passage does not restate the comparator."
+    },
+    {
+      "marker": "GARP+nTreg",
+      "property": "association with IgG-LPS",
+      "compartment": null,
+      "readout": "Spearman rho",
+      "group": "whole study cohort",
+      "comparator": "serum IgG-LPS level",
+      "direction": "negative_association",
+      "result": "GARP+nTreg was inversely associated with IgG-LPS (rho = −0.312, q = 0.0135).",
+      "evidence": [
+        "Correspondingly, in the present study, we identified significant associations between GARP+nTreg and IgG-LPS (rho = −0.312, q = 0.0135) on one hand, and between GARP+nTreg and TLR4 (rho = 0.276, q = 0.0416) on the other, suggesting that microbial-translocation-related signaling modulates Treg phenotype."
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "cell_population": "naïve regulatory T cells",
+      "assay": "multiparameter flow cytometry and ELISA",
+      "q_value": "0.0135",
+      "location": "Discussion",
+      "notes": "Correlation is exploratory; the Results state that GARP+eTreg did not remain independently significant after age/BMI adjustment."
+    },
+    {
+      "marker": "GARP+nTreg",
+      "property": "association with TLR4",
+      "compartment": null,
+      "readout": "Spearman rho",
+      "group": "whole study cohort",
+      "comparator": "serum TLR4 level",
+      "direction": "positive_association",
+      "result": "GARP+nTreg was positively associated with TLR4 (rho = 0.276, q = 0.0416).",
+      "evidence": [
+        "Correspondingly, in the present study, we identified significant associations between GARP+nTreg and IgG-LPS (rho = −0.312, q = 0.0135) on one hand, and between GARP+nTreg and TLR4 (rho = 0.276, q = 0.0416) on the other, suggesting that microbial-translocation-related signaling modulates Treg phenotype."
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "cell_population": "naïve regulatory T cells",
+      "assay": "multiparameter flow cytometry and ELISA",
+      "q_value": "0.0416",
+      "location": "Discussion",
+      "notes": "Correlation is exploratory; the Results state that GARP+eTreg did not remain independently significant after age/BMI adjustment."
+    },
+    {
+      "marker": "CD38−HLA-DR+ T cells",
+      "property": "correlation with serum NOS3",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient (rho)",
+      "group": "whole study cohort",
+      "comparator": "serum NOS3 level",
+      "direction": "positive_association",
+      "result": "Spearman rho = 0.340; q = 0.007.",
+      "evidence": [
+        "Importantly, however, this activation phenotype correlated with NOS3 (Spearman’s rho = 0.340, q = 0.007), linking T-cell activation to the endothelial-redox pathway"
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "cell_population": "CD38−HLA-DR+ T cells",
+      "assay": "multiparameter flow cytometry for T-cell phenotype and ELISA for serum NOS3; Spearman correlation",
+      "q_value": "q = 0.007",
+      "location": "Discussion, paragraph beginning 'CD38 and HLA-DR co-expression'",
+      "notes": "The correlation is reported in the Discussion as a present-study finding; the corresponding Results passage reports the same association as r = 0.340, p < 0.001."
+    },
+    {
+      "marker": "Tfh17 cells",
+      "property": "correlation with serum GPX1",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient (rho)",
+      "group": "whole study cohort",
+      "comparator": "serum GPX1 level",
+      "direction": "negative_association",
+      "result": "Spearman rho = −0.504; q = 0.0135.",
+      "evidence": [
+        "The inverse immune–serum correlation between Tfh17 and GPX1 (rho = −0.504, q = 0.0135) is mechanistically consistent with the known antagonistic relationship between Th17 activity and antioxidant defense"
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "cell_population": "Tfh17 cells",
+      "assay": "multiparameter flow cytometry for T-cell phenotype and ELISA for serum GPX1; Spearman correlation",
+      "q_value": "q = 0.0135",
+      "location": "Discussion, paragraph beginning 'An important aspect of the present study'",
+      "notes": "The Results section reports the same correlation as rho = −0.504, p < 0.001."
+    },
+    {
+      "marker": "GARP+ nTreg",
+      "property": "correlation with serum IgG-LPS",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient (rho)",
+      "group": "whole study cohort",
+      "comparator": "serum IgG-LPS level",
+      "direction": "negative_association",
+      "result": "Inverse correlation reported; the Discussion gives rho = −0.312 and q = 0.0135.",
+      "evidence": [
+        "In addition, the inverse correlation of GARP+nTreg with IgG-LPS links the changes in phenotypic regulatory subsets to microbial LPS-specific immune response"
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "cell_population": "GARP+ naïve regulatory T cells (nTreg)",
+      "assay": "multiparameter flow cytometry for T-cell phenotype and ELISA for serum IgG-LPS; Spearman correlation",
+      "q_value": "q = 0.0135",
+      "location": "Discussion, paragraph beginning 'An important aspect of the present study'",
+      "notes": "The owned Discussion passage states the inverse correlation without the coefficient; the coefficient and q-value are supplied by the Results section and the preceding Discussion passage."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "serum concentration (ng/mL)",
+      "group": "ME/CFS",
+      "comparator": "LC",
+      "direction": "higher",
+      "result": "ME/CFS exceeded LC in MDA expression; the Discussion reports this as a differentiating serum biomarker.",
+      "evidence": [
+        "ME/CFS exceeded LC in MDA and GPX1 expression, while NOS3 was the most elevated in LC."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Discussion, paragraph beginning 'In our study, MDA, GPX1, and NOS3'",
+      "notes": "The owned passage reports the direction but no numerical concentration or p-value."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "serum concentration (ng/mL)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "MDA was elevated in ME/CFS relative to HC; the Discussion describes MDA as repeatedly elevated in ME/CFS relative to HC.",
+      "evidence": [
+        "MDA, the principal end-product of lipid peroxidation and a biomarker of oxidative damage, was repeatedly found elevated in ME/CFS relative to HC"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Discussion, paragraph beginning 'In our study, MDA, GPX1, and NOS3'",
+      "notes": "The owned passage reports the direction but no numerical concentration or p-value."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "serum concentration (pg/mL)",
+      "group": "ME/CFS",
+      "comparator": "LC",
+      "direction": "higher",
+      "result": "ME/CFS exceeded LC in GPX1 expression; the Discussion reports this as a differentiating serum biomarker.",
+      "evidence": [
+        "ME/CFS exceeded LC in MDA and GPX1 expression, while NOS3 was the most elevated in LC."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Discussion, paragraph beginning 'In our study, MDA, GPX1, and NOS3'",
+      "notes": "The owned passage reports the direction but no numerical concentration or p-value."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "serum concentration (pg/mL)",
+      "group": "LC",
+      "comparator": "ME/CFS and healthy controls",
+      "direction": "higher",
+      "result": "NOS3 was the most elevated in LC among the differentiating serum biomarkers.",
+      "evidence": [
+        "ME/CFS exceeded LC in MDA and GPX1 expression, while NOS3 was the most elevated in LC."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Discussion, paragraph beginning 'In our study, MDA, GPX1, and NOS3'",
+      "notes": "The owned passage reports the direction but no numerical concentration or p-value."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "GPX1 levels were significantly elevated in ME/CFS compared with HC, independent of demographic parameters; LC levels were comparable to HC.",
+      "evidence": [
+        "Interestingly, according to our results, GPX1 levels in LC were comparable to HC, while the ME/CFS group was distinguished by significantly elevated GPX1 levels independent of any demographic parameters, in parallel with elevated MDA."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-H5410)",
+      "location": "Discussion",
+      "notes": "Directional statement only; no numeric values given in this passage."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (ng/mL)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "MDA was elevated in ME/CFS in parallel with elevated GPX1; MDA was an independent predictor of ME/CFS vs. HC (OR = 8.300, 95% CI [4.417–15.597]).",
+      "evidence": [
+        "Both MDA (OR = 8.300, 95% CI [4.417–15.597]) and GPX1 (OR = 1.719, 95% CI [1.089–2.713]) were independent predictors."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-0060)",
+      "location": "Discussion",
+      "notes": "OR from binary logistic regression model for ME/CFS vs. HC."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "odds ratio per unit (logistic regression)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "GPX1 was an independent predictor of ME/CFS vs. HC (OR = 1.719, 95% CI [1.089–2.713]).",
+      "evidence": [
+        "Both MDA (OR = 8.300, 95% CI [4.417–15.597]) and GPX1 (OR = 1.719, 95% CI [1.089–2.713]) were independent predictors."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-H5410)",
+      "location": "Discussion",
+      "notes": "OR from binary logistic regression model for ME/CFS vs. HC."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "odds ratio per unit (logistic regression)",
+      "group": "ME/CFS",
+      "comparator": "LC",
+      "direction": "higher",
+      "result": "MDA independently separated ME/CFS from LC (OR = 3.074, 95% CI [2.063–4.581]).",
+      "evidence": [
+        "MDA also independently separated ME/CFS from LC (OR = 3.074, 95% CI [2.063–4.581]), raising the possibility that the oxidative stress burden is more pronounced or more firmly established in ME/CFS than in the LC cohort."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-0060)",
+      "location": "Discussion",
+      "notes": "OR from binary logistic regression model for ME/CFS vs. LC."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "odds ratio per unit (logistic regression)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "MDA was an independent predictor of ME/CFS vs. HC (OR = 8.300, 95% CI [4.417–15.597]).",
+      "evidence": [
+        "Both MDA (OR = 8.300, 95% CI [4.417–15.597]) and GPX1 (OR = 1.719, 95% CI [1.089–2.713]) were independent predictors."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-0060)",
+      "location": "Discussion",
+      "notes": "OR from binary logistic regression model for ME/CFS vs. HC."
+    },
+    {
+      "marker": "MDA",
+      "property": "correlation with symptom score",
+      "compartment": null,
+      "readout": "Spearman rho",
+      "group": "whole cohort",
+      "comparator": "DePol-Tot score",
+      "direction": "positive_association",
+      "result": "rho = 0.218, raw p = 0.029; did not survive FDR correction (q = 0.480) and disappeared in the disease-only cohort.",
+      "evidence": [
+        "The moderate nominal correlation between MDA and DePol-Tot (rho = 0.218, raw p = 0.029) in the whole cohort, which did not survive FDR correction and disappeared in the disease-only cohort, may have been driven partly by disease-control contrast rather than genuine within-patient symptom coupling."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "nominal_p": "0.029",
+      "q_value": "0.480",
+      "location": "Discussion, paragraph on immune–symptom correlations",
+      "notes": "Exploratory nominal correlation; authors state it did not survive FDR correction and was absent in the disease-only cohort."
+    },
+    {
+      "marker": "catalase",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (kU/L)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "The following biochemical and immunological markers were measured using enzyme-linked immunosorbent assay (ELISA), according to the manufacturer’s instructions: catalase (2–600 kU/L, BT LAB, Jiaxing, Zhejiang, China, cat# E3053Hu)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (BT LAB, cat# E3053Hu)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "superoxide dismutase 1 (SOD1)",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (ng/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "superoxide dismutase 1 (SOD1, 0.5–180 ng/mL, BT LAB, Jiaxing, Zhejiang, China, cat# E4502Hu)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (BT LAB, cat# E4502Hu)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "glutathione peroxidase 1 (GPX1)",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (pg/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "glutathione peroxidase 1 (GPX1, 31.25–2000 pg/mL, Elabscience, Wuhan, Hubei, China, cat# E-EL-H5410)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-H5410)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "malondialdehyde (MDA)",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (ng/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "malondialdehyde (31.25–2000 ng/mL, Elabscience/Wuhan, Hubei, China, cat# E-EL-0060)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-0060)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "nitric oxide synthase 1 (NOS1)",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (ng/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "nitric oxide synthase 1 (NOS1, 0.156–10 ng/mL, USCN/SEA815Hu)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (USCN, cat# SEA815Hu)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "nitric oxide synthase 3 (NOS3)",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (pg/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "nitric oxide synthase 3 (NOS3, 62.5–4000 pg/mL, Elabscience, Wuhan, Hubei, China, cat# E-EL-H0755)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-H0755)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "zonulin",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (ug/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "zonulin (2–600 ug/mL, BT LAB, Jiaxing, Zhejiang, China, cat# E1117Hu)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (BT LAB, cat# E1117Hu)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "lipopolysaccharide (LPS)",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (ng/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "lipopolysaccharide (LPS, 0.47–30 ng/mL, USCN, Houston, TX, USA, cat# USEB526Hu)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (USCN, cat# USEB526Hu)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "immunoglobulin G (IgG) against lipopolysaccharide",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (ng/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "immunoglobulin G (IgG) against lipopolysaccharide (3.12–200 ng/mL, USCN/Houston, USA, cat# AEB526Ge)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (USCN, cat# AEB526Ge)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "Toll-like receptor 4 (TLR4)",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (ng/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Toll-like receptor 4 (TLR4, 0.05–15 ng/mL ng/mL, BT LAB/Jiaxing, Zhejiang, China cat# E0346Hu)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (BT LAB, cat# E0346Hu)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range. The source prints the unit twice."
+    },
+    {
+      "marker": "indoleamine 2,3-dioxygenase (IDO)",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (ng/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "indoleamine 2,3-dioxygenase (IDO, 0.3–90 ng/mL, BT LAB/Jiaxing, Zhejiang Province, cat# E0796Hu)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (BT LAB, cat# E0796Hu)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "Dickkopf-related protein 1 (DKK1)",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "calibrated concentration (ng/mL)",
+      "group": null,
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Dickkopf-related protein 1 (DKK1, 0.5–150 ng/mL, BT LAB/Jiaxing, Zhejiang Province, China, cat# E0630Hu)"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (BT LAB, cat# E0630Hu)",
+      "location": "4.4. Serum Biomarker Assessment",
+      "notes": "Assay and reported measurement range only; no result reported in the owned range."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "median [Q1–Q3]",
+      "group": "ME/CFS",
+      "comparator": "LC",
+      "direction": "higher",
+      "result": "MDA median [Q1–Q3] was 233.60 [96.23–419.08] in ME/CFS versus 15.62 [15.62–141.60] in LC.",
+      "evidence": [
+        "MDA (median [Q1–Q3]: 233.60 [96.23–419.08]) and GPX1 (38.15 [24.38–59.71]) were significantly increased in ME/CFS compared to both LC (15.62 [15.62–141.60], 8.97 [8.97–29.54]) and HC (15.62 [15.62–26.22], 8.97 [8.97–13.25])"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Results 2.3",
+      "notes": "The reported values are assay readouts; the paper does not state a calibrated concentration unit for these medians."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "median [Q1–Q3]",
+      "group": "ME/CFS",
+      "comparator": "HC",
+      "direction": "higher",
+      "result": "MDA median [Q1–Q3] was 233.60 [96.23–419.08] in ME/CFS versus 15.62 [15.62–26.22] in HC.",
+      "evidence": [
+        "MDA (median [Q1–Q3]: 233.60 [96.23–419.08]) and GPX1 (38.15 [24.38–59.71]) were significantly increased in ME/CFS compared to both LC (15.62 [15.62–141.60], 8.97 [8.97–29.54]) and HC (15.62 [15.62–26.22], 8.97 [8.97–13.25])"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Results 2.3",
+      "notes": "The reported values are assay readouts; the paper does not state a calibrated concentration unit for these medians."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "median [Q1–Q3]",
+      "group": "ME/CFS",
+      "comparator": "LC",
+      "direction": "higher",
+      "result": "GPX1 median [Q1–Q3] was 38.15 [24.38–59.71] in ME/CFS versus 8.97 [8.97–29.54] in LC.",
+      "evidence": [
+        "MDA (median [Q1–Q3]: 233.60 [96.23–419.08]) and GPX1 (38.15 [24.38–59.71]) were significantly increased in ME/CFS compared to both LC (15.62 [15.62–141.60], 8.97 [8.97–29.54]) and HC (15.62 [15.62–26.22], 8.97 [8.97–13.25])"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Results 2.3",
+      "notes": "The reported values are assay readouts; the paper does not state a calibrated concentration unit for these medians."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "median [Q1–Q3]",
+      "group": "ME/CFS",
+      "comparator": "HC",
+      "direction": "higher",
+      "result": "GPX1 median [Q1–Q3] was 38.15 [24.38–59.71] in ME/CFS versus 8.97 [8.97–13.25] in HC.",
+      "evidence": [
+        "MDA (median [Q1–Q3]: 233.60 [96.23–419.08]) and GPX1 (38.15 [24.38–59.71]) were significantly increased in ME/CFS compared to both LC (15.62 [15.62–141.60], 8.97 [8.97–29.54]) and HC (15.62 [15.62–26.22], 8.97 [8.97–13.25])"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Results 2.3",
+      "notes": "The reported values are assay readouts; the paper does not state a calibrated concentration unit for these medians."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "median [Q1–Q3]",
+      "group": "LC",
+      "comparator": "ME/CFS and HC",
+      "direction": "higher",
+      "result": "NOS3 median [Q1–Q3] was 478.55 [272.10–1506.75] in LC versus 604.75 [306.20–978.85] in ME/CFS and 255.70 [101.20–473.80] in HC; the text states that high NOS3 distinguished LC from the other two groups.",
+      "evidence": [
+        "while high levels of NOS3 (478.55 [272.10–1506.75]) distinguished LC donors from the other two groups (604.75 [306.20–978.85], 255.70 [101.20–473.80])"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Results 2.3",
+      "notes": "The reported medians are not ordered consistently with the stated direction; the source text is retained as reported. The values are assay readouts without a stated calibrated concentration unit."
+    },
+    {
+      "marker": "MDA",
+      "property": "diagnostic-group association after age and BMI adjustment",
+      "compartment": null,
+      "readout": "ANCOVA group association",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "age and BMI adjustment",
+      "direction": "detected",
+      "result": "MDA remained significantly associated with diagnostic groups after adjustment for age and BMI.",
+      "evidence": [
+        "MDA, GPX1 and NOS3 remained significantly associated with diagnostic groups after adjustment for age and BMI, while IgG-LPS showed significant age and BMI associations (Table 2, Figure 2)."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; age/BMI/sex-adjusted ANCOVA",
+      "location": "Results 2.3",
+      "notes": "This is an adjusted group-association result, not a pairwise concentration comparison."
+    },
+    {
+      "marker": "GPX1",
+      "property": "diagnostic-group association after age and BMI adjustment",
+      "compartment": null,
+      "readout": "ANCOVA group association",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "age and BMI adjustment",
+      "direction": "detected",
+      "result": "GPX1 remained significantly associated with diagnostic groups after adjustment for age and BMI.",
+      "evidence": [
+        "MDA, GPX1 and NOS3 remained significantly associated with diagnostic groups after adjustment for age and BMI, while IgG-LPS showed significant age and BMI associations (Table 2, Figure 2)."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; age/BMI/sex-adjusted ANCOVA",
+      "location": "Results 2.3",
+      "notes": "This is an adjusted group-association result, not a pairwise concentration comparison."
+    },
+    {
+      "marker": "NOS3",
+      "property": "diagnostic-group association after age and BMI adjustment",
+      "compartment": null,
+      "readout": "ANCOVA group association",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "age and BMI adjustment",
+      "direction": "detected",
+      "result": "NOS3 remained significantly associated with diagnostic groups after adjustment for age and BMI.",
+      "evidence": [
+        "MDA, GPX1 and NOS3 remained significantly associated with diagnostic groups after adjustment for age and BMI, while IgG-LPS showed significant age and BMI associations (Table 2, Figure 2)."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; age/BMI/sex-adjusted ANCOVA",
+      "location": "Results 2.3",
+      "notes": "This is an adjusted group-association result, not a pairwise concentration comparison."
+    },
+    {
+      "marker": "IgG-LPS",
+      "property": "age and BMI association",
+      "compartment": null,
+      "readout": "ANCOVA covariate association",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "age and BMI",
+      "direction": "detected",
+      "result": "IgG-LPS showed significant age and BMI associations.",
+      "evidence": [
+        "MDA, GPX1 and NOS3 remained significantly associated with diagnostic groups after adjustment for age and BMI, while IgG-LPS showed significant age and BMI associations (Table 2, Figure 2)."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; age/BMI/sex-adjusted ANCOVA",
+      "location": "Results 2.3",
+      "notes": "The text does not report the direction or numerical effect of the age and BMI associations."
+    },
+    {
+      "marker": "MDA",
+      "property": "between-group difference in age-restricted sample",
+      "compartment": null,
+      "readout": "Kruskal–Wallis group comparison",
+      "group": "age-restricted LC, ME/CFS, and HC groups",
+      "comparator": "age restriction to 30–65 years",
+      "direction": "detected",
+      "result": "MDA remained significantly different between the age-restricted groups.",
+      "evidence": [
+        "Only participants aged 30 to 65 years (Table 3), with a BMI of 18 to 30 (Table 4), or of similar gender were included in these analyses (Supplementary Figures S1 and S2). MDA, GPX1, Th17, CD161+Treg and CD15s+CD161−eTreg remained significantly different between the age- and BMI-restricted groups."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; Kruskal–Wallis comparison",
+      "location": "Results 2.3",
+      "notes": "The text does not provide the pairwise direction or numerical values for this restricted analysis."
+    },
+    {
+      "marker": "GPX1",
+      "property": "between-group difference in age-restricted sample",
+      "compartment": null,
+      "readout": "Kruskal–Wallis group comparison",
+      "group": "age-restricted LC, ME/CFS, and HC groups",
+      "comparator": "age restriction to 30–65 years",
+      "direction": "detected",
+      "result": "GPX1 remained significantly different between the age-restricted groups.",
+      "evidence": [
+        "Only participants aged 30 to 65 years (Table 3), with a BMI of 18 to 30 (Table 4), or of similar gender were included in these analyses (Supplementary Figures S1 and S2). MDA, GPX1, Th17, CD161+Treg and CD15s+CD161−eTreg remained significantly different between the age- and BMI-restricted groups."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; Kruskal–Wallis comparison",
+      "location": "Results 2.3",
+      "notes": "The text does not provide the pairwise direction or numerical values for this restricted analysis."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "age-restricted LC, ME/CFS, and HC groups",
+      "comparator": "age restriction to 30–65 years",
+      "direction": "detected",
+      "result": "Th17 remained significantly different between the age-restricted groups.",
+      "evidence": [
+        "Only participants aged 30 to 65 years (Table 3), with a BMI of 18 to 30 (Table 4), or of similar gender were included in these analyses (Supplementary Figures S1 and S2). MDA, GPX1, Th17, CD161+Treg and CD15s+CD161−eTreg remained significantly different between the age- and BMI-restricted groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "Th17 cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.3",
+      "notes": "The text does not provide the pairwise direction or numerical values for this restricted analysis."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "age-restricted LC, ME/CFS, and HC groups",
+      "comparator": "age restriction to 30–65 years",
+      "direction": "detected",
+      "result": "CD161+eTreg remained significantly different between the age-restricted groups.",
+      "evidence": [
+        "Only participants aged 30 to 65 years (Table 3), with a BMI of 18 to 30 (Table 4), or of similar gender were included in these analyses (Supplementary Figures S1 and S2). MDA, GPX1, Th17, CD161+Treg and CD15s+CD161−eTreg remained significantly different between the age- and BMI-restricted groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD161+ effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.3",
+      "notes": "The text does not provide the pairwise direction or numerical values for this restricted analysis."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "age-restricted LC, ME/CFS, and HC groups",
+      "comparator": "age restriction to 30–65 years",
+      "direction": "detected",
+      "result": "CD15s+CD161−eTreg remained significantly different between the age-restricted groups.",
+      "evidence": [
+        "Only participants aged 30 to 65 years (Table 3), with a BMI of 18 to 30 (Table 4), or of similar gender were included in these analyses (Supplementary Figures S1 and S2). MDA, GPX1, Th17, CD161+Treg and CD15s+CD161−eTreg remained significantly different between the age- and BMI-restricted groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD15s+CD161− effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.3",
+      "notes": "The text does not provide the pairwise direction or numerical values for this restricted analysis."
+    },
+    {
+      "marker": "NOS3",
+      "property": "age dependence of between-group difference",
+      "compartment": null,
+      "readout": "Kruskal–Wallis group comparison",
+      "group": "age-restricted LC, ME/CFS, and HC groups",
+      "comparator": "age restriction to 30–65 years",
+      "direction": "not_detected",
+      "result": "NOS3 was age-dependent and did not remain significantly different between the age-restricted groups.",
+      "evidence": [
+        "In contrast, NOS3 was age-dependent, while CD161+eTreg differentiated only between ME/CFS and HC after BMI restriction."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; Kruskal–Wallis comparison",
+      "location": "Results 2.3",
+      "notes": "The text reports age dependence without a numerical p-value."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "between-group difference in BMI-restricted sample",
+      "compartment": null,
+      "readout": "Kruskal–Wallis group comparison",
+      "group": "BMI-restricted ME/CFS and HC groups",
+      "comparator": "BMI restriction to 18–30",
+      "direction": "detected",
+      "result": "CD161+eTreg differentiated only between ME/CFS and HC after BMI restriction.",
+      "evidence": [
+        "In contrast, NOS3 was age-dependent, while CD161+eTreg differentiated only between ME/CFS and HC after BMI restriction."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD161+ effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; Kruskal–Wallis comparison",
+      "location": "Results 2.3",
+      "notes": "The text does not report the direction or numerical values for this restricted comparison."
+    },
+    {
+      "marker": "CD38−HLA-DR+ T cells",
+      "property": "correlation with NOS3",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "whole cohort",
+      "comparator": "NOS3 serum level",
+      "direction": "positive_association",
+      "result": "CD38−HLA-DR+ T cells correlated directly with NOS3 (r = 0.340, p < 0.001).",
+      "evidence": [
+        "In the whole cohort, a direct significant association was observed between CD38−HLA-DR+ T and NOS3 (r = 0.340, p < 0.001)."
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "cell_population": "CD38−HLA-DR+ T cells",
+      "assay": "multiparameter flow cytometry; ELISA; Spearman correlation",
+      "nominal_p": "<0.001",
+      "location": "Results 2.3",
+      "notes": "The text labels the coefficient r; the figure caption states that correlations used Spearman’s method."
+    },
+    {
+      "marker": "Tfh17",
+      "property": "correlation with GPX1",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "whole cohort",
+      "comparator": "GPX1 serum level",
+      "direction": "negative_association",
+      "result": "Tfh17 correlated inversely with GPX1 (rho = −0.504, p < 0.001).",
+      "evidence": [
+        "Tfh17 correlated strongly and inversely with GPX1 (rho = −0.504; p < 0.001)"
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "cell_population": "Tfh17 cells",
+      "assay": "multiparameter flow cytometry; ELISA; Spearman correlation",
+      "nominal_p": "<0.001",
+      "location": "Results 2.3",
+      "notes": "The authors describe the T-cell–soluble-marker associations as exploratory."
+    },
+    {
+      "marker": "GARP+ nTreg",
+      "property": "correlation with IgG-LPS",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "whole cohort",
+      "comparator": "IgG-LPS serum level",
+      "direction": "negative_association",
+      "result": "GARP+ nTreg showed an inverse association with IgG-LPS (rho = −0.312, p < 0.001).",
+      "evidence": [
+        "GARP+ nTreg showed significant inverse associations with IgG-LPS (rho = −0.312, p < 0.001) and GPX1 (rho = −0.271, p < 0.01)"
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "cell_population": "GARP+ naïve regulatory T cells",
+      "assay": "multiparameter flow cytometry; ELISA; Spearman correlation",
+      "nominal_p": "<0.001",
+      "location": "Results 2.3",
+      "notes": "The authors describe the T-cell–soluble-marker associations as exploratory."
+    },
+    {
+      "marker": "GARP+ nTreg",
+      "property": "correlation with GPX1",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "whole cohort",
+      "comparator": "GPX1 serum level",
+      "direction": "negative_association",
+      "result": "GARP+ nTreg showed an inverse association with GPX1 (rho = −0.271, p < 0.01).",
+      "evidence": [
+        "GARP+ nTreg showed significant inverse associations with IgG-LPS (rho = −0.312, p < 0.001) and GPX1 (rho = −0.271, p < 0.01)"
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "cell_population": "GARP+ naïve regulatory T cells",
+      "assay": "multiparameter flow cytometry; ELISA; Spearman correlation",
+      "nominal_p": "<0.01",
+      "location": "Results 2.3",
+      "notes": "The authors describe the T-cell–soluble-marker associations as exploratory."
+    },
+    {
+      "marker": "immune biomarkers and mental-health symptom scores",
+      "property": "correlation after Benjamini–Hochberg FDR correction",
+      "compartment": null,
+      "readout": "Spearman correlation with FDR correction",
+      "group": "whole cohort and LC + ME/CFS disease cohort",
+      "comparator": "five FDR-significant mental-health variables",
+      "direction": "not_detected",
+      "result": "No immune–mental health correlation survived FDR correction at q < 0.05.",
+      "evidence": [
+        "Benjamini–Hochberg FDR correction was applied separately in each cohort across 30 correlations. No immune–mental health correlation survived FDR correction at q < 0.05 (Table 5)."
+      ],
+      "specimen": "peripheral blood mononuclear cells and serum",
+      "assay": "multiparameter flow cytometry; ELISA; Spearman correlation",
+      "location": "Results 2.4",
+      "notes": "This is a panel-level null result; individual nominal correlations are reported in Table 5."
+    },
+    {
+      "marker": "Th17",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "three-class classification of LC, ME/CFS, and HC",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "Th17 permutation importance was 0.010 ± 0.014, ranking fifth among the five selected biomarkers.",
+      "evidence": [
+        "CD15s+CD161−eTreg ranked third (0.023 ± 0.012), followed by CD161+eTreg (0.012 ± 0.018) and Th17 (0.010 ± 0.014) (Table 6, Supplementary Table S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells",
+      "assay": "multiparameter flow cytometry; exploratory three-class Random Forest with nested cross-validation and MICE",
+      "conditions": "three-class model including LC, ME/CFS, and HC",
+      "sample_size": "294 participants (LC n = 89, ME/CFS n = 125, HC n = 80); Th17 missing in 119 participants (40.5%)",
+      "location": "Results 2.5, paragraph 1",
+      "notes": "Derived classification statistic, not a direct measurement of Th17 abundance."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "three-class classification of LC, ME/CFS, and HC",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "CD15s+CD161−eTreg permutation importance was 0.023 ± 0.012, ranking third among the five selected biomarkers.",
+      "evidence": [
+        "CD15s+CD161−eTreg ranked third (0.023 ± 0.012), followed by CD161+eTreg (0.012 ± 0.018) and Th17 (0.010 ± 0.014) (Table 6, Supplementary Table S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; exploratory three-class Random Forest with nested cross-validation and MICE",
+      "conditions": "three-class model including LC, ME/CFS, and HC",
+      "sample_size": "294 participants (LC n = 89, ME/CFS n = 125, HC n = 80); CD15s+CD161−eTreg missing in 119 participants (40.5%)",
+      "location": "Results 2.5, paragraph 1",
+      "notes": "Derived classification statistic, not a direct measurement of cell frequency."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "three-class classification of LC, ME/CFS, and HC",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "CD161+eTreg permutation importance was 0.012 ± 0.018, ranking fourth among the five selected biomarkers.",
+      "evidence": [
+        "CD15s+CD161−eTreg ranked third (0.023 ± 0.012), followed by CD161+eTreg (0.012 ± 0.018) and Th17 (0.010 ± 0.014) (Table 6, Supplementary Table S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; exploratory three-class Random Forest with nested cross-validation and MICE",
+      "conditions": "three-class model including LC, ME/CFS, and HC",
+      "sample_size": "294 participants (LC n = 89, ME/CFS n = 125, HC n = 80); CD161+eTreg missing in 119 participants (40.5%)",
+      "location": "Results 2.5, paragraph 1",
+      "notes": "Derived classification statistic, not a direct measurement of cell frequency."
+    },
+    {
+      "marker": "MDA",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "three-class classification of LC, ME/CFS, and HC",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "MDA permutation importance was 0.112 ± 0.025, ranking second among the five selected biomarkers.",
+      "evidence": [
+        "In the three-class model, GPX1 and MDA were the two dominant features, with permutation importance values ± SD of 0.121 ± 0.038 and 0.112 ± 0.025, respectively."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; exploratory three-class Random Forest with nested cross-validation and MICE",
+      "conditions": "three-class model including LC, ME/CFS, and HC",
+      "sample_size": "294 participants (LC n = 89, ME/CFS n = 125, HC n = 80); MDA missing in 45 participants (15.3%)",
+      "location": "Results 2.5, paragraph 1",
+      "notes": "Derived classification statistic, not a direct measurement of MDA concentration."
+    },
+    {
+      "marker": "GPX1",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "three-class classification of LC, ME/CFS, and HC",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "GPX1 permutation importance was 0.121 ± 0.038, ranking first among the five selected biomarkers.",
+      "evidence": [
+        "In the three-class model, GPX1 and MDA were the two dominant features, with permutation importance values ± SD of 0.121 ± 0.038 and 0.112 ± 0.025, respectively."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; exploratory three-class Random Forest with nested cross-validation and MICE",
+      "conditions": "three-class model including LC, ME/CFS, and HC",
+      "sample_size": "294 participants (LC n = 89, ME/CFS n = 125, HC n = 80); GPX1 missing in 45 participants (15.3%)",
+      "location": "Results 2.5, paragraph 1",
+      "notes": "Derived classification statistic, not a direct measurement of GPX1 concentration."
+    },
+    {
+      "marker": "MDA",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. HC pairwise classification",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "MDA permutation importance was 0.210 ± 0.033, exceeding GPX1 (0.059 ± 0.020), CD161+eTreg (0.008 ± 0.006), Th17 (0.002 ± 0.006), and CD15s+CD161−eTreg (0.000 ± 0.005).",
+      "evidence": [
+        "For ME/CFS versus HC, MDA was clearly dominant, with a permutation importance ± SD of 0.210 ± 0.033, markedly exceeding GPX1 (0.059 ± 0.020), CD161+eTreg (0.008 ± 0.006), Th17 (0.002 ± 0.006) and CD15s+CD161−eTreg (0.000 ± 0.005) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; exploratory pairwise Random Forest with repeated nested cross-validation",
+      "conditions": "ME/CFS vs. HC pairwise model",
+      "sample_size": "205 participants",
+      "location": "Results 2.5, paragraph 2",
+      "notes": "Derived classification statistic, not a direct measurement of MDA concentration."
+    },
+    {
+      "marker": "GPX1",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. HC pairwise classification",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "GPX1 permutation importance was 0.059 ± 0.020, below MDA (0.210 ± 0.033) and above CD161+eTreg (0.008 ± 0.006), Th17 (0.002 ± 0.006), and CD15s+CD161−eTreg (0.000 ± 0.005).",
+      "evidence": [
+        "For ME/CFS versus HC, MDA was clearly dominant, with a permutation importance ± SD of 0.210 ± 0.033, markedly exceeding GPX1 (0.059 ± 0.020), CD161+eTreg (0.008 ± 0.006), Th17 (0.002 ± 0.006) and CD15s+CD161−eTreg (0.000 ± 0.005) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; exploratory pairwise Random Forest with repeated nested cross-validation",
+      "conditions": "ME/CFS vs. HC pairwise model",
+      "sample_size": "205 participants",
+      "location": "Results 2.5, paragraph 2",
+      "notes": "Derived classification statistic, not a direct measurement of GPX1 concentration."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. HC pairwise classification",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "CD161+eTreg permutation importance was 0.008 ± 0.006.",
+      "evidence": [
+        "For ME/CFS versus HC, MDA was clearly dominant, with a permutation importance ± SD of 0.210 ± 0.033, markedly exceeding GPX1 (0.059 ± 0.020), CD161+eTreg (0.008 ± 0.006), Th17 (0.002 ± 0.006) and CD15s+CD161−eTreg (0.000 ± 0.005) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; exploratory pairwise Random Forest with repeated nested cross-validation",
+      "conditions": "ME/CFS vs. HC pairwise model",
+      "sample_size": "205 participants",
+      "location": "Results 2.5, paragraph 2",
+      "notes": "Derived classification statistic, not a direct measurement of cell frequency."
+    },
+    {
+      "marker": "Th17",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. HC pairwise classification",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "Th17 permutation importance was 0.002 ± 0.006.",
+      "evidence": [
+        "For ME/CFS versus HC, MDA was clearly dominant, with a permutation importance ± SD of 0.210 ± 0.033, markedly exceeding GPX1 (0.059 ± 0.020), CD161+eTreg (0.008 ± 0.006), Th17 (0.002 ± 0.006) and CD15s+CD161−eTreg (0.000 ± 0.005) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells",
+      "assay": "multiparameter flow cytometry; exploratory pairwise Random Forest with repeated nested cross-validation",
+      "conditions": "ME/CFS vs. HC pairwise model",
+      "sample_size": "205 participants",
+      "location": "Results 2.5, paragraph 2",
+      "notes": "Derived classification statistic, not a direct measurement of Th17 abundance."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "classification feature importance (derived Random Forest permutation importance)",
+      "compartment": null,
+      "readout": "permutation importance ± SD",
+      "group": "ME/CFS vs. HC pairwise classification",
+      "comparator": "other selected biomarkers in the same model",
+      "direction": "not_applicable",
+      "result": "CD15s+CD161−eTreg permutation importance was 0.000 ± 0.005.",
+      "evidence": [
+        "For ME/CFS versus HC, MDA was clearly dominant, with a permutation importance ± SD of 0.210 ± 0.033, markedly exceeding GPX1 (0.059 ± 0.020), CD161+eTreg (0.008 ± 0.006), Th17 (0.002 ± 0.006) and CD15s+CD161−eTreg (0.000 ± 0.005) (Table 6, Supplementary Tables S2 and S3)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; exploratory pairwise Random Forest with repeated nested cross-validation",
+      "conditions": "ME/CFS vs. HC pairwise model",
+      "sample_size": "205 participants",
+      "location": "Results 2.5, paragraph 2",
+      "notes": "Derived classification statistic, not a direct measurement of cell frequency."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of parent population",
+      "group": "LC, ME/CFS, and HC (three-group comparison)",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.004; age-adjusted ANCOVA p = 0.007 (partial η2 = 0.255); BMI-adjusted p = 0.003 (partial η2 = 0.295); sex-adjusted p = 0.006 (partial η2 = 0.257).",
+      "evidence": [
+        "R14C1: CD161+eTreg\nR14C2: 0.004\nR14C3: 5.806\nR14C4: 0.007\nR14C5: 0.255\nR14C6: 7.113\nR14C7: 0.003\nR14C8: 0.295\nR14C9: 5.885\nR14C10: 0.006\nR14C11: 0.257"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry (Panel 2: CD3, CD4, CD25, CD127, CD45RA, CD161, etc.)",
+      "location": "Table 2, row CD161+eTreg",
+      "notes": "Table 2 reports unadjusted and age/BMI/sex-adjusted ANCOVA results for FDR-prioritized biomarkers; direction of group differences not specified in this row."
+    },
+    {
+      "marker": "GARP+eTreg",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of parent population",
+      "group": "LC, ME/CFS, and HC (three-group comparison)",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.004; age-adjusted ANCOVA p = 0.411 (partial η2 = 0.051); BMI-adjusted p = 0.416 (partial η2 = 0.050); sex-adjusted p = 0.277 (partial η2 = 0.073).",
+      "evidence": [
+        "R15C1: GARP+eTreg\nR15C2: 0.004\nR15C3: 0.913\nR15C4: 0.411\nR15C5: 0.051\nR15C6: 0.900\nR15C7: 0.416\nR15C8: 0.050\nR15C9: 1.335\nR15C10: 0.277\nR15C11: 0.073"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry (Panel 2: CD3, CD4, CD25, CD127, CD45RA, GARP, etc.)",
+      "location": "Table 2, row GARP+eTreg",
+      "notes": "Raw p significant but did not survive age/BMI/sex adjustment; direction of group differences not specified in this row."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of parent population",
+      "group": "LC, ME/CFS, and HC (three-group comparison)",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.000; age-adjusted ANCOVA p = 0.000 (partial η2 = 0.450); BMI-adjusted p = 0.000 (partial η2 = 0.454); sex-adjusted p = 0.000 (partial η2 = 0.469).",
+      "evidence": [
+        "R16C1: CD15s+CD161−eTreg\nR16C2: 0.000\nR16C3: 13.905\nR16C4: 0.000\nR16C5: 0.450\nR16C6: 14.139\nR16C7: 0.000\nR16C8: 0.454\nR16C9: 14.986\nR16C10: 0.000\nR16C11: 0.469"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry (Panel 1/2: CD3, CD4, CD25, CD127, CD45RA, CD15s, CD161)",
+      "location": "Table 2, row CD15s+CD161−eTreg",
+      "notes": "Direction of group differences not specified in this row; Results text reports LC higher than ME/CFS and HC."
+    },
+    {
+      "marker": "CD4+CD95+",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of parent population",
+      "group": "LC, ME/CFS, and HC (three-group comparison)",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.001; age-adjusted ANCOVA p = 0.002 (partial η2 = 0.055); BMI-adjusted p = 0.422 (partial η2 = 0.004); sex-adjusted p = 0.636 (partial η2 = 0.001).",
+      "evidence": [
+        "R17C1: CD4+CD95+ *\nR17C2: 0.001\nR17C3: 9.896\nR17C4: 0.002\nR17C5: 0.055\nR17C6: 0.649\nR17C7: 0.422\nR17C8: 0.004\nR17C9: 0.225\nR17C10: 0.636\nR17C11: 0.001"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells",
+      "assay": "multiparameter flow cytometry (CD4, CD95)",
+      "location": "Table 2, row CD4+CD95+",
+      "notes": "Footnote: unadjusted differences (raw p) identified by Kruskal–Wallis/one-way ANOVA. Direction of group differences not specified in this row."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "ELISA-measured concentration (ng/mL)",
+      "group": "LC vs. ME/CFS",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-adjusted ANCOVA p = 0.17 (age adj. p = 0.52); BMI-adjusted p = 0.13 (BMI adj. p = 0.40).",
+      "evidence": [
+        "R3C1: MDA\nR3C2: 0.17\nR3C3: 0.52\nR3C4: 0.13\nR3C5: 0.40"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-0060)",
+      "location": "Table 3, row MDA, LC vs. ME/CFS columns",
+      "notes": "Pairwise comparison of age/BMI-adjusted ANCOVA biomarkers; direction not specified in table."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "ELISA-measured concentration (pg/mL)",
+      "group": "LC vs. ME/CFS",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-adjusted ANCOVA p = 0.40 (age adj. p = 1.00); BMI-adjusted p = 0.44 (BMI adj. p = 1.00).",
+      "evidence": [
+        "R4C1: NOS3\nR4C2: 0.40\nR4C3: 1.00\nR4C4: 0.44\nR4C5: 1.00"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-H0755)",
+      "location": "Table 3, row NOS3, LC vs. ME/CFS columns",
+      "notes": "Direction not specified in table."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "ELISA-measured concentration (pg/mL)",
+      "group": "LC vs. ME/CFS",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-adjusted ANCOVA p = 0.50 (age adj. p = 1.00); BMI-adjusted p = 0.40 (BMI adj. p = 1.00).",
+      "evidence": [
+        "R5C1: GPX1\nR5C2: 0.50\nR5C3: 1.00\nR5C4: 0.40\nR5C5: 1.00"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA (Elabscience, cat# E-EL-H5410)",
+      "location": "Table 3, row GPX1, LC vs. ME/CFS columns",
+      "notes": "Direction not specified in table."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of parent population",
+      "group": "LC vs. ME/CFS",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-adjusted ANCOVA p = 0.14 (age adj. p = 0.41); BMI-adjusted p = 0.13 (BMI adj. p = 0.38).",
+      "evidence": [
+        "R6C1: Th17\nR6C2: 0.14\nR6C3: 0.41\nR6C4: 0.13\nR6C5: 0.38"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells (Th17: CD183−CD194+CD196+CCR10−)",
+      "assay": "multiparameter flow cytometry (Panel 1: CD3, CD4, CD183, CD194, CD196, CCR10)",
+      "location": "Table 3, row Th17, LC vs. ME/CFS columns",
+      "notes": "Direction not specified in table."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of parent population",
+      "group": "LC vs. ME/CFS",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-adjusted ANCOVA p = 0.13 (age adj. p = 0.38); BMI-adjusted p = 0.06 (BMI adj. p = 0.18).",
+      "evidence": [
+        "R7C1: CD161+eTreg\nR7C2: 0.13\nR7C3: 0.38\nR7C4: 0.06\nR7C5: 0.18"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry (Panel 2: CD3, CD4, CD25, CD127, CD45RA, CD161)",
+      "location": "Table 3, row CD161+eTreg, LC vs. ME/CFS columns",
+      "notes": "Direction not specified in table."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of parent population",
+      "group": "LC vs. ME/CFS",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-adjusted ANCOVA p = 0.05 (age adj. p = 0.14); BMI-adjusted p = 0.03 (BMI adj. p = 0.10).",
+      "evidence": [
+        "R8C1: CD15s+CD161−eTreg\nR8C2: 0.05\nR8C3: 0.14\nR8C4: 0.03\nR8C5: 0.10"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry (Panel 1/2: CD3, CD4, CD25, CD127, CD45RA, CD15s, CD161)",
+      "location": "Table 3, row CD15s+CD161−eTreg, LC vs. ME/CFS columns",
+      "notes": "Direction not specified in table; Results text reports LC higher than ME/CFS."
+    },
+    {
+      "marker": "MDA",
+      "property": "association with total depolarization score",
+      "compartment": null,
+      "readout": "Spearman rho",
+      "group": "whole cohort",
+      "comparator": "DePol-Tot score",
+      "direction": "positive_association",
+      "result": "Spearman rho = 0.218; raw p = 0.029; FDR q = 0.480.",
+      "evidence": [
+        "R2C1: Whole cohort\nR2C2: MDA\nR2C3: DePol-Tot\nR2C4: 0.218\nR2C5: 0.029\nR2C6: 0.480"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "nominal_p": "0.029",
+      "q_value": "0.480",
+      "location": "Table 5, row 2",
+      "notes": "Nominal correlation did not survive FDR correction."
+    },
+    {
+      "marker": "MDA",
+      "property": "association with somatic Hamilton anxiety rating score",
+      "compartment": null,
+      "readout": "Spearman rho",
+      "group": "whole cohort",
+      "comparator": "PS-HAMA score",
+      "direction": "positive_association",
+      "result": "Spearman rho = 0.199; raw p = 0.032; FDR q = 0.480.",
+      "evidence": [
+        "R3C1: Whole cohort\nR3C2: MDA\nR3C3: PS-HAMA\nR3C4: 0.199\nR3C5: 0.032\nR3C6: 0.480"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "nominal_p": "0.032",
+      "q_value": "0.480",
+      "location": "Table 5, row 3",
+      "notes": "Nominal correlation did not survive FDR correction."
+    },
+    {
+      "marker": "IgG-LPS",
+      "property": "association with total FibroFatigue score",
+      "compartment": null,
+      "readout": "Spearman rho",
+      "group": "LC + ME/CFS",
+      "comparator": "T-FF score",
+      "direction": "negative_association",
+      "result": "Spearman rho = −0.300; raw p = 0.002; FDR q = 0.060.",
+      "evidence": [
+        "R4C1: LC + ME/CFS\nR4C2: IgG-LPS\nR4C3: T-FF\nR4C4: −0.300\nR4C5: 0.002\nR4C6: 0.060"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "nominal_p": "0.002",
+      "q_value": "0.060",
+      "location": "Table 5, row 4",
+      "notes": "Nominal correlation did not survive FDR correction."
+    },
+    {
+      "marker": "IgG-LPS",
+      "property": "association with pure FibroFatigue score",
+      "compartment": null,
+      "readout": "Spearman rho",
+      "group": "LC + ME/CFS",
+      "comparator": "Pu-FF score",
+      "direction": "negative_association",
+      "result": "Spearman rho = −0.234; raw p = 0.019; FDR q = 0.285.",
+      "evidence": [
+        "R5C1: LC + ME/CFS\nR5C2: IgG-LPS\nR5C3: Pu-FF\nR5C4: −0.234\nR5C5: 0.019\nR5C6: 0.285"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "nominal_p": "0.019",
+      "q_value": "0.285",
+      "location": "Table 5, row 5",
+      "notes": "Nominal correlation did not survive FDR correction."
+    },
+    {
+      "marker": "IgG-LPS",
+      "property": "association with total Hamilton anxiety rating score",
+      "compartment": null,
+      "readout": "Spearman rho",
+      "group": "LC + ME/CFS",
+      "comparator": "T-HAMA score",
+      "direction": "negative_association",
+      "result": "Spearman rho = −0.205; raw p = 0.041; FDR q = 0.410.",
+      "evidence": [
+        "R6C1: LC + ME/CFS\nR6C2: IgG-LPS\nR6C3: T-HAMA\nR6C4: −0.205\nR6C5: 0.041\nR6C6: 0.410"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "nominal_p": "0.041",
+      "q_value": "0.410",
+      "location": "Table 5, row 6",
+      "notes": "Nominal correlation did not survive FDR correction."
+    },
+    {
+      "marker": "MDA",
+      "property": "Random Forest predictor importance",
+      "compartment": null,
+      "readout": "permutation importance rank",
+      "group": "LC vs. HC",
+      "comparator": "other selected biomarkers",
+      "direction": "higher",
+      "result": "MDA ranked first among Random Forest predictors for LC vs. HC.",
+      "evidence": [
+        "R2C1: LC vs. HC\nR2C2: MDA\nR2C3: CD15s+CD161−eTreg\nR2C4: Th17"
+      ],
+      "specimen": "serum",
+      "assay": "Random Forest classification",
+      "location": "Table 6, row 2",
+      "notes": "Exploratory classification analysis; rank only, no importance value in this table."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "Random Forest predictor importance",
+      "compartment": null,
+      "readout": "permutation importance rank",
+      "group": "LC vs. HC",
+      "comparator": "other selected biomarkers",
+      "direction": "lower",
+      "result": "CD15s+CD161−eTreg ranked second among Random Forest predictors for LC vs. HC.",
+      "evidence": [
+        "R2C1: LC vs. HC\nR2C2: MDA\nR2C3: CD15s+CD161−eTreg\nR2C4: Th17"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD15s+CD161− effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; Random Forest classification",
+      "location": "Table 6, row 2",
+      "notes": "Exploratory classification analysis; rank only, no importance value in this table."
+    },
+    {
+      "marker": "Th17",
+      "property": "Random Forest predictor importance",
+      "compartment": null,
+      "readout": "permutation importance rank",
+      "group": "LC vs. HC",
+      "comparator": "other selected biomarkers",
+      "direction": "lower",
+      "result": "Th17 ranked third among Random Forest predictors for LC vs. HC.",
+      "evidence": [
+        "R2C1: LC vs. HC\nR2C2: MDA\nR2C3: CD15s+CD161−eTreg\nR2C4: Th17"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "Th17 cells",
+      "assay": "multiparameter flow cytometry; Random Forest classification",
+      "location": "Table 6, row 2",
+      "notes": "Exploratory classification analysis; rank only, no importance value in this table."
+    },
+    {
+      "marker": "MDA",
+      "property": "Random Forest predictor importance",
+      "compartment": null,
+      "readout": "permutation importance rank",
+      "group": "ME/CFS vs. HC",
+      "comparator": "other selected biomarkers",
+      "direction": "higher",
+      "result": "MDA ranked first among Random Forest predictors for ME/CFS vs. HC.",
+      "evidence": [
+        "R3C1: ME/CFS vs. HC\nR3C2: MDA\nR3C3: GPX1\nR3C4: CD161+eTreg"
+      ],
+      "specimen": "serum",
+      "assay": "Random Forest classification",
+      "location": "Table 6, row 3",
+      "notes": "Exploratory classification analysis; rank only, no importance value in this table."
+    },
+    {
+      "marker": "GPX1",
+      "property": "Random Forest predictor importance",
+      "compartment": null,
+      "readout": "permutation importance rank",
+      "group": "ME/CFS vs. HC",
+      "comparator": "other selected biomarkers",
+      "direction": "lower",
+      "result": "GPX1 ranked second among Random Forest predictors for ME/CFS vs. HC.",
+      "evidence": [
+        "R3C1: ME/CFS vs. HC\nR3C2: MDA\nR3C3: GPX1\nR3C4: CD161+eTreg"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; Random Forest classification",
+      "location": "Table 6, row 3",
+      "notes": "Exploratory classification analysis; rank only, no importance value in this table."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "Random Forest predictor importance",
+      "compartment": null,
+      "readout": "permutation importance rank",
+      "group": "ME/CFS vs. HC",
+      "comparator": "other selected biomarkers",
+      "direction": "lower",
+      "result": "CD161+eTreg ranked third among Random Forest predictors for ME/CFS vs. HC.",
+      "evidence": [
+        "R3C1: ME/CFS vs. HC\nR3C2: MDA\nR3C3: GPX1\nR3C4: CD161+eTreg"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD161+ effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; Random Forest classification",
+      "location": "Table 6, row 3",
+      "notes": "Exploratory classification analysis; rank only, no importance value in this table."
+    },
+    {
+      "marker": "GPX1",
+      "property": "Random Forest predictor importance",
+      "compartment": null,
+      "readout": "permutation importance rank",
+      "group": "ME/CFS vs. LC",
+      "comparator": "other selected biomarkers",
+      "direction": "higher",
+      "result": "GPX1 ranked first among Random Forest predictors for ME/CFS vs. LC.",
+      "evidence": [
+        "R4C1: ME/CFS vs. LC\nR4C2: GPX1\nR4C3: MDA\nR4C4: CD15s+CD161−eTreg"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA; Random Forest classification",
+      "location": "Table 6, row 4",
+      "notes": "Exploratory classification analysis; rank only, no importance value in this table."
+    },
+    {
+      "marker": "MDA",
+      "property": "Random Forest predictor importance",
+      "compartment": null,
+      "readout": "permutation importance rank",
+      "group": "ME/CFS vs. LC",
+      "comparator": "other selected biomarkers",
+      "direction": "lower",
+      "result": "MDA ranked second among Random Forest predictors for ME/CFS vs. LC.",
+      "evidence": [
+        "R4C1: ME/CFS vs. LC\nR4C2: GPX1\nR4C3: MDA\nR4C4: CD15s+CD161−eTreg"
+      ],
+      "specimen": "serum",
+      "assay": "Random Forest classification",
+      "location": "Table 6, row 4",
+      "notes": "Exploratory classification analysis; rank only, no importance value in this table."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "Random Forest predictor importance",
+      "compartment": null,
+      "readout": "permutation importance rank",
+      "group": "ME/CFS vs. LC",
+      "comparator": "other selected biomarkers",
+      "direction": "lower",
+      "result": "CD15s+CD161−eTreg ranked third among Random Forest predictors for ME/CFS vs. LC.",
+      "evidence": [
+        "R4C1: ME/CFS vs. LC\nR4C2: GPX1\nR4C3: MDA\nR4C4: CD15s+CD161−eTreg"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD15s+CD161− effector regulatory T cells",
+      "assay": "multiparameter flow cytometry; Random Forest classification",
+      "location": "Table 6, row 4",
+      "notes": "Exploratory classification analysis; rank only, no importance value in this table."
+    },
+    {
+      "marker": "MDA and GPX1",
+      "property": "logistic regression model discrimination",
+      "compartment": null,
+      "readout": "AUC (95% CI)",
+      "group": "LC vs. HC",
+      "comparator": "HC",
+      "direction": "detected",
+      "result": "χ2 = 12.65, df = 2, p = 0.002; Nagelkerke R2 = 0.111; Hosmer–Lemeshow p < 0.0001; correct classification 57.4%; AUC = 0.577 (95% CI 0.492–0.659).",
+      "evidence": [
+        "R2C1: LC vs. HC\nR2C2: LC\nR2C3: 12.65\nR2C4: 2\nR2C5: 0.002\nR2C6: 0.111\nR2C7: <0.0001\nR2C8: 57.4%\nR2C9: 0.577\nR2C10: 0.492–0.659"
+      ],
+      "specimen": "serum",
+      "assay": "binary logistic regression using MDA and GPX1",
+      "nominal_p": "0.002",
+      "location": "Table 7, row 2",
+      "notes": "Exploratory model; Hosmer–Lemeshow p < 0.0001 indicates poor calibration."
+    },
+    {
+      "marker": "MDA and GPX1",
+      "property": "logistic regression model discrimination",
+      "compartment": null,
+      "readout": "AUC (95% CI)",
+      "group": "ME/CFS vs. HC",
+      "comparator": "HC",
+      "direction": "detected",
+      "result": "χ2 = 123.38, df = 2, p < 0.001; Nagelkerke R2 = 0.670; Hosmer–Lemeshow p = 0.061; correct classification 86.1%; AUC = 0.924 (95% CI 0.883–0.958).",
+      "evidence": [
+        "R3C1: ME/CFS vs. HC\nR3C2: ME/CFS\nR3C3: 123.38\nR3C4: 2\nR3C5: <0.001\nR3C6: 0.670\nR3C7: 0.061\nR3C8: 86.1%\nR3C9: 0.924\nR3C10: 0.883–0.958"
+      ],
+      "specimen": "serum",
+      "assay": "binary logistic regression using MDA and GPX1",
+      "nominal_p": "<0.001",
+      "location": "Table 7, row 3",
+      "notes": "Exploratory model."
+    },
+    {
+      "marker": "MDA and GPX1",
+      "property": "logistic regression model discrimination",
+      "compartment": null,
+      "readout": "AUC (95% CI)",
+      "group": "LC vs. ME/CFS",
+      "comparator": "ME/CFS",
+      "direction": "detected",
+      "result": "χ2 = 50.82, df = 2, p < 0.001; Nagelkerke R2 = 0.342; Hosmer–Lemeshow p = 0.104; correct classification 75.9%; AUC = 0.777 (95% CI 0.702–0.849).",
+      "evidence": [
+        "R4C1: LC vs. ME/CFS\nR4C2: ME/CFS\nR4C3: 50.82\nR4C4: 2\nR4C5: <0.001\nR4C6: 0.342\nR4C7: 0.104\nR4C8: 75.9%\nR4C9: 0.777\nR4C10: 0.702–0.849"
+      ],
+      "specimen": "serum",
+      "assay": "binary logistic regression using MDA and GPX1",
+      "nominal_p": "<0.001",
+      "location": "Table 7, row 4",
+      "notes": "Exploratory model."
+    },
+    {
+      "marker": "male sex",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of group (n/%)",
+      "group": "long COVID",
+      "comparator": "ME/CFS and healthy controls",
+      "direction": "no_detected_difference",
+      "result": "Male participants: 25/28.1% in LC, 33/26.4% in ME/CFS, and 27/33.8% in HC; p = 0.52.",
+      "evidence": [
+        "R3C1: Sex M (n/%)\nR3C2: 25/28.1\nR3C3: 33/26.4\nR3C4: 27/33.8\nR3C5: p = 0.52"
+      ],
+      "specimen": "peripheral blood",
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "LC n = 89; ME/CFS n = 125; HC n = 80",
+      "nominal_p": "p = 0.52",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, rows 3–4",
+      "notes": "Sex distribution across the three groups; the table reports a single p value for the comparison."
+    },
+    {
+      "marker": "female sex",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of group (n/%)",
+      "group": "long COVID",
+      "comparator": "ME/CFS and healthy controls",
+      "direction": "no_detected_difference",
+      "result": "Female participants: 64/71.9% in LC, 92/73.6% in ME/CFS, and 53/66.2% in HC; the sex-distribution comparison was p = 0.52.",
+      "evidence": [
+        "R4C1: Sex F (n/%)\nR4C2: 64/71.9\nR4C3: 92/73.6\nR4C4: 53/66.2\nR4C5: [empty cell]",
+        "R3C5: p = 0.52"
+      ],
+      "specimen": "peripheral blood",
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "LC n = 89; ME/CFS n = 125; HC n = 80",
+      "nominal_p": "p = 0.52",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, rows 3–4",
+      "notes": "The p value is reported on the male-sex row and applies to the sex-distribution comparison."
+    },
+    {
+      "marker": "age",
+      "property": "age distribution",
+      "compartment": null,
+      "readout": "mean ± SD and median [Q1–Q3] (years)",
+      "group": "long COVID",
+      "comparator": "ME/CFS and healthy controls",
+      "direction": "higher",
+      "result": "LC: 48.67 ± 11.81 years, median 48.0 [39.5–58.8]; ME/CFS: 44.84 ± 13.06, median 44.0 [36.0–55.0]; HC: 30.28 ± 12.99, median 26.0 [22.0–43.0]; p < 0.001.",
+      "evidence": [
+        "R5C1: Age (mean ± SD) / Median [Q1–Q3]\nR5C2: 48.67 ± 11.81 / 48.0 [39.5–58.8]\nR5C3: 44.84 ± 13.06 / 44.0 [36.0–55.0]\nR5C4: 30.28 ± 12.99 / 26.0 [22.0–43.0]\nR5C5: p < 0.001"
+      ],
+      "specimen": null,
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "LC n = 89; ME/CFS n = 125; HC n = 80",
+      "nominal_p": "p < 0.001",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, row 5",
+      "notes": "Demographic characteristic; direction is relative to healthy controls."
+    },
+    {
+      "marker": "BMI",
+      "property": "body mass index",
+      "compartment": null,
+      "readout": "mean ± SD (kg/m²)",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "LC 24.96 ± 4.81 vs. HC 22.51 ± 4.64; p = 0.015 (LC vs. HC).",
+      "evidence": [
+        "R6C1: BMI (mean ± SD)\nR6C2: 24.96 ± 4.81\nR6C3: 24.66 ± 5.15\nR6C4: 22.51 ± 4.64\nR6C5: p = 0.015 / (LC vs. HC) / p = 0.028 / (ME/CFS vs. HC)"
+      ],
+      "specimen": null,
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "LC n = 89; HC n = 80",
+      "nominal_p": "p = 0.015",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, row 6",
+      "notes": "Demographic characteristic."
+    },
+    {
+      "marker": "BMI",
+      "property": "body mass index",
+      "compartment": null,
+      "readout": "mean ± SD (kg/m²)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "ME/CFS 24.66 ± 5.15 vs. HC 22.51 ± 4.64; p = 0.028 (ME/CFS vs. HC).",
+      "evidence": [
+        "R6C1: BMI (mean ± SD)\nR6C2: 24.96 ± 4.81\nR6C3: 24.66 ± 5.15\nR6C4: 22.51 ± 4.64\nR6C5: p = 0.015 / (LC vs. HC) / p = 0.028 / (ME/CFS vs. HC)"
+      ],
+      "specimen": null,
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "ME/CFS n = 125; HC n = 80",
+      "nominal_p": "p = 0.028",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, row 6",
+      "notes": "Demographic characteristic."
+    },
+    {
+      "marker": "disease duration",
+      "property": "duration",
+      "compartment": null,
+      "readout": "median [Q1–Q3] (months)",
+      "group": "long COVID",
+      "comparator": "ME/CFS",
+      "direction": "lower",
+      "result": "LC 24 [16.0–30.0] months vs. ME/CFS 36 [6.0–84.0] months; p < 0.0001.",
+      "evidence": [
+        "R7C1: Disease duration * (months) / Median [Q1–Q3]\nR7C2: 24 [16.0–30.0]\nR7C3: 36 [6.0–84.0]\nR7C4: na\nR7C5: p < 0.0001",
+        "* For LC: time since positive test result; for ME/CFS: time since symptoms onset."
+      ],
+      "specimen": null,
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": "For LC: time since positive test result; for ME/CFS: time since symptoms onset.",
+      "sample_size": "LC n = 89; ME/CFS n = 125",
+      "nominal_p": "p < 0.0001",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, row 7 and footnote",
+      "notes": "Disease duration is not applicable to healthy controls (na)."
+    },
+    {
+      "marker": "reported co-morbidities",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "n/N participants",
+      "group": "long COVID",
+      "comparator": "ME/CFS and healthy controls",
+      "direction": "no_detected_difference",
+      "result": "Reported co-morbidities: 1/89 in LC, 7/125 in ME/CFS, and 0/80 in HC; p = 0.089.",
+      "evidence": [
+        "R8C1: Reported co-morbidities\nR8C2: 1/89\nR8C3: 7/125\nR8C4: 0/80\nR8C5: p = 0.089"
+      ],
+      "specimen": null,
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "LC n = 89; ME/CFS n = 125; HC n = 80",
+      "nominal_p": "p = 0.089",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, row 8",
+      "notes": "Cohort characteristic; the table reports a single p value across the three groups."
+    },
+    {
+      "marker": "reported current medication",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "n/N participants",
+      "group": "long COVID",
+      "comparator": "ME/CFS and healthy controls",
+      "direction": "no_detected_difference",
+      "result": "Reported current medication: 2/89 in LC, 2/125 in ME/CFS, and 0/80 in HC; p = 0.432.",
+      "evidence": [
+        "R9C1: Reported current medication\nR9C2: 2/89\nR9C3: 2/125\nR9C4: 0/80\nR9C5: p = 0.432"
+      ],
+      "specimen": null,
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "LC n = 89; ME/CFS n = 125; HC n = 80",
+      "nominal_p": "p = 0.432",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, row 9",
+      "notes": "Cohort characteristic; the table reports a single p value across the three groups."
+    },
+    {
+      "marker": "COVID-19 vaccination",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "n/N participants",
+      "group": "long COVID",
+      "comparator": "ME/CFS and healthy controls",
+      "direction": "lower",
+      "result": "COVID-19 vaccination: 7/89 in LC, 19/125 in ME/CFS, and 22/80 in HC; p < 0.01.",
+      "evidence": [
+        "R10C1: COVID-19 Vaccination\nR10C2: 7/89\nR10C3: 19/125\nR10C4: 22/80\nR10C5: p <0.01"
+      ],
+      "specimen": null,
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "LC n = 89; ME/CFS n = 125; HC n = 80",
+      "nominal_p": "p <0.01",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, row 10",
+      "notes": "Cohort characteristic; the table reports a single p value across the three groups."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "ANCOVA F statistic and partial η²",
+      "group": "LC, ME/CFS, and HC combined",
+      "comparator": "diagnostic group effect",
+      "direction": "detected",
+      "result": "Raw p = 0.000; age F = 4.549, p = 0.018, partial η² = 0.211; BMI F = 5.681, p = 0.007, partial η² = 0.250; sex F = 5.717, p = 0.007, partial η² = 0.252.",
+      "evidence": [
+        "R2C1: MDA\nR2C2: 0.000\nR2C3: 4.549\nR2C4: 0.018\nR2C5: 0.211\nR2C6: 5.681\nR2C7: 0.007\nR2C8: 0.250\nR2C9: 5.717\nR2C10: 0.007\nR2C11: 0.252"
+      ],
+      "specimen": "serum",
+      "cell_population": null,
+      "assay": "ELISA",
+      "timepoint": null,
+      "conditions": "Age-, BMI-, and sex-adjusted ANCOVA",
+      "sample_size": null,
+      "nominal_p": "Raw p = 0.000; age p = 0.018; BMI p = 0.007; sex p = 0.007",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 2, row 2",
+      "notes": "Table 2 reports covariate F statistics and partial η²; the raw p is the unadjusted group comparison. The table does not give a separate adjusted group p value."
+    },
+    {
+      "marker": "IgG-LPS",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported ELISA concentration (ng/mL)",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.000; age-adjusted ANCOVA p = 0.072 (F = 2.845, partial η2 = 0.143); BMI-adjusted p = 0.060 (F = 3.068, partial η2 = 0.153); sex-adjusted p = 0.049 (F = 3.307, partial η2 = 0.163).",
+      "evidence": [
+        "R3C1: IgG-LPS\nR3C2: 0.000\nR3C3: 2.845\nR3C4: 0.072\nR3C5: 0.143\nR3C6: 3.068\nR3C7: 0.060\nR3C8: 0.153\nR3C9: 3.307\nR3C10: 0.049\nR3C11: 0.163"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Table 2, row IgG-LPS",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value; the raw p is shown as 0.000."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported ELISA concentration (pg/mL)",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.000; age-adjusted ANCOVA p = 0.020 (F = 4.417, partial η2 = 0.206); BMI-adjusted p = 0.018 (F = 4.513, partial η2 = 0.210); sex-adjusted p = 0.022 (F = 4.284, partial η2 = 0.201).",
+      "evidence": [
+        "R4C1: NOS3\nR4C2: 0.000\nR4C3: 4.417\nR4C4: 0.020\nR4C5: 0.206\nR4C6: 4.513\nR4C7: 0.018\nR4C8: 0.210\nR4C9: 4.284\nR4C10: 0.022\nR4C11: 0.201"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Table 2, row NOS3",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value; the raw p is shown as 0.000."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported ELISA concentration (pg/mL)",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.000; age-adjusted ANCOVA p = 0.043 (F = 3.457, partial η2 = 0.169); BMI-adjusted p = 0.024 (F = 4.184, partial η2 = 0.198); sex-adjusted p = 0.026 (F = 4.056, partial η2 = 0.193).",
+      "evidence": [
+        "R5C1: GPX1\nR5C2: 0.000\nR5C3: 3.457\nR5C4: 0.043\nR5C5: 0.169\nR5C6: 4.184\nR5C7: 0.024\nR5C8: 0.198\nR5C9: 4.056\nR5C10: 0.026\nR5C11: 0.193"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Table 2, row GPX1",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value; the raw p is shown as 0.000."
+    },
+    {
+      "marker": "CAT",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported ELISA concentration (kU/L)",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.001; age-adjusted ANCOVA p = 0.789 (F = 0.239, partial η2 = 0.014); BMI-adjusted p = 0.781 (F = 0.249, partial η2 = 0.014); sex-adjusted p = 0.696 (F = 0.367, partial η2 = 0.021).",
+      "evidence": [
+        "R6C1: CAT\nR6C2: 0.001\nR6C3: 0.239\nR6C4: 0.789\nR6C5: 0.014\nR6C6: 0.249\nR6C7: 0.781\nR6C8: 0.014\nR6C9: 0.367\nR6C10: 0.696\nR6C11: 0.021"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Table 2, row CAT",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value."
+    },
+    {
+      "marker": "SOD1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported ELISA concentration (ng/mL)",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.013; age-adjusted ANCOVA p = 0.074 (F = 2.817, partial η2 = 0.142); BMI-adjusted p = 0.080 (F = 2.717, partial η2 = 0.138); sex-adjusted p = 0.052 (F = 3.233, partial η2 = 0.160).",
+      "evidence": [
+        "R7C1: SOD1\nR7C2: 0.013\nR7C3: 2.817\nR7C4: 0.074\nR7C5: 0.142\nR7C6: 2.717\nR7C7: 0.080\nR7C8: 0.138\nR7C9: 3.233\nR7C10: 0.052\nR7C11: 0.160"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Table 2, row SOD1",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value."
+    },
+    {
+      "marker": "TLR4",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported ELISA concentration (ng/mL)",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.000; age-adjusted ANCOVA p = 0.458 (F = 0.799, partial η2 = 0.045); BMI-adjusted p = 0.496 (F = 0.715, partial η2 = 0.040); sex-adjusted p = 0.473 (F = 0.766, partial η2 = 0.043).",
+      "evidence": [
+        "R8C1: TLR4\nR8C2: 0.000\nR8C3: 0.799\nR8C4: 0.458\nR8C5: 0.045\nR8C6: 0.715\nR8C7: 0.496\nR8C8: 0.040\nR8C9: 0.766\nR8C10: 0.473\nR8C11: 0.043"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Table 2, row TLR4",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value; the raw p is shown as 0.000."
+    },
+    {
+      "marker": "zonulin",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported ELISA concentration (ug/mL)",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.000; age-adjusted ANCOVA p = 0.112 (F = 2.338, partial η2 = 0.121); BMI-adjusted p = 0.106 (F = 2.398, partial η2 = 0.124); sex-adjusted p = 0.113 (F = 2.331, partial η2 = 0.121).",
+      "evidence": [
+        "R9C1: ZONULIN\nR9C2: 0.000\nR9C3: 2.338\nR9C4: 0.112\nR9C5: 0.121\nR9C6: 2.398\nR9C7: 0.106\nR9C8: 0.124\nR9C9: 2.331\nR9C10: 0.113\nR9C11: 0.121"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "location": "Table 2, row ZONULIN",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value; the raw p is shown as 0.000."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent T-cell population",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.004; age-adjusted ANCOVA p = 0.007 (F = 5.749, partial η2 = 0.253); BMI-adjusted p = 0.009 (F = 5.402, partial η2 = 0.241); sex-adjusted p = 0.010 (F = 5.336, partial η2 = 0.239).",
+      "evidence": [
+        "R10C1: Th17\nR10C2: 0.004\nR10C3: 5.749\nR10C4: 0.007\nR10C5: 0.253\nR10C6: 5.402\nR10C7: 0.009\nR10C8: 0.241\nR10C9: 5.336\nR10C10: 0.010\nR10C11: 0.239"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Table 2, row Th17",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value."
+    },
+    {
+      "marker": "CD38−HLA-DR+ T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent T-cell population",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.000; age-adjusted ANCOVA p = 0.190 (F = 1.745, partial η2 = 0.093); BMI-adjusted p = 0.153 (F = 1.981, partial η2 = 0.104); sex-adjusted p = 0.208 (F = 1.644, partial η2 = 0.088).",
+      "evidence": [
+        "R11C1: CD38−HLA-DR+\nR11C2: 0.000\nR11C3: 1.745\nR11C4: 0.190\nR11C5: 0.093\nR11C6: 1.981\nR11C7: 0.153\nR11C8: 0.104\nR11C9: 1.644\nR11C10: 0.208\nR11C11: 0.088"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "T cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Table 2, row CD38−HLA-DR+",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value; the raw p is shown as 0.000."
+    },
+    {
+      "marker": "CD38+HLA-DR− T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent T-cell population",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.004; age-adjusted ANCOVA p = 0.241 (F = 1.482, partial η2 = 0.080); BMI-adjusted p = 0.579 (F = 0.556, partial η2 = 0.032); sex-adjusted p = 0.447 (F = 0.825, partial η2 = 0.046).",
+      "evidence": [
+        "R12C1: CD38+HLA-DR-\nR12C2: 0.004\nR12C3: 1.482\nR12C4: 0.241\nR12C5: 0.080\nR12C6: 0.556\nR12C7: 0.579\nR12C8: 0.032\nR12C9: 0.825\nR12C10: 0.447\nR12C11: 0.046"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "T cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Table 2, row CD38+HLA-DR-",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value."
+    },
+    {
+      "marker": "CD31+eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent Treg population",
+      "group": "LC, ME/CFS, and HC diagnostic groups",
+      "comparator": "diagnostic group",
+      "direction": "not_reported",
+      "result": "Raw p = 0.013; age-adjusted ANCOVA p = 0.182 (F = 1.793, partial η2 = 0.095); BMI-adjusted p = 0.386 (F = 0.979, partial η2 = 0.054); sex-adjusted p = 0.447 (F = 0.825, partial η2 = 0.046).",
+      "evidence": [
+        "R13C1: CD31+eTreg\nR13C2: 0.013\nR13C3: 1.793\nR13C4: 0.182\nR13C5: 0.095\nR13C6: 0.979\nR13C7: 0.386\nR13C8: 0.054\nR13C9: 0.825\nR13C10: 0.447\nR13C11: 0.046"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Table 2, row CD31+eTreg",
+      "notes": "Table 2 reports covariate-specific ANCOVA statistics rather than a single adjusted group p-value."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (ng/mL)",
+      "group": "LC",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.000; age-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R4C1: MDA",
+        "R4C3: 0.000",
+        "R4C6: 0.000"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4A, MDA row, LC vs. ME/CFS columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (ng/mL)",
+      "group": "LC",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.039; age-restricted adjusted p = 0.161.",
+      "evidence": [
+        "R4C1: MDA",
+        "R4C4: 0.039",
+        "R4C7: 0.161"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.039",
+      "adjusted_p": "0.161",
+      "location": "Table 4A, MDA row, LC vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (ng/mL)",
+      "group": "ME/CFS",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.000; age-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R4C1: MDA",
+        "R4C5: 0.000",
+        "R4C8: 0.000"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4A, MDA row, ME/CFS vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "LC",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.949; age-restricted adjusted p = 0.997.",
+      "evidence": [
+        "R5C1: NOS3",
+        "R5C3: 0.949",
+        "R5C6: 0.997"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.949",
+      "adjusted_p": "0.997",
+      "location": "Table 4A, NOS3 row, LC vs. ME/CFS columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "LC",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.289; age-restricted adjusted p = 0.456.",
+      "evidence": [
+        "R5C1: NOS3",
+        "R5C4: 0.289",
+        "R5C7: 0.456"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.289",
+      "adjusted_p": "0.456",
+      "location": "Table 4A, NOS3 row, LC vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "ME/CFS",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.290; age-restricted adjusted p = 0.456.",
+      "evidence": [
+        "R5C1: NOS3",
+        "R5C5: 0.290",
+        "R5C8: 0.456"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.290",
+      "adjusted_p": "0.456",
+      "location": "Table 4A, NOS3 row, ME/CFS vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "LC",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.000; age-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R6C1: GPX1",
+        "R6C3: 0.000",
+        "R6C6: 0.000"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4A, GPX1 row, LC vs. ME/CFS columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "LC",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.122; age-restricted adjusted p = 0.366.",
+      "evidence": [
+        "R6C1: GPX1",
+        "R6C4: 0.122",
+        "R6C7: 0.366"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.122",
+      "adjusted_p": "0.366",
+      "location": "Table 4A, GPX1 row, LC vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "ME/CFS",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.000; age-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R6C1: GPX1",
+        "R6C5: 0.000",
+        "R6C8: 0.000"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4A, GPX1 row, ME/CFS vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "LC",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.056; age-restricted adjusted p = 0.169.",
+      "evidence": [
+        "R7C1: Th17",
+        "R7C3: 0.056",
+        "R7C6: 0.169"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "Th17 cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.056",
+      "adjusted_p": "0.169",
+      "location": "Table 4A, Th17 row, LC vs. ME/CFS columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "LC",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.008; age-restricted adjusted p = 0.024.",
+      "evidence": [
+        "R7C1: Th17",
+        "R7C4: 0.008",
+        "R7C7: 0.024"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "Th17 cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.008",
+      "adjusted_p": "0.024",
+      "location": "Table 4A, Th17 row, LC vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "ME/CFS",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.200; age-restricted adjusted p = 0.599.",
+      "evidence": [
+        "R7C1: Th17",
+        "R7C5: 0.200",
+        "R7C8: 0.599"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "Th17 cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.200",
+      "adjusted_p": "0.599",
+      "location": "Table 4A, Th17 row, ME/CFS vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "LC",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.650; age-restricted adjusted p = 1.000.",
+      "evidence": [
+        "R8C1: CD161+eTreg",
+        "R8C3: 0.650",
+        "R8C6: 1.000"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD161+ effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.650",
+      "adjusted_p": "1.000",
+      "location": "Table 4A, CD161+eTreg row, LC vs. ME/CFS columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "LC",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.005; age-restricted adjusted p = 0.015.",
+      "evidence": [
+        "R8C1: CD161+eTreg",
+        "R8C4: 0.005",
+        "R8C7: 0.015"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD161+ effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.005",
+      "adjusted_p": "0.015",
+      "location": "Table 4A, CD161+eTreg row, LC vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "ME/CFS",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.001; age-restricted adjusted p = 0.003.",
+      "evidence": [
+        "R8C1: CD161+eTreg",
+        "R8C5: 0.001",
+        "R8C8: 0.003"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD161+ effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.001",
+      "adjusted_p": "0.003",
+      "location": "Table 4A, CD161+eTreg row, ME/CFS vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "LC",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.005; age-restricted adjusted p = 0.016.",
+      "evidence": [
+        "R9C1: CD15s+CD161−eTreg",
+        "R9C3: 0.005",
+        "R9C6: 0.016"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD15s+CD161− effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.005",
+      "adjusted_p": "0.016",
+      "location": "Table 4A, CD15s+CD161−eTreg row, LC vs. ME/CFS columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "LC",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.003; age-restricted adjusted p = 0.008.",
+      "evidence": [
+        "R9C1: CD15s+CD161−eTreg",
+        "R9C4: 0.003",
+        "R9C7: 0.008"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD15s+CD161− effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.003",
+      "adjusted_p": "0.008",
+      "location": "Table 4A, CD15s+CD161−eTreg row, LC vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "ME/CFS",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "Age-restricted Kruskal–Wallis comparison: p = 0.274; age-restricted adjusted p = 0.821.",
+      "evidence": [
+        "R9C1: CD15s+CD161−eTreg",
+        "R9C5: 0.274",
+        "R9C8: 0.821"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD15s+CD161− effector regulatory T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "age-restricted sample",
+      "nominal_p": "0.274",
+      "adjusted_p": "0.821",
+      "location": "Table 4A, CD15s+CD161−eTreg row, ME/CFS vs. HC columns",
+      "notes": "The table reports p-values but not the direction of the difference."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (ng/mL)",
+      "group": "BMI-restricted LC vs. ME/CFS comparison",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. ME/CFS p = 0.000; BMI-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R13C1: MDA",
+        "R13C3: 0.000",
+        "R13C6: 0.000"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4B, MDA row, LC vs. ME/CFS columns",
+      "notes": "Table 4B reports BMI-restricted Kruskal–Wallis p values and BMI-restricted adjusted p values; direction is not stated in the owned cells."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (ng/mL)",
+      "group": "BMI-restricted LC vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. HC p = 0.067; BMI-restricted adjusted p = 0.202.",
+      "evidence": [
+        "R13C1: MDA",
+        "R13C4: 0.067",
+        "R13C7: 0.202"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.067",
+      "adjusted_p": "0.202",
+      "location": "Table 4B, MDA row, LC vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "MDA",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (ng/mL)",
+      "group": "BMI-restricted ME/CFS vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: ME/CFS vs. HC p = 0.000; BMI-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R13C1: MDA",
+        "R13C5: 0.000",
+        "R13C8: 0.000"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4B, MDA row, ME/CFS vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "BMI-restricted LC vs. ME/CFS comparison",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. ME/CFS p = 0.803; BMI-restricted adjusted p = 1.000.",
+      "evidence": [
+        "R14C1: NOS3",
+        "R14C3: 0.803",
+        "R14C6: 1.000"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.803",
+      "adjusted_p": "1.000",
+      "location": "Table 4B, NOS3 row, LC vs. ME/CFS columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "BMI-restricted LC vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. HC p = 0.001; BMI-restricted adjusted p = 0.003.",
+      "evidence": [
+        "R14C1: NOS3",
+        "R14C4: 0.001",
+        "R14C7: 0.003"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.001",
+      "adjusted_p": "0.003",
+      "location": "Table 4B, NOS3 row, LC vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "NOS3",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "BMI-restricted ME/CFS vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: ME/CFS vs. HC p = 0.000; BMI-restricted adjusted p = 0.001.",
+      "evidence": [
+        "R14C1: NOS3",
+        "R14C5: 0.000",
+        "R14C8: 0.001"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.001",
+      "location": "Table 4B, NOS3 row, ME/CFS vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "BMI-restricted LC vs. ME/CFS comparison",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. ME/CFS p = 0.000; BMI-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R15C1: GPX1",
+        "R15C3: 0.000",
+        "R15C6: 0.000"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4B, GPX1 row, LC vs. ME/CFS columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "BMI-restricted LC vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. HC p = 0.143; BMI-restricted adjusted p = 0.430.",
+      "evidence": [
+        "R15C1: GPX1",
+        "R15C4: 0.143",
+        "R15C7: 0.430"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.143",
+      "adjusted_p": "0.430",
+      "location": "Table 4B, GPX1 row, LC vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "GPX1",
+      "property": "serum concentration",
+      "compartment": null,
+      "readout": "reported serum concentration (pg/mL)",
+      "group": "BMI-restricted ME/CFS vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: ME/CFS vs. HC p = 0.000; BMI-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R15C1: GPX1",
+        "R15C5: 0.000",
+        "R15C8: 0.000"
+      ],
+      "specimen": "serum",
+      "assay": "ELISA",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4B, GPX1 row, ME/CFS vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "BMI-restricted LC vs. ME/CFS comparison",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. ME/CFS p = 0.084; BMI-restricted adjusted p = 0.254.",
+      "evidence": [
+        "R16C1: Th17",
+        "R16C3: 0.084",
+        "R16C6: 0.254"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells, Th17 subset",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.084",
+      "adjusted_p": "0.254",
+      "location": "Table 4B, Th17 row, LC vs. ME/CFS columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "BMI-restricted LC vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. HC p = 0.000; BMI-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R16C1: Th17",
+        "R16C4: 0.000",
+        "R16C7: 0.000"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells, Th17 subset",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4B, Th17 row, LC vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "Th17",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "BMI-restricted ME/CFS vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: ME/CFS vs. HC p = 0.006; BMI-restricted adjusted p = 0.017.",
+      "evidence": [
+        "R16C1: Th17",
+        "R16C5: 0.006",
+        "R16C8: 0.017"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD4+ T cells, Th17 subset",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.006",
+      "adjusted_p": "0.017",
+      "location": "Table 4B, Th17 row, ME/CFS vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "BMI-restricted LC vs. ME/CFS comparison",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. ME/CFS p = 0.465; BMI-restricted adjusted p = 0.326.",
+      "evidence": [
+        "R17C1: CD161+eTreg",
+        "R17C3: 0.465",
+        "R17C6: 0.326"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.465",
+      "adjusted_p": "0.326",
+      "location": "Table 4B, CD161+eTreg row, LC vs. ME/CFS columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "BMI-restricted LC vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. HC p = 0.090; BMI-restricted adjusted p = 0.094.",
+      "evidence": [
+        "R17C1: CD161+eTreg",
+        "R17C4: 0.090",
+        "R17C7: 0.094"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.090",
+      "adjusted_p": "0.094",
+      "location": "Table 4B, CD161+eTreg row, LC vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "CD161+eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "BMI-restricted ME/CFS vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: ME/CFS vs. HC p = 0.015; BMI-restricted adjusted p = 0.031.",
+      "evidence": [
+        "R17C1: CD161+eTreg",
+        "R17C5: 0.015",
+        "R17C8: 0.031"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.015",
+      "adjusted_p": "0.031",
+      "location": "Table 4B, CD161+eTreg row, ME/CFS vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "BMI-restricted LC vs. ME/CFS comparison",
+      "comparator": "ME/CFS",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. ME/CFS p = 0.012; BMI-restricted adjusted p = 0.036.",
+      "evidence": [
+        "R18C1: CD15s+CD161−eTreg",
+        "R18C3: 0.012",
+        "R18C6: 0.036"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.012",
+      "adjusted_p": "0.036",
+      "location": "Table 4B, CD15s+CD161−eTreg row, LC vs. ME/CFS columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "BMI-restricted LC vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: LC vs. HC p = 0.000; BMI-restricted adjusted p = 0.000.",
+      "evidence": [
+        "R18C1: CD15s+CD161−eTreg",
+        "R18C4: 0.000",
+        "R18C7: 0.000"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.000",
+      "adjusted_p": "0.000",
+      "location": "Table 4B, CD15s+CD161−eTreg row, LC vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    },
+    {
+      "marker": "CD15s+CD161−eTreg",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "BMI-restricted ME/CFS vs. HC comparison",
+      "comparator": "HC",
+      "direction": "not_reported",
+      "result": "BMI-restricted comparison: ME/CFS vs. HC p = 0.012; BMI-restricted adjusted p = 0.037.",
+      "evidence": [
+        "R18C1: CD15s+CD161−eTreg",
+        "R18C5: 0.012",
+        "R18C8: 0.037"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "effector regulatory T cells (CD45RA− Tregs)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "BMI-restricted sample (BMI 18–30)",
+      "nominal_p": "0.012",
+      "adjusted_p": "0.037",
+      "location": "Table 4B, CD15s+CD161−eTreg row, ME/CFS vs. HC columns",
+      "notes": "Direction is not stated in the owned cells."
+    }
+  ],
+  "limitations": "Batched extraction; scientific accuracy and completeness have not been independently established. Batches with gaps (no automatic repair): {\"rejected\": 3}"
+}

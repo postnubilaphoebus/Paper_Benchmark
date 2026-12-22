@@ -1,0 +1,1776 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:38232699",
+  "measurements": [
+    {
+      "marker": "regulatory NK cells (cluster 15)",
+      "property": "relative cell proportion",
+      "group": "ME/CFS patients at baseline",
+      "comparator": "healthy controls at baseline",
+      "direction": "no_detected_difference",
+      "result": "1.1-fold higher in patients; p = 0.23 after multiple comparison correction.",
+      "specimen": "PBMCs",
+      "cell_population": "regulatory NK cells (cluster 15)",
+      "assay": "scRNA-seq",
+      "timepoint": "baseline",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "adjusted_p": "p = 0.23 after multiple comparison correction",
+      "evidence": [
+        "Proportions of regulatory NK cells (cluster 15) were elevated in patients (1.1- and 1.3-fold at BL and PC, respectively; p = 0.23 and 0.02, after multiple comparison correction)"
+      ],
+      "location": "Results, Single-cell transcriptomics of the ME/CFS immune system",
+      "notes": "The reported p values are described as after multiple comparison correction.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "regulatory NK cells (cluster 15)",
+      "property": "relative cell proportion",
+      "group": "ME/CFS patients post-CPET",
+      "comparator": "healthy controls post-CPET",
+      "direction": "higher",
+      "result": "1.3-fold higher in patients; p = 0.02 after multiple comparison correction.",
+      "specimen": "PBMCs",
+      "cell_population": "regulatory NK cells (cluster 15)",
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "adjusted_p": "p = 0.02 after multiple comparison correction",
+      "evidence": [
+        "Proportions of regulatory NK cells (cluster 15) were elevated in patients (1.1- and 1.3-fold at BL and PC, respectively; p = 0.23 and 0.02, after multiple comparison correction)"
+      ],
+      "location": "Results, Single-cell transcriptomics of the ME/CFS immune system",
+      "notes": "The reported p values are described as after multiple comparison correction.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "γδ T cells",
+      "property": "relative cell proportion",
+      "group": "ME/CFS patients at baseline",
+      "comparator": "healthy controls at baseline",
+      "direction": "higher",
+      "result": "1.3-fold higher in patients; p = 0.05.",
+      "specimen": "PBMCs",
+      "cell_population": "γδ T cells",
+      "assay": "scRNA-seq",
+      "timepoint": "baseline",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "as were γδ T cells (1.3-fold at BL and PC; p = 0.05 and 0.04, respectively)"
+      ],
+      "location": "Results, Single-cell transcriptomics of the ME/CFS immune system",
+      "notes": "Adjustment status of the reported p-value is unclear in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "γδ T cells",
+      "property": "relative cell proportion",
+      "group": "ME/CFS patients post-CPET",
+      "comparator": "healthy controls post-CPET",
+      "direction": "higher",
+      "result": "1.3-fold higher in patients; p = 0.04.",
+      "specimen": "PBMCs",
+      "cell_population": "γδ T cells",
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "as were γδ T cells (1.3-fold at BL and PC; p = 0.05 and 0.04, respectively)"
+      ],
+      "location": "Results, Single-cell transcriptomics of the ME/CFS immune system",
+      "notes": "Adjustment status of the reported p-value is unclear in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "effector/memory CD8+ T cells",
+      "property": "relative cell proportion",
+      "group": "ME/CFS patients at baseline",
+      "comparator": "healthy controls at baseline",
+      "direction": "lower",
+      "result": "0.9-fold in patients; p = 0.04.",
+      "specimen": "PBMCs",
+      "cell_population": "effector/memory CD8+ T cells",
+      "assay": "scRNA-seq",
+      "timepoint": "baseline",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "except for a marginal decrease in effector/memory CD8+ T cells in patients (0.9-fold, at both time points; p = 0.04 and 0.09)"
+      ],
+      "location": "Results, Single-cell transcriptomics of the ME/CFS immune system",
+      "notes": "Adjustment status of the reported p-value is unclear in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "effector/memory CD8+ T cells",
+      "property": "relative cell proportion",
+      "group": "ME/CFS patients post-CPET",
+      "comparator": "healthy controls post-CPET",
+      "direction": "lower",
+      "result": "0.9-fold in patients; p = 0.09.",
+      "specimen": "PBMCs",
+      "cell_population": "effector/memory CD8+ T cells",
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "except for a marginal decrease in effector/memory CD8+ T cells in patients (0.9-fold, at both time points; p = 0.04 and 0.09)"
+      ],
+      "location": "Results, Single-cell transcriptomics of the ME/CFS immune system",
+      "notes": "Adjustment status of the reported p-value is unclear in the text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CX3CR1",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes",
+      "comparator": "control classical monocytes",
+      "direction": "higher",
+      "result": "Upregulated in patient classical monocytes; text does not specify which timepoint(s) for this marker.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "baseline and/or 24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "Specifically, we observed the upregulation of CCL4, CX3CR1, SELPLG, and ITGAL in patients, whereas CXCR4 expression was suppressed at BL (Figure 2F)."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "Figure 2F significance symbols are not available as numeric values in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "SELPLG",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes",
+      "comparator": "control classical monocytes",
+      "direction": "higher",
+      "result": "Upregulated in patient classical monocytes; text does not specify which timepoint(s) for this marker.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "baseline and/or 24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "Specifically, we observed the upregulation of CCL4, CX3CR1, SELPLG, and ITGAL in patients, whereas CXCR4 expression was suppressed at BL (Figure 2F)."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "Figure 2F significance symbols are not available as numeric values in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "ITGAL",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes",
+      "comparator": "control classical monocytes",
+      "direction": "higher",
+      "result": "Upregulated in patient classical monocytes; text does not specify which timepoint(s) for this marker.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "baseline and/or 24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "Specifically, we observed the upregulation of CCL4, CX3CR1, SELPLG, and ITGAL in patients, whereas CXCR4 expression was suppressed at BL (Figure 2F)."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "Figure 2F significance symbols are not available as numeric values in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "CXCR4",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes",
+      "comparator": "control classical monocytes",
+      "direction": "lower",
+      "result": "Suppressed at baseline in patients.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "baseline",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "Specifically, we observed the upregulation of CCL4, CX3CR1, SELPLG, and ITGAL in patients, whereas CXCR4 expression was suppressed at BL (Figure 2F)."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "Figure 2F significance symbols are not available as numeric values in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "TNFRSF1A",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "higher",
+      "result": "Upregulated post-CPET in patients.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "We also detected the upregulation of both inflammatory (TNFRSF1A, TLR4, TLR5) and anti-inflammatory (IL10RB) receptor genes PC."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "The text does not provide a numeric effect size or p value.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "TLR4",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "higher",
+      "result": "Upregulated post-CPET in patients.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "We also detected the upregulation of both inflammatory (TNFRSF1A, TLR4, TLR5) and anti-inflammatory (IL10RB) receptor genes PC."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "The text does not provide a numeric effect size or p value.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "TLR5",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "higher",
+      "result": "Upregulated post-CPET in patients.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "We also detected the upregulation of both inflammatory (TNFRSF1A, TLR4, TLR5) and anti-inflammatory (IL10RB) receptor genes PC."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "The text does not provide a numeric effect size or p value.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "IL10RB",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "higher",
+      "result": "Upregulated post-CPET in patients.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "We also detected the upregulation of both inflammatory (TNFRSF1A, TLR4, TLR5) and anti-inflammatory (IL10RB) receptor genes PC."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "The text does not provide a numeric effect size or p value.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "CCL4",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "higher",
+      "result": "Upregulated in the independent bulk RNA-seq cohort.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "bulk RNA-seq of purified classical monocytes",
+      "timepoint": "post-CPET",
+      "sample_size": "4 female ME/CFS patients; 4 female controls",
+      "evidence": [
+        "we found consistent changes only in CCL4 upregulation and CXCR4 downregulation, when examining both the RNA-seq for classical monocytes and the corresponding scRNA-seq cluster (Figures 2F and 3C)."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "The source reports consistency across assays, but the scRNA-seq CXCR4 decrease is specifically baseline.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "CXCR4",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "lower",
+      "result": "Downregulated in the independent bulk RNA-seq cohort.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "bulk RNA-seq of purified classical monocytes",
+      "timepoint": "post-CPET",
+      "sample_size": "4 female ME/CFS patients; 4 female controls",
+      "evidence": [
+        "we found consistent changes only in CCL4 upregulation and CXCR4 downregulation, when examining both the RNA-seq for classical monocytes and the corresponding scRNA-seq cluster (Figures 2F and 3C)."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "The source reports consistency across assays, but the scRNA-seq CXCR4 decrease is specifically baseline.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "CSF2",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes by RNA-seq.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "bulk RNA-seq",
+      "timepoint": "post-CPET",
+      "sample_size": "4 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "using the RNA-seq data alone, we identified additional changes, including most prominently upregulation of CSF2 (granulocyte-monocyte colony-stimulating factor, an important monocyte differentiation cytokine)."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "No numeric effect size or p value is supplied in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "CCL20",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes by RNA-seq.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "bulk RNA-seq",
+      "timepoint": "post-CPET",
+      "sample_size": "4 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "Transcripts encoding multiple additional chemokines important for monocyte recruitment (CCL20, CCL5, and CCL3)38 were also upregulated in ME/CFS classical monocytes."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "No numeric effect size or p value is supplied in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "CCL5",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes by RNA-seq.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "bulk RNA-seq",
+      "timepoint": "post-CPET",
+      "sample_size": "4 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "Transcripts encoding multiple additional chemokines important for monocyte recruitment (CCL20, CCL5, and CCL3)38 were also upregulated in ME/CFS classical monocytes."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "No numeric effect size or p value is supplied in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "CCL3",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes post-CPET",
+      "comparator": "control classical monocytes post-CPET",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes by RNA-seq.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "bulk RNA-seq",
+      "timepoint": "post-CPET",
+      "sample_size": "4 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "Transcripts encoding multiple additional chemokines important for monocyte recruitment (CCL20, CCL5, and CCL3)38 were also upregulated in ME/CFS classical monocytes."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "No numeric effect size or p value is supplied in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "FTL1",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "CNN2",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "SERPINA1",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "DCTN1",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "NUDT21",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "PLD3",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "ALDH3B1",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "HVCN1",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes; not congruent after omission of the outlying patient sample.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases.",
+        "except for HVCN1."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "The text states that HVCN1 was the exception among upregulated proteins when the outlying sample was omitted.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "NCF1",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "PPIA",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "STXBP5",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "higher",
+      "result": "Upregulated in ME/CFS classical monocytes.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "we found the upregulation of proteins involved in iron metabolism (FTL1), monocyte-to-macrophage differentiation (CNN2, SERPINA1, DCTN1, NUDT21, PLD3), immune cell recruitment (ALDH3B1) and activation (HVCN1, NCF1, PPIA), and platelet activation (STXBP5) (Figure 3F) in cases."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "RTRAF",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "lower",
+      "result": "Downregulated in ME/CFS classical monocytes; remained significantly downregulated in the more stringent dataset after outlier omission.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "However, we found proteins involved in translation (RTRAF, RPS2), mitochondrial functions (HADHB), and cell-to-cell interaction (JUP, TPD52L2) to be downregulated in ME/CFS classical monocytes (Figure 3F).",
+        "only RTRAF was found to be significantly downregulated in the more stringent dataset (Data S10)."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "RPS2",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "lower",
+      "result": "Downregulated in the initial analysis; not significant in the more stringent dataset excluding the outlier.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "However, we found proteins involved in translation (RTRAF, RPS2), mitochondrial functions (HADHB), and cell-to-cell interaction (JUP, TPD52L2) to be downregulated in ME/CFS classical monocytes (Figure 3F).",
+        "However, when we examined the proteins downregulated in ME/CFS classical monocytes, only RTRAF was found to be significantly downregulated in the more stringent dataset (Data S10)."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "HADHB",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "lower",
+      "result": "Downregulated in the initial analysis; not significant in the more stringent dataset excluding the outlier.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "However, we found proteins involved in translation (RTRAF, RPS2), mitochondrial functions (HADHB), and cell-to-cell interaction (JUP, TPD52L2) to be downregulated in ME/CFS classical monocytes (Figure 3F).",
+        "However, when we examined the proteins downregulated in ME/CFS classical monocytes, only RTRAF was found to be significantly downregulated in the more stringent dataset (Data S10)."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "JUP",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "lower",
+      "result": "Downregulated in the initial analysis; not significant in the more stringent dataset excluding the outlier.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "However, we found proteins involved in translation (RTRAF, RPS2), mitochondrial functions (HADHB), and cell-to-cell interaction (JUP, TPD52L2) to be downregulated in ME/CFS classical monocytes (Figure 3F).",
+        "However, when we examined the proteins downregulated in ME/CFS classical monocytes, only RTRAF was found to be significantly downregulated in the more stringent dataset (Data S10)."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "TPD52L2",
+      "property": "protein abundance",
+      "group": "ME/CFS classical monocytes at baseline",
+      "comparator": "control classical monocytes at baseline",
+      "direction": "lower",
+      "result": "Downregulated in the initial analysis; not significant in the more stringent dataset excluding the outlier.",
+      "specimen": "purified classical monocytes",
+      "cell_population": "CD14+CD16− classical monocytes",
+      "assay": "label-free proteomics",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS cases and 4 female controls",
+      "evidence": [
+        "However, we found proteins involved in translation (RTRAF, RPS2), mitochondrial functions (HADHB), and cell-to-cell interaction (JUP, TPD52L2) to be downregulated in ME/CFS classical monocytes (Figure 3F).",
+        "However, when we examined the proteins downregulated in ME/CFS classical monocytes, only RTRAF was found to be significantly downregulated in the more stringent dataset (Data S10)."
+      ],
+      "location": "Results, Profiling of classical monocytes from ME/CFS patients and controls",
+      "notes": "Figure 3F significance values are not available as numeric text.",
+      "compartment": null,
+      "readout": "proteomic abundance signal"
+    },
+    {
+      "marker": "CCL4",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": "paired pseudobulk expression ratio",
+      "group": "predicted diseased classical monocytes from ME/CFS patients",
+      "comparator": "predicted normal monocytes from the same individuals",
+      "direction": "higher",
+      "result": "Strongest change in paired pseudobulk analysis.",
+      "evidence": [
+        "In this analysis, CCL4 (C-C motif chemokine ligands 4) exhibited the strongest change, with elevated expression in pD cells within the same individuals (Figure 4H)."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq pseudobulk paired analysis",
+      "timepoint": "baseline",
+      "sample_size": "female cohort: 20 ME/CFS cases"
+    },
+    {
+      "marker": "TMEM176B",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased classical monocytes from ME/CFS patients",
+      "comparator": "predicted normal monocytes from same ME/CFS individual",
+      "direction": "lower",
+      "result": "Downregulated in predicted diseased monocytes.",
+      "evidence": [
+        "Furthermore, TMEM176B (Transmembrane Protein 176B) was downregulated in pD cells compared to pN cells in ME/CFS individuals as well as control cells (Figures 4H and S5K)."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq pseudobulk analysis",
+      "timepoint": "baseline"
+    },
+    {
+      "marker": "TMEM176B",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased classical monocytes from ME/CFS patients",
+      "comparator": "control monocytes",
+      "direction": "lower",
+      "result": "Downregulated in predicted diseased monocytes.",
+      "evidence": [
+        "Furthermore, TMEM176B (Transmembrane Protein 176B) was downregulated in pD cells compared to pN cells in ME/CFS individuals as well as control cells (Figures 4H and S5K)."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq pseudobulk analysis",
+      "timepoint": "baseline"
+    },
+    {
+      "marker": "GIMAP7",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased monocytes",
+      "comparator": "predicted normal monocytes from same patients",
+      "direction": "higher",
+      "result": "Upregulated in pD cells.",
+      "evidence": [
+        "Other genes upregulated in pD cells included GIMAP7 and TRIM7, which may contribute to cell survival by suppressing apoptosis53 and promoting inflammation.54"
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq paired pseudobulk analysis",
+      "timepoint": "baseline"
+    },
+    {
+      "marker": "TRIM7",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased monocytes",
+      "comparator": "predicted normal monocytes from same patients",
+      "direction": "higher",
+      "result": "Upregulated in pD cells.",
+      "evidence": [
+        "Other genes upregulated in pD cells included GIMAP7 and TRIM7, which may contribute to cell survival by suppressing apoptosis53 and promoting inflammation.54"
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq paired pseudobulk analysis",
+      "timepoint": "baseline"
+    },
+    {
+      "marker": "OLR1",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased monocytes",
+      "comparator": "predicted normal monocytes from same patients",
+      "direction": "lower",
+      "result": "Downregulated in pD cells.",
+      "evidence": [
+        "The identities of genes downregulated in pD cells, such as OLR1, G0S2, ATF3, RGCC, and TMEM176B contain both proinflammatory and anti-inflammatory factors,55,56,57,58,59 suggesting that the environment eliciting inflammatory responses is complex, with multiple ME/CFS-specific changes in signaling."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq paired pseudobulk analysis",
+      "timepoint": "baseline"
+    },
+    {
+      "marker": "G0S2",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased monocytes",
+      "comparator": "predicted normal monocytes from same patients",
+      "direction": "lower",
+      "result": "Downregulated in pD cells.",
+      "evidence": [
+        "The identities of genes downregulated in pD cells, such as OLR1, G0S2, ATF3, RGCC, and TMEM176B contain both proinflammatory and anti-inflammatory factors,55,56,57,58,59 suggesting that the environment eliciting inflammatory responses is complex, with multiple ME/CFS-specific changes in signaling."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq paired pseudobulk analysis",
+      "timepoint": "baseline"
+    },
+    {
+      "marker": "ATF3",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased monocytes",
+      "comparator": "predicted normal monocytes from same patients",
+      "direction": "lower",
+      "result": "Downregulated in pD cells.",
+      "evidence": [
+        "The identities of genes downregulated in pD cells, such as OLR1, G0S2, ATF3, RGCC, and TMEM176B contain both proinflammatory and anti-inflammatory factors,55,56,57,58,59 suggesting that the environment eliciting inflammatory responses is complex, with multiple ME/CFS-specific changes in signaling."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq paired pseudobulk analysis",
+      "timepoint": "baseline"
+    },
+    {
+      "marker": "RGCC",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased monocytes",
+      "comparator": "predicted normal monocytes from same patients",
+      "direction": "lower",
+      "result": "Downregulated in pD cells.",
+      "evidence": [
+        "The identities of genes downregulated in pD cells, such as OLR1, G0S2, ATF3, RGCC, and TMEM176B contain both proinflammatory and anti-inflammatory factors,55,56,57,58,59 suggesting that the environment eliciting inflammatory responses is complex, with multiple ME/CFS-specific changes in signaling."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq paired pseudobulk analysis",
+      "timepoint": "baseline"
+    },
+    {
+      "marker": "chemokine signaling",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Gene sets elevated in classical monocytes.",
+      "evidence": [
+        "In particular, gene sets associated with chemokine signaling, migration, and activation are expressed at elevated levels in patient classical monocytes (Figure 2D)."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq GSEA",
+      "notes": "Derived gene-set result."
+    },
+    {
+      "marker": "migration",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Gene sets elevated in classical monocytes.",
+      "evidence": [
+        "In particular, gene sets associated with chemokine signaling, migration, and activation are expressed at elevated levels in patient classical monocytes (Figure 2D)."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq GSEA",
+      "notes": "Derived gene-set result."
+    },
+    {
+      "marker": "activation",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Gene sets elevated in classical monocytes.",
+      "evidence": [
+        "In particular, gene sets associated with chemokine signaling, migration, and activation are expressed at elevated levels in patient classical monocytes (Figure 2D)."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq GSEA",
+      "notes": "Derived gene-set result."
+    },
+    {
+      "marker": "interferon gamma signaling gene set",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Associated genes suppressed.",
+      "evidence": [
+        "Furthermore, we observed the suppression of genes associated with interferon gamma (IFN-γ) signaling in patient classical monocytes."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq GSEA",
+      "notes": "Derived gene-set result, not a direct IFN-γ protein measurement."
+    },
+    {
+      "marker": "ribosomal gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased classical monocytes",
+      "comparator": "predicted normal classical monocytes from ME/CFS patients",
+      "direction": "lower",
+      "result": "Downregulated in pD cells.",
+      "evidence": [
+        "In addition, ribosomal gene sets were downregulated in pD cells (Figures 4G and S5J), consistent with observations across multiple cell types (Figure 2C)."
+      ],
+      "assay": "scRNA-seq GSEA",
+      "notes": "Derived gene-set result."
+    },
+    {
+      "marker": "IFN-γ pathway",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased classical monocytes",
+      "comparator": "predicted normal classical monocytes from same patients",
+      "direction": "lower",
+      "result": "IFN-γ pathway was upregulated in pN cells.",
+      "evidence": [
+        "The IFN-γ pathway was upregulated in pN cells, suggesting reduced inflammatory responses of pD cells through this pathway (as in Figure 3C)."
+      ],
+      "assay": "paired scRNA-seq GSEA",
+      "notes": "Derived pathway analysis."
+    },
+    {
+      "marker": "defense response to bacteria",
+      "property": "derived proteomic gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Pathway enrichment increased.",
+      "evidence": [
+        "GSEA comparing the proteomes of classical monocytes from controls and cases confirmed the elevated activation state of classical monocytes in ME/CFS, with the upregulation of pathways such as defense response to bacteria, secretory vesicle formation, and degranulation (Figure 3E; Data S8)."
+      ],
+      "assay": "monocyte proteomics and GSEA",
+      "sample_size": "3 female ME/CFS patients; 4 female controls",
+      "timepoint": "baseline",
+      "notes": "Derived enrichment, not direct pathway activity."
+    },
+    {
+      "marker": "secretory vesicle formation",
+      "property": "derived proteomic gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Pathway enrichment increased.",
+      "evidence": [
+        "GSEA comparing the proteomes of classical monocytes from controls and cases confirmed the elevated activation state of classical monocytes in ME/CFS, with the upregulation of pathways such as defense response to bacteria, secretory vesicle formation, and degranulation (Figure 3E; Data S8)."
+      ],
+      "assay": "monocyte proteomics and GSEA",
+      "sample_size": "3 female ME/CFS patients; 4 female controls",
+      "timepoint": "baseline",
+      "notes": "Derived enrichment, not direct pathway activity."
+    },
+    {
+      "marker": "degranulation",
+      "property": "derived proteomic gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Pathway enrichment increased.",
+      "evidence": [
+        "GSEA comparing the proteomes of classical monocytes from controls and cases confirmed the elevated activation state of classical monocytes in ME/CFS, with the upregulation of pathways such as defense response to bacteria, secretory vesicle formation, and degranulation (Figure 3E; Data S8)."
+      ],
+      "assay": "monocyte proteomics and GSEA",
+      "sample_size": "3 female ME/CFS patients; 4 female controls",
+      "timepoint": "baseline",
+      "notes": "Derived enrichment, not direct pathway activity."
+    },
+    {
+      "marker": "translational machinery",
+      "property": "derived proteomic gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Downregulated in proteomic GSEA.",
+      "evidence": [
+        "We also observed downregulation of translational machinery in the proteome data (Figure 3E)."
+      ],
+      "assay": "monocyte proteomics and GSEA",
+      "sample_size": "3 female ME/CFS patients; 4 female controls",
+      "timepoint": "baseline",
+      "notes": "Derived enrichment."
+    },
+    {
+      "marker": "monocyte-to-T cells communication",
+      "property": "derived intercellular communication",
+      "compartment": null,
+      "readout": "inferred interaction strength or number",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Predicted signaling increased.",
+      "evidence": [
+        "In particular, monocyte signaling to certain T and NK cells is predicted to be elevated in ME/CFS, while also increasing signaling interactions among themselves (Figures 5B and S6A)."
+      ],
+      "assay": "CellChat analysis of scRNA-seq",
+      "sample_size": "20 female ME/CFS patients; 20 female controls",
+      "timepoint": "baseline",
+      "notes": "Predicted from ligand/receptor expression; not direct communication measurements."
+    },
+    {
+      "marker": "monocyte-to-NK cells communication",
+      "property": "derived intercellular communication",
+      "compartment": null,
+      "readout": "inferred interaction strength or number",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Predicted signaling increased.",
+      "evidence": [
+        "In particular, monocyte signaling to certain T and NK cells is predicted to be elevated in ME/CFS, while also increasing signaling interactions among themselves (Figures 5B and S6A)."
+      ],
+      "assay": "CellChat analysis of scRNA-seq",
+      "sample_size": "20 female ME/CFS patients; 20 female controls",
+      "timepoint": "baseline",
+      "notes": "Predicted from ligand/receptor expression; not direct communication measurements."
+    },
+    {
+      "marker": "monocyte-to-monocytes communication",
+      "property": "derived intercellular communication",
+      "compartment": null,
+      "readout": "inferred interaction strength or number",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Predicted signaling increased.",
+      "evidence": [
+        "In particular, monocyte signaling to certain T and NK cells is predicted to be elevated in ME/CFS, while also increasing signaling interactions among themselves (Figures 5B and S6A)."
+      ],
+      "assay": "CellChat analysis of scRNA-seq",
+      "sample_size": "20 female ME/CFS patients; 20 female controls",
+      "timepoint": "baseline",
+      "notes": "Predicted from ligand/receptor expression; not direct communication measurements."
+    },
+    {
+      "marker": "CCL pathway classical monocyte-to-platelet communication",
+      "property": "derived intercellular communication",
+      "compartment": null,
+      "readout": "inferred communication probability",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Inferred signaling increased.",
+      "evidence": [
+        "In particular, for ligand-receptor pairs associated with the CCL pathway, we identified increased signaling from classical monocytes to platelets in ME/CFS patients; this signal derived from elevated CCL3/CCL5 expression in monocytes (Figure 5E)."
+      ],
+      "assay": "CellChat analysis of scRNA-seq",
+      "sample_size": "20 female ME/CFS patients; 20 female controls",
+      "timepoint": "baseline",
+      "notes": "Derived prediction, not a direct signaling assay."
+    },
+    {
+      "marker": "platelet function gene sets",
+      "property": "derived gene-set enrichment of within-person post-exercise/baseline ratio",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Positive enrichment in patient PC/BL ratios.",
+      "evidence": [
+        "Gene sets related to platelet function were significantly enriched in the paired analysis of platelets, with positive enrichment in case ratios (PC/BL) compared to controls (Figures 6C and 6D)."
+      ],
+      "cell_population": "platelets",
+      "assay": "scRNA-seq paired GSEA",
+      "timepoint": "24 h post-CPET versus baseline",
+      "sample_size": "30 cases; 28 controls",
+      "notes": "Derived transcriptomic enrichment."
+    },
+    {
+      "marker": "platelet function gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Reduced platelet-function gene-set expression.",
+      "evidence": [
+        "This analysis revealed reduced expression of platelet-function gene sets at BL in ME/CFS (Figure 6C). Interestingly, these enrichments were not statistically significant in the PC samples."
+      ],
+      "cell_population": "platelets",
+      "assay": "scRNA-seq GSEA",
+      "timepoint": "baseline",
+      "sample_size": "30 cases; 28 controls",
+      "notes": "Derived transcriptomic enrichment."
+    },
+    {
+      "marker": "platelet function gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "Enrichments not statistically significant.",
+      "evidence": [
+        "This analysis revealed reduced expression of platelet-function gene sets at BL in ME/CFS (Figure 6C). Interestingly, these enrichments were not statistically significant in the PC samples."
+      ],
+      "cell_population": "platelets",
+      "assay": "scRNA-seq GSEA",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "30 cases; 28 controls",
+      "notes": "Derived transcriptomic enrichment."
+    },
+    {
+      "marker": "platelet function gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Platelet function terms downregulated at baseline and upregulated in paired analysis.",
+      "evidence": [
+        "In particular, platelet function–related terms were downregulated at BL and upregulated in a paired analysis controlling for individual of origin (Figures 6C and 6F; Data S14)."
+      ],
+      "specimen": "platelet-derived plasma particles",
+      "assay": "bulk RNA-seq GSEA",
+      "timepoint": "baseline",
+      "sample_size": "3 female ME/CFS patients; 3 female controls",
+      "notes": "Derived transcriptomic enrichment."
+    },
+    {
+      "marker": "platelet function gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls paired change",
+      "direction": "higher",
+      "result": "Platelet function terms downregulated at baseline and upregulated in paired analysis.",
+      "evidence": [
+        "In particular, platelet function–related terms were downregulated at BL and upregulated in a paired analysis controlling for individual of origin (Figures 6C and 6F; Data S14)."
+      ],
+      "specimen": "platelet-derived plasma particles",
+      "assay": "bulk RNA-seq GSEA",
+      "timepoint": "24 h post-CPET versus baseline",
+      "sample_size": "3 female ME/CFS patients; 3 female controls",
+      "notes": "Derived transcriptomic enrichment."
+    },
+    {
+      "marker": "immune-cell transcriptome",
+      "property": "differential RNA expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "baseline",
+      "direction": "no_detected_difference",
+      "result": "No significant genes in average post-CPET versus baseline comparison.",
+      "evidence": [
+        "Conventional analysis of differential gene expression comparing the average PC expression to BL did not identify significant genes within cases or controls."
+      ],
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET versus baseline"
+    },
+    {
+      "marker": "immune-cell transcriptome",
+      "property": "differential RNA expression",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy controls",
+      "comparator": "baseline",
+      "direction": "no_detected_difference",
+      "result": "No significant genes in average post-CPET versus baseline comparison.",
+      "evidence": [
+        "Conventional analysis of differential gene expression comparing the average PC expression to BL did not identify significant genes within cases or controls."
+      ],
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET versus baseline"
+    },
+    {
+      "marker": "predicted diseased classical monocytes",
+      "property": "proportion of classical monocytes",
+      "compartment": null,
+      "readout": "Spearman correlation",
+      "group": "ME/CFS patients",
+      "comparator": "MFI-20 score",
+      "direction": "not_reported",
+      "result": "Correlation reported; sign and coefficient not given in supplied text.",
+      "evidence": [
+        "We observed a correlation between the fraction of classical monocytes identified as diseased and patients’ Multidimensional Fatigue Inventory (MFI)-20 score50 (Figure 4F), an evaluation of fatigue. Similar correlations were observed with other metrics, including general health, Short Form (SF)-36 Physical Component Summary scores,51 and PEM severity (Figures S5D–S5F)."
+      ],
+      "assay": "scRNA-seq positive-unlabeled classification and correlation analysis",
+      "timepoint": "baseline",
+      "notes": "The text does not specify direction or numeric coefficient."
+    },
+    {
+      "marker": "predicted diseased classical monocytes",
+      "property": "proportion of classical monocytes",
+      "compartment": null,
+      "readout": "Spearman correlation",
+      "group": "ME/CFS patients",
+      "comparator": "general health",
+      "direction": "not_reported",
+      "result": "Correlation reported; sign and coefficient not given in supplied text.",
+      "evidence": [
+        "We observed a correlation between the fraction of classical monocytes identified as diseased and patients’ Multidimensional Fatigue Inventory (MFI)-20 score50 (Figure 4F), an evaluation of fatigue. Similar correlations were observed with other metrics, including general health, Short Form (SF)-36 Physical Component Summary scores,51 and PEM severity (Figures S5D–S5F)."
+      ],
+      "assay": "scRNA-seq positive-unlabeled classification and correlation analysis",
+      "timepoint": "baseline",
+      "notes": "The text does not specify direction or numeric coefficient."
+    },
+    {
+      "marker": "predicted diseased classical monocytes",
+      "property": "proportion of classical monocytes",
+      "compartment": null,
+      "readout": "Spearman correlation",
+      "group": "ME/CFS patients",
+      "comparator": "SF-36 Physical Component Summary score",
+      "direction": "not_reported",
+      "result": "Correlation reported; sign and coefficient not given in supplied text.",
+      "evidence": [
+        "We observed a correlation between the fraction of classical monocytes identified as diseased and patients’ Multidimensional Fatigue Inventory (MFI)-20 score50 (Figure 4F), an evaluation of fatigue. Similar correlations were observed with other metrics, including general health, Short Form (SF)-36 Physical Component Summary scores,51 and PEM severity (Figures S5D–S5F)."
+      ],
+      "assay": "scRNA-seq positive-unlabeled classification and correlation analysis",
+      "timepoint": "baseline",
+      "notes": "The text does not specify direction or numeric coefficient."
+    },
+    {
+      "marker": "predicted diseased classical monocytes",
+      "property": "proportion of classical monocytes",
+      "compartment": null,
+      "readout": "Spearman correlation",
+      "group": "ME/CFS patients",
+      "comparator": "PEM severity",
+      "direction": "not_reported",
+      "result": "Correlation reported; sign and coefficient not given in supplied text.",
+      "evidence": [
+        "We observed a correlation between the fraction of classical monocytes identified as diseased and patients’ Multidimensional Fatigue Inventory (MFI)-20 score50 (Figure 4F), an evaluation of fatigue. Similar correlations were observed with other metrics, including general health, Short Form (SF)-36 Physical Component Summary scores,51 and PEM severity (Figures S5D–S5F)."
+      ],
+      "assay": "scRNA-seq positive-unlabeled classification and correlation analysis",
+      "timepoint": "baseline",
+      "notes": "The text does not specify direction or numeric coefficient."
+    },
+    {
+      "marker": "Galectin",
+      "property": "derived intercellular signaling pathway",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Inferred pathway signaling increased.",
+      "evidence": [
+        "Among the patients, we found evidence of increased signaling in pathways that regulate monocyte survival and localization to inflamed tissue (Galectin, Resistin, CSF3, CCL),7,64,65 with the strongest dysregulation observed in genes associated with the C-C motif chemokine (CCL) pathway (Figures 5C, 5D, and S6B)."
+      ],
+      "assay": "CellChat analysis of scRNA-seq",
+      "sample_size": "20 female ME/CFS patients; 20 female controls",
+      "timepoint": "baseline",
+      "notes": "Derived from expression data, not a direct signaling measurement."
+    },
+    {
+      "marker": "Resistin",
+      "property": "derived intercellular signaling pathway",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Inferred pathway signaling increased.",
+      "evidence": [
+        "Among the patients, we found evidence of increased signaling in pathways that regulate monocyte survival and localization to inflamed tissue (Galectin, Resistin, CSF3, CCL),7,64,65 with the strongest dysregulation observed in genes associated with the C-C motif chemokine (CCL) pathway (Figures 5C, 5D, and S6B)."
+      ],
+      "assay": "CellChat analysis of scRNA-seq",
+      "sample_size": "20 female ME/CFS patients; 20 female controls",
+      "timepoint": "baseline",
+      "notes": "Derived from expression data, not a direct signaling measurement."
+    },
+    {
+      "marker": "CSF3",
+      "property": "derived intercellular signaling pathway",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Inferred pathway signaling increased.",
+      "evidence": [
+        "Among the patients, we found evidence of increased signaling in pathways that regulate monocyte survival and localization to inflamed tissue (Galectin, Resistin, CSF3, CCL),7,64,65 with the strongest dysregulation observed in genes associated with the C-C motif chemokine (CCL) pathway (Figures 5C, 5D, and S6B)."
+      ],
+      "assay": "CellChat analysis of scRNA-seq",
+      "sample_size": "20 female ME/CFS patients; 20 female controls",
+      "timepoint": "baseline",
+      "notes": "Derived from expression data, not a direct signaling measurement."
+    },
+    {
+      "marker": "CCL",
+      "property": "derived intercellular signaling pathway",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Inferred pathway signaling increased.",
+      "evidence": [
+        "Among the patients, we found evidence of increased signaling in pathways that regulate monocyte survival and localization to inflamed tissue (Galectin, Resistin, CSF3, CCL),7,64,65 with the strongest dysregulation observed in genes associated with the C-C motif chemokine (CCL) pathway (Figures 5C, 5D, and S6B)."
+      ],
+      "assay": "CellChat analysis of scRNA-seq",
+      "sample_size": "20 female ME/CFS patients; 20 female controls",
+      "timepoint": "baseline",
+      "notes": "Derived from expression data, not a direct signaling measurement."
+    },
+    {
+      "marker": "CFS3",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Upregulated in independent cohort.",
+      "evidence": [
+        "The upregulation of CSF2, CFS3, RETN, CCL3, CCL4, and CCL5 was also observed in the independent cohort analyzed by RNA-seq (Figure S6C)."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "bulk RNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "4 female ME/CFS patients; 4 female controls",
+      "notes": "CFS3 is the literal source spelling; nearby text uses CSF3 for the pathway."
+    },
+    {
+      "marker": "RETN",
+      "property": "RNA abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Upregulated in independent cohort.",
+      "evidence": [
+        "The upregulation of CSF2, CFS3, RETN, CCL3, CCL4, and CCL5 was also observed in the independent cohort analyzed by RNA-seq (Figure S6C)."
+      ],
+      "cell_population": "classical monocytes",
+      "assay": "bulk RNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "4 female ME/CFS patients; 4 female controls",
+      "notes": "Figure-only numerical values unavailable."
+    },
+    {
+      "marker": "ribosomal protein and translation gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Increased detection of ribosomal proteins and translation machinery at baseline.",
+      "evidence": [
+        "Other notable gene sets in the paired GSEA analysis for platelets shared a high number of ribosomal protein genes (Figure 6D; Data S12). Again, this enrichment derived from differences at BL, with no significant enrichment in the PC cohorts. Therefore, the negative enrichment scores for the paired analysis reflects an increase in the detection of ribosomal proteins and translation machinery at BL in ME/CFS."
+      ],
+      "cell_population": "platelets",
+      "assay": "scRNA-seq GSEA",
+      "timepoint": "baseline",
+      "notes": "Derived transcriptomic enrichment."
+    },
+    {
+      "marker": "ribosomal protein and translation gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "No significant enrichment at post-CPET.",
+      "evidence": [
+        "Other notable gene sets in the paired GSEA analysis for platelets shared a high number of ribosomal protein genes (Figure 6D; Data S12). Again, this enrichment derived from differences at BL, with no significant enrichment in the PC cohorts. Therefore, the negative enrichment scores for the paired analysis reflects an increase in the detection of ribosomal proteins and translation machinery at BL in ME/CFS."
+      ],
+      "cell_population": "platelets",
+      "assay": "scRNA-seq GSEA",
+      "timepoint": "24 h post-CPET",
+      "notes": "Derived transcriptomic enrichment."
+    },
+    {
+      "marker": "translation gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS post-CPET/baseline ratio",
+      "comparator": "healthy control post-CPET/baseline ratio",
+      "direction": "lower",
+      "result": "Negative enrichment in paired GSEA; baseline higher than post-CPET in patient particles.",
+      "evidence": [
+        "We also detected a consistent trend of increased translation activity in the plasma particles of ME/CFS patients at BL relative to PC, appearing as negative enrichment in the paired GSEA analysis (Figures 6F and S7C)."
+      ],
+      "specimen": "platelet-derived plasma particles",
+      "assay": "bulk RNA-seq GSEA",
+      "sample_size": "3 female ME/CFS patients; 3 female controls",
+      "notes": "Derived transcriptomic result; activity is author interpretation."
+    },
+    {
+      "marker": "CCL4",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes",
+      "comparator": "control classical monocytes",
+      "direction": "higher",
+      "result": "Upregulated in patients at baseline.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "baseline",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "Specifically, we observed the upregulation of CCL4, CX3CR1, SELPLG, and ITGAL in patients, whereas CXCR4 expression was suppressed at BL (Figure 2F).",
+        "CCL4 was upregulated regardless of exercise challenge."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "Figure 2F significance symbols are not available as numeric values in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "CCL4",
+      "property": "RNA abundance",
+      "group": "ME/CFS classical monocytes",
+      "comparator": "control classical monocytes",
+      "direction": "higher",
+      "result": "Upregulated in patients at 24 h post-CPET.",
+      "specimen": "PBMCs",
+      "cell_population": "classical monocytes (cluster 2)",
+      "assay": "scRNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "30 ME/CFS cases and 28 healthy controls",
+      "evidence": [
+        "Specifically, we observed the upregulation of CCL4, CX3CR1, SELPLG, and ITGAL in patients, whereas CXCR4 expression was suppressed at BL (Figure 2F).",
+        "CCL4 was upregulated regardless of exercise challenge."
+      ],
+      "location": "Results, Dysregulation within the ME/CFS immune system",
+      "notes": "Figure 2F significance symbols are not available as numeric values in the text.",
+      "compartment": null,
+      "readout": "RNA-sequencing expression signal"
+    },
+    {
+      "marker": "cytosolic DNA sensing",
+      "property": "derived pathway enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased classical monocytes from ME/CFS patients",
+      "comparator": "predicted normal classical monocytes from ME/CFS patients",
+      "direction": "not_reported",
+      "result": "Reported differential pathway expression; direction and statistics are not stated in the text.",
+      "evidence": [
+        "The transcriptome profiles from pD cells compared to pN cells exhibited changes in the expression of pathways involving cytosolic DNA sensing, cytokine–cytokine receptor interaction, and chemokine signaling (Figure 4G), which were similarly observed when comparing profiles of all patient cells to healthy controls (Figure S5I)."
+      ],
+      "specimen": "PBMC",
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq GSEA",
+      "timepoint": "baseline",
+      "location": "Results, monocyte heterogeneity",
+      "notes": "Author-highlighted pathway; individual significance and enrichment direction cannot be recovered from the text."
+    },
+    {
+      "marker": "cytokine–cytokine receptor interaction",
+      "property": "derived pathway enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased classical monocytes from ME/CFS patients",
+      "comparator": "predicted normal classical monocytes from ME/CFS patients",
+      "direction": "not_reported",
+      "result": "Reported differential pathway expression; direction and statistics are not stated in the text.",
+      "evidence": [
+        "The transcriptome profiles from pD cells compared to pN cells exhibited changes in the expression of pathways involving cytosolic DNA sensing, cytokine–cytokine receptor interaction, and chemokine signaling (Figure 4G), which were similarly observed when comparing profiles of all patient cells to healthy controls (Figure S5I)."
+      ],
+      "specimen": "PBMC",
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq GSEA",
+      "timepoint": "baseline",
+      "location": "Results, monocyte heterogeneity",
+      "notes": "Author-highlighted pathway; individual significance and enrichment direction cannot be recovered from the text."
+    },
+    {
+      "marker": "chemokine signaling",
+      "property": "derived pathway enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "predicted diseased classical monocytes from ME/CFS patients",
+      "comparator": "predicted normal classical monocytes from ME/CFS patients",
+      "direction": "not_reported",
+      "result": "Reported differential pathway expression; direction and statistics are not stated in the text.",
+      "evidence": [
+        "The transcriptome profiles from pD cells compared to pN cells exhibited changes in the expression of pathways involving cytosolic DNA sensing, cytokine–cytokine receptor interaction, and chemokine signaling (Figure 4G), which were similarly observed when comparing profiles of all patient cells to healthy controls (Figure S5I)."
+      ],
+      "specimen": "PBMC",
+      "cell_population": "classical monocytes",
+      "assay": "scRNA-seq GSEA",
+      "timepoint": "baseline",
+      "location": "Results, monocyte heterogeneity",
+      "notes": "Author-highlighted pathway; individual significance and enrichment direction cannot be recovered from the text."
+    },
+    {
+      "marker": "naive CD4+ T cells",
+      "property": "proportion among gated T cells",
+      "compartment": null,
+      "readout": "cell proportion",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "The major T-cell subsets showed no substantial differences by flow cytometry.",
+      "evidence": [
+        "We used flow cytometry to quantify the proportions of major subsets of monocytes and T cells in patients and controls, which demonstrated no substantial changes between cohorts (Figure S2).",
+        "Naive (CD45RA + CCR7+) and effector/memory (CD45RA-CCR7+/−) T lymphocytes were gated based on FMO controls.",
+        "Bulk T lymphocytes were selected as CD4+CD56−or CD8+CD56−cells."
+      ],
+      "specimen": "PBMC",
+      "assay": "flow cytometry",
+      "timepoint": "baseline",
+      "sample_size": "4 cases; 4 controls",
+      "location": "Results, single-cell transcriptomics; Methods, flow cytometry",
+      "notes": "The authors report a general absence of substantial changes; individual values and formal significance are not supplied."
+    },
+    {
+      "marker": "effector/memory CD4+ T cells",
+      "property": "proportion among gated T cells",
+      "compartment": null,
+      "readout": "cell proportion",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "The major T-cell subsets showed no substantial differences by flow cytometry.",
+      "evidence": [
+        "We used flow cytometry to quantify the proportions of major subsets of monocytes and T cells in patients and controls, which demonstrated no substantial changes between cohorts (Figure S2).",
+        "Naive (CD45RA + CCR7+) and effector/memory (CD45RA-CCR7+/−) T lymphocytes were gated based on FMO controls.",
+        "Bulk T lymphocytes were selected as CD4+CD56−or CD8+CD56−cells."
+      ],
+      "specimen": "PBMC",
+      "assay": "flow cytometry",
+      "timepoint": "baseline",
+      "sample_size": "4 cases; 4 controls",
+      "location": "Results, single-cell transcriptomics; Methods, flow cytometry",
+      "notes": "The authors report a general absence of substantial changes; individual values and formal significance are not supplied."
+    },
+    {
+      "marker": "naive CD8+ T cells",
+      "property": "proportion among gated T cells",
+      "compartment": null,
+      "readout": "cell proportion",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "The major T-cell subsets showed no substantial differences by flow cytometry.",
+      "evidence": [
+        "We used flow cytometry to quantify the proportions of major subsets of monocytes and T cells in patients and controls, which demonstrated no substantial changes between cohorts (Figure S2).",
+        "Naive (CD45RA + CCR7+) and effector/memory (CD45RA-CCR7+/−) T lymphocytes were gated based on FMO controls.",
+        "Bulk T lymphocytes were selected as CD4+CD56−or CD8+CD56−cells."
+      ],
+      "specimen": "PBMC",
+      "assay": "flow cytometry",
+      "timepoint": "baseline",
+      "sample_size": "4 cases; 4 controls",
+      "location": "Results, single-cell transcriptomics; Methods, flow cytometry",
+      "notes": "The authors report a general absence of substantial changes; individual values and formal significance are not supplied."
+    },
+    {
+      "marker": "effector/memory CD8+ T cells",
+      "property": "proportion among gated T cells",
+      "compartment": null,
+      "readout": "cell proportion",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "The major T-cell subsets showed no substantial differences by flow cytometry.",
+      "evidence": [
+        "We used flow cytometry to quantify the proportions of major subsets of monocytes and T cells in patients and controls, which demonstrated no substantial changes between cohorts (Figure S2).",
+        "Naive (CD45RA + CCR7+) and effector/memory (CD45RA-CCR7+/−) T lymphocytes were gated based on FMO controls.",
+        "Bulk T lymphocytes were selected as CD4+CD56−or CD8+CD56−cells."
+      ],
+      "specimen": "PBMC",
+      "assay": "flow cytometry",
+      "timepoint": "baseline",
+      "sample_size": "4 cases; 4 controls",
+      "location": "Results, single-cell transcriptomics; Methods, flow cytometry",
+      "notes": "The authors report a general absence of substantial changes; individual values and formal significance are not supplied."
+    },
+    {
+      "marker": "ribosomal protein and translation gene sets",
+      "property": "derived gene-set enrichment of within-person post-exercise/baseline ratio",
+      "compartment": null,
+      "readout": "normalized enrichment score",
+      "group": "ME/CFS post-CPET/baseline ratio",
+      "comparator": "healthy control post-CPET/baseline ratio",
+      "direction": "lower",
+      "result": "Negative enrichment in the paired analysis, reflecting increased detection at baseline in ME/CFS.",
+      "evidence": [
+        "Other notable gene sets in the paired GSEA analysis for platelets shared a high number of ribosomal protein genes (Figure 6D; Data S12). Again, this enrichment derived from differences at BL, with no significant enrichment in the PC cohorts. Therefore, the negative enrichment scores for the paired analysis reflects an increase in the detection of ribosomal proteins and translation machinery at BL in ME/CFS."
+      ],
+      "specimen": "PBMC",
+      "cell_population": "platelets",
+      "assay": "scRNA-seq paired GSEA",
+      "timepoint": "24 h post-CPET versus baseline",
+      "sample_size": "30 cases; 28 controls",
+      "location": "Results, abnormal platelet state",
+      "notes": "Derived gene-set result; the statistic is not a direct measurement of translation activity."
+    },
+    {
+      "marker": "platelet-derived plasma particle transcriptome",
+      "property": "differential RNA expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differentially expressed genes at post-CPET.",
+      "evidence": [
+        "However, no significant differential expression was observed between PC case and control samples."
+      ],
+      "specimen": "platelet-derived plasma particles",
+      "assay": "bulk RNA-seq",
+      "timepoint": "24 h post-CPET",
+      "sample_size": "3 female ME/CFS cases; 3 female healthy controls",
+      "location": "Results, abnormal platelet state"
+    },
+    {
+      "marker": "ribosomal protein and core translation gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": "normalized enrichment score",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Lower detection in major cell clusters at baseline.",
+      "evidence": [
+        "As an alternative approach to search for coordinated shifts in gene expression reflecting alterations in pathway activation or cell state in ME/CFS, we performed gene set enrichment analysis (GSEA) on each cluster, focusing on C1: HALLMARK, C2: REACTOME, C2: KEGG, and C5: GOBP (biological process) catalogs from the Molecular Signatures collection.30,31 This analysis (Figure 2B; Data S4) indicated two general features: first, expression of ribosomal protein genes and core translational machinery is downregulated in ME/CFS in multiple cell types (Figure 2C), and second, that monocytes exhibited the strongest signals of dysregulation, especially in cluster 2 (classical monocytes) but also in clusters 9 and 10, nonclassical and intermediate monocytes, respectively (Figures 2B and S3C; Data S5).",
+        "Representative GSEA gene set (GOBP cytoplasmic translation) showing lower detection of ribosomal proteins in major clusters (NES <0) at both BL and PC in ME/CFS (red and purple, respectively)."
+      ],
+      "assay": "scRNA-seq GSEA",
+      "timepoint": "baseline",
+      "notes": "Derived gene-set result; not a direct measurement of translation activity."
+    },
+    {
+      "marker": "ribosomal protein and core translation gene sets",
+      "property": "derived gene-set enrichment",
+      "compartment": null,
+      "readout": "normalized enrichment score",
+      "group": "ME/CFS patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Lower detection in major cell clusters at 24 h post-CPET.",
+      "evidence": [
+        "As an alternative approach to search for coordinated shifts in gene expression reflecting alterations in pathway activation or cell state in ME/CFS, we performed gene set enrichment analysis (GSEA) on each cluster, focusing on C1: HALLMARK, C2: REACTOME, C2: KEGG, and C5: GOBP (biological process) catalogs from the Molecular Signatures collection.30,31 This analysis (Figure 2B; Data S4) indicated two general features: first, expression of ribosomal protein genes and core translational machinery is downregulated in ME/CFS in multiple cell types (Figure 2C), and second, that monocytes exhibited the strongest signals of dysregulation, especially in cluster 2 (classical monocytes) but also in clusters 9 and 10, nonclassical and intermediate monocytes, respectively (Figures 2B and S3C; Data S5).",
+        "Representative GSEA gene set (GOBP cytoplasmic translation) showing lower detection of ribosomal proteins in major clusters (NES <0) at both BL and PC in ME/CFS (red and purple, respectively)."
+      ],
+      "assay": "scRNA-seq GSEA",
+      "timepoint": "24 h post-CPET",
+      "notes": "Derived gene-set result; not a direct measurement of translation activity."
+    },
+    {
+      "marker": "EPX",
+      "property": "derived contribution to proteomic principal component 1",
+      "compartment": null,
+      "readout": "principal component analysis (PC1) driver",
+      "group": "baseline classical monocytes from ME/CFS patients and controls",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Reported as a protein driving PC1; PC1 separated one case from all other samples, whereas PC2 separated cases from controls. Loading and direction were not reported.",
+      "cell_population": "classical monocytes",
+      "assay": "proteomics; principal component analysis",
+      "timepoint": "baseline",
+      "sample_size": "3 female patients; 4 female controls",
+      "location": "Results; Figure 3D and Figure S4D",
+      "evidence": [
+        "To further validate dysregulation of classical monocytes in ME/CFS, we examined the proteome of classical monocytes from three female patients and four female controls at BL. PCA of the proteomic data showed a clear separation between cases and controls coincident with PC2 (Figure 3D). Interestingly, PC1 separated a single case from all of the other samples, and this case had the highest metrics of disease severity. Proteins driving PC1 include EPX, PRG2, RNASE2, and RNASE3, factors and components of secretory vesicles (Figure S4D)."
+      ]
+    },
+    {
+      "marker": "PRG2",
+      "property": "derived contribution to proteomic principal component 1",
+      "compartment": null,
+      "readout": "principal component analysis (PC1) driver",
+      "group": "baseline classical monocytes from ME/CFS patients and controls",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Reported as a protein driving PC1; PC1 separated one case from all other samples, whereas PC2 separated cases from controls. Loading and direction were not reported.",
+      "cell_population": "classical monocytes",
+      "assay": "proteomics; principal component analysis",
+      "timepoint": "baseline",
+      "sample_size": "3 female patients; 4 female controls",
+      "location": "Results; Figure 3D and Figure S4D",
+      "evidence": [
+        "To further validate dysregulation of classical monocytes in ME/CFS, we examined the proteome of classical monocytes from three female patients and four female controls at BL. PCA of the proteomic data showed a clear separation between cases and controls coincident with PC2 (Figure 3D). Interestingly, PC1 separated a single case from all of the other samples, and this case had the highest metrics of disease severity. Proteins driving PC1 include EPX, PRG2, RNASE2, and RNASE3, factors and components of secretory vesicles (Figure S4D)."
+      ]
+    },
+    {
+      "marker": "RNASE2",
+      "property": "derived contribution to proteomic principal component 1",
+      "compartment": null,
+      "readout": "principal component analysis (PC1) driver",
+      "group": "baseline classical monocytes from ME/CFS patients and controls",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Reported as a protein driving PC1; PC1 separated one case from all other samples, whereas PC2 separated cases from controls. Loading and direction were not reported.",
+      "cell_population": "classical monocytes",
+      "assay": "proteomics; principal component analysis",
+      "timepoint": "baseline",
+      "sample_size": "3 female patients; 4 female controls",
+      "location": "Results; Figure 3D and Figure S4D",
+      "evidence": [
+        "To further validate dysregulation of classical monocytes in ME/CFS, we examined the proteome of classical monocytes from three female patients and four female controls at BL. PCA of the proteomic data showed a clear separation between cases and controls coincident with PC2 (Figure 3D). Interestingly, PC1 separated a single case from all of the other samples, and this case had the highest metrics of disease severity. Proteins driving PC1 include EPX, PRG2, RNASE2, and RNASE3, factors and components of secretory vesicles (Figure S4D)."
+      ]
+    },
+    {
+      "marker": "RNASE3",
+      "property": "derived contribution to proteomic principal component 1",
+      "compartment": null,
+      "readout": "principal component analysis (PC1) driver",
+      "group": "baseline classical monocytes from ME/CFS patients and controls",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Reported as a protein driving PC1; PC1 separated one case from all other samples, whereas PC2 separated cases from controls. Loading and direction were not reported.",
+      "cell_population": "classical monocytes",
+      "assay": "proteomics; principal component analysis",
+      "timepoint": "baseline",
+      "sample_size": "3 female patients; 4 female controls",
+      "location": "Results; Figure 3D and Figure S4D",
+      "evidence": [
+        "To further validate dysregulation of classical monocytes in ME/CFS, we examined the proteome of classical monocytes from three female patients and four female controls at BL. PCA of the proteomic data showed a clear separation between cases and controls coincident with PC2 (Figure 3D). Interestingly, PC1 separated a single case from all of the other samples, and this case had the highest metrics of disease severity. Proteins driving PC1 include EPX, PRG2, RNASE2, and RNASE3, factors and components of secretory vesicles (Figure S4D)."
+      ]
+    }
+  ],
+  "limitations": "Figure graphics and external supplementary data are unavailable; selected pathway direction, test statistics, and cell-state-specific values visible only in those materials cannot be recovered from the supplied text."
+}

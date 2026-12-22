@@ -1,0 +1,596 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:42809362",
+  "measurements": [
+    {
+      "marker": "PASC-specific differentially methylated regions (DMRs)",
+      "property": "number of DMRs replicated",
+      "group": "PASC cohort 2",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "27 DMRs (71% of original) were still present in PASC-2 patients.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "sample_size": "PASC-2 n=94; Albany healthy controls n=27",
+      "location": "Results, page 6; Figure 2",
+      "notes": "DMRs were identified using dmrseq with q-value <0.05 and >5% difference. Counts and percentages are reported as printed and are arithmetically inconsistent.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "This analysis revealed that 27\n\nDMRs (71% of original) were still present in PASC-2 patients"
+      ]
+    },
+    {
+      "marker": "global DNA methylation",
+      "property": "percent mean methylation level",
+      "group": "Colorado healthy controls",
+      "comparator": "Albany healthy controls and PASC-2 samples",
+      "direction": "lower",
+      "result": "About 1-2% lower methylation in Colorado (CH) and Israel (IH) vs the Albany (AH and PASC-2) samples.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "sample_size": "Colorado healthy n=25; Israel healthy n=23; Albany healthy n=27; PASC-2 n=94",
+      "location": "Results, page 6; Figure 3-A",
+      "notes": "Pairwise Wilcoxon rank-sum tests with Bonferroni correction were used; adjusted p-value threshold 0.05.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "A very modest yet statistically significant\n\ndifference was found in global DNA methylation between PASC-2 patients and the three control groups\n\nused, with about 1-2% lower methylation in Colorado (CH) and Israel (IH) vs the Albany (AH and PASC-\n\n2) samples (Figure 3-A)."
+      ]
+    },
+    {
+      "marker": "global DNA methylation",
+      "property": "percent mean methylation level",
+      "group": "Israel healthy controls",
+      "comparator": "Albany healthy controls and PASC-2 samples",
+      "direction": "lower",
+      "result": "About 1-2% lower methylation in Colorado (CH) and Israel (IH) vs the Albany (AH and PASC-2) samples.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "sample_size": "Colorado healthy n=25; Israel healthy n=23; Albany healthy n=27; PASC-2 n=94",
+      "location": "Results, page 6; Figure 3-A",
+      "notes": "Pairwise Wilcoxon rank-sum tests with Bonferroni correction were used; adjusted p-value threshold 0.05.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "A very modest yet statistically significant\n\ndifference was found in global DNA methylation between PASC-2 patients and the three control groups\n\nused, with about 1-2% lower methylation in Colorado (CH) and Israel (IH) vs the Albany (AH and PASC-\n\n2) samples (Figure 3-A)."
+      ]
+    },
+    {
+      "marker": "PASC-specific DMRs",
+      "property": "number of DMRs conserved across control cohorts",
+      "group": "PASC cohort 2",
+      "comparator": "Albany, Colorado and Israel healthy control cohorts",
+      "direction": "detected",
+      "result": "16 of 27 DMRs (55%) remained in pairwise comparisons comprising any of the three control groups (CH, and IH).",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "sample_size": "PASC-2 n=94; Albany healthy n=27; Colorado healthy n=25; Israel healthy n=23",
+      "location": "Results, pages 6-7; Figure 4-A-B",
+      "notes": "These overlapping regions were similarly differentially hypermethylated and occurred at multiple annotated genes, including DHX32 and FANK1. Counts and percentages are reported as printed and are arithmetically inconsistent.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "While 27\n\nPASC-specific DMRs were found using the AH control group, 16 of these (55%) remained"
+      ]
+    },
+    {
+      "marker": "DHX32",
+      "property": "DNA methylation",
+      "group": "PASC cohort 2",
+      "comparator": "healthy control cohorts",
+      "direction": "higher",
+      "result": "DHX32 was among the annotated genes at overlapping PASC-specific DMRs that were differentially hypermethylated.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "location": "Results, page 7; Figure 4-A-B",
+      "notes": "The paper states these overlapping regions were similarly differentially hypermethylated and occurred at multiple annotated genes, including DHX32 and FANK1.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "These overlapping regions were\n\nsimilarly differentially hypermethylated, and occurred at multiple annotated genes, including DHX32\n\nand FANK1"
+      ]
+    },
+    {
+      "marker": "FANK1",
+      "property": "DNA methylation",
+      "group": "PASC cohort 2",
+      "comparator": "healthy control cohorts",
+      "direction": "higher",
+      "result": "FANK1 was among the annotated genes at overlapping PASC-specific DMRs that were differentially hypermethylated.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "location": "Results, page 7; Figure 4-A-B",
+      "notes": "The paper states these overlapping regions were similarly differentially hypermethylated and occurred at multiple annotated genes, including DHX32 and FANK1.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "These overlapping regions were\n\nsimilarly differentially hypermethylated, and occurred at multiple annotated genes, including DHX32\n\nand FANK1"
+      ]
+    },
+    {
+      "marker": "PASC-specific DMRs",
+      "property": "cell-type association of selected differentially methylated regions",
+      "group": "PASC patients",
+      "comparator": "healthy controls",
+      "direction": "mixed",
+      "result": "14/16 DMRs were associated in T4 lymphocytes.",
+      "specimen": "whole blood",
+      "cell_population": "T4 lymphocytes (CD4+ T cells)",
+      "assay": "single-cell whole-genome DNA methylation sequencing",
+      "sample_size": "3 PASC patients and 3 sex- and age-matched controls",
+      "location": "Results, page 8; Figure 5-F",
+      "notes": "The 16 regions were previously found to be differentially methylated in bulk WGMS analyses. Source says the regions were predominantly hypermethylated overall, without explicitly assigning direction to each region in each cell type.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "We then\n\nqueried specifically the 16 regions previously found to be differentially methylated in bulk WGMS\n\nanalyses and found that these were predominantly hypermethylated and mostly associated with T4\n\nlymphocytes: 14/16 in T4 lymphocytes; 11/16 in granulocytes; 9/16 in monocytes; and 5/16 in NK cells"
+      ]
+    },
+    {
+      "marker": "PASC-specific DMRs",
+      "property": "cell-type association of selected differentially methylated regions",
+      "group": "PASC patients",
+      "comparator": "healthy controls",
+      "direction": "mixed",
+      "result": "11/16 DMRs were associated in granulocytes.",
+      "specimen": "whole blood",
+      "cell_population": "granulocytes",
+      "assay": "single-cell whole-genome DNA methylation sequencing",
+      "sample_size": "3 PASC patients and 3 sex- and age-matched controls",
+      "location": "Results, page 8; Figure 5-F",
+      "notes": "The 16 regions were previously found to be differentially methylated in bulk WGMS analyses. Source says the regions were predominantly hypermethylated overall, without explicitly assigning direction to each region in each cell type.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "We then\n\nqueried specifically the 16 regions previously found to be differentially methylated in bulk WGMS\n\nanalyses and found that these were predominantly hypermethylated and mostly associated with T4\n\nlymphocytes: 14/16 in T4 lymphocytes; 11/16 in granulocytes; 9/16 in monocytes; and 5/16 in NK cells"
+      ]
+    },
+    {
+      "marker": "PASC-specific DMRs",
+      "property": "cell-type association of selected differentially methylated regions",
+      "group": "PASC patients",
+      "comparator": "healthy controls",
+      "direction": "mixed",
+      "result": "9/16 DMRs were associated in monocytes.",
+      "specimen": "whole blood",
+      "cell_population": "monocytes",
+      "assay": "single-cell whole-genome DNA methylation sequencing",
+      "sample_size": "3 PASC patients and 3 sex- and age-matched controls",
+      "location": "Results, page 8; Figure 5-F",
+      "notes": "The 16 regions were previously found to be differentially methylated in bulk WGMS analyses. Source says the regions were predominantly hypermethylated overall, without explicitly assigning direction to each region in each cell type.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "We then\n\nqueried specifically the 16 regions previously found to be differentially methylated in bulk WGMS\n\nanalyses and found that these were predominantly hypermethylated and mostly associated with T4\n\nlymphocytes: 14/16 in T4 lymphocytes; 11/16 in granulocytes; 9/16 in monocytes; and 5/16 in NK cells"
+      ]
+    },
+    {
+      "marker": "PASC-specific DMRs",
+      "property": "cell-type association of selected differentially methylated regions",
+      "group": "PASC patients",
+      "comparator": "healthy controls",
+      "direction": "mixed",
+      "result": "5/16 DMRs were associated in NK cells.",
+      "specimen": "whole blood",
+      "cell_population": "natural killer (NK) lymphocytes",
+      "assay": "single-cell whole-genome DNA methylation sequencing",
+      "sample_size": "3 PASC patients and 3 sex- and age-matched controls",
+      "location": "Results, page 8; Figure 5-F",
+      "notes": "The 16 regions were previously found to be differentially methylated in bulk WGMS analyses. Source says the regions were predominantly hypermethylated overall, without explicitly assigning direction to each region in each cell type.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "We then\n\nqueried specifically the 16 regions previously found to be differentially methylated in bulk WGMS\n\nanalyses and found that these were predominantly hypermethylated and mostly associated with T4\n\nlymphocytes: 14/16 in T4 lymphocytes; 11/16 in granulocytes; 9/16 in monocytes; and 5/16 in NK cells"
+      ]
+    },
+    {
+      "marker": "leukocyte cell-type composition",
+      "property": "cell-type numbers",
+      "group": "PASC patients",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "PASC diagnosis is not associated with changes in cell-type numbers relative to healthy subjects.",
+      "specimen": "whole blood",
+      "assay": "single-cell whole-genome DNA methylation sequencing",
+      "sample_size": "3 PASC patients and 3 sex- and age-matched controls",
+      "location": "Results, page 8; Figure 5-E",
+      "notes": "Welch's two-sample t-test (two-sided) with Benjamini-Hochberg correction was used to test cell composition differences.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "PASC diagnosis is\n                                                  7\n\n\n[EXTRACTED PDF PAGE 8]\nMadrid, Balnis, et.al.\n\n\nnot associated with changes in cell-type numbers relative to healthy subjects"
+      ]
+    },
+    {
+      "marker": "global DNA methylation",
+      "property": "global DNA methylation level",
+      "group": "pre-pandemic, pre-pulmonary fibrosis (PPPF) cohort",
+      "comparator": "PASC-2",
+      "direction": "no_detected_difference",
+      "result": "There were no statistically significant differences in global DNA methylation levels between these patients and PASC-2.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "sample_size": "PPPF n=68; PASC-2 n=94",
+      "location": "Results, page 8; Figure 6-C",
+      "notes": "A Wilcoxon rank-sum test was used with a nominal p-value threshold of 0.05.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "there were no statistically significant differences in global DNA methylation levels\n\nbetween these patients and PASC-2"
+      ]
+    },
+    {
+      "marker": "PASC-1 DMRs",
+      "property": "number of DMRs similarly differentially methylated in PPPF",
+      "group": "pre-pandemic, pre-pulmonary fibrosis (PPPF) cohort",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "All 39 DMRs were similarly differentially methylated in the PPPF cohort.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "sample_size": "PPPF n=68",
+      "location": "Results, page 8; Figure 6-D-E",
+      "notes": "Five of these were further statistically significantly dysregulated in the same direction of PASC. PASC-1 regions define the selected feature set; they are not a reference population.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "when querying\n\nthe 39 DMRs characterizing the initial cohort (PASC-1) (36), we found that all 39 DMRs were similarly\n\ndifferentially methylated in the PPPF cohort; notably, five of these were further statistically significantly\n\ndysregulated in the same direction of PASC, suggesting overlap between PPPF and PASC"
+      ]
+    },
+    {
+      "marker": "PASC-1 DMRs",
+      "property": "number of DMRs further statistically significantly dysregulated in PPPF",
+      "group": "pre-pandemic, pre-pulmonary fibrosis (PPPF) cohort",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "Five of these were further statistically significantly dysregulated in the same direction of PASC.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "sample_size": "PPPF n=68",
+      "location": "Results, page 8; Figure 6-D-E",
+      "notes": "These five DMRs are part of the 16 DMRs present in the most conservative analysis combining all PASC and control groups. PASC-1 regions define the selected feature set; they are not a reference population.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "when querying\n\nthe 39 DMRs characterizing the initial cohort (PASC-1) (36), we found that all 39 DMRs were similarly\n\ndifferentially methylated in the PPPF cohort; notably, five of these were further statistically significantly\n\ndysregulated in the same direction of PASC, suggesting overlap between PPPF and PASC"
+      ]
+    },
+    {
+      "marker": "FANK1",
+      "property": "overlap of differentially methylated region",
+      "group": "pre-pandemic, pre-pulmonary fibrosis (PPPF) cohort",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "Named among five PPPF regions overlapping the most stringent PASC selection; further dysregulated in PPPF.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "sample_size": "PPPF n=68",
+      "location": "Results, page 8; Figure 6-E",
+      "notes": "FANK1 and DHX32 were both associated with T4 lymphocytes in single-cell DNA sequencing. PASC-1 regions define the selected feature set; they are not a reference population.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "five regions that overlap between PPPF and the most stringent selection of PASC, this time using all\n\nthe healthy control cohorts (AH, CH, and IH). Note that FANK1 and DHX32, both associated with T4\n\nlymphocytes in single-cell DNA sequencing, remain present in this comparison."
+      ]
+    },
+    {
+      "marker": "DHX32",
+      "property": "overlap of differentially methylated region",
+      "group": "pre-pandemic, pre-pulmonary fibrosis (PPPF) cohort",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "Named among five PPPF regions overlapping the most stringent PASC selection; further dysregulated in PPPF.",
+      "specimen": "whole blood",
+      "assay": "whole-genome methylation sequencing (WGMS)",
+      "sample_size": "PPPF n=68",
+      "location": "Results, page 8; Figure 6-E",
+      "notes": "FANK1 and DHX32 were both associated with T4 lymphocytes in single-cell DNA sequencing. PASC-1 regions define the selected feature set; they are not a reference population.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "five regions that overlap between PPPF and the most stringent selection of PASC, this time using all\n\nthe healthy control cohorts (AH, CH, and IH). Note that FANK1 and DHX32, both associated with T4\n\nlymphocytes in single-cell DNA sequencing, remain present in this comparison."
+      ]
+    },
+    {
+      "marker": "PASC-2-specific DMRs",
+      "property": "number of differentially methylated regions",
+      "compartment": null,
+      "readout": null,
+      "group": "PASC-2",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "773 DMRs exclusive to PASC-2.",
+      "evidence": [
+        "Finally, when comparing Albany-healthy with PASC-1 and 2 samples, 773 DMRs were identified\n\nexclusively in the PACS-2 cohort, suggesting features elicited by processes associated with that group\n\nof individuals. Gene ontology analysis of these regions identified cellular adhesion and T cell\n\ndifferentiation, while KEGG pathway analysis identified terms relating to the immune system and\n\ncancer, such as T cell receptor signaling pathway and Hepatocellular carcinoma (Figure 4-B and\n\nsupplementary file 4)."
+      ],
+      "specimen": "blood",
+      "assay": "whole-genome methylation sequencing and derived region/pathway analysis",
+      "location": "Results, PASC-specific differential methylation",
+      "notes": "Derived analysis; external supporting file unavailable."
+    },
+    {
+      "marker": "cellular adhesion",
+      "property": "derived gene ontology enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "PASC-2",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "Identified among PASC-2-specific DMRs.",
+      "evidence": [
+        "Finally, when comparing Albany-healthy with PASC-1 and 2 samples, 773 DMRs were identified\n\nexclusively in the PACS-2 cohort, suggesting features elicited by processes associated with that group\n\nof individuals. Gene ontology analysis of these regions identified cellular adhesion and T cell\n\ndifferentiation, while KEGG pathway analysis identified terms relating to the immune system and\n\ncancer, such as T cell receptor signaling pathway and Hepatocellular carcinoma (Figure 4-B and\n\nsupplementary file 4)."
+      ],
+      "specimen": "blood",
+      "assay": "whole-genome methylation sequencing and derived region/pathway analysis",
+      "location": "Results, PASC-specific differential methylation",
+      "notes": "Derived analysis; external supporting file unavailable."
+    },
+    {
+      "marker": "T cell differentiation",
+      "property": "derived gene ontology enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "PASC-2",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "Identified among PASC-2-specific DMRs.",
+      "evidence": [
+        "Finally, when comparing Albany-healthy with PASC-1 and 2 samples, 773 DMRs were identified\n\nexclusively in the PACS-2 cohort, suggesting features elicited by processes associated with that group\n\nof individuals. Gene ontology analysis of these regions identified cellular adhesion and T cell\n\ndifferentiation, while KEGG pathway analysis identified terms relating to the immune system and\n\ncancer, such as T cell receptor signaling pathway and Hepatocellular carcinoma (Figure 4-B and\n\nsupplementary file 4)."
+      ],
+      "specimen": "blood",
+      "assay": "whole-genome methylation sequencing and derived region/pathway analysis",
+      "location": "Results, PASC-specific differential methylation",
+      "notes": "Derived analysis; external supporting file unavailable."
+    },
+    {
+      "marker": "T cell receptor signaling pathway",
+      "property": "derived KEGG pathway enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "PASC-2",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "Identified among PASC-2-specific DMRs.",
+      "evidence": [
+        "Finally, when comparing Albany-healthy with PASC-1 and 2 samples, 773 DMRs were identified\n\nexclusively in the PACS-2 cohort, suggesting features elicited by processes associated with that group\n\nof individuals. Gene ontology analysis of these regions identified cellular adhesion and T cell\n\ndifferentiation, while KEGG pathway analysis identified terms relating to the immune system and\n\ncancer, such as T cell receptor signaling pathway and Hepatocellular carcinoma (Figure 4-B and\n\nsupplementary file 4)."
+      ],
+      "specimen": "blood",
+      "assay": "whole-genome methylation sequencing and derived region/pathway analysis",
+      "location": "Results, PASC-specific differential methylation",
+      "notes": "Derived analysis; external supporting file unavailable."
+    },
+    {
+      "marker": "Hepatocellular carcinoma",
+      "property": "derived KEGG pathway enrichment",
+      "compartment": null,
+      "readout": null,
+      "group": "PASC-2",
+      "comparator": "Albany healthy controls",
+      "direction": "detected",
+      "result": "Identified among PASC-2-specific DMRs.",
+      "evidence": [
+        "Finally, when comparing Albany-healthy with PASC-1 and 2 samples, 773 DMRs were identified\n\nexclusively in the PACS-2 cohort, suggesting features elicited by processes associated with that group\n\nof individuals. Gene ontology analysis of these regions identified cellular adhesion and T cell\n\ndifferentiation, while KEGG pathway analysis identified terms relating to the immune system and\n\ncancer, such as T cell receptor signaling pathway and Hepatocellular carcinoma (Figure 4-B and\n\nsupplementary file 4)."
+      ],
+      "specimen": "blood",
+      "assay": "whole-genome methylation sequencing and derived region/pathway analysis",
+      "location": "Results, PASC-specific differential methylation",
+      "notes": "Derived analysis; external supporting file unavailable."
+    },
+    {
+      "marker": "FVC",
+      "property": "pulmonary function",
+      "compartment": null,
+      "readout": "percent, mean (IQR) as labelled",
+      "group": "PASC-1",
+      "comparator": "PASC-2",
+      "direction": "lower",
+      "result": "90.9 (85.0–100.0) vs 96.6 (88.0–105.8); p<0.05.",
+      "evidence": [
+        "Variables                                          PASC-1 (n=103)        PASC-2 (n=94)         P-value",
+        "Forced vital capacity (FVC,%), mean (IQR)       90.9 (85.0-100.0)     96.6 (88.0-105.8)     <0.05*"
+      ],
+      "assay": "spirometry",
+      "location": "Table 1 or Supplementary table 1",
+      "notes": "The source labels these values mean (IQR). Group totals are reported; assay-specific sample numbers are not specified."
+    },
+    {
+      "marker": "FEV1",
+      "property": "pulmonary function",
+      "compartment": null,
+      "readout": "percent, mean (IQR) as labelled",
+      "group": "PASC-1",
+      "comparator": "PASC-2",
+      "direction": "no_detected_difference",
+      "result": "90.8 (68.0–97.3) vs 93.5 (84.8–103.0); p=0.20.",
+      "evidence": [
+        "Variables                                          PASC-1 (n=103)        PASC-2 (n=94)         P-value",
+        "Forced expiratory volume 1 (FEV1,%), mean\n                                                           90.8 (68.0-97.3)      93.5 (84.8-103.0)     0.20\n        (IQR)"
+      ],
+      "assay": "spirometry",
+      "location": "Table 1 or Supplementary table 1",
+      "notes": "The source labels these values mean (IQR). Group totals are reported; assay-specific sample numbers are not specified."
+    },
+    {
+      "marker": "FVC",
+      "property": "pulmonary function",
+      "compartment": null,
+      "readout": "percent, mean (IQR) as labelled",
+      "group": "PASC-2",
+      "comparator": "PPPF",
+      "direction": "higher",
+      "result": "96.6 (88.0–105.8) vs 82.4 (68.3–95.8); p<0.001.",
+      "evidence": [
+        "Variables                                                 PASC-2 (n=94)       PPPF (n=68)        P-value",
+        "Forced vital capacity (FVC,%), mean (IQR)              96.6 (88.0-105.8)   82.4 (68.3-95.8)   <0.001*"
+      ],
+      "assay": "spirometry",
+      "location": "Table 1 or Supplementary table 1",
+      "notes": "The source labels these values mean (IQR). Group totals are reported; assay-specific sample numbers are not specified."
+    },
+    {
+      "marker": "FEV1",
+      "property": "pulmonary function",
+      "compartment": null,
+      "readout": "percent, mean (IQR) as labelled",
+      "group": "PASC-2",
+      "comparator": "PPPF",
+      "direction": "higher",
+      "result": "93.5 (84.8–103.0) vs 79.2 (65.3–93.8); p<0.001.",
+      "evidence": [
+        "Variables                                                 PASC-2 (n=94)       PPPF (n=68)        P-value",
+        "Forced expiratory volume 1 (FEV1,%), mean (IQR)        93.5 (84.8-103.0)   79.2 (65.3-93.8)   <0.001*"
+      ],
+      "assay": "spirometry",
+      "location": "Table 1 or Supplementary table 1",
+      "notes": "The source labels these values mean (IQR). Group totals are reported; assay-specific sample numbers are not specified."
+    },
+    {
+      "marker": "FANK1",
+      "property": "DNA methylation in selected differentially methylated region",
+      "compartment": null,
+      "readout": "single-cell methylation enrichment",
+      "group": "PASC participants",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "T4-associated hypermethylation enriched.",
+      "evidence": [
+        "FANK1\n\nhypermethylation is robustly enriched in T4 lymphocytes in the single-cell sequencing analysis"
+      ],
+      "specimen": "whole blood",
+      "cell_population": "T4 lymphocytes",
+      "assay": "single-cell DNA methylation sequencing",
+      "sample_size": "3 PASC and 3 matched healthy female participants",
+      "location": "Discussion and Figure 6 caption",
+      "notes": "No gene-specific numerical estimate or p value is supplied."
+    },
+    {
+      "marker": "DHX32",
+      "property": "DNA methylation in selected differentially methylated region",
+      "compartment": null,
+      "readout": "single-cell methylation enrichment",
+      "group": "PASC participants",
+      "comparator": "healthy controls",
+      "direction": "detected",
+      "result": "Region associated with T4 lymphocytes.",
+      "evidence": [
+        "Note that FANK1 and DHX32, both associated with T4\n\nlymphocytes in single-cell DNA sequencing, remain present in this comparison."
+      ],
+      "specimen": "whole blood",
+      "cell_population": "T4 lymphocytes",
+      "assay": "single-cell DNA methylation sequencing",
+      "sample_size": "3 PASC and 3 matched healthy female participants",
+      "location": "Discussion and Figure 6 caption",
+      "notes": "No gene-specific numerical estimate or p value is supplied."
+    },
+    {
+      "marker": "granulocytes",
+      "property": "cell lineage frequency",
+      "compartment": null,
+      "readout": "percentage of lineage-classified cells",
+      "group": "single-cell dataset",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "46.8%",
+      "evidence": [
+        "The resulting composition was 46.8% granulocytes, 20.2% CD4+ T cells, 13.3% CD8+ T cells,\n\n9.6% monocytes, 5.2% NK cells, and 5.0% B cells."
+      ],
+      "specimen": "whole blood",
+      "assay": "single-cell DNA methylation sequencing, marker-block lineage classification",
+      "sample_size": "12,192 lineage-called cells from 3 PASC and 3 healthy female donors",
+      "location": "Methods, single-cell DNA methylation analysis",
+      "notes": "Cells are not independent patients; percentages are pooled and do not establish between-group differences."
+    },
+    {
+      "marker": "CD4+ T cells",
+      "property": "cell lineage frequency",
+      "compartment": null,
+      "readout": "percentage of lineage-classified cells",
+      "group": "single-cell dataset",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "20.2%",
+      "evidence": [
+        "The resulting composition was 46.8% granulocytes, 20.2% CD4+ T cells, 13.3% CD8+ T cells,\n\n9.6% monocytes, 5.2% NK cells, and 5.0% B cells."
+      ],
+      "specimen": "whole blood",
+      "assay": "single-cell DNA methylation sequencing, marker-block lineage classification",
+      "sample_size": "12,192 lineage-called cells from 3 PASC and 3 healthy female donors",
+      "location": "Methods, single-cell DNA methylation analysis",
+      "notes": "Cells are not independent patients; percentages are pooled and do not establish between-group differences."
+    },
+    {
+      "marker": "CD8+ T cells",
+      "property": "cell lineage frequency",
+      "compartment": null,
+      "readout": "percentage of lineage-classified cells",
+      "group": "single-cell dataset",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "13.3%",
+      "evidence": [
+        "The resulting composition was 46.8% granulocytes, 20.2% CD4+ T cells, 13.3% CD8+ T cells,\n\n9.6% monocytes, 5.2% NK cells, and 5.0% B cells."
+      ],
+      "specimen": "whole blood",
+      "assay": "single-cell DNA methylation sequencing, marker-block lineage classification",
+      "sample_size": "12,192 lineage-called cells from 3 PASC and 3 healthy female donors",
+      "location": "Methods, single-cell DNA methylation analysis",
+      "notes": "Cells are not independent patients; percentages are pooled and do not establish between-group differences."
+    },
+    {
+      "marker": "monocytes",
+      "property": "cell lineage frequency",
+      "compartment": null,
+      "readout": "percentage of lineage-classified cells",
+      "group": "single-cell dataset",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "9.6%",
+      "evidence": [
+        "The resulting composition was 46.8% granulocytes, 20.2% CD4+ T cells, 13.3% CD8+ T cells,\n\n9.6% monocytes, 5.2% NK cells, and 5.0% B cells."
+      ],
+      "specimen": "whole blood",
+      "assay": "single-cell DNA methylation sequencing, marker-block lineage classification",
+      "sample_size": "12,192 lineage-called cells from 3 PASC and 3 healthy female donors",
+      "location": "Methods, single-cell DNA methylation analysis",
+      "notes": "Cells are not independent patients; percentages are pooled and do not establish between-group differences."
+    },
+    {
+      "marker": "NK cells",
+      "property": "cell lineage frequency",
+      "compartment": null,
+      "readout": "percentage of lineage-classified cells",
+      "group": "single-cell dataset",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "5.2%",
+      "evidence": [
+        "The resulting composition was 46.8% granulocytes, 20.2% CD4+ T cells, 13.3% CD8+ T cells,\n\n9.6% monocytes, 5.2% NK cells, and 5.0% B cells."
+      ],
+      "specimen": "whole blood",
+      "assay": "single-cell DNA methylation sequencing, marker-block lineage classification",
+      "sample_size": "12,192 lineage-called cells from 3 PASC and 3 healthy female donors",
+      "location": "Methods, single-cell DNA methylation analysis",
+      "notes": "Cells are not independent patients; percentages are pooled and do not establish between-group differences."
+    },
+    {
+      "marker": "B cells",
+      "property": "cell lineage frequency",
+      "compartment": null,
+      "readout": "percentage of lineage-classified cells",
+      "group": "single-cell dataset",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "5.0%",
+      "evidence": [
+        "The resulting composition was 46.8% granulocytes, 20.2% CD4+ T cells, 13.3% CD8+ T cells,\n\n9.6% monocytes, 5.2% NK cells, and 5.0% B cells."
+      ],
+      "specimen": "whole blood",
+      "assay": "single-cell DNA methylation sequencing, marker-block lineage classification",
+      "sample_size": "12,192 lineage-called cells from 3 PASC and 3 healthy female donors",
+      "location": "Methods, single-cell DNA methylation analysis",
+      "notes": "Cells are not independent patients; percentages are pooled and do not establish between-group differences."
+    }
+  ],
+  "limitations": "Described external data files and figure graphics are not included in the supplied text; individual DMR coordinates and full lists cannot be recovered."
+}

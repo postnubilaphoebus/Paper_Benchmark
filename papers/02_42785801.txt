@@ -1,0 +1,2065 @@
+[PACKAGING NOTE: Existing PDF-derived text; original spacing and OCR strings retained. Page boundaries are packaging annotations. Figure graphics and separate supplementary files are not included.]
+
+[EXTRACTED PDF PAGE 1]
+medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                                  It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+                 Single-cell multi-omics show disruption of blood and airway T-cells in
+                                       pulmonary long COVID
+
+      Elizabeth Guinto, BSc1, I-Chih Kuo, BSc2, Sameeksha Chopra, BHSc 2, Samuel B. Shin, MSc2, Firoozeh
+      V. Gerayeli PhD 1, Jung-Wan Yoo, MD1,3, Hye-Yun Park, MD1,4, Melina Messing, PhD 2, Xuan Li, MSc1,
+      Cassandra Gilchrist, BSc 1, Dina Yehia, MSc1, Rachel L. Eddy, PhD1,5,6, Stephen Milne, MD, PhD7,8, Tara
+      R. Stach, MSc2, Chung Y. Cheung, PhD1, Julia S.W. Yang, MSc1, William Yip, MASc1,2, Tawimas
+      Shaipanich, MD9, Jonathon Leipsic, MD6, Kelly M. McNagny, PhD1,2, Janice M. Leung, MD1,9, Don D.
+      Sin, MD1,9
+
+
+                                   1
+                                       Centre for Heart Lung Innovation, St. Paul’s Hospital, Vancouver, Canada
+
+                    2
+                        School of Biomedical Engineering, University of British Columbia, Vancouver, Canada
+
+                                         3
+                                             Gyeongsang National University Hospital, Jinju, Republic of Korea
+
+       4
+           Division of Pulmonary and Critical Care Medicine, Department of Medicine, Samsung Medical Center,
+                         Sungkyunkwan University School of Medicine, Seoul, Republic of Korea
+
+                             5
+                                 Departments of Pediatrics, University of British Columbia, Vancouver, Canada
+
+                              6
+                                  Department of Radiology, University of British Columbia, Vancouver, Canada
+
+                   7
+                       Sydney Medical School, The University of Sydney, Sydney, New South Wales, Australia
+
+            8
+                Department of Respiratory and Sleep Medicine, Westmead Hospital, Western Sydney Local Health
+                                       District, Westmead, New South Wales, Australia
+
+                       9
+                           Division of Respiratory Medicine, University of British Columbia, Vancouver, Canada
+
+
+      Address correspondence to:
+      Don D. Sin, M.D.
+      Centre for Heart Lung Innovation, St. Paul’s Hospital,
+      1081 Burrard Street, Vancouver, BC, V6Z 1Y6
+      E-mail: Don.Sin@hli.ubc.ca
+
+
+
+
+           NOTE: This preprint reports new research that has not been certified by peer review and should not be used to guide clinical practice.
+
+
+[EXTRACTED PDF PAGE 2]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Author Contributions:
+      EG and DDS prepared the first draft of the manuscript. Acquisition of data was performed by EG, ICK,
+      SC, FVG, JWY, MM, CG, DY, RLE, TS, CYC, JSWY, WY, and JML. EG, SS, XL analyzed the data.
+      Interpretation was done by EG, DDS, KMM, SS, ICK, SC, and HYP. All authors reviewed the manuscript
+      and approved the final draft.
+      Funding: This study was funded by the Canadian Institutes of Health Research (CIHR), Genome British
+      Columbia, and Mitacs
+      Running head: Immune phenotyping of blood and airways
+      Total word count: 3047/3000
+
+
+[EXTRACTED PDF PAGE 3]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Abstract
+      Background: Approximately 10% of individuals who recover from COVID-19 experience residual
+      respiratory symptoms impacting their quality of life, but the mechanisms behind pulmonary long COVID
+      (PLC) are largely unknown.
+      Objectives: We characterized airway and circulating immune cells in patients with and without PLC.
+      Methods: Participants were recruited and allocated into two groups: 1) PLC, defined by a St. George’s
+      Respiratory Questionnaire (SGRQ) total score of >10 at least three months following an acute SARS-
+      CoV-2 infection with self-reported new or worsening symptoms, and 2) controls, defined by SGRQ =<10
+      with or without a prior history of COVID. We performed research bronchoscopy and obtained
+      bronchoalveolar lavage (BAL) in seven PLC patients and seven age- and sex-matched control subjects.
+      Single-cell RNA sequencing (scRNAseq) was performed on the BAL cells. Peripheral blood mononuclear
+      cells (PBMCs) were cryopreserved in 30 participants (17 PLC, 13 controls) for proteomic analysis. Serum
+      was submitted for microarray detection of auto-IgG antibodies.
+      Methods: We annotated 105,836 cells using scRNAseq and found that CD4+ T-cells were credibly
+      increased in participants with PLC. scRNAseq also revealed up-regulation of anti-viral pathways
+      including those related to interferon signaling in T-cells as well as antigen presenting cells. In PBMCs, T-
+      cells expressing both CD4 and CD8 were elevated in PLC participants. Autoantibodies targeting genomic
+      DNA, collagen II, and TIF-gamma were significantly increased in PLC patients.
+      Conclusions: PLC is associated with dysregulation of T-cell mediated immunity, which may be related to
+      autoimmunity. These cells represent potential novel therapeutic targets in patients suffering from PLC.
+
+
+
+
+                                                                       1
+
+
+[EXTRACTED PDF PAGE 4]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Introduction
+      Over 700 million people worldwide have contracted SARS-CoV-21. An estimated 10-30% of survivors
+      experience persistent symptoms lasting longer than three months2, which has been termed ‘long COVID3.
+      The impact of these respiratory symptoms on patient quality of life varies, with some experiencing
+      symptoms severe enough to prevent them from continuing to work4. Respiratory symptoms, such as
+      shortness of breath, account for approximately 24% of these cases5. The full impact of this disease on the
+      healthcare system remains to be seen.
+      Currently, the underlying cellular mechanisms driving the pulmonary symptoms in long COVID are
+      largely unknown. Previous studies have focused largely on hospitalized individuals and used peripheral
+      blood to identify genomic or proteomic signatures of the disease 6–8. As SARS-CoV-2 is a respiratory
+      virus that first infects the nasal epithelium, the airway mucosa is among the first lines of defense against
+      the initial viral infection9. Studies have shown that long COVID patients have persistent radiological
+      abnormalities as a surrogate for the impacts of COVID-19 infections related to the long COVID on the
+      airways10,11. Despite this, very few studies have directly interrogated the airways for insights on disease
+      mechanisms or biomarker12. Long COVID is a heterogeneous disease, which encompasses many
+      symptoms, severities, and timelines2. It is more common in young women and is not limited to those who
+      had a severe acute infection of SARS-CoV-22.
+      Single-cell RNA sequencing (scRNAseq) is a powerful tool to characterize cell populations and determine
+      changes in gene expression across and within populations13. It has been used to identify specific cell
+      subtypes and characterize a heterogeneous population of cells within a tissue13. Unlike antibody-based
+      proteomic analyses, scRNAseq is unsupervised and exploratory and thus does not present the same
+      biases13. However, the relationship between mRNA and protein is not always linear14. Proteomic
+      technologies validate transcriptomic-based assays as proteins ultimately dictate cellular function. One
+      method to assess proteomic signatures is mass cytometry or cytometry by time-of-flight (CyTOF), which
+      can detect over thirty antigens per sample using metal isotopes rather than fluorescent tags. This feature
+      maximizes available markers by eliminating the need for compensation of fluorescent spectral overlap15.
+      In effect, this approach acts as a single-cell proteomic tool for >30 markers. Here, we built on previous
+      work and scRNAseq and CyTOF technologies to describe the cellular landscape of the airway and
+      peripheral immune cells of patients with pulmonary long COVID (PLC) and provide mechanistic insights
+      on its pathophysiology16,17.
+
+
+
+
+                                                                       2
+
+
+[EXTRACTED PDF PAGE 5]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Methods
+      Participant Recruitment
+      We used data from patients with long COVID18, who had enrolled in the Biomarker Discovery for the
+      Post-Covid Pulmonary Syndrome (RESPONSE) cohort, which has been previously described in detail12.
+      Control subjects were also recruited from the Canadian Users of Cannabis Smoke (CANUCK) Study
+      cohort; only subjects without a history of cannabis or tobacco cigarette smoking were included. The
+      inclusion and exclusion criteria can be found in the Supplementary Materials. Subjects with pre-existing
+      severe pulmonary disease were not included, and participants with previous SARS-CoV-2 infections had
+      to have been three or more months post-infection at the time of enrolment. Participants were recruited
+      who were unexposed to SARS-CoV-2, had an exposure to SARS-CoV-2 but fully recovered without
+      residual respiratory symptoms or had an exposure to SARS-CoV-2 with new or worsening pulmonary
+      symptoms >12 weeks post-infection assessed by the Saint George’s Respiratory Questionnaire (SGRQ),
+      which is a pulmonary-specific health status instrument19. An SGRQ total score >10 denoted pulmonary
+      long COVID (PLC) as previously defined and persons with a score below this threshold were considered
+      non-symptomatic and placed in the control group18. Blood was collected from these participants, as
+      described in the Supplementary Materials, from which peripheral blood mononuclear cells (PBMCs) and
+      serum were isolated for subsequent analyses.
+
+      Bronchoalveolar Lavage acquisition and processing
+      Consenting participants underwent bronchoscopy as previously described20. After collection, the
+      bronchoalveolar lavage (BAL) sample was processed using methods reported by Gerayeli et. al.21. Once
+      processed, the cells were transferred on ice to the Biomedical Research Centre at the University of British
+      Columbia for library preparation and sequencing using the 10X Genomics platform. The transcriptome
+      was mapped to the human genome, version hg38. Cells were also submitted for bulk RNA-sequencing, as
+      described in the Supplementary Materials.
+
+      Cytometry by time-of-flight
+      The CyTOF samples were prepared according to the method described by Messing et. al22 and
+      subsequently evaluated using the Helios CyTOF2® mass cytometer, with a maximum event captured
+      threshold set to 500,000 events per sample at a flow rate of 30μL/min. Of the 38 surface proteins
+      incorporated into the panel, 22 of them were cell-type markers (such as TCR-αβ and CD3ε for T-cells)
+      and the remaining 16 were cell-state markers. Panel validation was performed as previously described23.
+      The full antibody list is available in Supplementary Table 1 (PBMCs) and 2 (BAL).
+
+      Serum Antibody Assays
+      Serum was submitted for testing of 120 IgG autoantibodies at the University of Texas Southwestern
+      Medical Center as previously described by Rojas et. al.24. All participants with PLC had a positive result
+      on their Roche® Anti-N antibody test, indicating that an antibody response against SARS-CoV-2 was
+      maintained many months post-infection; the assay is described in the Supplementary Materials.
+
+
+
+
+                                                                       3
+
+
+[EXTRACTED PDF PAGE 6]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Data Analysis
+      Single-cell sequencing
+      The scanpy package for Python was used for quality control, batch correction, dimensionality reduction,
+      and Leiden clustering25. The clusters were annotated both manually (Supplementary Table 3) and with the
+      assistance of the CellTypist26 algorithm, using the majority votes feature. Gene expression and pathway
+      analysis was performed using the GseaPy27 package for gene set enrichment analysis (GSEA) against the
+      Reactome28 2022 pathway database. The decoupler package for python was used for pseudobulk
+      differential gene expression analysis29. Briefly, pseudobulk analysis pools all cells of the same type (ex.
+      CD4+ T-cells) from the same participant and adds the gene expression between all cells to create a gene
+      expression profile. This way, each participant is counted as one sample as opposed to each cell being its
+      own sample. Cell proportions from scRNAseq were analyzed using the sc-CODA30 Bayesian algorithm.
+      Bayesian models do not use p-values but rather generate data using a probability-based model. The SC-
+      CODA model uses one cell type as a reference and revaluates the other cell types based on the assumption
+      that the reference is unchanged between the groups. In this framework, we used each cell type as a
+      reference and considered cell types that were increased ≥ 50% of the time to be statistically credible. Cell
+      interactions were evaluated using the CellPhoneDB package statistical analysis method31. Further details
+      are provided in the Supplementary Materials.
+
+      CyTOF
+      Quality control was performed using the premessa package in R32 and FlowJo gating software. Batch
+      correction was done using CyCombine, a combat-based algorithm33. BAL samples were all batched
+      together in one run, thus did not require batch correction. Further analysis, including clustering and
+      dimensionality reduction, was performed by using the FlowKit and scanpy packages for Python as
+      previously described23,25,34. Annotation was performed manually based on established markers. Cell
+      proportion differences between control and PLC participants were assessed using a Wilcoxon’s rank sum
+      test. Further detail is provided in the Supplementary Materials.
+
+
+
+
+                                                                       4
+
+
+[EXTRACTED PDF PAGE 7]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Results
+      Bronchoscopy cohort demographics
+      We obtained BAL samples for scRNAseq from 14 participants: seven PLC patients, and seven controls
+      matched for age, sex, and smoking history (Figure 1). All participants tested negative for COVID-19
+      before undergoing bronchoscopy and all participants had normal lung function tests (PFTs) and no
+      clinically significant computed tomography (CT) abnormalities. All PLC participants had mild (non-
+      hospitalized) bouts of acute COVID-19. No significant difference in concentrated BAL supernatant
+      SARS-CoV-2 N protein concentration was detected (p=0.65). Of the seven controls, five subjects did not
+      have a previous SARS-CoV-2 infection. One PLC participant had two BAL samples sequenced, and both
+      were used for the analysis. Demographics, differential BAL cell count, and qualitative CT scan data are
+      shown in Table 1. There were no significant differences in the qualitative CT or differential cell
+      composition in the BAL sample between the PLC and control participants. In both groups, alveolar
+      macrophages were the most abundant cell type, accounting for ~80% of the cells, which was followed by
+      lymphocytes (~10%); there was a scarcity of granulocytes in the BAL (<5%). PLC patients were 567 ±
+      269 days between their bout of acute COVID-19 and their bronchoscopy while controls were 521 ± 314
+      days post-COVID-19 (p=0.9). PLC participants were persistently symptomatic from time of infection to
+      time of bronchoscopy.
+      None of the samples contained residual SARS-CoV-2 mRNA based on transcriptomic mapping to the
+      viral transcriptome. Seven BAL samples (six of which were also sequenced) contained sufficiently high
+      number of cells to perform CyTOF, three of which were controls. The results are summarized in
+      Supplemental Table 4.
+
+      Single-Cell Sequencing of the BAL cells
+      We sequenced 105,836 cells from BAL samples, which met quality control requirements. We identified
+      19 different cell groups in our samples (Figure 2A). The vast majority of cells were M2 alveolar
+      macrophages. We also found clusters of M1 alveolar macrophages, CCL3+ alveolar macrophages,
+      metallothionein-expressing alveolar macrophages, monocyte-derived macrophages, and proliferating
+      alveolar macrophages. In terms of lymphocytes, B-cells, CD4 T-cells, CD8 T-cells, regulatory T-cells,
+      proliferating T-cells, and natural killer (NK) cells were all detected as were four types of dendritic cells
+      (DCs): type 1, type 2, migratory and plasmacytoid.
+      Most cell type proportions were comparable between the PLC and control groups. However, CD4+ T-
+      cells were credibly increased based on the sc-CODA algorithm. Overall, there was a general shift towards
+      a reduction in M2 alveolar macrophages and an increase in T-cells in the BAL of PLC patients (Figure
+      2B). Absolute counts did not differ between PLC and control participants (Supplemental Figure 1). When
+      the PLC cohort was stratified into tertiles based on participants’ SGRQ scores, participants in the third
+      (highest score) tertile exhibited the highest proportion of CD4+ T-cells, followed by the second and first
+      tertiles, although this difference was not statistically significant (Supplemental Figure 2). Notably, there
+      was a significant positive correlation between SGRQ scores and CD4+ T-cell proportions in PLC patients
+      (R=0.83, p=0.021), as shown in Supplemental Figure 3. Additionally, CyTOF of the BAL revealed a non-
+      significant increase of CD4+ T-cells in PLC patients (Supplemental Figure 4).
+      Differential gene expression and pathway analysis were performed on T-cells (including CD4+ T-cells,
+      CD8+ T-cells, T-regulatory cells and proliferating T-cells), alveolar macrophages (including M2, M1,
+      CCL3+, Metallothionein+ and proliferating alveolar macrophages) and DCs (including DC1s, DC2s,
+
+                                                                       5
+
+
+[EXTRACTED PDF PAGE 8]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      migratory DCs and plasmacytoid DCs) (Figure 3A). In PLC participants, all three of these cell types
+      demonstrated increased expression of MTRNR2L12- a paralog of protein-coding gene. Both DCs and
+      alveolar macrophages exhibited elevated levels of the HLA-DRB5 marker. A variety of interferon (IFN)-
+      related genes including interferon-stimulated genes (ISGs), interferon-induced protein with
+      tetratricopeptide repeats (IFITs) and interferon-induced transmembrane proteins (IFITMs) were
+      upregulated in PLC samples compared to controls. Specifically, alveolar macrophages showed an increase
+      in gene expression of ISG15, IFIT2, IFIT3, and IFITM2. Plasmacytoid dendritic cells showed higher gene
+      levels of ISG15, IFITM2, and IFITM3. A pseudobulk analysis revealed that CD4+ T-cells in particular
+      displayed increased CCL4 expression (Supplemental Figure 5).
+      The results of the GSEA are presented in Figure 3B. All three cell types exhibited enrichment in immune-
+      related pathways in PLC. Alveolar macrophages had the most significantly (FDR < 0.05) upregulated
+      inflammatory pathways. Meanwhile, T-cells pathways were enriched for TCR-signaling, generation of
+      second messenger molecules, and stimulation by CD28 family of cells. DCs only had one significantly
+      upregulated pathway, which was related to interferon signaling.
+      We also performed cell:cell interaction analysis using the CellPhoneDB algorithm, which determines the
+      number of interactions based on ligand and receptor expression (Figure 4)31. CD8+T-cells in PLC patients
+      interacted significantly with other T-cells (including CD4+ T-cells and proliferating T-cells), natural killer
+      cells, and alveolar macrophage subtypes. Most of these interactions were between chemokine ligands and
+      their receptors, including CCL2/CCR2, CCL17/CCR4, CCL5/CCR4, CCL4/CCR5, CCL5/CCR5 as well as
+      tumour necrosis factor (TNF) ligand and receptor (TNF/TNFRSF1B) (Supplemental Figure 6). Overall,
+      the analysis demonstrated a transcriptional shift in interactions from maintenance (M2 macrophages) to
+      cellular immunity (CD8+ T-cells). Cell interactions in control participants primarily involved alveolar
+      macrophages (M2).
+
+      Peripheral blood mononuclear cell acquisition and demographics
+      Blood was obtained from study participants using standard venipuncture techniques; from which serum
+      samples were prepared in 22 patients with PLC and 18 control participants. In a subset of these
+      participants (n=30; 17 with PLC and 13 controls), PBMCs were isolated, cryopreserved, and prepared for
+      CyTOF experiments. Demographic data of the study participants are summarized in Table 2. On average,
+      PLC patients were 470 ± 241 days between their initial infection and their blood draw and controls were
+      363 ± 284 days post-COVID (p=0.8). All participants had normal pulmonary function test results. As with
+      the BAL participants, the PLC group was persistently symptomatic from time of infection to time of
+      blood draw. No participant had significantly abnormal lung function or CT scans and most participants
+      were mild (home-recovered). Serum SARS-CoV-2 N protein was not significantly different between
+      controls and PLC participants (p=0.65).
+
+      CyTOF of peripheral blood mononuclear cells and serum auto-
+      antibodies
+      The PBMC samples were subjected to CyTOF. After quality control, 8,467,096 cells from these samples
+      were used for downstream analyses, including clustering and annotation. A UMAP representation of
+      1,000,000 cells from these experiments is depicted in Figure 5A. Briefly, we generated 20 cell clusters,
+      which included CD4+ T-cells, CD8+ T-cells, natural killer cells, B-cells, classical monocytes, non-
+      classical monocytes, classical DCs, plasmacytoid DCs and stem cells. CD4+ T-cells were the most
+      abundant cell type across all participants. PLC patients had a higher proportion of αβ T-cells expressing
+      both CD8 and CD4 (double positive T-cells, p=0.0154), and a lower proportion of plasmacytoid DCs
+
+                                                                       6
+
+
+[EXTRACTED PDF PAGE 9]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      (p=0.027; Figure 5B). Absolute counts did not show any differences other than a decrease in plasmacytoid
+      dendritic cells in the PLC group (p=0.048) (Supplemental Figure 7). None of the 38 marker proteins
+      showed significant differential expression between PLC and control groups. However, CD8+ γδ T-cells
+      and natural killer T-cells showed a decrease in CD138 protein expression in PLC participants according to
+      the pseudobulk analysis (FDR=0.0112, FDR=0.0282, respectively). When stratifying by tertiles using
+      SGRQ score, no significant trend emerged (Supplemental Figure 8).
+      Of the 40 participant serum samples, which underwent the IgG autoantibody assay, 22 had PLC and the
+      remaining 18 were controls. Further demographic information can be found in Supplemental Table 5. We
+      measured 120 auto-IgG antibodies in serum and found that three of these were significantly increased in
+      PLC (p<0.05) (Supplemental Figure 9). These were antibodies against genomic DNA (p=0.026), collagen
+      II (p=0.048), and transcription intermediary factor gamma (TIF-γ, p=0.0049). Serum SARS-CoV-2 N
+      protein concentrations did not significantly differ between groups (p=0.76).
+
+
+
+
+                                                                       7
+
+
+[EXTRACTED PDF PAGE 10]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Discussion
+      Here, by applying CyTOF and scRNAseq technologies to well-phenotyped patient samples, we showed
+      that persons with PLC have distinct changes in their immune landscape impacting both circulating and
+      airway immune cells. Key finding includes an augmented cellular immune response in PLC, as evidenced
+      by increased proportions of T-cell subsets in both PBMCs and BAL samples. This immune activation
+      coincided with elevated serum autoantibodies in participants with PLC. In the BAL fluid of PLC
+      participants, transcriptomic alterations were identified in T-cells, DCs, and alveolar macrophages,
+      consistent with increased anti-viral, Th1 immune responses. Remarkably, these changes were observed in
+      samples collected many months after their acute infection and there was no evidence of viral persistence
+      in the airways. Taken together, these data suggest that pulmonary symptoms in long COVID may be
+      driven by persistent inflammation in the distal lung related to increased cellular (T-cell-mediated)
+      immunity, possibly associated with autoimmunity.
+      Our results are consistent with previous studies. For example, one previous study found heightened T-cell
+      responses in patients with radiological abnormalities three months post-hospital discharge35. Our findings
+      show that this T-cell mediated response is present even many months (and years) post-infection. Elevated
+      levels of inflammatory mediators in the blood, including interferons, were detected in patients
+      experiencing persistent fatigue, dyspnea, or chest pain6. Additionally, home-recovered patients with long
+      COVID exhibited a decrease in the number of effector memory T-cells in blood, which may indicate that
+      they have been recruited to other tissues (such as the lungs, as observed here)36. A murine study
+      demonstrated that the interactions between CD8+ T-cells and macrophages resulted in increased IL-1β,
+      which may drive ongoing airway inflammation37. Disruption in other cell types, such as neutrophils, have
+      also been reported in PLC lungs12. Neutrophils have been described to play a major role as effector cells
+      in many autoimmune diseases38. Other evidence for autoimmunity as a driver for PLC includes a study
+      by Son et. al. which found elevated serum auto-antibodies in patients with long COVID39.
+      While long COVID is among the more popular post-acute viral sequelae, other post-infection conditions
+      have been reported in the literature. For instance, mosquito-borne flavivirus infections damage cells
+      leading to long-term neurologic changes40. Both SARS-CoV-2 and influenza have also been shown to
+      alter gene expression in hamster spinal cords41. In these hamsters, interferon pathways were more
+      common during the acute stage and after 31 days, metabolic pathways became more common41. Other
+      SARS viruses, including SARS-1 and MERS, showed long term effects, including a decreased quality of
+      life, mental health complications, and in some cases residual pulmonary lesions on CT, which were
+      present even after a decade post-infection42. IFN-7 is shown to be upregulated in CD8+ T-cells as a
+      means to recruit effector cells which maty lead to lung function impairment following influenza-
+      infection43. In elderly patients especially, influenza is known to have an inflammatory sequela, resulting in
+      scar tissue in the parenchyma and PPAR-y deficient myeloid cells which result in more collagen
+      deposition in the parenchyma44. Pro-fibrotic alveolar macrophages are also present in the lung tissue of
+      patients with idiopathic pulmonary fibrosis (IPF)45,46 . Lung-resident T-cells have a role in IPF as well.
+      CD8+ T-cells in the parenchyma is associated with decreased lung function47. Activated CD4+ T-cells in
+      BAL are higher in patients with asymptomatic ILD compared to healthy participants47. In our populations,
+      all CD4+ T-cells were upregulated in pulmonary long COVID participants, a highly symptomatic group.
+      In PBMCs, IPF patients have an increase in classical monocytes and T-regulatory cells, compared to our
+      findings in long COVID which shows an increase in plasmacytoid dendritic cells and CD8+, CD4+ T-
+      cells48. In both cases, there is some evidence for the recruitment of immune cells from the blood into the
+      lungs48.
+
+
+                                                                       8
+
+
+[EXTRACTED PDF PAGE 11]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Our study is among the first to apply scRNAseq to BAL samples to characterize the distal airways of long
+      COVID patients with pulmonary symptoms. Previous studies using BAL samples primarily focused on
+      acutely ill patients infected with SARS-COV-249. In contrast, our cohort included individuals with mild
+      acute episodes of COVID-19 but continued to have persistent pulmonary symptoms post-infection.
+      Despite the severity of their symptoms, most patients had normal pulmonary function tests and CT scan
+      results. We identified significant correlations between BAL CD4+ T-cell proportions and SGRQ total
+      scores, a measure of health-related quality of life. Differential expression analysis revealed elevation of
+      MTRNR2L12and HLA-DRB5 in BAL samples of PLC patients. MTRNR2L12 is known to be a negative
+      regulator of apoptosis, and has been shown to be upregulated in BAL cells in acute COVID-1950. Genes
+      associated with interferon responses, such as IFIT, IFITM, and ISG15, were also upregulated in PLC
+      patients, reflecting sustained anti-viral responses in the airways51,52. Among these candidates, IFITMs are
+      thought to serve as co-entry receptors for SARS-CoV-251. Additionally, CCL4, a chemokine associated
+      with type 1 immunity and negatively regulated by type 2 cytokines such as IL-4, was also upregulated in
+      CD4+ T-cells53,54. In parallel, these findings were associated with an increase in circulating double-
+      positive T-cells. We posit that these T-cells enter the airways, where they differentiate into CD4+ T-cells
+      in response to an inflammatory insult such as those related to autoimmunity. Double-positive T-cells have
+      been previously associated with autoimmunity, as they have been identified in the skin of those with
+      atopic dermatitis and the joint fluid of patients with rheumatoid arthritis55. Furthermore, an increase of
+      auto-antibodies against collagen II is consistent with findings that suggest a higher prevalence of
+      autoimmune disease, such as rheumatoid arthritis, in COVID-19 patients56. Anti-genomic DNA is also a
+      hallmark of autoimmunity and is increased in patients with systemic lupus erythematosus57. Finally, TIF-γ
+      autoantibodies are associated with autoimmune conditions relating to the skin, most notably
+      dermatomyositis58.
+      There are several limitations to the study. First, while we have characterized both lung and circulating
+      immune cells, we lacked a functional model to assess mechanisms of pathogenesis. Second, we accessed
+      blood and BAL samples at one time point, which limits causal inferences. Third, while we observed an
+      increase in CD4+ T-cells in the BAL of PLC patients by scRNAseq and CyTOF, the high number of cells
+      required for the latter assay reduced the overall sample size, which limited our statistical power. Despite
+      this, we were able to fully characterize 105,836 cells by scRNAseq and 456,631 by CyTOF, making this
+      one of the largest datasets for BAL, which is a relatively difficult sample to obtain. Fourth, our study
+      recruited predominantly younger persons without significant co-morbidities or pre-existing lung disease.
+      It is well established that long COVID is a heterogeneous disease59. As such our study may not be
+      generalizable to older patients with multiple co-morbidities. Fifth, as most patients in the study had PLC
+      for less than 2 years, the long-term trajectory of airway inflammation remains uncertain. Moreover, the
+      time between the initial infection and bronchoscopy or blood draw was quite variable among participants,
+      though all participants were at least three months post-infection.
+      In summary, we found that PLC patients have an altered immune landscape indicating persistent small
+      airway inflammation, possibly related to perturbed adaptive immune responses and autoimmunity. These
+      findings highlight T-cells as possible therapeutic targets for long COVID patients with persistent
+      pulmonary symptoms. Future studies should address these limitations by incorporating longitudinal
+      analyses and functional models to elucidate mechanisms and refine therapeutic approaches.
+
+
+
+
+                                                                       9
+
+
+[EXTRACTED PDF PAGE 12]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Acknowledgements
+      This work was made possible with the support of the staff from the Biomedical Research Centre at the
+      University of British Columbia (UBC), including Yvonne Chung, Stephen Yu, and Bernie Zhao for their
+      technical assistance with single-cell RNA sequencing. We would also like to extend our gratitude to
+      Andrew Warkman and Adrianna Suarez from 10X genomics, for their guidance on the sequencing
+      workflow and bioinformatic analysis. Special thanks to Mark Hamer from the UBC’s CyTOF core for his
+      technical support with CyTOF, Micheal Williams from the UBC Antibody – Protein Engineering –
+      Biologics core for assistance with antibody procurement and conjugation, Laura Burns from Providence
+      Healthcare for coordinating and running the Roche antibody assay, and Indu Raman from the University
+      of SouthWestern Texas Microarray core for coordinating and assisting with the autoantibody IgG assays.
+
+
+
+
+                                                                      10
+
+
+[EXTRACTED PDF PAGE 13]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      References
+      1.       Organization WH. WHO Coronavirus (COVID-19) Dashboard | WHO Coronavirus (COVID-19)
+               Dashboard With Vaccination Data. Accessed November 20, 2023. https://covid19.who.int/
+      2.       Chen C, Haupert SR, Zimmermann L, Shi X, Fritsche LG, Mukherjee B. Global Prevalence of
+               Post-Coronavirus Disease 2019 (COVID-19) Condition or Long COVID: A Meta-Analysis and
+               Systematic Review. J Infect Dis. 2022;226(9):1593-1607. doi:10.1093/infdis/jiac136
+      3.       Soriano JB, Murthy S, Marshall JC, Relan P, Diaz J V, Condition WHOCCDWG on P-C-19. A
+               clinical case definition of post-COVID-19 condition by a Delphi consensus. Lancet Infect Dis.
+               Published online December 21, 2021:S1473-3099(21)00703-9. doi:10.1016/S1473-
+               3099(21)00703-9
+      4.       Lunt J, Hemming S, Burton K, Elander J, Baraniak A. What workers can tell us about post-
+               COVID workability. Occup Med (Lond). Published online August 15, 2022.
+               doi:10.1093/OCCMED/KQAC086
+      5.       Lopez-Leon S, Wegman-Ostrosky T, Perelman C, et al. More than 50 long-term effects of
+               COVID-19: a systematic review and meta-analysis. Sci Rep. 2021;11(1):1-12.
+               doi:10.1038/s41598-021-95565-8
+      6.       Phetsouphanh C, Darley DR, Wilson DB, et al. Immunological dysfunction persists for 8 months
+               following initial mild-to-moderate SARS-CoV-2 infection. Nat Immunol. 2022;23(2):210-216.
+               doi:10.1038/s41590-021-01113-x
+      7.       Kratzer B, Trapin D, Ettel P, et al. Immunological imprint of COVID-19 on human peripheral
+               blood leukocyte populations. Allergy. 2021;76(3):751-765. doi:10.1111/ALL.14647
+      8.       Sun S, Cai X, Wang H, et al. Abnormalities of peripheral blood system in patients with COVID-19
+               in Wenzhou, China. Clin Chim Acta. 2020;507:174-180. doi:10.1016/j.cca.2020.04.024
+      9.       Lamers MM, Haagmans BL. SARS-CoV-2 pathogenesis. Nat Rev Microbiol. 2022;20(5):270-284.
+               doi:10.1038/s41579-022-00713-0
+      10.      Stylemans D, Smet J, Hanon S, et al. Evolution of lung function and chest CT 6 months after
+               COVID-19 pneumonia: Real-life data from a Belgian University Hospital. Respir Med.
+               2021;182:106421. doi:10.1016/j.rmed.2021.106421
+      11.      Eddy RL, Mummy D, Zhang S, et al. Cluster Analysis to Identify Long COVID Phenotypes Using
+               129Xe Magnetic Resonance Imaging: A Multi-centre Evaluation. Eur Respir J. 2024;63(3).
+               doi:10.1183/13993003.02301-2023
+      12.      Gerayeli F V., Park HY, Milne S, et al. Single cell sequencing reveals cellular landscape
+               alterations in the airway mucosa of patients with pulmonary long COVID. Eur Respir J.
+               2024;64(5):2024.02.26.24302674. doi:10.1183/13993003.01947-2023
+      13.      Papalexi E, Satija R. Single-cell RNA sequencing to explore immune cell heterogeneity. Nat Rev
+               Immunol. 2018;18(1). doi:10.1038/nri.2017.76
+      14.      Maier T, Güell M, Serrano L. Correlation of mRNA and protein in complex biological samples.
+               FEBS Lett. 2009;583(24):3966-3973. doi:10.1016/J.FEBSLET.2009.10.036
+      15.      Spitzer MH, Nolan GP. Mass Cytometry: Single Cells, Many Features. Cell. 2016;165(4):780-791.
+               doi:10.1016/j.cell.2016.04.019
+
+
+                                                                      11
+
+
+[EXTRACTED PDF PAGE 14]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      16.      Guinto E, Gerayeli F V., Milne S, et al. Single-cell RNA sequencing of bronchoalveolar lavage
+               fluid reveals potential increase in antigen presentation pathways and cellular immunity in airways
+               of pulmonary long COVID. In: European Respiratory Journal. Vol 62. European Respiratory
+               Society; 2023:PA3411. doi:10.1183/13993003.congress-2023.pa3411
+      17.      Guinto E, Kuo G, Messing M, et al. Single-cell proteomic analysis of peripheral blood
+               mononuclear cells in patients with pulmonary long COVID. J Immunol.
+               2024;212(1_Supplement):1350_5849-1350_5849. doi:10.4049/JIMMUNOL.212.SUPP.1350.5849
+      18.      Gerayeli F V., Eddy R, Sin DD. A Proposed Approach to Pulmonary Long COVID: A Viewpoint.
+               Eur Respir J. Published online March 7, 2024:2302302. doi:10.1183/13993003.02302-2023
+      19.      Jones PW, Quirk FH, Baveystock CM, Littlejohns P. A self-complete measure of health status for
+               chronic airflow limitation. The St. George’s Respiratory Questionnaire. Am Rev Respir Dis.
+               1992;145(6). doi:10.1164/ajrccm/145.6.1321
+      20.      Leitao Filho FS, Takiguchi H, Akata K, et al. Effects of inhaled corticosteroid/long-acting β2-
+               agonist combination on the airway microbiome of patients with chronic obstructive pulmonary
+               disease: A randomized controlled clinical trial (DISARM). Am J Respir Crit Care Med.
+               2021;204(10):1143-1152. doi:10.1164/RCCM.202102-
+               0289OC/SUPPL_FILE/DISCLOSURES.PDF
+      21.      Gerayeli F V., Milne S, Yang CX, et al. Single-cell RNA sequencing of bronchoscopy specimens:
+               development of a rapid minimal handling protocol. Biotechniques. 2023;75(4):157-167.
+               doi:10.2144/btn-2023-0017
+      22.      Messing M, Sekhon MS, Hughes MR, et al. Prognostic peripheral blood biomarkers at ICU
+               admission predict COVID-19 clinical outcomes. Front Immunol. 2022;13.
+               doi:10.3389/fimmu.2022.1010216
+      23.      Guinto E, Chopra S, Kuo I-C, et al. Integration of mass cytometry and single-cell RNA-
+               sequencing of cells in bronchoalveolar lavage. Biotechniques. Published online 2025.
+               doi:10.1080/07366205.2025.2505347.
+      24.      Rojas M, Rodríguez Y, Acosta-Ampudia Y, et al. Autoimmunity is a hallmark of post-COVID
+               syndrome. J Transl Med. 2022;20(1):1-5. doi:10.1186/s12967-022-03328-4
+      25.      Wolf FA, Angerer P, Theis FJ. SCANPY: Large-scale single-cell gene expression data analysis.
+               Genome Biol. 2018;19(1):1-5. doi:10.1186/S13059-017-1382-0/FIGURES/1
+      26.      Xu C, Prete M, Webb S, et al. Automatic cell-type harmonization and integration across Human
+               Cell Atlas datasets. Cell. 2023;186(26):5876-5891.e20. doi:10.1016/j.cell.2023.11.026
+      27.      Fang Z, Liu X, Peltz G. GSEApy: a comprehensive package for performing gene set enrichment
+               analysis in Python. Bioinformatics. 2023;39(1). doi:10.1093/BIOINFORMATICS/BTAC757
+      28.      Gillespie M, Jassal B, Stephan R, et al. The reactome pathway knowledgebase 2022. Nucleic Acids
+               Res. 2022;50(D1):D687-D692. doi:10.1093/nar/gkab1028
+      29.      Badia-I-Mompel P, Vélez Santiago J, Braunger J, et al. decoupleR: ensemble of computational
+               methods to infer biological activities from omics data. Bioinforma Adv. 2022;2(1).
+               doi:10.1093/BIOADV/VBAC016
+      30.      Büttner M, Ostner J, Müller CL, Theis FJ, Schubert B. scCODA is a Bayesian model for
+               compositional single-cell data analysis. Nat Commun. 2021;12(1):1-10. doi:10.1038/s41467-021-
+               27150-6
+
+                                                                      12
+
+
+[EXTRACTED PDF PAGE 15]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      31.      Efremova M, Vento-Tormo M, Teichmann SA, Vento-Tormo R. CellPhoneDB: inferring cell–cell
+               communication from combined expression of multi-subunit ligand–receptor complexes. Nat
+               Protoc. 2020;15(4):1484-1506. doi:10.1038/s41596-020-0292-x
+      32.      GitHub - ParkerICI/premessa: R package for pre-processing of mass and flow cytometry data.
+               Accessed August 30, 2024. https://github.com/ParkerICI/premessa
+      33.      Pedersen CB, Dam SH, Barnkob MB, et al. cyCombine allows for robust integration of single-cell
+               cytometry datasets within and across technologies. Nat Commun. 2022;13(1):1-12.
+               doi:10.1038/s41467-022-29383-5
+      34.      White S, Quinn J, Enzor J, et al. FlowKit: A Python Toolkit for Integrated Manual and Automated
+               Cytometry Analysis Workflows. Front Immunol. 2021;12:768541.
+               doi:10.3389/fimmu.2021.768541
+      35.      Vijayakumar B, Boustani K, Ogger PP, et al. Immuno-proteomic profiling reveals aberrant
+               immune cell regulation in the airways of individuals with ongoing post-COVD-19 respiratory
+               disease. Immunity. Published online 2022. doi:https://doi.org/10.1016/j.immuni.2022.01.017
+      36.      Glynne P, Tahmasebi N, Gant V, Gupta R. Long COVID following Mild SARS-CoV-2 Infection:
+               Characteristic T Cell Alterations and Response to Antihistamines. J Investig Med. 2022;70(1):61-
+               67. doi:10.1136/jim-2021-002051
+      37.      Narasimhan H, Cheon IS, Qian W, et al. An aberrant immune–epithelial progenitor niche drives
+               viral lung sequelae. Nature. 2024;634(8035):961-969. doi:10.1038/s41586-024-07926-8
+      38.      Fu X, Liu H, Huang G, Dai SS. The emerging role of neutrophils in autoimmune-associated
+               disorders: effector, predictor, and therapeutic targets. MedComm. 2021;2(3):402-413.
+               doi:10.1002/mco2.69
+      39.      Son K, Jamil R, Chowdhury A, et al. Circulating anti-nuclear autoantibodies in COVID-19
+               survivors predict long COVID symptoms. Eur Respir J. 2023;61(1).
+               doi:10.1183/13993003.00970-2022
+      40.      Funk KM; E, Buchmeier J, Lane TE, Koyuncu O, Blackhurst BM, Funk KE. Molecular and
+               Cellular Mechanisms Underlying Neurologic Manifestations of Mosquito-Borne Flavivirus
+               Infections. Viruses. 2023;15(11):2200. doi:10.3390/V15112200
+      41.      Serafini RA, Frere JJ, Tenoever B, Zachariou V. SARS-CoV-2 and Influenza A Virus Induce
+               Longitudinal Transcriptomic Changes in Hamster Spinal Cord Tissue. Spine (Phila Pa 1976).
+               2024;49(5):364-367. doi:10.1097/BRS.0000000000004765
+      42.      Huntley CC, Patel K, Mobeen F, et al. Respiratory Sequelae Following SARS, MERS, and
+               COVID-19: A Systematic Review and Meta-Analysis of Pulmonary Function Tests and CT
+               Features. SSRN Electron J. Published online 2021. doi:10.2139/ssrn.3844876
+      43.      Wiley JA, Cerwenka A, Harkema JR, Dutton RW, Harmsen AG. Production of interferon-γ by
+               influenza hemagglutinin-specific CD8 effector T cells influences the development of pulmonary
+               immunopathology. Am J Pathol. 2001;158(1). doi:10.1016/S0002-9440(10)63950-8
+      44.      Huang S, Goplen NP, Zhu B, et al. Macrophage PPAR-γ suppresses long-term lung fibrotic
+               sequelae following acute influenza infection. PLoS One. 2019;14(10).
+               doi:10.1371/journal.pone.0223430
+      45.      Reyfman PA, Walter JM, Joshi N, et al. Single-cell transcriptomic analysis of human lung
+               provides insights into the pathobiology of pulmonary fibrosis. Am J Respir Crit Care Med.
+
+                                                                      13
+
+
+[EXTRACTED PDF PAGE 16]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+               2019;199(12):1517-1536. doi:10.1164/RCCM.201712-
+               2410OC/SUPPL_FILE/DISCLOSURES.PDF
+      46.      Adams TS, Schupp JC, Poli S, et al. Single-cell RNA-seq reveals ectopic and aberrant lung-
+               resident cell populations in idiopathic pulmonary fibrosis. Sci Adv. 2020;6(28).
+               doi:10.1126/sciadv.aba1983
+      47.      Vij R, Noth I. Peripheral blood biomarkers in idiopathic pulmonary fibrosis. Transl Res.
+               2012;159(4):218-227. doi:10.1016/j.trsl.2012.01.012
+      48.      Unterman A, Zhao AY, Neumark N, et al. Single-Cell Profiling Reveals Immune Aberrations in
+               Progressive Idiopathic Pulmonary Fibrosis. Am J Respir Crit Care Med. 2024;210(4):484-496.
+               doi:10.1164/RCCM.202306-0979OC/SUPPL_FILE/DISCLOSURES.PDF
+      49.      Liao M, Liu Y, Yuan J, et al. Single-cell landscape of bronchoalveolar immune cells in patients
+               with COVID-19. Nat Med. 2020;26(6):842-844. doi:10.1038/s41591-020-0901-9
+      50.      Li J, Huang FM, Ma QL, et al. Identification of genes related to immune enhancement caused by
+               heterologous ChAdOx1–BNT162b2 vaccines in lymphocytes at single-cell resolution with
+               machine learning methods. Front Immunol. 2023;14:1131051. doi:10.3389/fimmu.2023.1131051
+      51.      Prelli Bozzo C, Nchioua R, Volcic M, et al. IFITM proteins promote SARS-CoV-2 infection and
+               are targets for virus inhibition in vitro. Nat Commun. 2021;12(1):1-13. doi:10.1038/s41467-021-
+               24817-y
+      52.      Perng YC, Lenschow DJ. ISG15 in antiviral immunity and beyond. Nat Rev Microbiol.
+               2018;16(7):423-439. doi:10.1038/s41579-018-0020-5
+      53.      Ziegler SF, Tough TW, Franklin TL, Armitage RJ, Alderson MR. Induction of macrophage
+               inflammatory protein-1 beta gene expression in human monocytes by lipopolysaccharide and IL-7.
+               J Immunol. 1991;147(7):2234-2239. doi:10.4049/jimmunol.147.7.2234
+      54.      Kobayashi Y, Chu HH, Kanda A, et al. CCL4 Functions as a Biomarker of Type 2 Airway
+               Inflammation. Biomedicines. 2022;10(8). doi:10.3390/BIOMEDICINES10081779
+      55.      Parel Y, Chizzolini C. CD4+ CD8+ double positive (DP) T cells in health and disease. Autoimmun
+               Rev. 2004;3(3):215-220. doi:10.1016/J.AUTREV.2003.09.001
+      56.      Chang R, Yen-Ting Chen T, Wang SI, Hung YM, Chen HY, Wei CCJ. Risk of autoimmune
+               diseases in patients with COVID-19: A retrospective cohort study. eClinicalMedicine. 2023;56.
+               doi:10.1016/J.ECLINM.2022.101783/ATTACHMENT/BB337074-AB0D-4CBD-B511-
+               82AEFD2DC60E/MMC3.DOCX
+      57.      Li Q, Zhao H, Yan M, Zuo X. Profiling autoreactive IgA antibodies against 124 autoantigens in
+               Systemic lupus erythematosus, systemic scleroderma and idiopathic inflammatory myositis. J
+               Immunol. 2016;196(1_Supplement):209.9-209.9. doi:10.4049/jimmunol.196.supp.209.9
+      58.      Didona D, Juratli HA, Scarsella L, Keber U, Eming R, Hertl M. Amyopathic and anti-TIF1
+               gamma-positive dermatomyositis: analysis of a monocentric cohort and proposal to update
+               diagnostic criteria. Eur J Dermatology. 2020;30(3):279-288.
+               doi:10.1684/EJD.2020.3766/METRICS
+      59.      O’Mahoney LL, Routen A, Gillies C, et al. The prevalence and long-term health effects of Long
+               Covid among hospitalised and non-hospitalised populations: A systematic review and meta-
+               analysis. eClinicalMedicine. 2023;55:101762. doi:10.1016/j.eclinm.2022.101762
+
+
+                                                                      14
+
+
+[EXTRACTED PDF PAGE 17]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      60.      Brumme ZL, Mwimanzi F, Lapointe HR, et al. Humoral immune responses to COVID-19
+               vaccination in people living with HIV receiving suppressive antiretroviral therapy. npj Vaccines.
+               2022;7(1):1-12. doi:10.1038/s41541-022-00452-6
+      61.      Ho CMG, Milne S, Li X, et al. Airway Eosinophilia on Bronchoalveolar Lavage and the Risk of
+               Exacerbations in COPD. Biomedicines. 2022;10(6):1412.
+               doi:10.3390/BIOMEDICINES10061412/S1
+      62.      Patro R, Duggal G, Love MI, Irizarry RA, Kingsford C. Salmon provides fast and bias-aware
+               quantification of transcript expression. Nat Methods. 2017;14(4):417-419.
+               doi:10.1038/nmeth.4197
+      63.      You Y, Dong X, Wee YK, et al. Modeling group heteroscedasticity in single-cell RNA-seq
+               pseudo-bulk data. Genome Biol. 2023;24(1):1-21. doi:10.1186/s13059-023-02949-2
+
+
+
+
+                                                                      15
+
+
+[EXTRACTED PDF PAGE 18]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Figures
+
+
+
+
+      Figure 1. A flowchart depicting the research bronchoscopy cohort and the selection of the participants.
+      Participants with pre-existing severe lung conditions, such as chronic obstructive pulmonary disease and
+      severe asthma were excluded, alongside heavy smokers (both cigarette and cannabis) and e-cigarette
+      users. If the bronchoalveolar lavage has considerable blood contamination (>30%) or the sample
+      sequencing failed, this was considered poor sample quality/technical issues.
+
+
+
+
+                                                                      16
+
+
+[EXTRACTED PDF PAGE 19]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Figure 2. A) Uniform manifold approximation and projection for dimension reduction (UMAP)
+      representation of cells in BAL based on single-cell RNA sequencing data. Cells are clustered by cell type,
+                                                                                                              e,
+      denoted by the colours. B) Composition plot showing the average cell proportions in control (left) and
+      PLC (right) participants. Alveolar macrophages of the M2 phenotype were the most represented among
+      both groups. CD4+ T-cells were considered statistically increased in PLC.
+
+
+
+
+                                                                      17
+
+
+[EXTRACTED PDF PAGE 20]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Figure 3. A) Violin plots denoting gene expression of I) T-cells, II) Dendritic cells, III) Alveolar
+      Macrophages in PLC (top) and controls (bottom). Darker colours indicate stronger gene expression and
+      large violins indicate a higher proportion of cells expressing this gene. B) Dot plot representing the
+      various pathways (y-axis) enriched in PLC participant. Dots are labelled by colour to indicate which cell
+      type they belong to, and their size indicates the proportion of genes that overlap with that pathway. The x-
+      axis is the -log10 of the FDR for that given cell type and pathway.
+      Abbreviations: IFN (Interferon), IFNGR (Interferon-gamma receptor), ISG (interferon-induced gene),
+      IFIT (interferon Induced proteins with Tetratricopeptide repeats), IFITM (interferon-induced
+      transmembrane protein), HLA (human leukocyte antigen), TCR (T-cell receptor), MHC (Major
+      histocompatibility complex)
+
+
+
+
+                                                                      18
+
+
+[EXTRACTED PDF PAGE 21]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Figure 4. Heatmap depicting cell interactions in A) PLC participants and B) control participants. A
+      brighter colour indicates more significant interactions between those two cell types.
+
+
+
+
+                                                                      19
+
+
+[EXTRACTED PDF PAGE 22]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Figure 5. A) Uniform manifold approximation and projection for dimension reduction (UMAP) showing
+      1,000,000 PBMCs which underwent mass cytometry from pulmonary long COVID and control
+      participants. Each dot represents a cell, and each cluster (denoted by number and colour) represents a cell
+                                                                                                               ll
+      population, grouped together based on protein expression. B) Composition plot showing the average cell
+      proportions in control (left) and pulmonary long COVID (PLC, right) participants. T-cells CD8+, CD4+
+      (bright blue) were significantly increased in pulmonary long COVID participants while plasmacytoid
+      dendritic cells (dark purple) were significantly decreased.
+
+
+
+
+                                                                      20
+
+
+[EXTRACTED PDF PAGE 23]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Tables
+      Table 1. Participant demographics for single cell sequencing of bronchoalveolar lavage (BAL) cells
+      All values are expressed as mean [standard deviation] unless otherwise specified.
+
+                                                         Pulmonary long                     Control (n=7)                 P-value
+                                                          COVID (n=7)
+      Age, years                                           42.3 ± 10.5                        44.0 ± 17.6                    0.9
+      Male, n (%)                                           4 (57%)                            4 (57%)                        1
+      BMI, kg/m2                                           26.6 ± 3.4                         25.6 ± 2.5                     0.5
+      Tobacco smokers, n (%)                                                                                                 0.6
+             Former                                          1 (14.3%)                         2 (28.6%)
+             Never                                           6 (85.7%)                         5 (71.4%)
+      Cannabis (%)                                                                                                            1
+             Never                                           7 (100%)                          7 (100%)
+             Current                                          0 (0%)                            0 (0%)
+      Electronic Cigarettes, n (%)                                                                                            1
+             Never                                           7 (100%)                          7 (100%)
+             Current                                          0 (0%)                             0 (0%)
+      SGRQ, total                                           50.6 ± 20.9                        3.0 ± 4.4                   0.002
+             Symptoms                                       53.4 ± 20.0                        6.7 ± 7.0                   0.002
+             Activity                                       63.0 ± 30.3                        6.0 ± 10.4                  0.003
+             Impact                                         42.3 ± 19.0                        0.0 ± 0.0                   0.001
+      Pulmonary Function Test
+             FVC, L                                          4.9 ± 0.65                        4.7 ± 0.48                    0.4
+             FVC, % of predicted                              117 ± 8                           121 ± 7                      0.3
+             FEV1, L                                         4.0 ± 0.62                        3.8 ± 0.43                    0.3
+             FEV1, % of predicted                             117 ± 6                          118 ± 11                      0.8
+             FEV1/FVC                                        82.2 ± 5.5                        80.0 ± 4.2                    0.5
+             DLco, % of predicted                            107 ± 15                          110 ± 11                      0.5
+      Blood cell counts
+            White blood cells (x                             5.4 ± 1.9                          4.9 ± 1.0                     1
+        9
+      10 /L)
+            Neutrophils (%)                                 53.6 ± 11.0                        55.6 ± 5.4                     1
+            Lymphocytes (%)                                 35.7 ± 10.2                        33.3 ± 5.0                    0.8
+            Monocytes (%)                                    5.3 ± 1.7                         5.2 ± 1.2                     0.9
+            Eosinophils (%)                                  2.1 ± 1.1                         2.5 ± 1.4                     0.4
+      Bronchoalveolar Lavage
+            Total Nucleated cells                          158.7 ± 73.4                     196.1 ± 167.6                    0.9
+            Alveolar      Macrophage                       84.8 ± 11.3                       83.5 ± 9.9                      0.7
+      (%)
+            Lymphocytes (%)                                  11.4 ± 9.1                        11.0 ± 8.4                    0.9
+            Neutrophils (%)                                   3.2 ±3.3                         4.4 ± 4.6                     0.6
+            Eosinophils (%)                                  0.0 ± 0.0                        0.29 ± 0.49                    0.2
+            Bronchial lining cells (%)                       0.67 ± 1.2                        0.71 ± 1.9                    0.1
+
+                                                                      21
+
+
+[EXTRACTED PDF PAGE 24]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Acute COVID-19 Severity, n                                                                                             0.4
+      (%)
+            Hospitalized                                         0                             1 (14.3%)
+            Mild                                             7 (100%)                          1 (14.3%)
+            Asymptomatic                                         0                               0 (0%)
+            Unexposed                                           NA                             5 (71.4%)
+      Computed Tomography, n (%)
+            Bronchiectasis (mild)                             2 (29%)                            0 (0%)                     0.20
+            Consolidations                                     0 (0%)                            0 (0%)                      1
+            Ground Glass Opacities                             0 (0%)                            0 (0%)                      1
+            Honeycombing                                       0 (0%)                            0 (0%)                      1
+            Linear       scars    or                          2 (29%)                            0 (0%)                     0.20
+            atelectasis
+            Mosaic attenuation                                 0 (0%)                           0 (0%)                        1
+            Reticulations (mild)                              1 (14%)                           0 (0%)                       0.4
+            Emphysema                                          0 (0%)                           0 (0%)                        1
+      Vaccination status, n (%)                                                                 (n=3)*
+            Vaccinated prior to                               5 (71%)                       1 (50%) (n=2)                     1
+            infection
+            Received first dose                              7 (100%)                          3 (100%)                       1
+            prior to enrolment
+            Received second dose                             7 (100%)                          3 (100%)                       1
+            prior to enrolment
+            Unvaccinated at time of                            0 (0%)                            0 (0%)                       1
+            enrolment
+      Abbreviations: BMI (body mass index), SGRQ (Saint George’s Respiratory Questionnaire) FVC (forced
+      vital capacity), FEV1 (forced expiratory volume in one second), DLco (diffusion capacity for carbon
+      monoxide)
+      *Vaccination date only available in three of the control participants
+
+
+
+
+                                                                      22
+
+
+[EXTRACTED PDF PAGE 25]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Table 2. Demographics of participants with peripheral blood mononuclear cells
+      All values are expressed as mean ± standard deviation unless otherwise specified.
+
+                                                          Pulmonary long                   Control (n=13)                 P-value
+                                                          COVID (n=17)
+      Age, years                                            44.5 ± 13.2                       45.1 ± 17.4                    0.9
+      Male, n (%)                                            6 (35%)                           6 (46%)                       0.6
+      BMI, kg/m2                                            25.8 ± 4.5                        29.1 ± 6.0                     0.2
+      Tobacco smokers, n (%)                                                                                                 0.7
+             Current                                          1 (5.9%)                          0 (0%)
+             Former                                          4 (23.5%)                        3 (23.1%)
+             Never                                           13 (70.6%)                       10 (76.9%)
+      Cannabis smokers (joint) , n (%)                                                                                       0.4
+             Current                                          1 (5.9%)                        2 (15.4%)
+             Never                                           16 (94.1%)                       11 (84.6%)
+      Electronic Cigarettes, n (%)                                                                                           0.9
+             Current                                          1 (5.9%)                         1 (7.7%)
+             Never                                           16 (94.1%)                       12 (92.3%)
+      SGRQ, total                                            48.1 ± 16.8                       8.5 ± 8.2                  1.5 10-7
+             Symptoms                                        57.9 ± 17.7                       9.2 ± 7.6                  8.3 10-6
+             Activity                                        65.4 ± 21.3                      16.7 ± 19.2                 5.7 10-5
+             Impact                                          35.1 ± 19.4                       3.1 ± 4.5                  1.6 10-5
+      Pulmonary Function Test
+             FVC, L                                            4.1 ± 0.9                       4.4 ± 1.1                     0.5
+             FVC, % of predicted                               106 ± 21                        116 ± 14                     0.12
+             FEV1, L                                          3.1 ± 0.56                       3.5 ± 0.83                   0.3
+             FEV1, % of predicted                              100 ± 19                        112 ± 15                     0.1
+             FEV1/FVC                                         77.7 ± 8.4                       79.6 ± 7.1                   0.7
+             DLco, % of predicted                              100 ± 17                        111 ± 19                      0.1
+      Blood cell counts
+            White blood cells (x 109/L)                        6.0 ± 1.7                       5.9 ± 1.0                    0.7
+            Neutrophils (%)                                   59.2 ± 9.6                       57.8 ± 8.4                   0.5
+            Lymphocytes (%)                                   31.3 ± 9.5                       31.0 ± 6.5                   0.8
+            Monocytes (%)                                      5.6 ± 1.3                       5.4 ± 1.0                    0.8
+            Eosinophils (%)                                   1.7 ± 0.82                       2.7 ± 1.7                    0.2
+      COVID-19 Severity, n (%)                                                                                              0.04
+             Hospitalized                                     4 (23.5%)                         0 (0%)
+             Mild                                            13 (76.5%)                       11 (84.6%)
+             Asymptomatic                                         0                            1 (7.7%)
+             Unexposed                                           NA                            1 (7.7%)
+      Vaccination status, n (%)
+             Vaccinated       prior    to                6 (38%) (n=16)*                   5 (42%) (n=12)                   0.85
+             infection
+             Received first dose prior to                    17 (100%)                        13 (100%)                       1
+             enrolment
+
+
+                                                                      23
+
+
+[EXTRACTED PDF PAGE 26]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+               Received second dose prior          17 (100%)                13 (100%)                 1
+               to enrolment
+               Unvaccinated at time of              0 (0%)                    0 (0%)                  1
+               enrolment
+      Abbreviations: BMI (body mass index), SGRQ (Saint George’s Respiratory Questionnaire) FVC (forced
+      vital capacity), FEV1 (forced expiratory volume in one second), DLco (diffusion capacity for carbon
+      monoxide)
+      *1 participant did not provide date of positive COVID-19 test
+
+
+
+
+                                                                      24
+
+
+[EXTRACTED PDF PAGE 27]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Supplemental Materials
+      Methods
+      Participant Recruitment
+      Through advertisements in Vancouver, Canada and the surrounding region, we recruited persons who had
+      been previously infected with SARS-CoV-2 and were clinically stable for at least 3 months post-infection.
+      We excluded persons who had received a solid organ transplant or were taking an anti-coagulant or
+      systemic immunosuppressive therapies. Patients who were unable to undergo bronchoscopy were
+      excluded from the bronchoscopy cohort. Additionally, participants underwent pulmonary function testing
+      (PFTs), low-dose computerized tomography (CT) as previously described11. Acute infection severity was
+      divided based on whether participants were hospitalized, home-recovered (i.e. mild) or asymptomatic.
+
+      Bronchoalveolar Lavage acquisition
+      After participants were lightly sedated, a fiberoptic bronchoscope (Olympus Corporation, Tokyo, Japan)
+      was orally inserted and passed into the lower airways. The bronchoscope was wedged carefully into a
+      subsegmental bronchus in the right middle lobe (or lingula if the right middle lobe was not accessible)
+      and a bronchoalveolar lavage (BAL) procedure was performed by instilling warm sterile saline until a
+      return volume of 30 mL or a total instilled volume of 200 mL was reached. An aliquot of the recovered
+      BAL was first processed for cell count using an automated counter.
+
+      Blood Collection
+      Blood was drawn from participants during their first visit. A blood tube containing EDTA was used to
+      collect six mLs of blood. The blood was then run on the Advia 2120 (Siemens, Munich, Germany) to
+      obtain a complete blood count and differentials. Peripheral blood mononuclear cells (PBMCs) were
+      isolated using the SepMate™ PBMC Isolation method developed by STEMCELL Technologies
+      (Vancouver, Canada). Once isolated, the cells were cryopreserved in fetal bovine serum (FBS) with 10%
+      dimethyl sulfoxide (DMSO). The PBMCs were then frozen down in a Mr. Frosty™ Freezing Container
+      (Thermo Fisher Scientific, Waltham, USA) with isopropyl alcohol at -80°C for a minimum of two hours
+      before being transferred to liquid nitrogen. Serum was also collected as this time and aliquoted into a
+      maximum of five aliquots of 250 μL. PBMCs were collected and cryopreserved for all participants who
+      attended their first visit after April 1st, 2022 until January 2024.
+
+      Serum Antibody Assays
+      The Elecsys® anti-SARS-CoV-2 by Roche Diagnostics (Indianapolis, USA) was used to confirm the
+      presence of anti-N antibodies in participants who reported previously existing SARS-CoV-2 infections, as
+      previously described60. The serum of all participants whose blood we collected underwent this assay.
+      Analysis of the autoantibody microarray as performed using R. A signal to noise ratio of greater than three
+      was considered a true signal, and the normalized signal intensity between control and PLC participants
+      was compared using Wilcoxon’s rank sum test. P-values were adjusted to false-discovery rates (FDR) to
+      adjust for multiple-comparisons. Forty participants were selected for this assay, including all participants
+      who had PBMCs isolated from CyTOF as well as all participants who underwent bronchoscopy.
+
+
+
+
+                                                                      25
+
+
+[EXTRACTED PDF PAGE 28]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Bronchoalveolar Lavage processing
+      After acquisition of the BAL from right middle lobe or lingular segment, an aliquot of the recovered
+      sample was first processed for cell count using an automated counter. For single-cell RNA-sequencing
+      processing, the remaining BAL sample was then poured through a 70 µm strainer and spun at 400 g for 10
+      mins at 4 °C. The supernatant was removed, and the pellet was resuspended in a 10 mL solution of DPBS
+      in 0.4% bovine serum albumin (BSA). The sample was spun again and resuspended in either 500 µL or
+      1000 µL depending on the pellet size. A cell count was then performed using Trypan blue in a
+      hemocytometer.
+      Single Cell Suspensions were loaded onto the 10x Genomics Chromium X for capture in droplet
+      emulsion. Libraries were prepared using the Chromium Next GEM Single Cell 3’ Kit v3.1 and the
+      standard protocol was followed for all steps. Libraries were then sequenced on an Illumina NextSeq 2000.
+      10x Genomics Cell Ranger 6.0 was used to perform Demultiplexing, Alignment, Counting, Clustering,
+      and Differential expression.
+      If the BAL had over one million cells leftover, we isolated a minimum of 700,000 cells and spun down
+      the pellet at 300 g for five minutes. The supernatant was removed and replaced with an FBS + 10%
+      DMSO solution. They were then frozen using the same protocol as the PBMCs for CyTOF analysis.
+      The remaining cells were processed for staining as described by Ho et. al61. The BAL fluid was strained,
+      spun, and resuspended. A portion of the sample was stored in QIAzol (Qiagen, Cat. #79306) and used for
+      bulk RNA-sequencing. The supernatant was kept and concentrated using Pierce™ Protein Concentrators,
+      3K Molecular Weight Cut-Off (ThermoFisher Scientific, Cat. #88515) by spinning 5-6 mL of the
+      supernatant for 90 mins at 25°C at 2500 g.
+      Sample quality control was performed using the Agilent 2100 Bioanalyzer or the Agilent 4200
+      Tapestation. Qualifying samples were then prepped following the standard protocol for the Illumina
+      Stranded mRNA prep (Illumina). Sequencing was performed on the Illumina NextSeq2000 with Paired
+      End 59bp × 59bp reads. Sequencing data was demultiplexed using Illumina's BCL Convert. De-
+      multiplexed read sequences were then aligned to the Homo sapiens (hg38 no Alts, with decoys) reference
+      sequence using DRAGEN RNA app on Basespace Sequence Hub.
+      The reads of the RNA sequencing files were then mapped to the SARS-CoV-2 viral transcriptome using
+      salmon version 0.13.162.
+
+      Anti-N SARS-CoV-2 ELISA
+      The serum and concentrated BAL supernatant were then used to run an enzyme-linked immunosorbent
+      assay (ELISA) to measure human SARS-CoV-2 Nucleocapsid. The samples were run as directed on two
+      plates developed by AFG BioScience (product code: EKCOV010). Sample concentrations were then
+      normalized based on total recovered volume of BAL.
+
+      Cytokine measurements
+      Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine
+      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-
+      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-
+      1β, and IL-9.
+
+
+
+
+                                                                      26
+
+
+[EXTRACTED PDF PAGE 29]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Cytometry by time-of-flight
+      The cells were thawed and immediately quenched in RPMI 1640 media with 10% FBS and 25U nuclease
+      (Thermo Fisher Scientific, Cat #88700). The samples were then washed twice in this solution before
+      being incubated with a Cell-ID™ Intercalator-Rh (Fluidigm, Cat. #201103A). Following the incubation,
+      the cells were washed before an Fc blocker was applied. After fifteen minutes, the samples were washed
+      again and stained with an antibody cocktail (Supplementary Materials Table 1 and 2). The cells were
+      washed again with MaxPar® MCSB (Fluidigm, Cat. #201068) and fixed with Cell-ID™ Intercalator-IR
+      (Fluidigm, Cat. #201192A). The following day, the cells are washed in MilliQ water and calibration beads
+      were added.
+
+      Data Analysis
+      CyTOF
+      Following normalization, events were manually gated using the FlowJo gating software (BD Biosciences)
+      to exclude dead cells, debris, beads, and non-nucleated cells. A batch control was run for each of the three
+      runs of the PBMCs to account for batch effect.
+
+      Single-cell sequencing
+      Quality control, (including the removal of dead cells via mitochondrial gene expression count (threshold
+      of 15%) and doublet removal using the Scrublet package), normalization, batch correction using the
+      batch-balance k-nearest neighbor (BBKNN) algorithm, dimensionality reduction (notably PCA and
+      UMAP), and clustering (using the Leiden algorithm) was performed on the 10X Matrix files. Before
+      clustering, mitochondrial, ribosomal, hemoglobin and MALAT-1 genes were removed. Any epithelial
+      cells were considered contamination and were removed for downstream analysis. Pseudobulk analysis
+      was applied for differential gene expression analysis. Briefly, pseudobulk is a bioinformatic technique
+      which adds the gene expression of all cells from one participant to generate one gene expression profile
+      for each cell type63. This allows for more robust, less outlier-prone gene expression analysis. The SC-
+      CODA model uses one cell type as a reference and evaluates the other cell types based on the assumption
+      that the reference is unchanged between the groups. In our analysis, we sequentially selected each cell
+      type as the reference and considered cell types that were increased more than 50% of the time to be
+      statistically credible.
+
+      References
+      1.       Organization WH. WHO Coronavirus (COVID-19) Dashboard | WHO Coronavirus (COVID-19)
+               Dashboard With Vaccination Data. Accessed November 20, 2023. https://covid19.who.int/
+      2.       Chen C, Haupert SR, Zimmermann L, Shi X, Fritsche LG, Mukherjee B. Global Prevalence of
+               Post-Coronavirus Disease 2019 (COVID-19) Condition or Long COVID: A Meta-Analysis and
+               Systematic Review. J Infect Dis. 2022;226(9):1593-1607. doi:10.1093/infdis/jiac136
+      3.       Soriano JB, Murthy S, Marshall JC, Relan P, Diaz J V, Condition WHOCCDWG on P-C-19. A
+               clinical case definition of post-COVID-19 condition by a Delphi consensus. Lancet Infect Dis.
+               Published online December 21, 2021:S1473-3099(21)00703-9. doi:10.1016/S1473-
+               3099(21)00703-9
+      4.       Lunt J, Hemming S, Burton K, Elander J, Baraniak A. What workers can tell us about post-
+               COVID workability. Occup Med (Lond). Published online August 15, 2022.
+               doi:10.1093/OCCMED/KQAC086
+      5.       Lopez-Leon S, Wegman-Ostrosky T, Perelman C, et al. More than 50 long-term effects of
+
+                                                                      27
+
+
+[EXTRACTED PDF PAGE 30]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+               COVID-19: a systematic review and meta-analysis. Sci Rep. 2021;11(1):1-12.
+               doi:10.1038/s41598-021-95565-8
+      6.       Phetsouphanh C, Darley DR, Wilson DB, et al. Immunological dysfunction persists for 8 months
+               following initial mild-to-moderate SARS-CoV-2 infection. Nat Immunol. 2022;23(2):210-216.
+               doi:10.1038/s41590-021-01113-x
+      7.       Kratzer B, Trapin D, Ettel P, et al. Immunological imprint of COVID-19 on human peripheral
+               blood leukocyte populations. Allergy. 2021;76(3):751-765. doi:10.1111/ALL.14647
+      8.       Sun S, Cai X, Wang H, et al. Abnormalities of peripheral blood system in patients with COVID-19
+               in Wenzhou, China. Clin Chim Acta. 2020;507:174-180. doi:10.1016/j.cca.2020.04.024
+      9.       Lamers MM, Haagmans BL. SARS-CoV-2 pathogenesis. Nat Rev Microbiol. 2022;20(5):270-284.
+               doi:10.1038/s41579-022-00713-0
+      10.      Stylemans D, Smet J, Hanon S, et al. Evolution of lung function and chest CT 6 months after
+               COVID-19 pneumonia: Real-life data from a Belgian University Hospital. Respir Med.
+               2021;182:106421. doi:10.1016/j.rmed.2021.106421
+      11.      Eddy RL, Mummy D, Zhang S, et al. Cluster Analysis to Identify Long COVID Phenotypes Using
+               129Xe Magnetic Resonance Imaging: A Multi-centre Evaluation. Eur Respir J. 2024;63(3).
+               doi:10.1183/13993003.02301-2023
+      12.      Gerayeli F V., Park HY, Milne S, et al. Single cell sequencing reveals cellular landscape
+               alterations in the airway mucosa of patients with pulmonary long COVID. Eur Respir J.
+               2024;64(5):2024.02.26.24302674. doi:10.1183/13993003.01947-2023
+      13.      Papalexi E, Satija R. Single-cell RNA sequencing to explore immune cell heterogeneity. Nat Rev
+               Immunol. 2018;18(1). doi:10.1038/nri.2017.76
+      14.      Maier T, Güell M, Serrano L. Correlation of mRNA and protein in complex biological samples.
+               FEBS Lett. 2009;583(24):3966-3973. doi:10.1016/J.FEBSLET.2009.10.036
+      15.      Spitzer MH, Nolan GP. Mass Cytometry: Single Cells, Many Features. Cell. 2016;165(4):780-791.
+               doi:10.1016/j.cell.2016.04.019
+      16.      Guinto E, Gerayeli F V., Milne S, et al. Single-cell RNA sequencing of bronchoalveolar lavage
+               fluid reveals potential increase in antigen presentation pathways and cellular immunity in airways
+               of pulmonary long COVID. In: European Respiratory Journal. Vol 62. European Respiratory
+               Society; 2023:PA3411. doi:10.1183/13993003.congress-2023.pa3411
+      17.      Guinto E, Kuo G, Messing M, et al. Single-cell proteomic analysis of peripheral blood
+               mononuclear cells in patients with pulmonary long COVID. J Immunol.
+               2024;212(1_Supplement):1350_5849-1350_5849. doi:10.4049/JIMMUNOL.212.SUPP.1350.5849
+      18.      Gerayeli F V., Eddy R, Sin DD. A Proposed Approach to Pulmonary Long COVID: A Viewpoint.
+               Eur Respir J. Published online March 7, 2024:2302302. doi:10.1183/13993003.02302-2023
+      19.      Jones PW, Quirk FH, Baveystock CM, Littlejohns P. A self-complete measure of health status for
+               chronic airflow limitation. The St. George’s Respiratory Questionnaire. Am Rev Respir Dis.
+               1992;145(6). doi:10.1164/ajrccm/145.6.1321
+      20.      Leitao Filho FS, Takiguchi H, Akata K, et al. Effects of inhaled corticosteroid/long-acting β2-
+               agonist combination on the airway microbiome of patients with chronic obstructive pulmonary
+               disease: A randomized controlled clinical trial (DISARM). Am J Respir Crit Care Med.
+
+
+                                                                      28
+
+
+[EXTRACTED PDF PAGE 31]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+               2021;204(10):1143-1152. doi:10.1164/RCCM.202102-
+               0289OC/SUPPL_FILE/DISCLOSURES.PDF
+      21.      Gerayeli F V., Milne S, Yang CX, et al. Single-cell RNA sequencing of bronchoscopy specimens:
+               development of a rapid minimal handling protocol. Biotechniques. 2023;75(4):157-167.
+               doi:10.2144/btn-2023-0017
+      22.      Messing M, Sekhon MS, Hughes MR, et al. Prognostic peripheral blood biomarkers at ICU
+               admission predict COVID-19 clinical outcomes. Front Immunol. 2022;13.
+               doi:10.3389/fimmu.2022.1010216
+      23.      Guinto E, Chopra S, Kuo I-C, et al. Integration of mass cytometry and single-cell RNA-
+               sequencing of cells in bronchoalveolar lavage. Biotechniques. Published online 2025.
+               doi:10.1080/07366205.2025.2505347.
+      24.      Rojas M, Rodríguez Y, Acosta-Ampudia Y, et al. Autoimmunity is a hallmark of post-COVID
+               syndrome. J Transl Med. 2022;20(1):1-5. doi:10.1186/s12967-022-03328-4
+      25.      Wolf FA, Angerer P, Theis FJ. SCANPY: Large-scale single-cell gene expression data analysis.
+               Genome Biol. 2018;19(1):1-5. doi:10.1186/S13059-017-1382-0/FIGURES/1
+      26.      Xu C, Prete M, Webb S, et al. Automatic cell-type harmonization and integration across Human
+               Cell Atlas datasets. Cell. 2023;186(26):5876-5891.e20. doi:10.1016/j.cell.2023.11.026
+      27.      Fang Z, Liu X, Peltz G. GSEApy: a comprehensive package for performing gene set enrichment
+               analysis in Python. Bioinformatics. 2023;39(1). doi:10.1093/BIOINFORMATICS/BTAC757
+      28.      Gillespie M, Jassal B, Stephan R, et al. The reactome pathway knowledgebase 2022. Nucleic Acids
+               Res. 2022;50(D1):D687-D692. doi:10.1093/nar/gkab1028
+      29.      Badia-I-Mompel P, Vélez Santiago J, Braunger J, et al. decoupleR: ensemble of computational
+               methods to infer biological activities from omics data. Bioinforma Adv. 2022;2(1).
+               doi:10.1093/BIOADV/VBAC016
+      30.      Büttner M, Ostner J, Müller CL, Theis FJ, Schubert B. scCODA is a Bayesian model for
+               compositional single-cell data analysis. Nat Commun. 2021;12(1):1-10. doi:10.1038/s41467-021-
+               27150-6
+      31.      Efremova M, Vento-Tormo M, Teichmann SA, Vento-Tormo R. CellPhoneDB: inferring cell–cell
+               communication from combined expression of multi-subunit ligand–receptor complexes. Nat
+               Protoc. 2020;15(4):1484-1506. doi:10.1038/s41596-020-0292-x
+      32.      GitHub - ParkerICI/premessa: R package for pre-processing of mass and flow cytometry data.
+               Accessed August 30, 2024. https://github.com/ParkerICI/premessa
+      33.      Pedersen CB, Dam SH, Barnkob MB, et al. cyCombine allows for robust integration of single-cell
+               cytometry datasets within and across technologies. Nat Commun. 2022;13(1):1-12.
+               doi:10.1038/s41467-022-29383-5
+      34.      White S, Quinn J, Enzor J, et al. FlowKit: A Python Toolkit for Integrated Manual and Automated
+               Cytometry Analysis Workflows. Front Immunol. 2021;12:768541.
+               doi:10.3389/fimmu.2021.768541
+      35.      Vijayakumar B, Boustani K, Ogger PP, et al. Immuno-proteomic profiling reveals aberrant
+               immune cell regulation in the airways of individuals with ongoing post-COVD-19 respiratory
+               disease. Immunity. Published online 2022. doi:https://doi.org/10.1016/j.immuni.2022.01.017
+
+
+                                                                      29
+
+
+[EXTRACTED PDF PAGE 32]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      36.      Glynne P, Tahmasebi N, Gant V, Gupta R. Long COVID following Mild SARS-CoV-2 Infection:
+               Characteristic T Cell Alterations and Response to Antihistamines. J Investig Med. 2022;70(1):61-
+               67. doi:10.1136/jim-2021-002051
+      37.      Narasimhan H, Cheon IS, Qian W, et al. An aberrant immune–epithelial progenitor niche drives
+               viral lung sequelae. Nature. 2024;634(8035):961-969. doi:10.1038/s41586-024-07926-8
+      38.      Fu X, Liu H, Huang G, Dai SS. The emerging role of neutrophils in autoimmune-associated
+               disorders: effector, predictor, and therapeutic targets. MedComm. 2021;2(3):402-413.
+               doi:10.1002/mco2.69
+      39.      Son K, Jamil R, Chowdhury A, et al. Circulating anti-nuclear autoantibodies in COVID-19
+               survivors predict long COVID symptoms. Eur Respir J. 2023;61(1).
+               doi:10.1183/13993003.00970-2022
+      40.      Funk KM; E, Buchmeier J, Lane TE, Koyuncu O, Blackhurst BM, Funk KE. Molecular and
+               Cellular Mechanisms Underlying Neurologic Manifestations of Mosquito-Borne Flavivirus
+               Infections. Viruses. 2023;15(11):2200. doi:10.3390/V15112200
+      41.      Serafini RA, Frere JJ, Tenoever B, Zachariou V. SARS-CoV-2 and Influenza A Virus Induce
+               Longitudinal Transcriptomic Changes in Hamster Spinal Cord Tissue. Spine (Phila Pa 1976).
+               2024;49(5):364-367. doi:10.1097/BRS.0000000000004765
+      42.      Huntley CC, Patel K, Mobeen F, et al. Respiratory Sequelae Following SARS, MERS, and
+               COVID-19: A Systematic Review and Meta-Analysis of Pulmonary Function Tests and CT
+               Features. SSRN Electron J. Published online 2021. doi:10.2139/ssrn.3844876
+      43.      Wiley JA, Cerwenka A, Harkema JR, Dutton RW, Harmsen AG. Production of interferon-γ by
+               influenza hemagglutinin-specific CD8 effector T cells influences the development of pulmonary
+               immunopathology. Am J Pathol. 2001;158(1). doi:10.1016/S0002-9440(10)63950-8
+      44.      Huang S, Goplen NP, Zhu B, et al. Macrophage PPAR-γ suppresses long-term lung fibrotic
+               sequelae following acute influenza infection. PLoS One. 2019;14(10).
+               doi:10.1371/journal.pone.0223430
+      45.      Reyfman PA, Walter JM, Joshi N, et al. Single-cell transcriptomic analysis of human lung
+               provides insights into the pathobiology of pulmonary fibrosis. Am J Respir Crit Care Med.
+               2019;199(12):1517-1536. doi:10.1164/RCCM.201712-
+               2410OC/SUPPL_FILE/DISCLOSURES.PDF
+      46.      Adams TS, Schupp JC, Poli S, et al. Single-cell RNA-seq reveals ectopic and aberrant lung-
+               resident cell populations in idiopathic pulmonary fibrosis. Sci Adv. 2020;6(28).
+               doi:10.1126/sciadv.aba1983
+      47.      Vij R, Noth I. Peripheral blood biomarkers in idiopathic pulmonary fibrosis. Transl Res.
+               2012;159(4):218-227. doi:10.1016/j.trsl.2012.01.012
+      48.      Unterman A, Zhao AY, Neumark N, et al. Single-Cell Profiling Reveals Immune Aberrations in
+               Progressive Idiopathic Pulmonary Fibrosis. Am J Respir Crit Care Med. 2024;210(4):484-496.
+               doi:10.1164/RCCM.202306-0979OC/SUPPL_FILE/DISCLOSURES.PDF
+      49.      Liao M, Liu Y, Yuan J, et al. Single-cell landscape of bronchoalveolar immune cells in patients
+               with COVID-19. Nat Med. 2020;26(6):842-844. doi:10.1038/s41591-020-0901-9
+      50.      Li J, Huang FM, Ma QL, et al. Identification of genes related to immune enhancement caused by
+               heterologous ChAdOx1–BNT162b2 vaccines in lymphocytes at single-cell resolution with
+
+                                                                      30
+
+
+[EXTRACTED PDF PAGE 33]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+               machine learning methods. Front Immunol. 2023;14:1131051. doi:10.3389/fimmu.2023.1131051
+      51.      Prelli Bozzo C, Nchioua R, Volcic M, et al. IFITM proteins promote SARS-CoV-2 infection and
+               are targets for virus inhibition in vitro. Nat Commun. 2021;12(1):1-13. doi:10.1038/s41467-021-
+               24817-y
+      52.      Perng YC, Lenschow DJ. ISG15 in antiviral immunity and beyond. Nat Rev Microbiol.
+               2018;16(7):423-439. doi:10.1038/s41579-018-0020-5
+      53.      Ziegler SF, Tough TW, Franklin TL, Armitage RJ, Alderson MR. Induction of macrophage
+               inflammatory protein-1 beta gene expression in human monocytes by lipopolysaccharide and IL-7.
+               J Immunol. 1991;147(7):2234-2239. doi:10.4049/jimmunol.147.7.2234
+      54.      Kobayashi Y, Chu HH, Kanda A, et al. CCL4 Functions as a Biomarker of Type 2 Airway
+               Inflammation. Biomedicines. 2022;10(8). doi:10.3390/BIOMEDICINES10081779
+      55.      Parel Y, Chizzolini C. CD4+ CD8+ double positive (DP) T cells in health and disease. Autoimmun
+               Rev. 2004;3(3):215-220. doi:10.1016/J.AUTREV.2003.09.001
+      56.      Chang R, Yen-Ting Chen T, Wang SI, Hung YM, Chen HY, Wei CCJ. Risk of autoimmune
+               diseases in patients with COVID-19: A retrospective cohort study. eClinicalMedicine. 2023;56.
+               doi:10.1016/J.ECLINM.2022.101783/ATTACHMENT/BB337074-AB0D-4CBD-B511-
+               82AEFD2DC60E/MMC3.DOCX
+      57.      Li Q, Zhao H, Yan M, Zuo X. Profiling autoreactive IgA antibodies against 124 autoantigens in
+               Systemic lupus erythematosus, systemic scleroderma and idiopathic inflammatory myositis. J
+               Immunol. 2016;196(1_Supplement):209.9-209.9. doi:10.4049/jimmunol.196.supp.209.9
+      58.      Didona D, Juratli HA, Scarsella L, Keber U, Eming R, Hertl M. Amyopathic and anti-TIF1
+               gamma-positive dermatomyositis: analysis of a monocentric cohort and proposal to update
+               diagnostic criteria. Eur J Dermatology. 2020;30(3):279-288.
+               doi:10.1684/EJD.2020.3766/METRICS
+      59.      O’Mahoney LL, Routen A, Gillies C, et al. The prevalence and long-term health effects of Long
+               Covid among hospitalised and non-hospitalised populations: A systematic review and meta-
+               analysis. eClinicalMedicine. 2023;55:101762. doi:10.1016/j.eclinm.2022.101762
+      60.      Brumme ZL, Mwimanzi F, Lapointe HR, et al. Humoral immune responses to COVID-19
+               vaccination in people living with HIV receiving suppressive antiretroviral therapy. npj Vaccines.
+               2022;7(1):1-12. doi:10.1038/s41541-022-00452-6
+      61.      Ho CMG, Milne S, Li X, et al. Airway Eosinophilia on Bronchoalveolar Lavage and the Risk of
+               Exacerbations in COPD. Biomedicines. 2022;10(6):1412.
+               doi:10.3390/BIOMEDICINES10061412/S1
+      62.      Patro R, Duggal G, Love MI, Irizarry RA, Kingsford C. Salmon provides fast and bias-aware
+               quantification of transcript expression. Nat Methods. 2017;14(4):417-419.
+               doi:10.1038/nmeth.4197
+      63.      You Y, Dong X, Wee YK, et al. Modeling group heteroscedasticity in single-cell RNA-seq
+               pseudo-bulk data. Genome Biol. 2023;24(1):1-21. doi:10.1186/s13059-023-02949-2
+
+
+
+
+                                                                      31
+
+
+[EXTRACTED PDF PAGE 34]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Tables
+      Table 1. Peripheral blood mononuclear cells antibody panel
+      Antigen                    Conjugated                  Clone                      Vendor                  Cat. #
+                                 metal*
+      CD38                       106Cd                       HIT2                       BioLegend               BL348202
+      CD45RA                     110Cd                       HI100                      BioLegend               BL304102
+      CD45RO                     112Cd                       UCHL1                      BioLegend               BL304202
+      HLA-DR                     115Ln                       L242                       BioLegend               BL307602
+      IgD                        116Cd                       IA6-2                      BioLegend               eBS12-5993-85
+      CD8b                       141Pr                       SIDI8BEE                   eBioscience             TF14-5273-82
+      CD19                       142Nd                       HIB19                      BioLegend               BL302202
+      CD3e                       143Nd                       OKT3                       BioLegend               BL317302
+      a-KLRG1                    144Nd                       SA231A2                    BioLegend               BL367702
+      CD31                       145Nd                       WM59                       BioLegend               BL303102
+      CD11c                      147Sm                       Bu15                       BioLegend               BL337202
+      CD56                       148Nd                       NCAM16.2                   BD Bioscience           BD559043
+      CD138                      149Sm                       DL-101                     BioLegend               BL352302
+      CD116                      150Nd                       4H1                        BioLegend               eTH14-1169-82
+      CD14                       151Eu                       M5E2                       BioLegend               BL301802
+      TCRgd                      152Sm                       B1                         BioLegend               BL331202
+      CD1c                       153Eu                       L161                       BioLegend               BL331502
+      CD301
+      (CLEC10A)                  154Sm                       H037G3BioLegend                                    BL354702
+      TCRab                      155Gd                       T10B9.1A-31
+                                                                    BD Bioscience                               BD555546
+      CD34                       156Gd                       581   BioLegend                                    BL343502
+      CD16                       158Gd                       3G8   BioLegend                                    BL302002
+      CD161                      159Tb                       HP-3G10
+                                                                   BioLegend                                    BL339902
+                                                                   STEMCELL
+      CD32                160Gd                IV.3                Technologies                                 SC60012
+      CD94 (NKG2C)        161Dy                DX22                BioLegend                                    BL30550
+      CD218a (IL-18Ra) 162Dy                   H44                 BioLegend                                    BL313804
+      CD294 (CRTH2)       163Dy                BM16                BioLegend                                    BL350102
+      CD123               164Dy                6H6                 BioLegend                                    BL306002
+      CD127               165Ho                A019D5              BioLegend                                    BL351302
+      CD8a                168Er                SK1                 BioLegend                                    BL344702
+      CD25                169Tm                BC96                BioLegend                                    BL302602
+      CD117               170Er                104D2               BioLegend                                    BL313202
+      CD197 (CCR7)        171Yb                G043H7              BioLegend                                    BL353202
+      CD304 (NRP1)        172Yb                12C2                BioLegend                                    BL354502
+      CD200R              173Yb                0X-108              BioLegend                                    BL329302
+      CD4                 174Yb                SK3                 BioLegend                                    BL344602
+      CD27                175Lu                O323                BioLegend                                    BL302802
+      FceRa1              176Yb                AER-37              BioLegend                                    BL334602
+      CD45                89Y                  HI30                BioLegend                                    BL304002
+      *Conjugation to metal was done by the UBC antibody lab (Vancouver, Canada)
+
+
+
+
+                                                                      32
+
+
+[EXTRACTED PDF PAGE 35]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Table 2. Bronchoalveolar lavage antibody panel
+      Antigen                    Conjugated                  Clone                      Vendor                  Cat. #
+                                 metal*
+      CD1c                153Eu                L161                BioLegend                                    BL331502
+      CD3e                143Pr                OKT3                BioLegend                                    BL317302
+      CD4                 174Yb                SK3                 BioLegend                                    BL344602
+      CD8a                168Er                SK1                 BioLegend                                    BL344702
+      CD8b                141Pr                SIDI8BEE            eBioscience                                  TF14-5273-82
+      CD11c               147Sm                Bu15                BioLegend                                    BL337202
+      CD14                151Eu                M5E2                BioLegend                                    BL301802
+      CD16                158Gd                3G8                 BioLegend                                    BL302002
+      CD19                142Nd                HIB19               BioLegend                                    BL302202
+      CD27                175Lu                O323                BioLegend                                    BL302802
+      CD38                106Cd                HIT2                BioLegend                                    BL348202
+      CD45                89Y                  HI30                BioLegend                                    BL304002
+      CD45RA              110Cd                HI100               BioLegend                                    BL304102
+      CD45RO              112Cd                UCHL1               BioLegend                                    BL304202
+      CD56                148Nd                NCAM16.2            BD Bioscience                                BD559043
+      CD94 (NKG2C)        161Dy                DX22                BioLegend                                    BL30550
+      CD117               170Er                104D2               BioLegend                                    BL313202
+      CD123               164Dy                6H6                 BioLegend                                    BL306002
+      CD127               165Ho                A019D5              BioLegend                                    BL351302
+      CD161               159Tb                HP-3G10             BioLegend                                    BL339902
+      CD197 (CCR7)        171Yb                G043H7              BioLegend                                    BL353202
+      CD304 (NRP1)        172Yb                12C2                BioLegend                                    BL354502
+      FceRa1              176Yb                AER-37              BioLegend                                    BL334602
+      HLA-DR              115Ln                L242                BioLegend                                    BL307602
+      IgD                 116Cd                IA6-2               BioLegend                                    eBS12-5993-85
+      TCRab               155Gd                T10B9.1A-31         BD Bioscience                                BD555546
+      TCRgd               152Sm                B1                  BioLegend                                    BL331202
+      CD163               173Yb                GHI/61              Biolegend                                    333602
+      CD40                145Nd                1C10                Biolegend                                    102802
+      CD194               149Sm                MOPC-21             Biolegend                                    359402
+      CD183               150Nd                G025H7              Biolegend                                    353733
+      CD196               163Dy                G034E3              Biolegend                                    353427
+      CD170               144Nd                1A5                 Biolegend                                    352002
+      CD68                169Tm                KP1                 Biolegend                                    916104
+      CD80                162Dy                2D10                Biolegend                                    305202
+      CD86                160Gd                IT2.2               Biolegend                                    305435
+      CD47                154Sm                CC2C6               Biolegend                                    323102
+      *Conjugation to metal was done by the UBC antibody lab (Vancouver, Canada)
+
+      Table 3. Annotation guide for single-cell RNA sequencing and cytometry by time-of-flight
+      Cell Type                                  Markers (single-cell RNA                    Markers (CyTOF)
+                                                 sequencing)
+      CD4+ αβ T-cells                            CD3e+, TCRAC+,                              CD3e+, CD4+, TCR-αβ+
+                                                 TCRBC2+, IL7R+,
+
+                                                                      33
+
+
+[EXTRACTED PDF PAGE 36]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+                                                 CD40LG+
+      Cytotoxic CD4+ αβ T-cells                  N/A                                         CD3e+, CD4+, TCR-αβ+,
+      CD8+ αβ T-cells                            CD3e+, TCRAC+,                              CD3e+, CD8A+, CD8B+,
+                                                 TCRBC2+, CD8A+, CD8B+,                      TCR- αβ+
+                                                 CD2+, GZMB+
+      Mucosal Associated Invariant               N/A                                         CD3e+, CD8A+, CD8B+,
+      T-cells                                                                                TCR- αβ+, IL18Rα+
+      T-regulatory cells                         CD3e+, TCRAC+,                              CD3e+, CD4+, TCR-αβ+,
+                                                 TCRBC2+, CD4+, FOXP3+,                      CD25+
+                                                 IKZF2+, CCR4+, CTLA4+
+      Proliferating T-cells                      CD3e+, CENPW+, TK1+,                        N/A
+                                                 MKI67+
+      Natural Killer T-cells                     NKG7+, GNLY+, CD3e+    CD3e+, TCR- αβ+, KLRG1+,
+                                                                        CD56+
+      CD4+, CD8+ αβ T-cells                      N/A                    CD3e+, CD8A+, CD8B+,
+                                                                        CD4+, TCR- αβ+
+      γδ T-cells                                 CD3e+, TRGC2+, TRDC+   CD3e+, TCR-γδ+
+      CD8+ γδ T-cells                            CD3e+, TRGC2+, TRDC+,  CD3e+, TCR-γδ+, CD8A+,
+                                                 CD8A+, CD8+            CD8B+
+      Cytotoxic γδ T-cells                       N/A                    CD3e+, TCR-γδ+, KLRG1+,
+                                                                        CD94+, CD161+
+      Natural Killer cells                       NKG7+, GNLY+, CD3e-    KLRG1+, CD94+, CD56+,
+                                                                        CD3e-
+      Innate Lymphoid cells 2                    N/A                    CD117+, CD25+, CD127+,
+                                                                        KLRG1+
+      B-cells                                    MS4A1+                 CD19+, IgD+, HLA-DR+
+      Early Lymphocytes                          N/A                    CD34 high
+      Stem cells                                 N/A                    CD34 high, CD45 low
+      Dendritic cells                            N/A                    FceR1a high, HLA-DR+,
+                                                                        CD11c+,
+      Dendritic cells 1                          XRC1+< CLEC9A+, CLNK+ N/A
+      Dendritic cells 2                          FCER1G+, C1orf162+,    N/A
+                                                 CLEC7A+, PKIB+,
+                                                 CLEC10A+, CD1E+
+      Migratory Dendritic cells                  LAD1+, CCL19+          N/A
+      Classical Dendritic cells                  N/A                    FceR1a high, CD1c+, HLA-
+                                                                        DR+, CD11c+, CD123+
+      Plasmacytoid dendritic cells               SCT+, SMPD3+, LILRA4+< FceR1a high, HLA-DR+,
+                                                 BST2+, CLEC4C+,        CD123+, CD1c-, CD11c-
+                                                 MAP3K2+,
+      Classical Monocytes                        S100A12+ FCN1+,        CD14+, HLA-DR+, CD32+,
+                                                 RNASE2+                CD11c+
+      Non-classical monocytes                    MTSS1+, LILRA5+, FCN1+ CD16+, HLA-DR+, CD32+
+      Monocyte-derived                           SPP1+, HAMP+, CCL2+    HLA-DR+, CD1c+, CD11c+,
+      macrophages                                                       CD86+
+
+
+                                                                      34
+
+
+[EXTRACTED PDF PAGE 37]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Interstitial Macrophages                   F13A1+, FOLR2+                              N/A
+      perivascular
+      Alveolar Macrophages                       TYMS+, CENPW+, MND1+                        N/A
+      proliferating
+      Alveolar Macrophages                       CCL18+, MT1M+, MT1E+                        N/A
+      metallothionein+
+      Macrophages CD68 low                        N/A                                        CD86 high, CD80 low, CD68
+                                                                                             low
+      Alveolar Macrophages M2                    CD163+, MRC1+                               CD163 high, CD40 low,
+                                                                                             CD86 high, CD80+
+      Alveolar Macrophages M1                    CD80+, CD40 high, CD86+,                    CD40 high, CD163 low,
+                                                 FCGR1A+, FCGR3B+,                           CD86 high, CD80+
+                                                 FCGR2B+
+      Alveolar Macrophages                       CCL20+, FAM89A+                             N/A
+      CCL3+
+      Goblet cells                               MUC5AC+, MUC5B+,                            N/A
+                                                 KRT7+
+      Ciliated cells                             FOXJ1+, PIFO+, TPP3+,                       N/A
+                                                 SNTN+
+      Abbreviations: Cytometry by time-of-flight (CyTOF)
+
+      Table 4. Demographics of participants with CyTOF data of bronchoalveolar lavage
+      All values are expressed as mean ± standard deviation unless otherwise specified.
+
+                                                   Pulmonary                  long Control (n=3)                        P-value
+                                                   COVID (n=4)
+      Age, years                                   39.5 ± 5.9                          34.7 ± 11.5                      0.9
+      Male, n (%)                                  1 (25%)                             1 (33%)                          1
+      BMI, kg/m2                                   24.1 ± 3.3                          27.7 ± 2.3                       0.1
+      Tobacco smokers, n (%)                                                                                            0.4
+             Former                                0 (0%)                              1 (33%)
+             Never                                 4 (100%)                            2 (66%)
+      SGRQ, total                                  51.1 ± 21.7                         7.5 ± 5.5                        0.06
+             Symptoms                              52.1 ± 24.4                         14.0 ± 6.1                       0.06
+             Activity                              52.1 ± 24.4                         15.8 ± 13.7                      0.2
+             Impact                                67.8 ± 32.9                         0.54 ± 0.94                      0.05
+      Pulmonary Function Test
+             FVC, L                                4.3 ± 1.0                           4.7 ± 0.5                        0.6
+             FVC, % of predicted                   115.2 ± 13.0                        118.8 ± 10.7                     0.9
+             FEV1, L                               3.5 ± 0.80                          3.6 ± 0.42                       1
+             FEV1, % of predicted                  111.0 ± 6.8                         110.1 ± 13.8                     0.9
+             FEV1/FVC                              80.4 ± 5.5                          77.7 ± 4.3                       0.6
+             DLco, % of predicted                  118.8 ± 16.6                        119.4 ± 6.6                      0.4
+      Blood cell counts
+           White blood cells (x                    5.4 ± 2.4                           5.7 ± 0.5                        0.6
+      109/L)
+
+                                                                      35
+
+
+[EXTRACTED PDF PAGE 38]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+           Neutrophils (%)                         52.5 ± 11.0                         60.3 ± 1.6                       0.2
+           Lymphocytes (%)                         38.3 ± 9.9                          29.6 ± 2.5                       0.1
+           Monocytes (%)                           5.0 ± 2.2                           5.3 ± 1.5                        0.9
+           Eosinophils (%)                         1.3 ± 0.34                          1.6 ± 0.5                        0.4
+      Bronchoalveolar Lavage
+           Total Nucleated cells                   138.3 ± 58.0                        365.2 ± 202.6                    0.2
+           Alveolar      Macrophage                85.1 ± 10.9                         71.8 ± 27.6                      0.6
+      (%)
+           Lymphocytes (%)                         10.1 ± 7.1                          15.5 ± 12.6                      0.6
+           Neutrophils (%)                         3.8 ± 3.9                           11.0 ± 14.3                      0.3
+           Eosinophils (%)                         0.0 ± 0.0                           1.5 ± 0.87                       0.03
+           Bronchial lining cells (%)              1.0 ± 1.4                           0.0 ± 0.0                        0.3
+      COVID-19 Severity, n (%)                                                                                          0.7
+            Hospitalized                           0                                   0 (0%)
+            Mild                                   4 (100%)                            2 (66%)
+            Unexposed                              NA                                  1 (33%)
+      Computed Tomography, n
+            Bronchiectasis                         2 (50%)                             0 (0%)                           0.26
+            Consolidations                         0 (0%)                              0 (0%)                           1
+            Ground Glass Opacities                 0 (0%)                              0 (0%)                           1
+            Honeycombing                           0 (0%)                              0 (0%)                           1
+            Linear       scars     or              2 (50%)                             0 (0%)                           0.26
+            atelectasis
+            Mosaic attenuation                     0 (0%)                              0 (0%)                           1
+            Reticulations                          1 (25%)                             0 (0%)                           0.56
+            Emphysema                              0 (0%)                              0 (0%)                           1
+      Abbreviations: BMI (body mass index), SGRQ (Saint George’s Respiratory Questionnaire) FVC (forced
+      vital capacity), FEV1 (forced expiratory volume in one second), DLco (diffusion capacity for carbon
+      monoxide)
+
+      Table 5. Demographics of participants with serum autoantibody data
+      All values are expressed as mean ± standard deviation unless otherwise specified.
+
+                                                   Pulmonary                  long Control (n=18)                       P-value
+                                                   COVID (n=22)
+      Age, years                                   44.0 ± 12.9                         42.2 ± 19,1                      0.61
+      Male, n (%)                                  10 (45%)                            9 (50%)                          0.78
+      BMI, kg/m2                                   26.0 ± 4.3                          26.5 ± 4.3                       0.78
+      Tobacco smokers (%)                                                                                               0.41
+             Current                               1 (4.5%)                            0 (0%)
+             Former                                5 (23%)                             3 (17%)
+             Never                                 16 (72.5)                           15 (83%)
+      SGRQ, total                                  47.6 ± 17.4                         4.2 ± 3.6                        7.9 10-8
+             Symptoms                              55.1 ± 17.6                         8.1 ± 15.0                       1.0 10-7
+             Activit y                             63.1 ± 23.5                         7.5 ± 8.7                        1.2 10-7
+             Impact                                36.0 ± 19.1                         1.0 ± 1.8                        5.5 10-8
+
+                                                                      36
+
+
+[EXTRACTED PDF PAGE 39]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Pulmonary Function Test
+             FVC, L                                4.3 ± 0.95                          4.6 ± 0.85                       0.51
+             FVC, % of predicted                   108.0 ± 18.5                        116 ± 10                         0.13
+             FEV1, L                               3.4 ± 0.72                          3.6 ± 0.66                       0.25
+             FEV1, % of predicted                  103.8 ± 18.3                        113 ± 12                         0.16
+             FEV1/FVC                              78.9 ± 7.9                          79.6 ± 7.1                       0.93
+             DLco, % of predicted                  102.8 ± 17.0                        114 ± 15                         0.06
+      Blood cell counts
+           White blood cells (x                    6.2 ± 1.8                           5.3 ± 1.1                        0.18
+      109/L)
+           Neutrophils (%)                         59.4 ± 9.0                          58.7 ± 7.9                       0.45
+           Lymphocytes (%)                         31.0 ± 8.6                          30.6 ± 6.8                       0.94
+           Monocytes (%)                           5.5 ± 1.5                           4.9 ± 0.90                       0.23
+           Eosinophils (%)                         1.8 ± 0.84                          2.5 ± 1.6                        0.11
+      Abbreviations: BMI (body mass index), SGRQ (Saint George’s Respiratory Questionnaire) FVC (forced
+      vital capacity), FEV1 (forced expiratory volume in one second), DLco (diffusion capacity for carbon
+      monoxide)
+
+
+
+
+                                                                      37
+
+
+[EXTRACTED PDF PAGE 40]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Figures
+
+
+
+
+      Supplemental Figure 1. Composition plot showing the average absolute number of cells and standard
+      deviation of the BAL single-cell RNA sequencing in control (left) and pulmonary long COVID (PLC,
+      right) participants.
+
+
+
+
+                                                                      38
+
+
+[EXTRACTED PDF PAGE 41]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Supplemental Figure 2. Composition plot of the average cell proportions and standard deviation of the
+      BAL from single-cell RNA sequencing by SGRQ score. PLC participants were divided by tertile, where
+      T3 had the highest SGRQ scores, and T1 the lowest. CD4+ T-cells increase with each tertile, while
+      alveolar M2 macrophages decrease.
+
+
+
+
+                                                                      39
+
+
+[EXTRACTED PDF PAGE 42]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Supplemental Figure 3. Spearman’s correlation between Saint George’s respiratory questionnaire’s total
+      score and bronchoalveolar lavage CD4+ T-cells in pulmonary long COVID participants. The highlighted
+      area represents the 95% confidence interval. Each point represents one participant. The relationship is
+      considered strong, positive (R=0.83) and significant (p=0.021).
+
+
+
+
+                                                                      40
+
+
+[EXTRACTED PDF PAGE 43]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Supplemental Figure 4. Results from CyTOF of the bronchoalveolar lavage, A) UMAP representation of
+      all 456,631 cells from both PLC and control participants denoted by cluster (colour). B) Composition plot
+                                                                                                             ot
+      of the average cell proportions and standard deviation between PLC (right) and control (left). CD4+ T-
+      cells were slightly increased in PLC participants but not significantly.
+
+
+
+
+                                                                      41
+
+
+[EXTRACTED PDF PAGE 44]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Supplemental Figure 5. Volcano plot depicting differential expressed genes determined by pseudobulk
+      analysis in CD4+ T-cells
+
+
+
+
+                                                                      42
+
+
+[EXTRACTED PDF PAGE 45]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Supplemental Figure 6. Relevant Interaction plot depicting important intercellular interactions using thee
+      single-cell RNA sequencing data of bronchoalveolar lavage in pulmonary long COVID participants.
+
+
+
+
+                                                                      43
+
+
+[EXTRACTED PDF PAGE 46]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Supplemental Figure 7. Composition plot showing the average absolute number of peripheral blood
+      mononuclear cells and standard deviation characterized by CyTOF in control (left) and pulmonary long
+      COVID (PLC, right) participants. Plasmacytoid dendritic cells were significantly reduced (p=0.048) in
+      the PLC group.
+
+
+
+
+                                                                      44
+
+
+[EXTRACTED PDF PAGE 47]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Supplemental Figure 8. Composition plot of the average cell proportions and standard deviation of
+      peripheral blood mononuclear cells from CyTOF by SGRQ score. PLC participants were divided by
+      tertile, where T3 had the highest SGRQ scores, and T1 the lowest.
+
+
+
+
+                                                                      45
+
+
+[EXTRACTED PDF PAGE 48]
+   medRxiv preprint doi: https://doi.org/10.1101/2025.09.18.25336101; this version posted September 19, 2025. The copyright holder for this
+preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in perpetuity.
+
+                                     It is made available under a CC-BY-NC-ND 4.0 International license .
+
+
+
+
+      Supplemental Figure 9. Heatmap of scaled normalized intensity signal of 120 auto IgG antibodies
+      between PLC (bottom) and control (top) participants. Columns with * indicate p-value <0.05. Brighter
+      colours indicate stronger presence of these antibodies. Notably, IgG antibodies against collagen II,
+      genomic DNA and TIF-1 gamma were considered significant.
+
+
+
+
+                                                                      46
+
+
+[EXTRACTED PDF PAGE 49]
+                                                 37 subjects with bronchoscopy under eligibility criteria
+
+
+
+                                                                                 Inadequate sample
+                                                                                 for BAL (n=4)
+
+
+
+
+Pulmonary long COVID (n=16)                                                                  Controls (n=17)
+
+
+                     Poor quality samples/                                                                  No single-cell seq
+                     technical issues (n=1)                                                                 data (n=5)
+                     No single-cell
+                                                  <7*105 cells leftover
+                     sequencing data (n=8)                                                   Controls (n=12)
+                                                  for cryopreservation
+                                                  (n=7)
+                                                                                                            <7*105 cells leftover for
+                                                                                                            cryopreservation (n=4)
+
+Final case subjects (sc-seq) (n=7)
+                                                                             Age, smoking status, sex-matched controls (n=7)
+                     <7*105 cells leftover for
+                     cryopreservation (n=4)                                                                 <7*105 cells leftover for
+                                                                                                            cryopreservation (n=5)
+    Final case subjects (CyTOF) (n=4)
+                                                                                  Final control subjects (CyTOF) (n=3)
+
+
+[EXTRACTED PDF PAGE 50]
+A)   B)
+
+
+
+
+          *
+
+
+[EXTRACTED PDF PAGE 51]
+A)     B)   FDR = 0.05
+
+I)
+
+
+
+
+II)
+
+
+
+
+III)
+
+
+[EXTRACTED PDF PAGE 52]
+A) Sum of significant interactions (PLC)   B) Sum of significant interactions (Control)
+
+
+[EXTRACTED PDF PAGE 53]
+A)   B)
+
+          *
+
+          *

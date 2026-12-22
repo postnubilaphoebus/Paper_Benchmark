@@ -1,0 +1,302 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:1850635",
+  "measurements": [
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "postviral fatigue syndrome patients",
+      "comparator": "controls undergoing routine surgery",
+      "direction": "higher",
+      "result": "32/60 (53%) patients versus 6/41 (15%) controls; source OCR reports odds ratio 6-7 (95% confidence interval 2-4 to 18-2). The p-value is OCR-corrupted.",
+      "specimen": "skeletal muscle biopsy (vastus lateralis in patients; operative-site muscle in controls)",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4 and hybridisation with internal probe EP2",
+      "sample_size": "60 patients and 41 controls",
+      "location": "Abstract; Results, page 695",
+      "notes": "The source reports a continuity-corrected chi-square statistic as 13-94 (df=1); decimal punctuation and p-value symbols are OCR ambiguous.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Of the 60 patients with the postviral fatigue\nsyndrome, 32 (53%) were positive for enteroviral RNA\nsequences in muscle after polymerase chain reaction\namplification and hybridisation with EP2, and of the\n41 controls, six (15%) were positive. Statistical analysis\nwith the x2 test shows that these results are highly\nsignificant (p<0{001, (ct=005, df= 1, x2 with correc-\ntion for continuity= 13-94; therefore p<0O001)). The\nrelative odds ratio of the postviral fatigue syndrome\nin patients with enteroviral infection was 6-7\n(32x35/28x6) (95% confidence interval 2-4 to 18-2)."
+      ]
+    },
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "male postviral fatigue syndrome patients",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Enteroviral sequences were detected in 12 of 27 male and 20 of 33 female patients; no statistical comparison was reported.",
+      "specimen": "skeletal muscle biopsy",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4 and hybridisation with internal probe EP2",
+      "sample_size": "27 male and 33 female patients",
+      "location": "Results, page 695",
+      "notes": "Descriptive sex-stratified counts only; no test of a sex difference was reported.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Enteroviral sequences were detected in 12 of the 27\nmale and 20 of the 33 female patients. There was no\ncorrelation between duration of disease, patient, and\nage and positivity by polymerase chain reaction."
+      ]
+    },
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "postviral fatigue syndrome patients",
+      "comparator": "duration of disease, patient age and raised titres of antibodies to coxsackieviruses B1-5",
+      "direction": "no_detected_difference",
+      "result": "No correlation with duration of disease and age was reported in Results; the abstract also reports no correlation with raised coxsackievirus antibody titres.",
+      "specimen": "skeletal muscle biopsy",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4 and hybridisation with internal probe EP2",
+      "sample_size": "60 patients",
+      "location": "Abstract; Results, page 695; Discussion, page 695",
+      "notes": "The paper reports absence of correlation without correlation coefficients or p-values.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Enteroviral sequences were detected in 12 of the 27\nmale and 20 of the 33 female patients. There was no\ncorrelation between duration of disease, patient, and\nage and positivity by polymerase chain reaction.",
+        "This was not correlated with\nduration of disease, patient and age, or to raised\ntitres of antibodies to coxsackieviruses B1-5."
+      ]
+    },
+    {
+      "marker": "coxsackievirus B1-5 neutralising antibody",
+      "property": "raised neutralising antibody titre (an OCR-corrupted threshold involving 256)",
+      "group": "postviral fatigue syndrome patients",
+      "comparator": "controls undergoing routine surgery",
+      "direction": "not_applicable",
+      "result": "12/60 patients and 6/41 controls had neutralising titres of an OCR-corrupted threshold involving 256 to coxsackieviruses B1-5; 25% of patients and 24.4% of controls had significant serological findings overall.",
+      "specimen": "serum",
+      "assay": "neutralisation assay",
+      "sample_size": "60 patients and 41 controls",
+      "location": "Abstract; Results, page 694",
+      "notes": "The OCR renders the threshold as '3256' or '-256'; the abstract states 'neutralising antibody titres of -256'. No formal statistical comparison was reported. No marker-specific between-group test is stated.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Of the 60 patients, 12 had\nneutralising titres of 3256 to one of the coxsackie-\nviruses B1-5 (six were positive for enterovirus RNA\n\n[PAGE 3 — right body column]\nwith the polymerase chain reaction and six were\nnegative), three were positive for Epstein-Barr virus\nspecific IgM (two positive and one negative), and there\nwere no other significant findings. Of the 41 controls,\nsix had neutralising titres of 3256 to one of the\ncoxsackieviruses B1-5 (all negative with the poly-\nmerase chain reaction), one was positive for Epstein-\nBarr virus specific IgM (negative), and three had\n\ncomplement fixing antibody to cytomegalovirus titres\n\nof ¢256 (all negative). In summary, 25% of the\npatients and 24-4% of the controls had significant\nserological findings."
+      ]
+    },
+    {
+      "marker": "Epstein-Barr virus specific IgM",
+      "property": "detection",
+      "group": "postviral fatigue syndrome patients",
+      "comparator": "controls undergoing routine surgery",
+      "direction": "not_applicable",
+      "result": "3/60 patients and 1/41 controls were positive for Epstein-Barr virus specific IgM.",
+      "specimen": "serum",
+      "assay": "immunofluorescence",
+      "sample_size": "60 patients and 41 controls",
+      "location": "Abstract; Results, page 694",
+      "notes": "No formal statistical comparison was reported. No marker-specific between-group test is stated.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Of the 60 patients, 12 had\nneutralising titres of 3256 to one of the coxsackie-\nviruses B1-5 (six were positive for enterovirus RNA\n\n[PAGE 3 — right body column]\nwith the polymerase chain reaction and six were\nnegative), three were positive for Epstein-Barr virus\nspecific IgM (two positive and one negative), and there\nwere no other significant findings. Of the 41 controls,\nsix had neutralising titres of 3256 to one of the\ncoxsackieviruses B1-5 (all negative with the poly-\nmerase chain reaction), one was positive for Epstein-\nBarr virus specific IgM (negative), and three had\n\ncomplement fixing antibody to cytomegalovirus titres\n\nof ¢256 (all negative). In summary, 25% of the\npatients and 24-4% of the controls had significant\nserological findings."
+      ]
+    },
+    {
+      "marker": "cytomegalovirus complement fixing antibody",
+      "property": "raised complement fixing antibody titre (an OCR-corrupted threshold involving 256)",
+      "group": "controls undergoing routine surgery",
+      "comparator": null,
+      "direction": "detected",
+      "result": "3/41 controls had complement fixing antibody titres of an OCR-corrupted threshold involving 256 to cytomegalovirus; all were negative for enteroviral RNA by polymerase chain reaction.",
+      "specimen": "serum",
+      "assay": "complement fixation",
+      "sample_size": "41 controls",
+      "location": "Abstract; Results, page 694",
+      "notes": "The OCR renders the threshold as '¢256'; the abstract states 'titres of complement fixing antibody -256 to cytomegalovirus'. No patient count for this finding was reported.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Of the 60 patients, 12 had\nneutralising titres of 3256 to one of the coxsackie-\nviruses B1-5 (six were positive for enterovirus RNA\n\n[PAGE 3 — right body column]\nwith the polymerase chain reaction and six were\nnegative), three were positive for Epstein-Barr virus\nspecific IgM (two positive and one negative), and there\nwere no other significant findings. Of the 41 controls,\nsix had neutralising titres of 3256 to one of the\ncoxsackieviruses B1-5 (all negative with the poly-\nmerase chain reaction), one was positive for Epstein-\nBarr virus specific IgM (negative), and three had\n\ncomplement fixing antibody to cytomegalovirus titres\n\nof ¢256 (all negative). In summary, 25% of the\npatients and 24-4% of the controls had significant\nserological findings."
+      ]
+    },
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "postviral fatigue syndrome patients with raised coxsackievirus B1-5 neutralising antibody titres",
+      "comparator": null,
+      "direction": "detected",
+      "result": "6/12 patients in the high-titre subgroup were positive for enteroviral RNA; 6/12 were negative. The titre threshold is OCR-corrupted.",
+      "specimen": "skeletal muscle biopsy",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4 and hybridisation with internal probe EP2",
+      "sample_size": "12 patients",
+      "location": "Abstract; Results, page 694",
+      "notes": "Descriptive subgroup counts; no comparison against patients with lower titres was reported.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Of the 60 patients, 12 had\nneutralising titres of 3256 to one of the coxsackie-\nviruses B1-5 (six were positive for enterovirus RNA\n\n[PAGE 3 — right body column]\nwith the polymerase chain reaction and six were\nnegative), three were positive for Epstein-Barr virus\nspecific IgM (two positive and one negative), and there\nwere no other significant findings. Of the 41 controls,\nsix had neutralising titres of 3256 to one of the\ncoxsackieviruses B1-5 (all negative with the poly-\nmerase chain reaction), one was positive for Epstein-\nBarr virus specific IgM (negative), and three had\n\ncomplement fixing antibody to cytomegalovirus titres\n\nof ¢256 (all negative). In summary, 25% of the\npatients and 24-4% of the controls had significant\nserological findings."
+      ]
+    },
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "controls with raised coxsackievirus B1-5 neutralising antibody titres",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "All six controls with neutralising titres of an OCR-corrupted threshold involving 256 to coxsackieviruses B1-5 were negative for enteroviral RNA by polymerase chain reaction.",
+      "specimen": "skeletal muscle biopsy",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4 and hybridisation with internal probe EP2",
+      "sample_size": "6 controls",
+      "location": "Abstract; Results, page 694",
+      "notes": "Descriptive subgroup finding.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Of the 60 patients, 12 had\nneutralising titres of 3256 to one of the coxsackie-\nviruses B1-5 (six were positive for enterovirus RNA\n\n[PAGE 3 — right body column]\nwith the polymerase chain reaction and six were\nnegative), three were positive for Epstein-Barr virus\nspecific IgM (two positive and one negative), and there\nwere no other significant findings. Of the 41 controls,\nsix had neutralising titres of 3256 to one of the\ncoxsackieviruses B1-5 (all negative with the poly-\nmerase chain reaction), one was positive for Epstein-\nBarr virus specific IgM (negative), and three had\n\ncomplement fixing antibody to cytomegalovirus titres\n\nof ¢256 (all negative). In summary, 25% of the\npatients and 24-4% of the controls had significant\nserological findings."
+      ]
+    },
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "controls with Epstein-Barr virus specific IgM",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "The one control positive for Epstein-Barr virus specific IgM was negative for enteroviral RNA by polymerase chain reaction.",
+      "specimen": "skeletal muscle biopsy",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4 and hybridisation with internal probe EP2",
+      "sample_size": "1 control",
+      "location": "Abstract; Results, page 694",
+      "notes": "Descriptive subgroup finding.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Of the 60 patients, 12 had\nneutralising titres of 3256 to one of the coxsackie-\nviruses B1-5 (six were positive for enterovirus RNA\n\n[PAGE 3 — right body column]\nwith the polymerase chain reaction and six were\nnegative), three were positive for Epstein-Barr virus\nspecific IgM (two positive and one negative), and there\nwere no other significant findings. Of the 41 controls,\nsix had neutralising titres of 3256 to one of the\ncoxsackieviruses B1-5 (all negative with the poly-\nmerase chain reaction), one was positive for Epstein-\nBarr virus specific IgM (negative), and three had\n\ncomplement fixing antibody to cytomegalovirus titres\n\nof ¢256 (all negative). In summary, 25% of the\npatients and 24-4% of the controls had significant\nserological findings."
+      ]
+    },
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "controls with raised cytomegalovirus complement fixing antibody titres",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "All three controls with complement fixing antibody titres of an OCR-corrupted threshold involving 256 to cytomegalovirus were negative for enteroviral RNA by polymerase chain reaction.",
+      "specimen": "skeletal muscle biopsy",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4 and hybridisation with internal probe EP2",
+      "sample_size": "3 controls",
+      "location": "Abstract; Results, page 694",
+      "notes": "Descriptive subgroup finding.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Of the 60 patients, 12 had\nneutralising titres of 3256 to one of the coxsackie-\nviruses B1-5 (six were positive for enterovirus RNA\n\n[PAGE 3 — right body column]\nwith the polymerase chain reaction and six were\nnegative), three were positive for Epstein-Barr virus\nspecific IgM (two positive and one negative), and there\nwere no other significant findings. Of the 41 controls,\nsix had neutralising titres of 3256 to one of the\ncoxsackieviruses B1-5 (all negative with the poly-\nmerase chain reaction), one was positive for Epstein-\nBarr virus specific IgM (negative), and three had\n\ncomplement fixing antibody to cytomegalovirus titres\n\nof ¢256 (all negative). In summary, 25% of the\npatients and 24-4% of the controls had significant\nserological findings."
+      ]
+    },
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "postviral fatigue syndrome patients with Epstein-Barr virus specific IgM",
+      "comparator": null,
+      "direction": "mixed",
+      "result": "Of three patients positive for Epstein-Barr virus specific IgM, two were positive and one negative for enteroviral RNA by polymerase chain reaction.",
+      "specimen": "skeletal muscle biopsy",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4 and hybridisation with internal probe EP2",
+      "sample_size": "3 patients",
+      "location": "Abstract; Results, page 694",
+      "notes": "Descriptive subgroup finding.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Of the 60 patients, 12 had\nneutralising titres of 3256 to one of the coxsackie-\nviruses B1-5 (six were positive for enterovirus RNA\n\n[PAGE 3 — right body column]\nwith the polymerase chain reaction and six were\nnegative), three were positive for Epstein-Barr virus\nspecific IgM (two positive and one negative), and there\nwere no other significant findings. Of the 41 controls,\nsix had neutralising titres of 3256 to one of the\ncoxsackieviruses B1-5 (all negative with the poly-\nmerase chain reaction), one was positive for Epstein-\nBarr virus specific IgM (negative), and three had\n\ncomplement fixing antibody to cytomegalovirus titres\n\nof ¢256 (all negative). In summary, 25% of the\npatients and 24-4% of the controls had significant\nserological findings."
+      ]
+    },
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "postviral fatigue syndrome patients",
+      "comparator": null,
+      "direction": "detected",
+      "result": "A visible 414 base pair enteroviral band from 20 microlitres of polymerase chain reaction product was present in 16% of biopsy specimens from patients with postviral fatigue syndrome.",
+      "specimen": "skeletal muscle biopsy",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4, agarose gel electrophoresis and ethidium bromide staining",
+      "sample_size": "60 patients",
+      "location": "Results, page 695",
+      "notes": "This is the gel-visible detection rate before slot-blot hybridisation; the overall positive rate after hybridisation was 32/60 (53%).",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "A visible 414 base pair\nenteroviral band from 20 jtl polymerase chain reaction\n\nproduct was present in 16% of biopsy specimens from\npatients with postviral fatigue syndrome."
+      ]
+    },
+    {
+      "marker": "enteroviral RNA sequences",
+      "property": "detection in muscle biopsy",
+      "group": "controls undergoing routine surgery",
+      "comparator": null,
+      "direction": "detected",
+      "result": "All six PCR-positive surgical controls had malignancy: five breast carcinoma and one colon carcinoma.",
+      "specimen": "skeletal muscle biopsy",
+      "assay": "polymerase chain reaction with enteroviral primers EP1/EP4 and hybridisation with internal probe EP2",
+      "sample_size": "41 controls",
+      "location": "Results, page 695; Discussion, page 696",
+      "notes": "The paper states that no healthy young adult had a positive result, but no separate count or denominator for healthy young adults is reported.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "our 41 control patients undergoing surgical procedures,\nsix had a positive result, all of whom had a malignant\ntumour (five carcinoma of the breast and one carci-\n\nnoma of the colon)."
+      ]
+    },
+    {
+      "marker": "creatine kinase",
+      "property": "elevated serum activity",
+      "compartment": null,
+      "readout": null,
+      "group": "postviral fatigue syndrome patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "No patient had increased serum creatine kinase activity.",
+      "evidence": [
+        "None of our patients had increased serum creatine\nkinase activity or cell necrosis on muscle biopsy."
+      ],
+      "specimen": "serum",
+      "location": "Discussion"
+    },
+    {
+      "marker": "muscle inflammation",
+      "property": "histological finding",
+      "compartment": null,
+      "readout": null,
+      "group": "postviral fatigue syndrome patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "No evidence of inflammation.",
+      "evidence": [
+        "The routine laboratory investigations disclosed no\nsignificant abnormalities and the samples of muscle\nshowed no evidence of inflammation or necrosis. Only\nmild to moderate, non-specific atrophy of type 2 fibres\nwas detectable in the biopsy specimens, in keeping\nwith a chronic illness."
+      ],
+      "specimen": "muscle biopsy",
+      "location": "Results"
+    },
+    {
+      "marker": "muscle necrosis",
+      "property": "histological finding",
+      "compartment": null,
+      "readout": null,
+      "group": "postviral fatigue syndrome patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "No evidence of necrosis.",
+      "evidence": [
+        "The routine laboratory investigations disclosed no\nsignificant abnormalities and the samples of muscle\nshowed no evidence of inflammation or necrosis. Only\nmild to moderate, non-specific atrophy of type 2 fibres\nwas detectable in the biopsy specimens, in keeping\nwith a chronic illness."
+      ],
+      "specimen": "muscle biopsy",
+      "location": "Results"
+    },
+    {
+      "marker": "type 2 muscle fibre atrophy",
+      "property": "histological finding",
+      "compartment": null,
+      "readout": null,
+      "group": "postviral fatigue syndrome patients",
+      "comparator": null,
+      "direction": "detected",
+      "result": "Mild to moderate, non-specific atrophy was detected.",
+      "evidence": [
+        "The routine laboratory investigations disclosed no\nsignificant abnormalities and the samples of muscle\nshowed no evidence of inflammation or necrosis. Only\nmild to moderate, non-specific atrophy of type 2 fibres\nwas detectable in the biopsy specimens, in keeping\nwith a chronic illness."
+      ],
+      "specimen": "muscle biopsy",
+      "location": "Results"
+    }
+  ],
+  "limitations": "The supplied text has OCR limitations, including corrupted statistical symbols and antibody titre thresholds. Figures and external material are unavailable."
+}

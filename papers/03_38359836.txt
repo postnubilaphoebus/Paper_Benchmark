@@ -1,0 +1,1878 @@
+[PACKAGING NOTE: Existing PDF-derived text; original spacing and OCR strings retained. Page boundaries are packaging annotations. Figure graphics and separate supplementary files are not included.]
+
+[EXTRACTED PDF PAGE 1]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+          Complement dysregulation is a predictive and therapeutically amenable
+                                                       feature of long COVID
+
+
+          Kirsten Baillie1,*, Helen E Davies2,*, Samuel B K Keat1,*, Kristin Ladell1, Kelly L
+    Miners1, Samantha A Jones2, Ermioni Mellou1, Erik J M Toonen3, David A Price1,4,§, B
+                                         Paul Morgan1,4,§,†, Wioleta M Zelek1,4,§
+
+
+   1
+       Division of Infection and Immunity, Cardiff University School of Medicine, University
+   Hospital of Wales, Heath Park, Cardiff CF14 4XN, UK
+
+
+   2
+       Department of Respiratory Medicine, University Hospital of Wales, Llandough, Penarth
+   CF64 2XX, UK
+
+
+   3
+       R&D Department, Hycult Biotechnology, Frontstraat 2A, 5405 PB, Uden, The Netherlands
+
+
+   4
+       Systems Immunity Research Institute, Cardiff University School of Medicine, University
+   Hospital of Wales, Heath Park, Cardiff CF14 4XN, UK
+
+
+   *Joint first authors: bailliekl@cardiff.ac.uk, helen.davies30@wales.nhs.uk,
+   keats@cardiff.ac.uk
+
+
+   §
+       Joint senior and corresponding authors: priced6@cardiff.ac.uk, morganbp@cardiff.ac.uk,
+   zelekw@cardiff.ac.uk
+
+
+   †
+       Lead contact: morganbp@cardiff.ac.uk
+
+
+
+
+    NOTE: This preprint reports new research that has not been certified by peer review and should not be used to guide clinical practice.
+
+
+
+
+                                                                                                                                         1
+
+
+[EXTRACTED PDF PAGE 2]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   ABSTRACT
+   Background: Long COVID encompasses a heterogeneous set of ongoing symptoms that affect
+   many individuals after recovery from infection with severe acute respiratory syndrome
+   coronavirus 2 (SARS-CoV-2). The underlying biological mechanisms nonetheless remain
+   obscure, precluding accurate diagnosis and effective intervention. Complement dysregulation
+   is a hallmark of acute COVID-19 but has not been investigated as a potential determinant of
+   long COVID.
+   Methods: We quantified a series of complement proteins, including markers of activation and
+   regulation, in plasma samples from healthy convalescent individuals with a confirmed history
+   of infection with SARS-CoV-2 and age/ethnicity/gender/infection/vaccine-matched patients
+   with long COVID.
+   Findings: Markers of classical (C1s-C1INH complex), alternative (Ba, iC3b), and terminal
+   pathway (C5a, TCC) activation were significantly elevated in patients with long COVID. These
+   markers in combination had a receiver operating characteristic predictive power of 0.794. Other
+   complement proteins and regulators were also quantitatively different between healthy
+   convalescent individuals and patients with long COVID. Generalized linear modeling further
+   revealed that a clinically tractable combination of just four of these markers, namely the
+   activation fragments iC3b, TCC, Ba, and C5a, had a predictive power of 0.785.
+   Conclusions: These findings suggest that complement biomarkers could facilitate the
+   diagnosis of long COVID and further suggest that currently available inhibitors of complement
+   activation could be used to treat long COVID.
+   Funding: This work was funded by the National Institute for Health Research (COV-LT2-
+   0041), the PolyBio Research Foundation, and the UK Dementia Research Institute.
+
+
+
+
+                                                                                                                                2
+
+
+[EXTRACTED PDF PAGE 3]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   INTRODUCTION
+   The severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) pandemic left a legacy
+   of chronic illness in a large proportion of survivors of acute coronavirus disease 19 (COVID-
+   19). Encapsulated under the umbrella term “post-acute sequelae of SARS-CoV-2”, the
+   presence of new or ongoing symptoms more than 12 weeks after the acute infection is most
+   commonly known as long COVID.1–3 The spectrum of disease is extensive and variable.
+   Common symptoms include cognitive blunting, also called “brain fog”, chest pain, dyspnoea,
+   fatigue, and sensory dysregulation, which often have a substantial impact on daily activities
+   and quality of life, akin to myalgic encephalomyelitis/chronic fatigue syndrome.4 A recent
+   systematic review concluded that 45% of individuals experience diverse and unresolved
+   symptoms 4 months after infection with SARS-CoV-2, irrespective of initial disease severity.5
+   Chronic        disease       is    also     common.          For     example,         a    recent      national       survey
+   (https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/conditionsand
+   diseases/articles/coronaviruscovid19latestinsights/infections#long-covid)                              found      that     1.9
+   million people (2.9% of the population) reported symptoms compatible with long COVID in
+   the UK, with an estimated 41% of affected individuals experiencing ongoing ill health for at
+   least 2 years as of March 2023.
+
+
+   Despite the profound burden of suffering and socioeconomic consequences of long COVID, it
+   remains unclear how chronic illness develops and persists after infection with SARS-CoV-2.
+   Several mechanisms have been proposed to account for the pathogenesis of long COVID,
+   including viral persistence, endothelial dysfunction, coagulation defects, and immune
+   dysregulation.6 Persistent inflammation, signposted by elevated blood concentrations of C-
+   reactive protein and proinflammatory cytokines, has also been reported in people with long
+   COVID.7,8 The underlying causes of this inflammatory process nonetheless remain obscure.
+   Dysregulation of the complement cascade has been implicated as a driver of inflammation in
+   many diseases, including acute COVID-19.9–12 Indeed, the complement system is markedly
+   dysregulated in severe acute COVID-19, and biomarkers spanning all activation pathways
+   predict disease outcome.10,13–17 On the basis of these observations, we hypothesized that
+   complement dysregulation could play a key role in the pathogenesis of long COVID.
+
+
+   To evaluate this hypothesis, we conducted an extensive analysis of the complement system in
+   plasma samples obtained from a large cohort of age/ethnicity/gender/infection/vaccine-
+   matched healthy convalescent individuals and non-hospitalized patients with long COVID.
+
+
+                                                                                                                                3
+
+
+[EXTRACTED PDF PAGE 4]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   Activation products demarcating the classical, alternative, and terminal complement pathways
+   were significantly elevated in patients with long COVID relative to healthy convalescent
+   individuals after recovery from infection with SARS-CoV-2. Plasma concentrations of some
+   complement components and regulators also differed significantly between healthy
+   convalescent individuals and patients with long COVID. Moreover, various combinations of
+   these analytes, including minimal panels with clinical applicability, were highly predictive of
+   disease. These findings implicate complement dysregulation as a driver of inflammation and
+   provide a novel set of biomarkers that could aid the diagnosis and guide the treatment of long
+   COVID.
+
+
+
+
+                                                                                                                                4
+
+
+[EXTRACTED PDF PAGE 5]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   RESULTS
+
+
+   Complement activation products are elevated in patients with long COVID
+   The role of complement dysregulation as a potential determinant of long COVID
+   symptomatology has not been investigated previously. To address this knowledge gap, we first
+   quantified six markers of complement activation, including classical, lectin, alternative, and
+   terminal pathway products, in plasma samples obtained from healthy convalescent individuals
+   (controls, n = 79) and patients with long COVID (cases, n = 166). All participants had a clearly
+   defined episode of acute COVID-19 confirmed via molecular evidence of infection with
+   SARS-CoV-2. Groups were matched for age (cases, median = 47 years; controls, median = 45
+   years), ethnicity (cases, white = 88.0%; controls, white = 84.8%), gender (cases, female =
+   76.5%; controls, female = 78.5%), infection wave (cases, 54.8% infected more than 2 years
+   before sample acquisition; controls, 46.8% infected more than 2 years before sample
+   acquisition), and vaccination status (cases, median number of vaccinations before infection =
+   2; controls, median number of vaccinations before infection = 3), a parameter known to
+   mitigate the risk of long COVID.18 Of note, obesity (BMI > 30) was significantly more
+   common in cases versus controls (48.8% versus 34.6%, respectively; p = 0.042), and although
+   employment status was comparable between groups pre-acute COVID-19, only 43.6% of cases
+   remained in full-time work post-acute COVID-19 compared with 89.1% pre-acute COVID-19
+   (p < 0.00001). Cohort demographics, symptomatology, and other key features are summarized
+   in Supplementary Table 1.
+
+
+   The C1s-C1INH complex, a product of classical pathway activation, was significantly elevated
+   in cases versus controls (1.25 versus 1.09 µg/ml, respectively, p = 0.0089), whereas no such
+   differences were observed for the mannose-associated serine protease 1 (MASP1)-C1INH
+   complex, generated during lectin pathway activation (65.0 versus 56.8 ng/ml, respectively, p =
+   0.15) (Figure 1A, B). The fragments iC3b and Ba, which indicate alternative pathway
+   activation, were also significantly elevated in cases versus controls (iC3b, 20.7 versus 14.4
+   µg/ml, respectively, p < 0.0001; Ba, 0.39 versus 0.22 µg/ml, respectively, p < 0.001) (Figure
+   1 C, D). In addition, C5a and the terminal complement complex (TCC), which demarcate
+   terminal pathway activation, were both significantly elevated in cases versus controls, with the
+   latter demonstrating a substantial increase (C5a, 7.45 versus 5.09 ng/ml, respectively, p < 0.02;
+   TCC, 5.56 versus 3.55 µg/ml, respectively, p < 0.0001) (Figure 1E, F). Assay details are
+   provided in Supplementary Table 2, and the results are summarized in Table 1.
+
+
+                                                                                                                                5
+
+
+[EXTRACTED PDF PAGE 6]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+                                                                                                                                                                                    Figure 1
+          A                                                       C                                                          E
+                                                 C1s-C1INH                                                  iC3b                                                                          C5a
+
+
+                                         4                                                     80           ****                                                             50
+                                                                                                                                                                                           *
+          Plasma concentration μg/ml
+
+
+
+
+                                                                  Plasma concentration μg/ml
+
+
+
+
+                                                                                                                          Plasma concentration ng/ml
+                                                     **
+                                                                                                                                                                             40
+                                         3                                                     60
+                                                                                                                                                                             30
+                                         2                                                     40
+                                                                                                                                                                             20
+                                         1                                                     20
+                                                                                                                                                                             10
+
+                                         0                                                      0                                                                             0
+                                             Long COVID Control                                      Long COVID Control                                                           Long COVID Control
+
+          B                                                       D                                                          F
+                                               MASP1-C1INH                                                   Ba                                                                          TCC
+
+                                                                                                                                                                                         ****
+                                       300                                                     2.5           ***                                                             20
+                                                                  Plasma concentration μg/ml
+
+
+
+
+                                                                                                                                                Plasma concentration μg/ml
+          Plasma concentration μg/ml
+
+
+
+
+                                                                                               2.0
+                                                                                                                                                                             15
+                                       200
+                                                                                               1.5
+                                                                                                                                                                             10
+                                                                                               1.0
+                                       100
+                                                                                                                                                                              5
+                                                                                               0.5
+
+                                         0                                                     0.0                                                                            0
+                                             Long COVID Control                                      Long COVID Control                                                           Long COVID Control
+
+
+
+
+   Figure 1. Plasma concentrations of complement activation products in healthy convalescent
+   individuals and patients with long COVID. (A–F) Dot plots showing plasma concentrations of
+   C1s-C1INH (A), MASP1-C1INH (B), iC3b (C), Ba (D), C5a (E), and TCC (F) in healthy
+   convalescent individuals (n = 79) and patients with long COVID (n = 166). Horizontal bars
+   represent mean values. *p < 0.05, **p < 0.01, ***p < 0.001, ****p < 0.0001 (unpaired t-test).
+
+
+   Complement components and regulators are altered in patients with long COVID
+   To extend these findings, we quantified a series of complement components and regulators in
+   the same samples, again comparing healthy convalescent individuals (controls, n = 79) and
+   patients with long COVID (cases, n = 166). C1q, the trigger for classical pathway activation,
+   was significantly lower in cases versus controls (109.2 versus 130 µg/ml, respectively, p <
+   0.05), likely reflecting consumption (Figure 2A). In contrast, C3, C5, and C9 were all
+   significantly elevated in cases versus controls (C3, 0.89 versus 0.83 mg/ml, respectively, p <
+   0.01; C5, 198.4 versus 174.5 µg/ml, respectively, p < 0.005; C9, 92.5 versus 83.2 µg/ml,
+   respectively, p < 0.01) (Figure 2 D–F). All three of these proteins are positive acute phase
+
+
+                                                                                                                                                                                                       6
+
+
+[EXTRACTED PDF PAGE 7]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   reactants, likely explaining the increased concentrations in patients with long COVID. Levels
+   of C4 and factor B (FB) were also higher in cases versus controls, albeit not significantly
+   (Figure 2 B, C). Assay details are provided in Supplementary Table 2, and a data summary
+   is provided in Table 1.
+
+
+   Table 1. Complement biomarker concentrations in healthy convalescent individuals and
+   patients with long COVID.
+
+
+                                  Units           Controls                  Cases                     P value
+     Activation products
+     C1s-C1INH                    µg/ml           1.088                     1.255                     0.0089
+     MASP1-C1INH                  ng/ml           56.75                     65.03                     0.154
+     Ba                           µg/ml           0.2172                    0.3871                    0.0007
+     iC3b                         µg/ml           14.36                     20.72                     <0.0001
+     C5a                          ng/ml           5.090                     7.454                     0.0135
+     TCC                          µg/ml           3.551                     5.559                     <0.0001
+     Components
+     C1q                          µg/ml           130                       109.2                     0.0312
+     C4                           µg/ml           511.8                     477.8                     0.1341
+     C3                           µg/ml           830.2                     893.3                     0.0102
+     FB                           µg/ml           279.7                     268.7                     0.5314
+     C5                           µg/ml           174.5                     198.4                     0.0037
+     C9                           µg/ml           83.2                      92.52                     0.0103
+     Regulators
+     C1INH                        µg/ml           100.9                     113.7                     0.0011
+     FH                           µg/ml           232.3                     263.4                     0.079
+     FHR125                       µg/ml           101.7                     113.9                     0.2866
+     FHR4                         µg/ml           3.879                     3.883                     0.9824
+     sCR1                         ng/ml           6.759                     6.436                     0.2141
+     Properdin                    µg/ml           2.994                     3.878                     <0.0001
+     FD                           µg/ml           0.6977                    0.922                     <0.0001
+     FI                           µg/ml           54.17                     56.53                     0.2468
+     Clusterin                    µg/ml           130.6                     145.6                     0.043
+
+   Mean values are shown. All units in µg/ml, except for MASP1-C1INH, C5a, and sCR1 (all ng/ml). P
+   values were calculated using an unpaired t-test. Significant differences are highlighted in bold font.
+   C1INH, C1 inhibitor; MASP1, mannose-associated serine protease 1; TCC, terminal complement
+   complex; FB, factor B; FH, factor H; FHR125, FH-related proteins 1, 2, and 5; FHR4, FH-related protein
+   4; sCR1, soluble complement receptor 1; FD, factor D; FI, factor I.
+
+
+   Most of the complement regulators selected for measurement were also significantly elevated
+   in cases versus controls, including C1INH, the key regulator of classical and lectin pathway
+   activation (113.7 versus 100.9 µg/ml, respectively, p < 0.001) (Figure 3A), factor D (FD),
+   factor H (FH), and properdin, which are involved in regulation of alternative pathway
+   activation (FD, 0.92 versus 0.70 µg/ml, respectively, p < 0.0001; FH, 263.4 versus 232.3 µg/ml,
+
+
+
+                                                                                                                                7
+
+
+[EXTRACTED PDF PAGE 8]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   respectively, p < 0.01; properdin, 3.88 versus 2.99 µg/ml, respectively, p < 0.0001) (Figure 3
+   B–D), and clusterin, a regulator of the terminal pathway (145.6 versus 130.6 µg/ml,
+   respectively, p < 0.05) (Figure 3E). Plasma levels of the key alternative pathway regulator
+   factor I (FI), the soluble form of complement receptor 1 (sCR1), and the FH-related (FHR)
+   proteins (FHR4 and FHR125) were not significantly different between healthy convalescent
+   individuals and patients with long COVID (Figure 3F, Supplementary Figure 1 A–C). Of
+   note, there were also no differences in plasma haemolytic activity or anti-SARS-CoV-2 spike
+   protein receptor-binding domain (RBD) antibody titers between healthy convalescent
+   individuals and patients with long COVID (Supplementary Figure 1 D, E). Assay details are
+   provided in Supplementary Table 2, and a data summary is provided in Table 1.
+
+
+
+                                                                                                                                                              Figure 2
+             A                                                    C                                                        E
+                                                     C1q                                                      C4                                                      C9
+
+
+                                       300            *                                        1500                                                     200
+                                                                                                                                                                       *
+         Plasma concentration μg/ml
+
+
+
+
+                                                                  Plasma concentration μg/ml
+
+
+
+
+                                                                                                                           Plasma concentration μg/ml
+
+                                                                                                                                                        150
+                                       200                                                     1000
+
+                                                                                                                                                        100
+
+                                       100                                                      500
+                                                                                                                                                        50
+
+
+                                         0                                                        0                                                      0
+                                             Long COVID Control                                       Long COVID Control                                      Long COVID Control
+
+             B                                    Factor B
+                                                                  D                                           C3
+                                                                                                                           F                                          C5
+
+
+                                      1000                                                     2000            *                                        500
+                                                                                                                                                                      **
+         Plasma concentration μg/ml
+
+
+
+
+                                                                  Plasma concentration μg/ml
+
+
+
+
+                                                                                                                           Plasma concentration μg/ml
+
+
+
+
+                                      800                                                                                                               400
+                                                                                               1500
+                                      600                                                                                                               300
+                                                                                               1000
+                                      400                                                                                                               200
+                                                                                                500
+                                      200                                                                                                               100
+
+                                        0                                                         0                                                      0
+                                             Long COVID Control                                       Long COVID Control                                      Long COVID Control
+
+
+
+
+   Figure 2. Plasma concentrations of complement components in healthy convalescent
+   individuals and patients with long COVID. (A–F) Dot plots showing plasma concentrations
+   of C1q (A), factor B (B), C4 (C), C3 (D), C9 (E), and C5 (F) in healthy convalescent
+   individuals (n = 78–79) and patients with long COVID (n = 166). Horizontal bars represent
+   mean values. *p < 0.05, **p < 0.01 (unpaired t-test).
+
+
+                                                                                                                                                                                   8
+
+
+[EXTRACTED PDF PAGE 9]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+                                                                                                                                                            Figure 3
+            A                                     C1INH
+                                                                 C                                       Factor H
+                                                                                                                         E                                       Clusterin
+
+                                                                                                            **
+                                      250                                                     600                                                     400            *
+                                                     **
+         Plasma concentration μg/ml
+
+
+
+
+                                                                 Plasma concentration μg/ml
+
+
+
+
+                                                                                                                         Plasma concentration μg/ml
+                                      200
+                                                                                                                                                      300
+                                                                                              400
+                                      150
+                                                                                                                                                      200
+                                      100
+                                                                                              200
+                                                                                                                                                      100
+                                       50
+
+                                        0                                                      0                                                       0
+                                            Long COVID Control                                      Long COVID Control                                      Long COVID Control
+
+            B                                                    D                                                       F
+                                                 Factor D                                                Properdin                                                Factor I
+
+                                                   ****
+                                       4                                                      15                                                      150
+                                                                                                           ****
+         Plasma concentration μg/ml
+
+
+
+
+                                                                 Plasma concentration μg/ml
+
+
+
+
+                                                                                                                         Plasma concentration μg/ml
+                                       3
+                                                                                              10                                                      100
+
+                                       2
+
+                                                                                               5                                                      50
+                                       1
+
+
+                                       0                                                       0                                                       0
+                                            Long COVID Control                                      Long COVID Control                                      Long COVID Control
+
+
+
+
+   Figure 3. Plasma concentrations of complement regulators in healthy convalescent
+   individuals and patients with long COVID. (A–F) Dot plots showing plasma concentrations
+   of C1INH (A), factor D (B), factor H (C), properdin (D), clusterin (E), and factor I (F) in
+   healthy convalescent individuals (n = 78–79) and patients with long COVID (n = 166).
+   Horizontal bars represent mean values. *p < 0.05, **p < 0.01, ****p < 0.0001 (unpaired t-test).
+
+
+   Complement biomarker sets identify patients with long COVID
+   Plasma concentration distributions for each complement protein measured in this study (n =
+   21) are shown for cases and controls as density plots in Figure 4A and as scatter plots versus
+   age in Figure 4B. The associated statistics are shown in Supplementary Table 3. Pearson
+   correlograms are shown in Figure 5. In receiver operating characteristic (ROC) analyses using
+   multiple generalized linear models (GLMs), 9/21 complement proteins measured in our panels
+   showed good predictive power (area under the curve [AUC] > 0.6), including three activation
+   products (ranked iC3b, TCC, Ba) and six other markers (ranked C1INH, FD, C3, properdin,
+
+
+
+
+                                                                                                                                                                                 9
+
+
+[EXTRACTED PDF PAGE 10]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   C9, FH) (Figure 6A, B). The most predictive single marker was C1INH, with an AUC of 0.746
+   (Figure 6B).
+
+
+
+     A                                         Ba µg/ml                                                        C1INH µg/ml                                                          C1q µg/ml
+                                                                                                                                                                                                                                       B                        Ba µg/ml
+                                                                                                                                                                                                                                                                                     200
+                                                                                                                                                                                                                                                                                                C1INH µg/ml                     C1q µg/ml
+                                                                                                                                                                                                                                                                                                                                                  Figure 4
+                        4                                                                                                                                                                                                                        2.0
+                                                                                         0.010
+                                                                                                                                                                                                                                                 1.5                                                                 200
+                        3                                                                                                                                 0.004                                                                                                                      150
+                        2                                                                                                                                                                                                                        1.0
+                                                                                         0.005                                                            0.002                                                                                                                      100                             100
+                        1                                                                                                                                                                                                                        0.5
+                        0                                                                0.000                                                            0.000                                                                                  0.0                                  50                               0
+                             0.0         0.5          1.0          1.5          2.0                 50         100               150               200            0                 100                 200                                            20      40     60       80          20    40     60     80          20   40    60     80
+                                    C1s-C1INH ng/ml                                                                 C3 µg/ml                                                        C4 µg/ml                                                                C1s-C1INH ng/ml                       C3 µg/ml                       C4 µg/ml
+                                                                                         0.003                                                            0.003                                                                             3000                                    1750                            1200
+                    9e-04                                                                                                                                                                                                                                                           1500
+                                                                                                                                                                                                                                            2000                                                                     900
+                    6e-04
+                                                                                         0.002                                                            0.002                                                                                                                     1250
+                                                                                                                                                                                                                                                                                    1000                             600
+                    3e-04
+                                                                                         0.001                                                            0.001                                                                             1000                                     750                             300
+                    0e+00                                                                0.000                                                            0.000                                                                                                                      500
+                                          1000               2000                3000                500   750      1000    1250        1500       1750               300             600              900     1200                                    20      40     60       80          20    40     60     80          20   40    60     80
+                                               C5 µg/ml                                                          C5a ng/ml                                                          C9 µg/ml                                                                   C5 µg/ml                          C5a ng/ml                       C9 µg/ml
+                                                                                             0.20                                                                                                                                                                                     40
+                    0.0075                                                                                                                                0.015                                                                                 400                                                                  150
+                                                                                             0.15                                                                                                                                                                                     30
+                    0.0050                                                                                                                                0.010                                                                                 300
+                                                                                             0.10                                                                                                                                                                                     20                             100
+                                                                                                                                                                                                                                                200
+                    0.0025                                                                   0.05
+                                                                                                                                                          0.005                                                                                                                       10                              50
+                                                                                                                                                                                                                                                100
+                    0.0000                                                                   0.00                                                         0.000                                                                                                                        0
+                                   100         200           300          400                        0      10         20          30              40                  50                 100            150                                           20      40     60       80          20    40     60     80          20   40    60     80
+                                         Clusterin µg/ml                                                            FB µg/ml                                                        FD µg/ml                                                                 Clusterin µg/ml                      FB µg/ml                       FD µg/ml
+                                                                                         0.005                                                              1.5                                                                                                                      800
+                                                                                                                                                                                                                                                300                                                                    3                          Phenotype
+                                                                                                                                                                                                                      Phenotype                                                      600
+      Density
+
+
+
+
+                     0.015                                                               0.004
+          Density
+
+
+
+
+                                                                                                                                                                                                                                       Level
+                                                                                                                                                                                                                                        Level
+                                                                                                                                                            1.0
+                     0.010
+                                                                                         0.003                                                                                                                                                  200                                  400                               2                              Control
+                                                                                                                                                                                                                                                                                                                                                     Control
+                                                                                         0.002
+                                                                                                                                                                                                                         Control
+                                                                                                                                                                                                                         Control
+                     0.005
+                                                                                         0.001
+                                                                                                                                                            0.5
+                                                                                                                                                                                                                         Long  COVID
+                                                                                                                                                                                                                         Long COVID             100                                  200                               1                              Long
+                                                                                                                                                                                                                                                                                                                                                     Long  COVID
+                                                                                                                                                                                                                                                                                                                                                          COVID
+                     0.000                                                               0.000                                                              0.0
+                                          100               200            300                             200        400              600         800                      1               2            3                                             20      40     60       80          20    40     60     80          20   40    60     80
+                                               FH µg/ml                                                    FHR125 µg/ml                                                         FHR4 µg/ml                                                                     FH µg/ml                         FHR125 µg/ml                    FHR4 µg/ml
+
+                                                                                         0.006
+                                                                                                                                                                                                                                                500                                  400                             7.5
+                     0.004                                                                                                                                  0.2
+                                                                                                                                                                                                                                                400                                  300
+                                                                                         0.004                                                                                                                                                  300                                  200                             5.0
+                     0.002                                                                                                                                  0.1
+                                                                                                                                                                                                                                                200                                  100
+                                                                                         0.002
+                                                                                                                                                                                                                                                100                                                                  2.5
+                     0.000                                                               0.000                                                              0.0                                                                                                                        0
+                                   100        200     300         400     500                        0     100       200         300         400                       2.5                 5.0           7.5                                           20      40     60       80          20    40     60     80          20   40    60     80
+                                                FI µg/ml                                                         iC3b µg/ml                                           MASP1-C1INH ng/ml                                                                         FI µg/ml                         iC3b µg/ml                MASP1-C1INH ng/ml
+                      0.03
+                                                                                             0.08
+                                                                                                                                                                                                                                                100                                                                  250
+                                                                                             0.06
+                                                                                                                                                                                                                                                                                      60                             200
+                                                                                                                                                          0.010
+                                                                                                                                                                                                                                                 80
+                      0.02                                                                                                                                                                                                                                                            40                             150
+                                                                                             0.04
+                                                                                                                                                          0.005
+                                                                                                                                                                                                                                                 60                                                                  100
+                      0.01                                                                   0.02                                                                                                                                                40                                   20                              50
+                      0.00                                                                   0.00                                                         0.000                                                                                                                        0                               0
+                                         40           60            80           100                0          20           40               60                   0     50           100         150     200   250                                     20      40     60       80          20    40     60     80          20   40    60     80
+                                     Properdin µg/ml                                                           sCR1 ng/ml                                                       TCC µg/ml                                                                   Properdin µg/ml                      sCR1 ng/ml                     TCC µg/ml
+                                                                                              0.3                                                                                                                                               12.5
+                                                                                                                                                           0.20
+                       0.4
+                                                                                                                                                                                                                                                10.0                                  15                              15
+                                                                                                                                                           0.15
+                                                                                              0.2
+                                                                                                                                                                                                                                                 7.5                                                                  10
+                                                                                                                                                           0.10                                                                                                                       10
+                       0.2                                                                                                                                                                                                                       5.0
+                                                                                              0.1
+                                                                                                                                                                                                                                                                                       5                               5
+                                                                                                                                                           0.05
+                                                                                                                                                                                                                                                 2.5
+                       0.0                                                                    0.0                                                          0.00                                                                                                                                                        0
+                                    2.5         5.0          7.5         10.0         12.5                 5          10               15                         0             5           10           15                                            20      40     60       80          20    40     60     80          20   40    60     80
+                                                                                                                    Level
+                                                                                                                     Level                                                                                                                                                                            Age
+                                                                                                                                                                                                                                                                                                      Age
+
+
+
+
+   Figure 4. Plasma concentration distributions for complement proteins in healthy
+   convalescent individuals and patients with long COVID. (A) Density plots showing the
+   plasma concentration distribution for each complement analyte (n = 21) in healthy convalescent
+   individuals (green, n = 78–79) and patients with long COVID (red, n = 166). (B) Scatter plots
+   showing the plasma concentration distribution for each complement analyte (n = 21) versus
+   age at inclusion in healthy convalescent individuals (green, n = 78–79) and patients with long
+   COVID (red, n = 166).
+
+
+   The impact of combining the most predictive biomarkers was then tested in ROC analyses via
+   stepAIC model selection. The best model contained TCC, Ba, C1q, C4, C5, C1INH, FD, and
+   properdin, with an overall AUC of 0.825 and an Akaike Information Criterion (AIC) of 141.85
+   (Figure 6C). Sequential regressive steps from the best stepAIC method did not significantly
+   improve either the AUCs or the AICs. In a second analysis focused on activation markers, the
+   combination of iC3b, TCC, Ba, and C5a increased the AUC (0.729 to 0.785) relative to iC3b
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                10
+
+
+[EXTRACTED PDF PAGE 11]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   alone (Figure 6D). Inclusion of the other two activation markers, C1s-C1INH and MASP1-
+   C1INH, had no significant impact on the AUC (Figure 6D). Forest plots are shown in
+   Supplementary Figure 2, and details of all ROC-AUC analyses are provided in
+   Supplementary Tables 4–8.
+
+
+
+      Figure 5
+
+
+
+
+                                                                                                                                                                                                   MASP1-C1INH
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                      MASP1-C1INH
+                                                                                                                                                                                       C1s-C1INH
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                          C1s-C1INH
+          A                                                                                                                                                                                                                                                   B
+                                                                                                                                                        Properdin
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                           Properdin
+                                                                                                                                       Clusterin
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                          Clusterin
+                                                                                                                         FHR125
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                            FHR125
+                                                                                                    C1INH
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                       C1INH
+                                                                                                                  FHR4
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                     FHR4
+                                                                                                                                                                                sCR1
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                   sCR1
+                          iC3b
+
+                                  TCC
+
+
+
+
+                                                                                                                                                                                                                                                                              iC3b
+
+                                                                                                                                                                                                                                                                                      TCC
+                                                    C1q
+
+
+
+
+                                                                                                                                                                                                                  C5a
+
+
+
+
+                                                                                                                                                                                                                                                                                                        C1q
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                     C5a
+                                                                                                            FH
+
+
+
+
+                                                                                                                                                   FD
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                               FH
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                      FD
+                                                                 C3
+
+                                                                       C4
+
+                                                                                   C5
+
+                                                                                          C9
+
+
+
+
+                                                                                                                                                                         FB
+
+
+
+
+                                                                                                                                                                                                                                                                                                                    C3
+
+                                                                                                                                                                                                                                                                                                                           C4
+
+                                                                                                                                                                                                                                                                                                                                      C5
+
+                                                                                                                                                                                                                                                                                                                                             C9
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                            FB
+                                         Ba
+
+
+
+
+                                                                                                                                                                                                                                                                                            Ba
+                                                                                                                                  FI
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                     FI
+                                                                                                                                                                                                                                                   1                                                                                                                                                                                                                                                  1
+              iC3b                                                                                                                                                                                                                                                iC3b
+
+              TCC                                                                                                                                                                                                                                                 TCC
+                                                                                                                                                                                                                                                  0.8                                                                                                                                                                                                                                                0.8
+                Ba                                                                                                                                                                                                                                                  Ba
+
+              C1q                                                                                                                                                                                                                                                 C1q
+                                                                                                                                                                                                                                                  0.6                                                                                                                                                                                                                                                0.6
+                C3                                                                                                                                                                                                                                                  C3
+
+                C4                                                                                                                                                                                                                                                  C4
+
+                C5                                                                                                                                                                                                                                0.4               C5                                                                                                                                                                                                                               0.4
+
+
+                C9                                                                                                                                                                                                                                                  C9
+
+           C1INH                                                                                                                                                                                                                                  0.2          C1INH                                                                                                                                                                                                                                 0.2
+
+                FH                                                                                                                                                                                                                                                  FH
+
+            FHR4                                                                                                                                                                                                                                   0            FHR4                                                                                                                                                                                                                                  0
+
+         FHR125                                                                                                                                                                                                                                              FHR125
+
+                  FI                                                                                                                                                                                                                              -0.2               FI                                                                                                                                                                                                                              -0.2
+
+         Clusterin                                                                                                                                                                                                                                           Clusterin
+
+                FD                                                                                                                                                                                                                                -0.4
+                                                                                                                                                                                                                                                                    FD                                                                                                                                                                                                                               -0.4
+
+        Properdin                                                                                                                                                                                                                                           Properdin
+
+                FB                                                                                                                                                                                                                                                  FB
+                                                                                                                                                                                                                                                  -0.6                                                                                                                                                                                                                                               -0.6
+            sCR1                                                                                                                                                                                                                                                sCR1
+
+       C1s-C1INH                                                                                                                                                                                                                                           C1s-C1INH
+                                                                                                                                                                                                                                                  -0.8                                                                                                                                                                                                                                               -0.8
+     MASP1-C1INH                                                                                                                                                                                                                                         MASP1-C1INH
+
+              C5a                                                                                                                                                                                                                                                 C5a
+                                                                                                                                                                                                                                                  -1                                                                                                                                                                                                                                                 -1
+                                                                                                                                                                                                                             MASP1-C1INH
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                MASP1-C1INH
+          C                                                                        D                                                                E                                                                                                         F                                                                        G                                                               H
+                                                                                                                                                                                                                 C1s-C1INH
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    C1s-C1INH
+                                                          Properdin
+
+
+
+
+                                                                                                                                                                                                                                                                                                              Properdin
+                                        Clusterin
+
+
+
+
+                                                                                                                                                                                                                                                                                            Clusterin
+                          C1INH
+
+
+
+
+                                                                                                                                                                                                                                                                              C1INH
+                                                                                                                                                                         iC3b
+
+
+                                                                                                                                                                                 TCC
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                            iC3b
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                    TCC
+                                                                                                                                                                                                   C5a
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                      C5a
+                                                                                              C1q
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                 C1q
+                                                                                                                                                                                        Ba
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                           Ba
+                                  FH
+
+
+
+
+                                                    FD
+
+
+
+
+                                                                                                                                                                                                                                                                                      FH
+
+
+
+
+                                                                                                                                                                                                                                                                                                        FD
+                                                                                                       C3
+
+
+
+                                                                                                             C5
+
+
+
+                                                                                                                   C9
+
+
+
+                                                                                                                           C4
+
+
+
+                                                                                                                                  FB
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                          C3
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                C5
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                       C9
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                              C4
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                     FB
+                                                                      FI
+
+
+
+
+                                                                                                                                                                                                                                                                                                                          FI
+
+
+
+
+                                                                             1                                                           1                                                                                                  1                                                                                    1                                                          1                                                                                                  1
+
+                C1INH                                                       0.8
+                                                                                        C1q                                             0.8                   iC3b                                                                         0.8
+                                                                                                                                                                                                                                                                    C1INH                                                       0.8
+                                                                                                                                                                                                                                                                                                                                           C1q                                             0.8                   iC3b                                                                         0.8
+
+                                                                            0.6                                                         0.6                                                                                                0.6                                                                                  0.6                                                        0.6                                                                                                0.6
+                    FH                                                                  C3                                                                    TCC                                                                                                       FH                                                                 C3                                                                    TCC
+                                                                            0.4                                                         0.4                                                                                                0.4                                                                                  0.4                                                        0.4                                                                                                0.4
+
+
+              Clusterin                                                     0.2         C5                                              0.2
+                                                                                                                                                                    Ba                                                                     0.2                    Clusterin                                                     0.2        C5                                              0.2
+                                                                                                                                                                                                                                                                                                                                                                                                                       Ba                                                                     0.2
+
+                                                                             0                                                           0                                                                                                  0                                                                                    0                                                          0                                                                                                  0
+
+                    FD                                                      -0.2
+                                                                                        C9                                             -0.2
+                                                                                                                                                               C5a                                                                         -0.2                         FD                                                      -0.2
+                                                                                                                                                                                                                                                                                                                                           C9                                              -0.2
+                                                                                                                                                                                                                                                                                                                                                                                                                  C5a                                                                         -0.2
+
+                                                                            -0.4                                                       -0.4                                                                                                -0.4                                                                                 -0.4                                                       -0.4                                                                                               -0.4
+              Properdin                                                                 C4                                                           C1s-C1INH                                                                                                    Properdin                                                                C4                                                           C1s-C1INH
+                                                                            -0.6                                                       -0.6                                                                                                -0.6                                                                                 -0.6                                                       -0.6                                                                                               -0.6
+
+
+                     FI                                                     -0.8        FB                                             -0.8        MASP1-C1INH                                                                             -0.8                          FI                                                     -0.8       FB                                              -0.8       MASP1-C1INH                                                                             -0.8
+
+                                                                            -1                                                           -1                                                                                                -1                                                                                   -1                                                          -1                                                                                                -1
+
+
+
+
+   Figure 5. Complement analyte correlograms for healthy convalescent individuals and
+   patients with long COVID. (A–H) Correlograms are shown for all complement analytes
+   measured in plasma samples from healthy convalescent individuals (A) and patients with long
+   COVID (B) and separately by group for complement regulatory proteins (C and F,
+   respectively), complement components (D and G, respectively), and complement activation
+   products (E and H, respectively). The size of each circle indicates the strength of the
+   correlation, and colors show the intensity of direct (dark blue) or inverse (dark red) correlations,
+   each measured using the Pearson correlation coefficient (r).
+
+
+   We then conducted a principal component analysis (PCA) (Supplementary Figure 3A).
+   Visualization of individual sample contributions to the first two principal components (PCs)
+   revealed considerable overlap between healthy convalescent individuals and patients with long
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      11
+
+
+[EXTRACTED PDF PAGE 12]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   COVID (Supplementary Figure 3B). The first two principal components (PCs) explained a
+   total of 35% of the total variance (20.2% for PC1, 14.8% for PC2) (Supplementary Figure
+   3C). C3 made the greatest contribution to PC1 (17.27%), followed by C9 (12.7%) and C5
+   (11.21%) (Supplementary Figure 3D), whereas Ba made the greatest contribution to PC2
+   (9.74%), followed by C1INH (9.05%) and FHR-125 (9.03%) (Supplementary Figure 3E).
+
+
+
+                                                                                                                                                                                                                             Figure 6
+                         A                                                                                                              B
+                                               1.0
+
+
+
+
+                                                                                                                                                         1.0
+                                               0.8
+
+
+
+
+                                                                                                                                                         0.8
+                               positive rate
+
+
+
+
+                                                                                                                                             positive rate
+                           True Positive Rate
+
+
+
+
+                                                                                                                                         True Positive Rate
+                                               0.6
+
+
+
+
+                                                                                                                                                         0.6
+                                                                                                  AUC: 0.728 (0.604–0.850)              iC3b                                                  AUC: 0.729 (0.600–0.848)          iC3b
+                                                                                                  AUC: 0.683 (0.547–0.814)              TCC                                                   AUC: 0.689 (0.557–0.820)          TCC
+                                                                                                  AUC: 0.678 (0.535–0.792)              Ba                                                    AUC: 0.653 (0.520–0.776)          Ba
+                                                                                                  AUC: 0.663 (0.513–0.788)              C3                                                    AUC: 0.669 (0.520–0.791)          C3
+                                               0.4
+
+
+
+
+                                                                                                                                                         0.4
+                                                                                                                                        True
+                          True
+
+
+
+
+                                                                                                  AUC: 0.625 (0.480–0.765)              C9                                                    AUC: 0.642 (0.493–0.781)          C9
+                                                                                                  AUC: 0.733 (0.608–0.856)              C1INH                                                 AUC: 0.746 (0.623–0.866)          C1INH
+                                                                                                  AUC: 0.647 (0.496–0.773)              FH                                                    AUC: 0.638 (0.485–0.767)          FH
+                                                                                                  AUC: 0.708 (0.569–0.834)              FD                                                    AUC: 0.686 (0.549–0.816)          FD
+                                               0.2
+
+
+
+
+                                                                                                                                                         0.2
+
+
+
+
+                                                                                                  AUC: 0.623 (0.463–0.747)              Properdin                                             AUC: 0.654 (0.498–0.785)          Properdin
+                                               0.0
+
+
+
+
+                                                                                                                                                         0.0
+
+
+
+
+                                                           0.0   0.2           0.4           0.6                0.8              1.0                           0.0   0.2       0.4           0.6          0.8          1.0
+                                                                              False Positive Rate                                                                             False Positive Rate
+                                                                           False positive rate                                                                             False positive rate
+                         C                                                                                                              D
+                                               1.0
+
+
+
+
+                                                                                                                                                         1.0
+                                               0.8
+
+
+
+
+                                                                                                                                                         0.8
+                          True positive rate
+
+
+
+
+                                                                                                                                              positive rate
+                                      True Positive Rate
+
+
+
+
+                                                                                                                                          True Positive Rate
+                                                    0.6
+
+
+
+
+                                                                                                                                                         0.6
+
+
+
+
+                                                                                                 AUC: 0.825 (0.699–0.912)                                                                     AUC: 0.729 (0.600–0.848)
+                                                                                                 AUC: 0.832 (0.714–0.914)                                                                     AUC: 0.730 (0.594–0.849)
+                                                                                                 AUC: 0.831 (0.713–0.909)                                                                     AUC: 0.775 (0.637–0.884)
+                                                                                                 AUC: 0.847 (0.726–0.924)                                                                     AUC: 0.785 (0.662–0.888)
+                                       0.4
+
+
+
+
+                                                                                                                                                         0.4
+                                                                                                                                        True
+
+
+
+
+                                                                                                                                                                                              AUC: 0.794 (0.669–0.889)
+                                                                                                                                                                                              AUC: 0.798 (0.674–0.892)
+                                                                                                                                                         0.2
+                                               0.2
+
+
+
+
+                                                                                                                                                                           iC3b
+                                                                                                                                                                           iC3b + TCC
+                                                                                                                                                                           iC3b + TCC + Ba
+                                                                   TCC + Ba + C1q + C4 + C5 + C1INH + FD + Properdin                                                       iC3b + TCC + Ba + C5a
+                                                                   TCC + Ba + C1q + C4 + C5 + C1INH + FD + Properdin + sCR1                                                iC3b + TCC + Ba + C5a + C1s-C1INH
+                                                                   TCC + Ba + C1q + C4 + C5 + C1INH + FH + FD + Properdin + sCR1
+                                                                                                                                                                           iC3b + TCC + Ba + C5a + C1s-C1INH + MASP1-C1INH
+                                                                                                                                                         0.0
+                                               0.0
+
+
+
+
+                                                                   TCC + Ba + C1q + C4 + C5 + C9 + C1INH + FH + FD + Properdin + sCR1
+
+                                                           0.0   0.2          0.4           0.6                 0.8             1.0                            0.0   0.2       0.4           0.6          0.8          1.0
+                                                                             False Positive Rate                                                                              False Positive Rate
+                                                                           False positive rate                                                                             False positive rate
+
+
+
+
+   Figure 6. Receiver operator characteristic curves for generalized linear models using
+   complement protein concentrations in plasma to predict long COVID. (A–D) Receiver
+   operator curves were generated using multiple generalized linear models (GLMs) for each
+   complement protein. AUC statistics are shown for individual (A, B) or combined analytes (C,
+   D) with 95% confidence intervals (generated from 2000 bootstrap replicates) in parentheses
+   for each GLM. Proteins were unadjusted (A) or adjusted for age, gender, and BMI (B, C, and
+   D, respectively). Linear predictors were selected according to the results of stepAIC models of
+   adjusted protein concentrations (C). The best model was plotted first based on the highest AIC
+   relative to model complexity (TCC + Ba + C1q + C4 + C5 + C1INH + FD + properdin), and
+   then three regressive steps from the stepAIC results were plotted sequentially. Sequential
+
+
+
+
+                                                                                                                                                                                                                                            12
+
+
+[EXTRACTED PDF PAGE 13]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   combinations are shown for each of the top ranked AUC statistics from complement activator
+   GLMs (D), starting with the highest ranked AUC (iC3b).
+
+
+   Collectively, these data and the associated analyses, especially the GLMs, demonstrate that
+   complement dysregulation is a consistent and predictive feature of long COVID.
+
+
+
+
+                                                                                                                               13
+
+
+[EXTRACTED PDF PAGE 14]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   DISCUSSION
+   Complement dysregulation is a common feature of diverse acute and chronic inflammatory
+   diseases and a major driver of inflammation. There is abundant evidence from biomarker
+   studies to indicate that complement dysregulation involving all activation pathways is
+   ubiquitous during acute infection with SARS-CoV-2, especially in individuals with severe
+   COVID-19.10–17 Moreover, admission levels of several complement biomarkers, including the
+   activation fragment Ba, predict outcome in hospitalized patients with acute COVID-19.10
+   Progressive changes in the concentrations of some complement biomarkers have also been
+   reported in the context of severe disease.10,14–17,19 In mechanistic terms, complement activation
+   under these circumstances has been variously attributed to direct virus-mediated triggering of
+   the classical, lectin, and/or alternative pathways, activation of the classical pathway via
+   antiviral antibodies, and/or indirect activation via contact with infected cells and/or damaged
+   tissue.20–24
+
+
+   These observations have been used to rationalize interventions with complement blocking
+   drugs to mitigate the hyperinflammatory state that characterizes severe COVID-19. Early pilot
+   studies reported positive effects using repurposed existing drugs to inhibit complement
+   activation or the terminal pathway.25–30 However, the numerous clinical trials of agents
+   targeting C5, C5a/C5aR, C3, FD, or C1 that followed have been disappointing to date,
+   potentially reflecting a failure to screen for complement dysregulation prior to inclusion, a
+   focus on the most severe cases, and/or treatment late in the disease course.31
+
+
+   Persistent inflammation has been implicated as a key component of long COVID. In particular,
+   elevated levels of inflammatory cytokines and the inflammatory markers C-reactive protein
+   and serum amyloid A were detected in a study of symptomatic patients 6–9 months after acute
+   infection with SARS-CoV-2,7 and a systematic review compiling data from 22 studies
+   confirmed an association between elevated plasma concentrations of IL-6 and long COVID.8
+   High titers of various autoantibodies, notably those associated with myopathies, vasculitides,
+   and other related conditions, have also been reported in long COVID.32 In another study,
+   autoantibodies against inflammatory chemokines were found to be common in the convalescent
+   phase and correlated with better outcomes and a lower risk of developing long COVID.33 Innate
+   immune cell activation has also been identified as a driver of lung fibrosis and inflammation in
+   a humanized mouse model of long COVID.34
+
+
+
+                                                                                                                               14
+
+
+[EXTRACTED PDF PAGE 15]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   All of these reports point to immune dysregulation with attendant inflammation as critical
+   determinants of long COVID, but none identify an obvious inflammatory trigger or target for
+   therapy.3 In this study, we set out to test whether persistent complement dysregulation
+   contributed to the pathophysiology of long COVID. We found that markers of complement
+   activation spanning the classical (C1s-C1INH), alternative (iC3b, Ba), and terminal pathways
+   (C5a, TCC), but not the lectin pathway (MASP1-C1INH), were all significantly elevated in
+   patients with long COVID compared with healthy convalescent controls infected during the
+   same “wave” of SARS-CoV-2. In a previous study, we found that Ba, iC3b, and TCC stood
+   out as markers of disease course and outcome in patients with acute COVID-19.10 Moreover,
+   plasma concentrations of iC3b and TCC remained elevated in convalescent samples up to a
+   median of 21 days after discharge, indicating persistent complement dysregulation.10 It is
+   particularly notable here that C5a, a leukocyte activator and chemoattractant, and TCC, a proxy
+   for membrane attack complex (MAC) formation, are both potent triggers of inflammation and
+   collaborate across diverse cell types to activate the inflammasome pathway.35,36
+
+
+   In further assays, we found that plasma concentrations of many complement components were
+   also relatively elevated in patients with long COVID. These observations could be explained
+   by the fact that C3, C4, C5, and C9 are all positive acute phase reactants, such that measured
+   plasma levels reflect the net effect of consumption caused by complement activation and
+   increased synthesis driven by inflammation.37 In contrast, plasma concentrations of C1q, which
+   is not an acute phase reactant, were significantly lower in cases versus controls, likely reflecting
+   uncompensated consumption. Moreover, we found that plasma concentrations of several
+   complement regulators, namely C1INH, FD, properdin, FH, and clusterin, were relatively
+   elevated in patients with long COVID. Elevated levels of C1INH would be expected to limit
+   activation of the classical and lectin pathways, whereas FD, properdin, and FH all regulate the
+   alternative pathway. Specifically, FD mediates the enzymatic cleavage of FB, which is required
+   to form the alternative pathway convertase C3bBb, and properdin stabilizes C3bBb, such that
+   elevated levels of these regulators would be expected to increase activity in the alternative
+   pathway. In contrast, FH is a negative regulator, catalyzing the inactivation of C3bBb.
+   Activation of the alternative pathway nonetheless dominated in patients with long COVID, as
+   highlighted by the elevated plasma concentrations of Ba and iC3b. Clusterin is a
+   multifunctional plasma lipoprotein that inhibits assembly of the MAC. It is notable here that
+   plasma levels of clusterin were previously found to be reduced in severe acute COVID-19.10
+
+
+
+                                                                                                                               15
+
+
+[EXTRACTED PDF PAGE 16]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   Data analyses revealed that 9/21 complement analytes measured in our study were predictive
+   of long COVID (AUC > 0.6). The most predictive single biomarker was C1INH, with an AUC
+   of 0.746, and optimal prediction was enabled by a stepAIC-informed combination of
+   biomarkers incorporating Ba, C1q, C4, C5, C1INH, FD, properdin, and TCC. A more clinically
+   tractable combination of just four activation markers, namely Ba, iC3b, C5a, and TCC, yielded
+   an AUC of 0.785. These biomarker sets focus attention on dysregulation of the alternative
+   pathway amplification loop with activation of the downstream terminal pathway, reminiscent
+   of our findings in acute COVID-19.10
+
+
+   There are no specific therapies for long COVID. Current treatment approaches focus on
+   symptom relief and multidisciplinary rehabilitation.3 A handful of clinical trials are in progress
+   using drugs that target cardiac damage (ivabradine), fibrotic lung injury (pirfenidone, inhaled
+   interferon-1), and inflammation (leronlimab) induced by acute infection with SAR-CoV-2.38
+   However, the patients in our cohort exhibited no concomitant symptom-driving pathology, and
+   allied tests for underlying organ dysfunction universally fell within the normal range.
+   Accordingly, our data suggest that complement dysregulation and the associated inflammatory
+   response are viable targets for therapeutic interventions designed to ameliorate symptoms and
+   break the pathogenic cycle of disease. There are now many complement inhibitors in clinical
+   use that could be repurposed to treat long COVID. Our findings suggest that the preferred target
+   is the alternative pathway, which can be suppressed by drugs such as pegcetacoplan (targeting
+   C3), iptacopan (targeting FB), and vemircopan (targeting FD).39 On this basis, we propose that
+   pilot trials are now warranted to test the efficacy of such drugs under close clinical supervision,
+   even for a relatively short period of time, with the aim of disrupting the proinflammatory cycle
+   and restoring a normal pattern of homeostasis in patients with long COVID.
+
+
+   Limitations of the study. Our analysis was cross-sectional in nature, precluding retrospective
+   associations with complement activation and clinical severity at the time of infection, and our
+   study population was predominantly Caucasian. Moreover, the selection of biological
+   confounders as adjustment variables was restricted to age, gender, and BMI, which did not
+   necessarily account for all of the observed variance. In addition, statistical power was
+   potentially limited by sample size, given the lack of significance for several complement
+   proteins included in the GLMs. Sample size also precluded meaningful segregation based on
+   dominant symptoms, symptom clusters, or functional disability. It is further notable that our
+
+
+
+                                                                                                                               16
+
+
+[EXTRACTED PDF PAGE 17]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   study was not designed to identify the precise triggers of complement activation in long
+   COVID.
+
+
+
+
+                                                                                                                               17
+
+
+[EXTRACTED PDF PAGE 18]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   METHODS
+
+
+   Study overview
+   EDTA plasma samples were collected from age/ethnicity/gender/infection/vaccine-matched
+   healthy convalescent individuals (controls, n = 79) and patients with long COVID (cases, n =
+   166). All participants had a clinical history of acute COVID-19 and direct evidence of infection
+   with SARS-CoV-2. Cases were diagnosed according to the National Institute for Health and
+   Care Excellence (NICE) guideline NG188 (https://www.nice.org.uk/guidance/ng188). Eligible
+   patients were men and non-pregnant women over the age of 18 years with no alternative
+   underlying disease and symptoms that persisted for at least 12 weeks after the initial diagnosis
+   of acute COVID-19. In 46.8% of controls and 54.8% of cases, the index infection occurred >2
+   years prior to sample acquisition, which was limited to a time window between February and
+   October 2022. Symptoms were scored individually using a numeric self-rating scale from 0 (no
+   symptom) to 10 (worst possible symptom). Overall general health was scored similarly on an
+   inverse scale from 0 (worst possible) to 10 (best possible). All participants provided written
+   informed consent in accordance with the principles of the Declaration of Helsinki. Study
+   approval was granted by the Cardiff University School of Medicine Research Ethics
+   Committee (21/55) and by the Health Research Authority and Health and Care Research Wales
+   (20/NW/0240). Cohort demographics, symptomatology, and other key features are
+   summarized in Supplementary Table 1.
+
+
+   Immunoassays
+   EDTA blood samples were kept on ice immediately after acquisition. Plasma was separated
+   promptly and stored in aliquots at −80°C. Complement components (C1q, C3, C4, FB, C5, and
+   C9), regulators (C1INH, FH, FHR125, FHR4, FI, FD, properdin, sCR1, and clusterin), and
+   activation products (C1s-C1INH, MASP1-C1INH, Ba, iC3b, C5a, and TCC) were quantified
+   using established in-house or commercial ELISAs. For in-house assays, 96-well MaxiSorp
+   plates (Nunc) were coated with the relevant affinity-purified capture antibody overnight at 4°C,
+   blocked with 2% bovine serum albumin (BSA) or 1% non-fat-dried milk (NFM) in phosphate-
+   buffered saline containing 0.1% Tween 20 (PBST, Sigma-Aldrich) for 1 h at room temperature
+   (RT), and washed with PBST. Plasma samples and purified proteins standards optimally
+   diluted in 0.2% BSA or 0.1% NFM in PBST were then added in duplicate (50 µl/well) and
+   incubated for 1 h at RT. After a further wash with PBST, the relevant detection antibody
+   (biotinylated, unlabeled, or labeled with horseradish peroxidase [HRP] in-house using
+
+
+                                                                                                                               18
+
+
+[EXTRACTED PDF PAGE 19]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   commercially available kits, Thermo Fisher Scientific) was added for 1 h at RT. The plates
+   were then washed with PBST, incubated with streptavidin-HRP or a secondary antibody (HRP-
+   labeled anti-IgG or HRP-labeled anti-IgM) as appropriate, washed again with PBST, and
+   developed using O-phenylenediamine dihydrochloride (SIGMAFAST OPD, Sigma-Aldrich)
+   or tetramethylbenzidine (Thermo Fisher Scientific). Reactions were stopped using 5%
+   sulphuric acid, and absorbances were read at 450 nm or 492 nm. Standard curves were fitted
+   using a non-linear regression model. Sample protein concentrations for each analyte were
+   automatically calculated with reference to the corresponding curve using Prism version 9.5.0
+   (GraphPad). Plasma dilutions for each biomarker were selected to fall within the linear portion
+   of the log standard curve. All assays passed quality control tests, including evaluations of
+   sensitivity, reproducibility, and coefficients of variation within and across assays (each <10%).
+   Individual assay details are provided in Supplementary Table 2.
+
+
+   Anti-RBD IgG assay
+   Antibodies against the SARS-CoV-2 spike protein RBD were detected using a direct ELISA.40
+   In brief, 96-well MaxiSorp plates (Nunc) were coated overnight with recombinant RBD protein
+   (2 µg/ml) at 4°C, blocked with 3% NFM in PBST for 1 h at RT, and washed with PBST. Plasma
+   samples diluted 1 in 50 in 1% NFM in PBST were then added in duplicate and incubated for 2
+   h at RT. After a further wash with PBST, donkey anti-human IgG F(ab’)2-HRP (Jackson
+   ImmunoResearch) was added for 1 h at RT. The plates were then washed again with PBST and
+   developed using O-phenylenediamine dihydrochloride (SIGMAFAST OPD, Sigma-Aldrich).
+   Absorbance was measured at 492 nm.
+
+
+   Haemolytic assay
+   Classical pathway haemolytic activity was measured using sheep erythrocytes sensitized with
+   rabbit anti-sheep erythrocyte antiserum (Siemens Amboceptor, Cruinn Diagnostics). Sensitized
+   sheep erythrocytes (EA) were diluted to 2% in HEPES-buffered saline (HBS) comprising 0.01
+   M HEPES, 0.15 M NaCl, 2 mM CaCl2, and 1 mM MgCl2. Plasma samples were diluted
+   sequentially in HBS and then added in duplicate (50 µl/well) with EA (50 µl/well) and HBS
+   (50 µl/well) to a 96-well tissue-culture plate (Nunc). Assays were incubated for 30 min at 37°C.
+   Intact cells were pelleted via centrifugation. Haemolysis was measured by reading absorbance
+   in the supernatant at 540 nm. Percent haemolysis in each experimental well was calculated
+   relative to the negative (0% lysis) and positive control (100% lysis) wells to determine the 50%
+   classical haemolytic dilution (CH50).
+
+
+                                                                                                                               19
+
+
+[EXTRACTED PDF PAGE 20]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   Statistics
+   Categorical variables were assessed using the chi-square test, group means were compared
+   using unpaired t-tests, and relationships among variables were evaluated using Pearson’s
+   correlation. Significance was assigned at p < 0.05. All statistical analyses were performed using
+   Prism version 9.5.0 (GraphPad).
+
+
+   Receiver operating characteristic analysis
+   A series of GLMs using different combinations of protein measurement data with varying
+   complexity were constructed using the base stats package in R, with a binomial model for error
+   distribution and specified link function. Data were randomly split 70/30 into “training” and
+   “test” sets to prevent overfitting and stratified to maintain case/control proportions, and “test”
+   data were reported as AUCs. GLMs containing three major confounders (age, sex, and BMI)
+   were compared to GLMs containing the same confounders and each complement protein using
+   the Delong test to show the effects of each analyte on the resultant AUCs. Protein levels were
+   adjusted for age and sex and standardized to a mean of 0 and a standard deviation of 1 to
+   maintain equal contributions of each protein to the analyses and prevent bias arising from
+   proteins with wider ranges, and analyses of unadjusted protein levels were used for comparison.
+   A stepAIC model was run to inform the best features to keep in the final model via iterative
+   analysis of AICs. Models with fewer protein measurements were favored to promote the
+   general applicability of our approach. Sequential combinations adjusted complement proteins
+   were also included in a series of GLMs. The order of inclusion was informed by the
+   corresponding ranked AUCs. Complement protein concentration distributions were compared
+   using the Wilcoxon-Mann-Whitney test, and models were compared using ROC curves, with
+   95% confidence intervals calculated via the default “bootstrap” method across 2000 replicates
+   for each AUC.
+
+
+   Principal component analysis
+   The contribution of each measured protein to the overall variance of individual protein levels
+   and samples was assessed via PCA using the base stats package in R. Data were scaled and
+   adjusted as described above. Each principal component and the contribution of each protein to
+   the top two principal components, together with the contribution of individual samples to the
+   overall variance, were visualized using factoextra with ggplot2 and ggpubr in R.
+
+
+
+                                                                                                                               20
+
+
+[EXTRACTED PDF PAGE 21]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   Data visualization
+   Data were visualized as cluster plots and histograms using the ggplot2 package in R.
+   Correlation plots showing the Pearson correlation coefficient (r) for each complement protein
+   quantified in controls versus cases were created using the base stats package in R and visualized
+   using the corrplot package in R.
+
+
+
+
+                                                                                                                               21
+
+
+[EXTRACTED PDF PAGE 22]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   ACKNOWLEDGEMENTS
+   We thank all participants for their enthusiastic contributions to this study. This work was
+   funded by the National Institute for Health Research (COV-LT2-0041), the PolyBio Research
+   Foundation, and the UK Dementia Research Institute. Additional support was provided via an
+   Alzheimer’s Research UK Race Against Dementia Fellowship Award (W.M.Z.). We also thank
+   Lisa Hurler, Erika Kajdácsi, László Cervenak, and Zoltán Prohászka (Department of Medicine
+   and Haematology, Semmelweis University, Budapest, Hungary) for developing the C1s/C1-
+   INH and MASP-1/C1-INH complex ELISAs, which were kindly donated by Loek Willems
+   (Hycult Biotech, Eindhoven, Netherlands).
+
+
+   AUTHOR CONTRIBUTIONS
+   K.B., S.B.K.K., K.L., K.L.M., S.A.J., E.M., E.J.M.T., and W.M.Z. performed experiments
+   and/or provided reagents/resources and/or analyzed data; H.E.D., D.A.P., B.P.M., and W.M.Z.
+   conceived the project, led the study, supervised the work, and wrote the paper. All authors
+   approved the final draft of the manuscript and concurred with the decision to submit for
+   publication.
+
+
+
+
+                                                                                                                               22
+
+
+[EXTRACTED PDF PAGE 23]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   REFERENCES
+   1.        Stoian M, Procopiescu B, Șeitan S, Scarlat G (2023). Post-COVID-19 syndrome:
+             insights into a novel post-infectious systemic disorder. J Med Life 16, 195–202.
+   2.        Sherif ZA, Gomez CR, Connors TJ, Henrich TJ, Reeves WB; RECOVER
+             Mechanistic Pathway Task Force (2023). Pathogenic mechanisms of post-acute
+             sequelae of SARS-CoV-2 infection (PASC). eLife 12, e86002.
+   3.        Schmidt C (2021). COVID-19 long haulers. Nat Biotechnol 39, 908–913.
+   4.        Komaroff AL, Lipkin WI (2023). ME/CFS and long COVID share similar symptoms
+             and biological abnormalities: road map to the literature. Front Med 10, 1187163.
+   5.        O'Mahoney LL, Routen A, Gillies C, Ekezie W, Welford A, Zhang A,
+             Karamchandani U, Simms-Williams N, Cassambai S, Ardavani A, et al. (2023). The
+             prevalence and long-term health effects of Long Covid among hospitalised and non-
+             hospitalised populations: a systematic review and meta-analysis. eClinicalMedicine
+             55, 101762.
+   6.        Castanares-Zapatero D, Chalon P, Kohn L, Dauvrin M, Detollenaere J, Maertens de
+             Noordhout C, Primus-de Jong C, Cleemput I, Van den Heede K (2023).
+             Pathophysiology and mechanism of long COVID: a comprehensive review. Ann Med
+             54,1473–1487.
+   7.        Ahearn-Ford S, Lunjani N, McSharry B, MacSharry J, Fanning L, Murphy G, Everard
+             C, Barry A, McGreal A, Al Lawati SM, et al. (2021). Long-term disruption of
+             cytokine signalling networks is evident in patients who required hospitalization for
+             SARS-CoV-2 infection. Allergy 76, 2910–2913.
+   8.        Yin JX, Agbana YL, Sun ZS, Fei SW, Zhao HQ, Zhou XN, Chen JH, Kassegne K
+             (2023). Increased interleukin-6 is associated with long COVID-19: a systematic
+             review and meta-analysis. Infect Dis Poverty 12, 43.
+   9.        Morgan BP, Harris CL (2015). Complement, a target for therapy in inflammatory and
+             degenerative diseases. Nat Rev Drug Discov 14, 857–877.
+   10.       Siggins MK, Davies K, Fellows R, Thwaites RS, Baillie JK, Semple MG, Openshaw
+             PJM, Zelek WM, Harris CL, Morgan BP; ISARIC4C Investigators (2023).
+             Alternative pathway dysregulation in tissues drives sustained complement activation
+             and predicts outcome across the disease course in COVID-19. Immunology 168, 473–
+             492.
+   11.       Pires BG, Calado RT (2023). Hyper-inflammation and complement in COVID-19.
+             Am J Hematol 98 Suppl 4, S74–S81.
+
+
+                                                                                                                               23
+
+
+[EXTRACTED PDF PAGE 24]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+   12.       Conway EM, Pryzdial ELG (2022). Complement contributions to COVID-19. Curr
+             Opin Hematol 29, 259–265.
+   13.       Holter JC, Pischke SE, de Boer E, Lind A, Jenum S, Holten AR, Tonby K, Barratt-
+             Due A, Sokolova M, Schjalm C, et al. (2020). Systemic complement activation is
+             associated with respiratory failure in COVID-19 hospitalized patients. Proc Natl Acad
+             Sci U S A 117, 25018–25025.
+   14.       Boussier J, Yatim N, Marchal A, Hadjadj J, Charbit B, El Sissy C, Carlier N, Pène F,
+             Mouthon L, Tharaux PL, et al. (2022). Severe COVID-19 is associated with
+             hyperactivation of the alternative complement pathway. J Allergy Clin Immunol 149,
+             550–556.e2.
+   15.       De Nooijer AH, Grondman I, Janssen NAF, Netea MG, Willems L, van de Veerdonk
+             FL, Giamarellos-Bourboulis EJ, Toonen EJM, Joosten LAB; RCI-COVID-19 Study
+             Group (2021). Complement activation in the disease course of coronavirus disease
+             2019 and its effects on clinical outcomes. J Infect Dis 223, 214–224.
+   16.       Ma L, Sahu SK, Cano M, Kuppuswamy V, Bajwa J, McPhatter J, Pine A, Meizlish
+             ML, Goshua G, Chang CH, et al. (2021). Increased complement activation is a
+             distinctive feature of severe SARS-CoV-2 infection. Sci Immunol 6, eabh2259.
+   17.       Henry BM, Szergyuk I, de Oliveira MHS, Lippi G, Benoit JL, Vikse J, Benoit SW
+             (2021). Complement levels at admission as a reflection of coronavirus disease 2019
+             (COVID-19) severity state. J Med Virol 93, 5515–5522.
+   18.       Ceban F, Kulzhabayeva D, Rodrigues NB, Di Vincenzo JD, Gill H, Subramaniapillai
+             M, Lui LMW, Cao B, Mansur RB, Ho RC, et al. (2023). COVID-19 vaccination for
+             the prevention and treatment of long COVID: a systematic review and meta-analysis.
+             Brain Behav Immun 111, 211–229.
+   19.       Leatherdale A, Stukas S, Lei V, West HE, Campbell CJ, Hoiland RL, Cooper J,
+             Wellington CL, Sekhon MS, Pryzdial ELG, et al. (2022). Persistently elevated
+             complement alternative pathway biomarkers in COVID-19 correlate with hypoxemia
+             and predict in-hospital mortality. Med Microbiol Immunol 211, 37–48.
+   20.       Ali YM, Ferrari M, Lynch NJ, Yaseen S, Dudler T, Gragerov S, Demopulos G,
+             Heeney JL, Schwaeble WJ (2021). Lectin pathway mediates complement activation
+             by SARS-CoV-2 proteins. Front Immunol 12, 714511.
+   21.       Gao T, Zhu L, Liu H, Zhang X, Wang T, Fu Y, Li H, Dong Q, Hu Y, Zhang Z, et al.
+             (2022). Highly pathogenic coronavirus N protein aggravates inflammation by MASP-
+
+
+
+                                                                                                                               24
+
+
+[EXTRACTED PDF PAGE 25]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+             2-mediated lectin complement pathway overactivation. Signal Transduct Target Ther
+             7, 318.
+   22.       Stravalaci M, Pagani I, Paraboschi EM, Pedotti M, Doni A, Scavello F, Mapelli SN,
+             Sironi M, Perucchini C, Varani L, et al. (2022). Recognition and inhibition of SARS-
+             CoV-2 by humoral innate immunity pattern recognition molecules. Nat Immunol 23,
+             275–286.
+   23.       Chouaki Benmansour N, Carvelli J, Vivier E (2021). Complement cascade in severe
+             forms of COVID-19: recent advances in therapy. Eur J Immunol 51, 1652–1659.
+   24.       Lamerton RE, Marcial-Juarez E, Faustini SE, Perez-Toledo M, Goodall M, Jossi SE,
+             Newby ML, Chapple I, Dietrich T, Veenith T, et al. (2022). SARS-CoV-2 spike- and
+             nucleoprotein-specific antibodies induced after vaccination or infection promote
+             classical complement activation. Front Immunol 13, 838780.
+   25.       Zelek WM, Cole J, Ponsford MJ, Harrison RA, Schroeder BE, Webb N, Jolles S,
+             Fegan C, Morgan M, Wise MP, et al. (2020). Complement inhibition with the C5
+             blocker LFG316 in severe COVID-19. Am J Respir Crit Care Med 202, 1304–1308.
+   26.       Giudice V, Pagliano P, Vatrella A, Masullo A, Poto S, Polverino BM, Gammaldi R,
+             Maglio A, Sellitto C, Vitale C, et al. (2020). Combination of ruxolitinib and
+             eculizumab for treatment of severe SARS-CoV-2-related acute respiratory distress
+             syndrome: a controlled study. Front Pharmacol 11, 857.
+   27.       Laurence J, Mulvey JJ, Seshadri M, Racanelli A, Harp J, Schenck EJ, Zappetti D,
+             Horn EM, Magro CM (2020). Anti-complement C5 therapy with eculizumab in three
+             cases of critical COVID-19. Clin Immunol 219, 108555.
+   28.       Annane D, Heming N, Grimaldi-Bensouda L, Frémeaux-Bacchi V, Vigan M, Roux
+             AL, Marchal A, Michelon H, Rottman M, Moine P; Garches COVID-19
+             Collaborative Group (2020). Eculizumab as an emergency treatment for adult patients
+             with severe COVID-19 in the intensive care unit: a proof-of-concept study.
+             eClinicalMedicine 28, 100590.
+   29.       Vlaar APJ, de Bruin S, Busch M, Timmermans SAMEG, van Zeggeren IE, Koning R,
+             Ter Horst L, Bulle EB, van Baarle FEHP, van de Poll MCG, et al. (2020). Anti-C5a
+             antibody IFX-1 (vilobelimab) treatment versus best supportive care for patients with
+             severe COVID-19 (PANAMO): an exploratory, open-label, phase 2 randomised
+             controlled trial. Lancet Rheumatol 2, e764–e773.
+   30.       Mastaglio S, Ruggeri A, Risitano AM, Angelillo P, Yancopoulou D, Mastellos DC,
+             Huber-Lang M, Piemontese S, Assanelli A, Garlanda C, et al. (2020). The first case of
+
+
+                                                                                                                               25
+
+
+[EXTRACTED PDF PAGE 26]
+medRxiv preprint doi: https://doi.org/10.1101/2023.10.26.23297597; this version posted October 28, 2023. The copyright holder for this
+  preprint (which was not certified by peer review) is the author/funder, who has granted medRxiv a license to display the preprint in
+                                                                perpetuity.
+                                        All rights reserved. No reuse allowed without permission.
+
+
+
+
+             COVID-19 treated with the complement C3 inhibitor AMY-101. Clin Immunol 215,
+             108450.
+   31.       Ng N, Powell CA (2021). Targeting the complement cascade in the pathophysiology
+             of COVID-19 disease. J Clin Med 10, 2188.
+   32.       Son K, Jamil R, Chowdhury A, Mukherjee M, Venegas C, Miyasaki K, Zhang K,
+             Patel Z, Salter B, Yuen ACY, et al. (2023). Circulating anti-nuclear autoantibodies in
+             COVID-19 survivors predict long COVID symptoms. Eur Respir J 61, 2200970.
+   33.       Muri J, Cecchinato V, Cavalli A, Shanbhag AA, Matkovic M, Biggiogero M, Maida
+             PA, Moritz J, Toscano C, Ghovehoud E, et al. (2023). Autoantibodies against
+             chemokines post-SARS-CoV-2 infection correlate with disease course. Nat Immunol
+             24, 604–611.
+   34.       Cui L, Fang Z, De Souza CM, Lerbs T, Guan Y, Li I, Charu V, Chen SY, Weissman
+             I, Wernig G (2023). Innate immune cell activation causes lung fibrosis in a
+             humanized model of long COVID. Proc Natl Acad Sci U S A 120, e2217199120.
+   35.       Morgan BP (2016). The membrane attack complex as an inflammatory trigger.
+             Immunobiology 221, 747–751.
+   36.       Triantafilou M, Hughes TR, Morgan BP, Triantafilou K (2016). Complementing the
+             inflammasome. Immunology 147, 152–164.
+   37.       Dunkelberger JR, Song WC (2010). Complement and its role in innate and adaptive
+             immune responses. Cell Res 20, 34–50.
+   38.       Bonilla H, Peluso MJ, Rodgers K, Aberg JA, Patterson TF, Tamburro R, Baizer L,
+             Goldman JD, Rouphael N, Deitchman A, et al. (2023). Therapeutic trials for long
+             COVID-19: a call to action from the interventions taskforce of the RECOVER
+             initiative. Front Immunol 14, 1129459.
+   39.       Zelek WM, Xie L, Morgan BP, Harris CL (2019). Compendium of current
+             complement therapeutics. Mol Immunol 114, 341–352.
+   40.       Murrell I, Forde D, Zelek W, Tyson L, Chichester L, Palmer N, Jones R, Morgan BP,
+             Moore C (2021). Temporal development and neutralising potential of antibodies
+             against SARS-CoV-2 in hospitalised COVID-19 patients: an observational cohort
+             study. PLoS One 16, e0245382.
+
+
+
+
+                                                                                                                               26

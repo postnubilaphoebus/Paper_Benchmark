@@ -1,0 +1,1839 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:40624584",
+  "measurements": [
+    {
+      "marker": "SMPDL3B",
+      "property": "plasma concentration",
+      "group": "ME patients, Canadian cohort",
+      "comparator": "healthy controls, Canadian cohort",
+      "direction": "higher",
+      "result": "Plasma SMPDL3B levels were significantly elevated in ME patients compared to HC.",
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "249 ME patients; 63 healthy controls",
+      "evidence": [
+        "Plasma SMPDL3B levels were significantly elevated in ME patients compared to HC in the Canadian cohort (Fig. 2a), suggesting a potential role for SMPDL3B in ME pathophysiology."
+      ],
+      "location": "Results, Association between circulating SMPDL3B levels and ME severity; Fig. 2a",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "plasma concentration",
+      "group": "severe ME patients, Norwegian cohort",
+      "comparator": "mild ME patients, Norwegian cohort",
+      "direction": "higher",
+      "result": "Plasma SMPDL3B levels were significantly higher in the severe ME group compared to the mild ME group.",
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "n = 21 severe; n = 16 mild",
+      "evidence": [
+        "Consistent with findings in the Canadian cohort, plasma SMPDL3B levels were significantly higher in the severe ME group compared to the mild ME group (Fig. 2b, p < 0.05)."
+      ],
+      "location": "Results, Association between circulating SMPDL3B levels and ME severity; Fig. 2b",
+      "notes": "Severity categories were based on standardized clinical assessments. Printed p-value: < 0.05; adjustment status is not clear from the reported contrast.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "plasma concentration",
+      "group": "Canadian cohort: female ME patients",
+      "comparator": "Canadian cohort: male ME patients",
+      "direction": "higher",
+      "result": "Women exhibited significantly higher circulating SMPDL3B levels than men in both cohorts.",
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "208 female, 41 male ME participants",
+      "evidence": [
+        "Women exhibited significantly higher circulating SMPDL3B levels than men in both cohorts (Fig. 2c), consistent with the higher prevalence of ME in women."
+      ],
+      "location": "Results, Influence of sex, age, and estrogen on SMPDL3B levels; Fig. 2c",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text. Cohorts reported together; per-cohort estimates are not supplied. Source reports the direction collectively across both cohorts; no cohort-specific effect size supplied.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "plasma concentration",
+      "group": "Norwegian cohort: female ME patients",
+      "comparator": "Norwegian cohort: male ME patients",
+      "direction": "higher",
+      "result": "Women exhibited significantly higher circulating SMPDL3B levels than men in both cohorts.",
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "119 female, 22 male ME participants",
+      "evidence": [
+        "Women exhibited significantly higher circulating SMPDL3B levels than men in both cohorts (Fig. 2c), consistent with the higher prevalence of ME in women."
+      ],
+      "location": "Results, Influence of sex, age, and estrogen on SMPDL3B levels; Fig. 2c",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text. Cohorts reported together; per-cohort estimates are not supplied. Source reports the direction collectively across both cohorts; no cohort-specific effect size supplied.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "plasma concentration",
+      "group": "Canadian cohort: female ME patients using oral contraceptives",
+      "comparator": "Canadian cohort: female ME patients not using oral contraceptives",
+      "direction": "higher",
+      "result": "Women using oral contraceptives exhibited higher plasma SMPDL3B levels compared to non-users in both cohorts.",
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "176 users, 32 non-users",
+      "evidence": [
+        "Women using oral contraceptives, which contain synthetic estrogen and progestin, exhibited higher plasma SMPDL3B levels compared to non-users in both cohorts (Fig. 2f–g), whereas menopausal women, who have lower estrogen levels, displayed reduced plasma SMPDL3B levels [16]."
+      ],
+      "location": "Results, Influence of sex, age, and estrogen on SMPDL3B levels; Fig. 2f–g",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text. Cohorts reported together; per-cohort estimates are not supplied. Source reports the direction collectively across both cohorts; no cohort-specific effect size supplied.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "plasma concentration",
+      "group": "Norwegian cohort: female ME patients using oral contraceptives",
+      "comparator": "Norwegian cohort: female ME patients not using oral contraceptives",
+      "direction": "higher",
+      "result": "Women using oral contraceptives exhibited higher plasma SMPDL3B levels compared to non-users in both cohorts.",
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "88 users, 31 non-users",
+      "evidence": [
+        "Women using oral contraceptives, which contain synthetic estrogen and progestin, exhibited higher plasma SMPDL3B levels compared to non-users in both cohorts (Fig. 2f–g), whereas menopausal women, who have lower estrogen levels, displayed reduced plasma SMPDL3B levels [16]."
+      ],
+      "location": "Results, Influence of sex, age, and estrogen on SMPDL3B levels; Fig. 2f–g",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text. Cohorts reported together; per-cohort estimates are not supplied. Source reports the direction collectively across both cohorts; no cohort-specific effect size supplied.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "plasma concentration",
+      "group": "Canadian cohort: female ME patients aged 18–30 years",
+      "comparator": "Canadian cohort: older female ME patients",
+      "direction": "higher",
+      "result": "An age-dependent decline in plasma SMPDL3B concentrations was observed, with the highest levels in patients aged 18–30 years followed by a progressive decline with age.",
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "16 aged 18–30, 97 aged 31–50, 95 aged 51 and up",
+      "evidence": [
+        "Further analysis revealed an age-dependent decline in plasma SMPDL3B concentrations, with the highest levels observed in patients aged 18–30 years, followed by a progressive decline with age (Fig. 2d–e)."
+      ],
+      "location": "Results, Influence of sex, age, and estrogen on SMPDL3B levels; Fig. 2d–e",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text. Source reports the direction collectively across both cohorts; no cohort-specific effect size supplied.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "plasma concentration",
+      "group": "Norwegian cohort: female ME patients aged 18–30 years",
+      "comparator": "Norwegian cohort: older female ME patients",
+      "direction": "higher",
+      "result": "An age-dependent decline in plasma SMPDL3B concentrations was observed, with the highest levels in patients aged 18–30 years followed by a progressive decline with age.",
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "sample_size": "37 aged 18–30, 65 aged 31–50, 16 aged 51 and up",
+      "evidence": [
+        "Further analysis revealed an age-dependent decline in plasma SMPDL3B concentrations, with the highest levels observed in patients aged 18–30 years, followed by a progressive decline with age (Fig. 2d–e)."
+      ],
+      "location": "Results, Influence of sex, age, and estrogen on SMPDL3B levels; Fig. 2d–e",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text. Source reports the direction collectively across both cohorts; no cohort-specific effect size supplied.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "plasma protein concentration association with disease severity",
+      "group": "ME patients",
+      "comparator": "disease severity",
+      "direction": "positive_association",
+      "result": "For every 50 ng/mL increase in plasma SMPDL3B levels, patients had three times higher odds of greater disease severity (OR = 3.0, 95% CI [2.0–4.4], p < 0.001).",
+      "specimen": "plasma",
+      "assay": "ELISA; multivariate logistic regression",
+      "conditions": "Adjusted for age, sex, and plasma SMPDL3B levels; association primarily observed in female patients (p < 0.001).",
+      "evidence": [
+        "In the logistic regression analysis accounting for age, sex, and plasma SMPDL3B levels, we found that for every 50 ng/mL increase in plasma SMPDL3B levels, patients had three times higher odds (OR = 3.0, 95% CI [2.0–4.4], p < 0.001) of experiencing greater disease severity."
+      ],
+      "location": "Results, Influence of sex, age, and estrogen on SMPDL3B levels",
+      "notes": "Age did not significantly affect severity (p = 0.566). Logistic regression could not be reliably performed in men due to small sample size. Printed p-value: < 0.001; adjustment status is not clear from the reported contrast. Cohort used in this regression is not explicitly identified in the passage.",
+      "compartment": null,
+      "readout": "odds ratio per 50 ng/mL increase"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "total protein level in cell lysates",
+      "group": "Jurkat cells treated with estradiol (0.25–1 nM)",
+      "comparator": "untreated Jurkat cells",
+      "direction": "higher",
+      "result": "Western blot analysis revealed a significant increase in total SMPDL3B protein levels in cell lysates following estradiol treatment, with β-actin levels remaining unchanged.",
+      "specimen": "Jurkat cell lysates",
+      "cell_population": "Jurkat cells (human immortalized T lymphocytes)",
+      "assay": "Western blot",
+      "conditions": "Estradiol dose-dependent treatment (0.25–1 nM).",
+      "evidence": [
+        "To further explore the regulatory effects of estrogen, we treated Jurkat cells (human immortalized T lymphocytes) with estradiol in a dose-dependent manner (0.25–1 nM). Western blot analysis revealed a significant increase in total SMPDL3B protein levels in cell lysates following estradiol treatment, with β-actin levels remaining unchanged (Supplementary Fig. S3a–b)."
+      ],
+      "location": "Results, Estradiol modulates SMPDL3B levels in vitro; Supplementary Fig. S3a–b",
+      "notes": "Supplementary figure unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level in culture media",
+      "group": "Jurkat cells treated with estradiol (0.25–1 nM)",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Estradiol modulated soluble SMPDL3B; highest extracellular levels were at 0.85 and 1 nM.",
+      "specimen": "cell culture media",
+      "cell_population": "Jurkat cells",
+      "assay": "ELISA",
+      "conditions": "Estradiol dose-dependent treatment (0.25–1 nM).",
+      "evidence": [
+        "Additionally, estradiol modulated soluble SMPDL3B levels in the culture media, suggesting that estrogen influences both SMPDL3B expression and its extracellular release (Supplementary Fig. S3c).",
+        "In the culture media, the highest levels of SMPDL3B and PI-PLC were detected at 0.85 and 1 nM extracellularly."
+      ],
+      "location": "Results, Estradiol modulates SMPDL3B levels in vitro; Supplementary Fig. S3c–e",
+      "notes": "Dose-specific peak reported; exact values and control comparison are unavailable in supplied text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "protein level in cell lysates",
+      "group": "Jurkat cells treated with estradiol (0.25–1 nM)",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "A peak in PI-PLC levels was observed at 0.25 nM in the cell lysates.",
+      "specimen": "Jurkat cell lysates",
+      "cell_population": "Jurkat cells",
+      "assay": "ELISA",
+      "conditions": "Estradiol dose-dependent treatment (0.25–1 nM).",
+      "evidence": [
+        "We observed increased SMPDL3B production at 0.25 and 0.5 nM of estradiol, with a peak in PI-PLC levels at 0.25 nM in the cell lysates."
+      ],
+      "location": "Results, Estradiol modulates SMPDL3B levels in vitro; Supplementary Fig. S3d–e",
+      "notes": "Dose-specific peak reported; exact values and control comparison are unavailable in supplied text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level in culture media",
+      "group": "Jurkat cells treated with estradiol (0.25–1 nM)",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Highest extracellular PI-PLC levels were at 0.85 and 1 nM.",
+      "specimen": "cell culture media",
+      "cell_population": "Jurkat cells",
+      "assay": "ELISA",
+      "conditions": "Estradiol dose-dependent treatment (0.25–1 nM).",
+      "evidence": [
+        "In the culture media, the highest levels of SMPDL3B and PI-PLC were detected at 0.85 and 1 nM extracellularly."
+      ],
+      "location": "Results, Estradiol modulates SMPDL3B levels in vitro; Supplementary Fig. S3d–e",
+      "notes": "Dose-specific peak reported; exact values and control comparison are unavailable in supplied text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level (antigens per monocyte)",
+      "group": "ME patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "ME patients exhibited significantly reduced membrane-bound SMPDL3B on monocytes compared to HC.",
+      "specimen": "PBMCs",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "sample_size": "27 ME patients; 9 healthy controls",
+      "evidence": [
+        "However, ME patients exhibited significantly reduced membrane-bound SMPDL3B on monocytes compared to HC (Fig. 3a), with a more pronounced reduction in those with high circulating SMPDL3B levels (> 30 ng/mL) (Fig. 3b)."
+      ],
+      "location": "Results, Modulation of membrane-bound and soluble SMPDL3B protein levels in PBMCs; Fig. 3a",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": "cell surface",
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level (antigens per monocyte)",
+      "group": "ME patients with high plasma SMPDL3B (> 30 ng/mL)",
+      "comparator": "ME patients with low plasma SMPDL3B",
+      "direction": "lower",
+      "result": "A more pronounced reduction in membrane-bound SMPDL3B on monocytes was observed in ME patients with high circulating SMPDL3B levels (> 30 ng/mL).",
+      "specimen": "PBMCs",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "sample_size": "n = 15 high; n = 12 low",
+      "evidence": [
+        "However, ME patients exhibited significantly reduced membrane-bound SMPDL3B on monocytes compared to HC (Fig. 3a), with a more pronounced reduction in those with high circulating SMPDL3B levels (> 30 ng/mL) (Fig. 3b)."
+      ],
+      "location": "Results, Modulation of membrane-bound and soluble SMPDL3B protein levels in PBMCs; Fig. 3b",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": "cell surface",
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level (antigens per monocyte)",
+      "group": "women with ME",
+      "comparator": "men with ME",
+      "direction": "higher",
+      "result": "Women with ME showed higher levels of membrane-bound SMPDL3B on monocytes than men with ME.",
+      "specimen": "PBMCs",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "sample_size": "22 women and 5 men with ME",
+      "evidence": [
+        "Additionally, women with ME showed higher levels of membrane-bound SMPDL3B on monocytes than men with ME (Fig. 3c).",
+        "c SMPDL3B antigens per monocyte in female (n = 22) and male (n = 5) ME patients."
+      ],
+      "location": "Results, Modulation of membrane-bound and soluble SMPDL3B protein levels in PBMCs; Fig. 3c",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": "cell surface",
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level (antigens per monocyte)",
+      "group": "ME patients using oral contraceptives",
+      "comparator": "ME patients not using oral contraceptives",
+      "direction": "lower",
+      "result": "ME patients using oral contraceptives exhibited reduced SMPDL3B levels at the surface of their monocytes.",
+      "specimen": "PBMCs",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "sample_size": "n = 5 contraceptive users; n = 22 non-users",
+      "evidence": [
+        "Furthermore, ME patients using oral contraceptives exhibited reduced SMPDL3B levels at the surface of their monocytes (Fig. 3d), consistent with our in vitro estradiol experiments (Supplementary Fig. S3)."
+      ],
+      "location": "Results, Modulation of membrane-bound and soluble SMPDL3B protein levels in PBMCs; Fig. 3d",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text. Figure 3d reports 5 users and 22 non-users, but Figure 3c reports 22 women total; this inconsistency is unresolved.",
+      "compartment": "cell surface",
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "relative gene expression (RNA abundance)",
+      "group": "ME patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "ME patients exhibited elevated SMPDL3B gene expression.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR, normalized to GAPDH",
+      "sample_size": "51 ME patients; 10 healthy controls",
+      "evidence": [
+        "Given the elevated SMPDL3B gene expression in ME patients (Fig. 3e), the observed reduction in membrane-bound SMPDL3B was unlikely due to transcriptional downregulation."
+      ],
+      "location": "Results, Modulation of membrane-bound and soluble SMPDL3B protein levels in PBMCs; Fig. 3e",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "relative gene expression (RNA abundance)",
+      "group": "ME patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "ME patients exhibited significantly upregulated PLCXD1 expression.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR, normalized to GAPDH",
+      "sample_size": "51 ME patients; 10 healthy controls",
+      "evidence": [
+        "ME patients exhibited significantly upregulated PLCXD1 expression (Fig. 3e), which positively correlated with SMPDL3B gene expression (Supplementary Fig. S6a) and plasma SMPDL3B levels (Supplementary Fig. S6c), while negatively correlating with membrane-bound SMPDL3B levels (Supplementary Fig. S6b)."
+      ],
+      "location": "Results, Modulation of membrane-bound and soluble SMPDL3B protein levels in PBMCs; Fig. 3e",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "relative gene expression (RNA abundance)",
+      "group": "male ME patients",
+      "comparator": "female ME patients",
+      "direction": "lower",
+      "result": "Men with ME exhibited lower SMPDL3B gene expression than women with ME.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR, normalized to GAPDH",
+      "sample_size": "n = 11 male; n = 40 female ME patients",
+      "evidence": [
+        "This sex-based difference may be attributed to a reduced SMPDL3B gene expression in men with ME compared to women with ME (Supplementary Fig. S5a).",
+        "The overall lower levels of membrane-anchored SMPDL3B in male ME patients can be attributed to their reduced SMPDL3B expression (Fig. 3f)."
+      ],
+      "location": "Results, Modulation of membrane-bound and soluble SMPDL3B protein levels in PBMCs; Fig. 3f; Supplementary Fig. S5a",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "relative gene expression (RNA abundance)",
+      "group": "male ME patients",
+      "comparator": "female ME patients",
+      "direction": "lower",
+      "result": "Men with ME exhibited lower PLCXD1 expression than women with ME.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR, normalized to GAPDH",
+      "evidence": [
+        "Notably, men with ME exhibited lower PLCXD1 expression than women with ME (Supplementary Fig. S5a), suggesting a potential sex-based regulatory mechanism."
+      ],
+      "location": "Results, Modulation of membrane-bound and soluble SMPDL3B protein levels in PBMCs; Supplementary Fig. S5a",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "IL-6",
+      "property": "relative gene expression (RNA abundance) after LPS stimulation",
+      "group": "ME patient PBMCs stimulated with LPS",
+      "comparator": "healthy control PBMCs stimulated with LPS",
+      "direction": "higher",
+      "result": "PBMCs from ME patients exhibited increased IL-6 production following LPS stimulation compared to HC.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR",
+      "conditions": "Stimulated for 4 h with increasing concentrations of LPS (0.4, 1, and 2 µg/mL).",
+      "sample_size": "4 ME patients; 4 healthy controls",
+      "evidence": [
+        "PBMCs from ME patients exhibited increased IL-6 production following LPS stimulation compared to HC (Fig. 3g)."
+      ],
+      "location": "Results, Functional consequences of reduced membrane-bound SMPDL3B levels; Fig. 3g",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level in PBMC culture media after LPS stimulation",
+      "group": "ME patient PBMCs stimulated with LPS",
+      "comparator": "unstimulated ME patient PBMCs",
+      "direction": "higher",
+      "result": "LPS stimulation increased soluble SMPDL3B in ME patient culture media; caption describes medium minus lysate.",
+      "specimen": "PBMC culture media",
+      "assay": "ELISA",
+      "conditions": "Stimulated for 4 h with increasing concentrations of LPS (0.4, 1, and 2 µg/mL).",
+      "sample_size": "4 ME patients; 4 healthy controls",
+      "evidence": [
+        "Additionally, LPS stimulation increased soluble SMPDL3B levels in ME patient PBMC culture media (Fig. 3h), linking reduced membrane-bound SMPDL3B to heightened inflammatory responses."
+      ],
+      "location": "Results, Functional consequences of reduced membrane-bound SMPDL3B levels; Fig. 3h",
+      "notes": "Figure 3h caption defines a medium–lysate difference; source prose describes soluble medium level.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "relative gene expression (RNA abundance) after LPS stimulation",
+      "group": "ME patient PBMCs stimulated with LPS",
+      "comparator": "unstimulated ME patient PBMCs",
+      "direction": "higher",
+      "result": "LPS stimulation significantly upregulated PLCXD1 expression in ME patients.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR",
+      "conditions": "Stimulated for 4 h with increasing concentrations of LPS (0.4, 1, and 2 µg/mL).",
+      "sample_size": "4 ME patients; 4 healthy controls",
+      "evidence": [
+        "Supporting this hypothesis, LPS stimulation significantly upregulated PLCXD1 expression in ME patients (Fig. 3j), which correlated with a reduction in the membrane-bound form of SMPDL3B (Fig. 3k, rho = − 0.6253, p = 0.0032)."
+      ],
+      "location": "Results, Contribution of PI-PLC in TLR4 signaling and inflammatory amplification loop; Fig. 3j",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "relative gene expression association",
+      "group": "ME patients",
+      "comparator": "membrane-bound SMPDL3B level",
+      "direction": "negative_association",
+      "result": "PLCXD1 expression correlated negatively with membrane-bound SMPDL3B (rho = −0.6253, p = 0.0032).",
+      "specimen": "PBMCs",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR and flow cytometry; Spearman correlation",
+      "sample_size": "n = 20 ME patients",
+      "evidence": [
+        "Supporting this hypothesis, LPS stimulation significantly upregulated PLCXD1 expression in ME patients (Fig. 3j), which correlated with a reduction in the membrane-bound form of SMPDL3B (Fig. 3k, rho = − 0.6253, p = 0.0032)."
+      ],
+      "location": "Results, Contribution of PI-PLC in TLR4 signaling and inflammatory amplification loop; Fig. 3k",
+      "notes": "Correlation is not a group difference. Printed p-value: 0.0032; adjustment status is not clear from the reported contrast. Comparator is membrane-bound SMPDL3B on monocytes. Figure 3 caption states p < 0.0032, while Results text states p = 0.0032.",
+      "compartment": null,
+      "readout": "Spearman rho"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "relative gene expression (RNA abundance)",
+      "group": "healthy control PBMCs treated with vildagliptin 100 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Vildagliptin had no effect on SMPDL3B expression at 25–50 µM, while a significant reduction was measured at 100 µM.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR, normalized to GAPDH",
+      "conditions": "Vildagliptin 25, 50, and 100 µM for 18 h; vehicle DMSO control.",
+      "evidence": [
+        "We treated PBMCs from healthy controls (HC) with increasing doses of vildagliptin (25–100 µM) and observed no effect on SMPDL3B expression at low concentrations (25–50 µM) while a significant reduction was measured at the highest concentration (100 µM) (Fig. 4d), indicating a transcriptional effect."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4d",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level in monocytes",
+      "group": "healthy control PBMCs treated with vildagliptin 100 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "higher",
+      "result": "A marked increase in membrane-bound SMPDL3B levels in monocytes was observed at 100 µM vildagliptin.",
+      "specimen": "PBMCs",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "conditions": "Vildagliptin 25, 50, and 100 µM for 18 h; vehicle DMSO control.",
+      "evidence": [
+        "Despite this reduction in gene expression, there was a marked increase in membrane-bound SMPDL3B levels in monocytes at 100 µM of vildagliptin (Fig. 4g)."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4g",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": "cell surface",
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level in monocytes",
+      "group": "healthy control PBMCs treated with saxagliptin 100 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "higher",
+      "result": "At 100 µM, saxagliptin increased membrane-bound SMPDL3B.",
+      "specimen": "PBMCs",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "conditions": "Saxagliptin 25, 50, and 100 µM for 18 h; vehicle DMSO control.",
+      "evidence": [
+        "At 100 µM, saxagliptin increased membrane-bound SMPDL3B (Fig. 4g) and reduced soluble SMPDL3B levels (Fig. 4h) at all tested concentrations."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4g",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": "cell surface",
+      "readout": null
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level in culture supernatant",
+      "group": "healthy control PBMCs treated with saxagliptin 100 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Saxagliptin treatment led to a significant decrease in soluble PI-PLC levels at 100 µM.",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "conditions": "Saxagliptin 25, 50, and 100 µM for 18 h; vehicle DMSO control.",
+      "evidence": [
+        "Moreover, saxagliptin treatment also led to a significant decrease in soluble PI-PLC levels at 100 µM (Fig. 4i)."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4i",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "relative gene expression (RNA abundance)",
+      "group": "healthy control PBMCs treated with saxagliptin",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Saxagliptin decreased SMPDL3B expression.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR, normalized to GAPDH",
+      "conditions": "Saxagliptin 25, 50, and 100 µM for 18 h; vehicle DMSO control.",
+      "evidence": [
+        "However, while both saxagliptin and vildagliptin decreased SMPDL3B expression (Fig. 4d, e), only vildagliptin led to a reduction in PLCXD1 expression (Fig. 4d), further strengthening the distinct inhibitory effect of vildagliptin and saxagliptin on human PI-PLC."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4e",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "relative gene expression (RNA abundance)",
+      "group": "healthy control PBMCs treated with vildagliptin",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Only vildagliptin led to a reduction in PLCXD1 expression.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR, normalized to GAPDH",
+      "conditions": "Vildagliptin 25, 50, and 100 µM for 18 h; vehicle DMSO control.",
+      "evidence": [
+        "However, while both saxagliptin and vildagliptin decreased SMPDL3B expression (Fig. 4d, e), only vildagliptin led to a reduction in PLCXD1 expression (Fig. 4d), further strengthening the distinct inhibitory effect of vildagliptin and saxagliptin on human PI-PLC."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4d",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "relative gene expression (RNA abundance)",
+      "group": "healthy control PBMCs treated with linagliptin",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "higher",
+      "result": "Linagliptin increased SMPDL3B expression.",
+      "specimen": "PBMCs",
+      "assay": "RT-qPCR, normalized to GAPDH",
+      "conditions": "Linagliptin 25, 50, and 100 µM for 18 h; vehicle DMSO control.",
+      "evidence": [
+        "Linagliptin increased both SMPDL3B and PLCXD1 expression, along with elevated levels of soluble SMPDL3B and PI-PLC, while reducing the membrane-bound form of SMPDL3B."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4f",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": "relative gene expression (2^−ΔΔCt), normalized to GAPDH"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "women with ME",
+      "comparator": "healthy women",
+      "direction": "lower",
+      "result": "Lower in women; similar trend in men.",
+      "evidence": [
+        "Despite higher SMPDL3B expression, membrane-bound levels remained lower in women with ME compared to healthy women, and a similar trend was observed in men with ME compared to healthy men (Supplementary Fig. S5b)."
+      ],
+      "location": "Results",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "notes": "The text calls the male finding a trend; significance is not specified."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "men with ME",
+      "comparator": "healthy men",
+      "direction": "lower",
+      "result": "Lower in women; similar trend in men.",
+      "evidence": [
+        "Despite higher SMPDL3B expression, membrane-bound levels remained lower in women with ME compared to healthy women, and a similar trend was observed in men with ME compared to healthy men (Supplementary Fig. S5b)."
+      ],
+      "location": "Results",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "notes": "The text calls the male finding a trend; significance is not specified."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "relative gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME patients",
+      "comparator": "SMPDL3B gene expression",
+      "direction": "positive_association",
+      "result": "Positive correlation.",
+      "evidence": [
+        "ME patients exhibited significantly upregulated PLCXD1 expression (Fig. 3e), which positively correlated with SMPDL3B gene expression (Supplementary Fig. S6a) and plasma SMPDL3B levels (Supplementary Fig. S6c), while negatively correlating with membrane-bound SMPDL3B levels (Supplementary Fig. S6b)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR"
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "relative gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME patients",
+      "comparator": "plasma SMPDL3B levels",
+      "direction": "positive_association",
+      "result": "Positive correlation.",
+      "evidence": [
+        "ME patients exhibited significantly upregulated PLCXD1 expression (Fig. 3e), which positively correlated with SMPDL3B gene expression (Supplementary Fig. S6a) and plasma SMPDL3B levels (Supplementary Fig. S6c), while negatively correlating with membrane-bound SMPDL3B levels (Supplementary Fig. S6b)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR"
+    },
+    {
+      "marker": "IL-6",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "LPS-stimulated PBMCs plus recombinant SMPDL3B",
+      "comparator": "LPS-stimulated PBMCs without recombinant SMPDL3B",
+      "direction": "no_detected_difference",
+      "result": "IL-6 expression remained high; LPS activation was not inhibited.",
+      "evidence": [
+        "As previously shown, SMPDL3B inhibits TLR4, but when increasing doses of recombinant SMPDL3B were added to LPS-stimulated PBMCs, activation of TLR4 by LPS was not inhibited, and IL-6 expression remains high (Supplementary Fig. S7)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs"
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin",
+      "comparator": "vehicle-treated PBMCs",
+      "direction": "higher",
+      "result": "Increased.",
+      "evidence": [
+        "Linagliptin increased both SMPDL3B and PLCXD1 expression, along with elevated levels of soluble SMPDL3B and PI-PLC, while reducing the membrane-bound form of SMPDL3B."
+      ],
+      "location": "Results",
+      "notes": "Dose-specific results not specified in text."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin",
+      "comparator": "vehicle-treated PBMCs",
+      "direction": "higher",
+      "result": "Increased.",
+      "evidence": [
+        "Linagliptin increased both SMPDL3B and PLCXD1 expression, along with elevated levels of soluble SMPDL3B and PI-PLC, while reducing the membrane-bound form of SMPDL3B."
+      ],
+      "location": "Results",
+      "notes": "Dose-specific results not specified in text."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin",
+      "comparator": "vehicle-treated PBMCs",
+      "direction": "higher",
+      "result": "Increased.",
+      "evidence": [
+        "Linagliptin increased both SMPDL3B and PLCXD1 expression, along with elevated levels of soluble SMPDL3B and PI-PLC, while reducing the membrane-bound form of SMPDL3B."
+      ],
+      "location": "Results",
+      "notes": "Dose-specific results not specified in text."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin",
+      "comparator": "vehicle-treated PBMCs",
+      "direction": "lower",
+      "result": "Reduced.",
+      "evidence": [
+        "Linagliptin increased both SMPDL3B and PLCXD1 expression, along with elevated levels of soluble SMPDL3B and PI-PLC, while reducing the membrane-bound form of SMPDL3B."
+      ],
+      "location": "Results",
+      "notes": "Dose-specific results not specified in text."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs treated with vildagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "lower",
+      "result": "Significant reduction.",
+      "evidence": [
+        "Treatment with vildagliptin and saxagliptin resulted in a significant reduction in SMPDL3B and PLCXD1 gene expression (Fig. 5a)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "notes": "Subgroup findings qualify pooled PLCXD1 result: only vildagliptin reduced it in high SMPDL3B group."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs treated with vildagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "lower",
+      "result": "Significant reduction.",
+      "evidence": [
+        "Treatment with vildagliptin and saxagliptin resulted in a significant reduction in SMPDL3B and PLCXD1 gene expression (Fig. 5a)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "notes": "Subgroup findings qualify pooled PLCXD1 result: only vildagliptin reduced it in high SMPDL3B group."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs treated with saxagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "lower",
+      "result": "Significant reduction.",
+      "evidence": [
+        "Treatment with vildagliptin and saxagliptin resulted in a significant reduction in SMPDL3B and PLCXD1 gene expression (Fig. 5a)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "notes": "Subgroup findings qualify pooled PLCXD1 result: only vildagliptin reduced it in high SMPDL3B group."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs treated with saxagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "lower",
+      "result": "Significant reduction.",
+      "evidence": [
+        "Treatment with vildagliptin and saxagliptin resulted in a significant reduction in SMPDL3B and PLCXD1 gene expression (Fig. 5a)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "notes": "Subgroup findings qualify pooled PLCXD1 result: only vildagliptin reduced it in high SMPDL3B group."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs, high plasma SMPDL3B >30 ng/mL, vildagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs of same stratum",
+      "direction": "lower",
+      "result": "Expression reduced.",
+      "evidence": [
+        "Notably, SMPDL3B expression was reduced in both patient groups, regardless of their initial plasma SMPDL3B levels (Fig. 5b)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs, high plasma SMPDL3B >30 ng/mL, saxagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs of same stratum",
+      "direction": "lower",
+      "result": "Expression reduced.",
+      "evidence": [
+        "Notably, SMPDL3B expression was reduced in both patient groups, regardless of their initial plasma SMPDL3B levels (Fig. 5b)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs, low plasma SMPDL3B <30 ng/mL, vildagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs of same stratum",
+      "direction": "lower",
+      "result": "Expression reduced.",
+      "evidence": [
+        "Notably, SMPDL3B expression was reduced in both patient groups, regardless of their initial plasma SMPDL3B levels (Fig. 5b)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs, low plasma SMPDL3B <30 ng/mL, saxagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs of same stratum",
+      "direction": "lower",
+      "result": "Expression reduced.",
+      "evidence": [
+        "Notably, SMPDL3B expression was reduced in both patient groups, regardless of their initial plasma SMPDL3B levels (Fig. 5b)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR"
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs, high plasma SMPDL3B, vildagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs of same stratum",
+      "direction": "lower",
+      "result": "Downregulation.",
+      "evidence": [
+        "However, PLCXD1 downregulation was observed exclusively in patients with high plasma SMPDL3B levels and only in response to vildagliptin treatment (Fig. 5c)."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "ME PBMCs treated with vildagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "higher",
+      "result": "Increased; particularly pronounced in high plasma SMPDL3B stratum.",
+      "evidence": [
+        "At the protein level, both vildagliptin and saxagliptin led to an increase in membrane-bound SMPDL3B (Fig. 5d), with a particularly pronounced effect in patients with high plasma SMPDL3B levels (Fig. 5e)."
+      ],
+      "location": "Results",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "ME PBMCs treated with saxagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "higher",
+      "result": "Increased; particularly pronounced in high plasma SMPDL3B stratum.",
+      "evidence": [
+        "At the protein level, both vildagliptin and saxagliptin led to an increase in membrane-bound SMPDL3B (Fig. 5d), with a particularly pronounced effect in patients with high plasma SMPDL3B levels (Fig. 5e)."
+      ],
+      "location": "Results",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs treated with vildagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "lower",
+      "result": "Significant reduction, most pronounced in high baseline stratum.",
+      "evidence": [
+        "In parallel, a significant reduction in soluble SMPDL3B was observed upon vildagliptin treatment (Fig. 5f), with the most pronounced decrease occurring in patients with high SMPDL3B plasma levels (Fig. 5g)."
+      ],
+      "location": "Results",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA"
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs from all patients treated with vildagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "lower",
+      "result": "Reduced soluble PI-PLC.",
+      "evidence": [
+        "A significant decrease in plasma PI-PLC was observed in all patients following vildagliptin treatment, while saxagliptin specifically reduced soluble PI-PLC levels in patients with initially low SMPDL3B levels (Fig. 5i)."
+      ],
+      "location": "Results",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "notes": "Prose calls vildagliptin result plasma; Figure 5 caption specifies culture supernatant."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs from patients with initially low SMPDL3B treated with saxagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "lower",
+      "result": "Reduced soluble PI-PLC.",
+      "evidence": [
+        "A significant decrease in plasma PI-PLC was observed in all patients following vildagliptin treatment, while saxagliptin specifically reduced soluble PI-PLC levels in patients with initially low SMPDL3B levels (Fig. 5i)."
+      ],
+      "location": "Results",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "notes": "Prose calls vildagliptin result plasma; Figure 5 caption specifies culture supernatant."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level in culture supernatant",
+      "group": "healthy control PBMCs treated with vildagliptin 25 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Vildagliptin treatment resulted in decreased soluble SMPDL3B levels at all tested concentrations.",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "conditions": "25 µM for 18 h",
+      "evidence": [
+        "Furthermore, vildagliptin treatment resulted in decreased soluble SMPDL3B levels at all tested concentrations (Fig. 4h), supporting the hypothesis that vildagliptin may inhibit the cleavage process of SMPDL3B through the direct pharmacological inhibition of human PI-PLC."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4h",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level in culture supernatant",
+      "group": "healthy control PBMCs treated with vildagliptin 50 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Vildagliptin treatment resulted in decreased soluble SMPDL3B levels at all tested concentrations.",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "conditions": "50 µM for 18 h",
+      "evidence": [
+        "Furthermore, vildagliptin treatment resulted in decreased soluble SMPDL3B levels at all tested concentrations (Fig. 4h), supporting the hypothesis that vildagliptin may inhibit the cleavage process of SMPDL3B through the direct pharmacological inhibition of human PI-PLC."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4h",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level in culture supernatant",
+      "group": "healthy control PBMCs treated with vildagliptin 100 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Vildagliptin treatment resulted in decreased soluble SMPDL3B levels at all tested concentrations.",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "conditions": "100 µM for 18 h",
+      "evidence": [
+        "Furthermore, vildagliptin treatment resulted in decreased soluble SMPDL3B levels at all tested concentrations (Fig. 4h), supporting the hypothesis that vildagliptin may inhibit the cleavage process of SMPDL3B through the direct pharmacological inhibition of human PI-PLC."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4h",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level in culture supernatant",
+      "group": "healthy control PBMCs treated with saxagliptin 25 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Saxagliptin reduced soluble SMPDL3B levels at all tested concentrations.",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "conditions": "25 µM for 18 h",
+      "evidence": [
+        "At 100 µM, saxagliptin increased membrane-bound SMPDL3B (Fig. 4g) and reduced soluble SMPDL3B levels (Fig. 4h) at all tested concentrations."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4h",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level in culture supernatant",
+      "group": "healthy control PBMCs treated with saxagliptin 50 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Saxagliptin reduced soluble SMPDL3B levels at all tested concentrations.",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "conditions": "50 µM for 18 h",
+      "evidence": [
+        "At 100 µM, saxagliptin increased membrane-bound SMPDL3B (Fig. 4g) and reduced soluble SMPDL3B levels (Fig. 4h) at all tested concentrations."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4h",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level in culture supernatant",
+      "group": "healthy control PBMCs treated with saxagliptin 100 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Saxagliptin reduced soluble SMPDL3B levels at all tested concentrations.",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "conditions": "100 µM for 18 h",
+      "evidence": [
+        "At 100 µM, saxagliptin increased membrane-bound SMPDL3B (Fig. 4g) and reduced soluble SMPDL3B levels (Fig. 4h) at all tested concentrations."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4h",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level in culture supernatant",
+      "group": "healthy control PBMCs treated with vildagliptin 50 and 100 µM 50 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Vildagliptin significantly reduced soluble PI-PLC levels at 50 and 100 µM.",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "conditions": "50 µM for 18 h",
+      "evidence": [
+        "Additionally, vildagliptin significantly reduced soluble PI-PLC levels at 50 and 100 µM (Fig. 4i)."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4i",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level in culture supernatant",
+      "group": "healthy control PBMCs treated with vildagliptin 50 and 100 µM 100 µM",
+      "comparator": "untreated healthy control PBMCs",
+      "direction": "lower",
+      "result": "Vildagliptin significantly reduced soluble PI-PLC levels at 50 and 100 µM.",
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "conditions": "100 µM for 18 h",
+      "evidence": [
+        "Additionally, vildagliptin significantly reduced soluble PI-PLC levels at 50 and 100 µM (Fig. 4i)."
+      ],
+      "location": "Results, Therapeutic potential of PI-PLC pharmacological inhibitors on SMPDL3B modulation; Fig. 4i",
+      "notes": "Figure graphics unavailable; no numeric values or p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with 25 µM vildagliptin",
+      "comparator": "vehicle-treated PBMCs",
+      "direction": "no_detected_difference",
+      "result": "No effect at low concentrations.",
+      "evidence": [
+        "We treated PBMCs from healthy controls (HC) with increasing doses of vildagliptin (25–100 µM) and observed no effect on SMPDL3B expression at low concentrations (25–50 µM) while a significant reduction was measured at the highest concentration (100 µM) (Fig. 4d), indicating a transcriptional effect."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "conditions": "25 µM for 18 h"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with 50 µM vildagliptin",
+      "comparator": "vehicle-treated PBMCs",
+      "direction": "no_detected_difference",
+      "result": "No effect at low concentrations.",
+      "evidence": [
+        "We treated PBMCs from healthy controls (HC) with increasing doses of vildagliptin (25–100 µM) and observed no effect on SMPDL3B expression at low concentrations (25–50 µM) while a significant reduction was measured at the highest concentration (100 µM) (Fig. 4d), indicating a transcriptional effect."
+      ],
+      "location": "Results",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "conditions": "50 µM for 18 h"
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs treated with linagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "no_detected_difference",
+      "result": "No significant effect reported.",
+      "evidence": [
+        "Importantly, linagliptin did not exhibit significant effects in any of these experiments, further highlighting the distinct pharmacological properties of vildagliptin and saxagliptin in modulating SMPDL3B and PI-PLC levels."
+      ],
+      "specimen": "PBMCs",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Results, Fig. 5",
+      "notes": "The authors report the null collectively for these experiments; individual p-values unavailable."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs treated with linagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "no_detected_difference",
+      "result": "No significant effect reported.",
+      "evidence": [
+        "Importantly, linagliptin did not exhibit significant effects in any of these experiments, further highlighting the distinct pharmacological properties of vildagliptin and saxagliptin in modulating SMPDL3B and PI-PLC levels."
+      ],
+      "specimen": "PBMCs",
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Results, Fig. 5",
+      "notes": "The authors report the null collectively for these experiments; individual p-values unavailable."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "ME PBMCs treated with linagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "no_detected_difference",
+      "result": "No significant effect reported.",
+      "evidence": [
+        "Importantly, linagliptin did not exhibit significant effects in any of these experiments, further highlighting the distinct pharmacological properties of vildagliptin and saxagliptin in modulating SMPDL3B and PI-PLC levels."
+      ],
+      "specimen": "PBMCs",
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "location": "Results, Fig. 5",
+      "notes": "The authors report the null collectively for these experiments; individual p-values unavailable."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs treated with linagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "no_detected_difference",
+      "result": "No significant effect reported.",
+      "evidence": [
+        "Importantly, linagliptin did not exhibit significant effects in any of these experiments, further highlighting the distinct pharmacological properties of vildagliptin and saxagliptin in modulating SMPDL3B and PI-PLC levels."
+      ],
+      "specimen": "PBMC culture supernatant",
+      "cell_population": "PBMCs",
+      "assay": "ELISA",
+      "location": "Results, Fig. 5",
+      "notes": "The authors report the null collectively for these experiments; individual p-values unavailable."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs treated with linagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs",
+      "direction": "no_detected_difference",
+      "result": "No significant effect reported.",
+      "evidence": [
+        "Importantly, linagliptin did not exhibit significant effects in any of these experiments, further highlighting the distinct pharmacological properties of vildagliptin and saxagliptin in modulating SMPDL3B and PI-PLC levels."
+      ],
+      "specimen": "PBMC culture supernatant",
+      "cell_population": "PBMCs",
+      "assay": "ELISA",
+      "location": "Results, Fig. 5",
+      "notes": "The authors report the null collectively for these experiments; individual p-values unavailable."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "Jurkat cells treated with estradiol 0.25 nM",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": "Increased production reported.",
+      "evidence": [
+        "We observed increased SMPDL3B production at 0.25 and 0.5 nM of estradiol, with a peak in PI-PLC levels at 0.25 nM in the cell lysates."
+      ],
+      "specimen": "cell lysates",
+      "cell_population": "Jurkat cells",
+      "assay": "ELISA",
+      "location": "Results, estradiol experiments",
+      "notes": "Control comparison and numeric data not specified in the text."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "Jurkat cells treated with estradiol 0.5 nM",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": "Increased production reported.",
+      "evidence": [
+        "We observed increased SMPDL3B production at 0.25 and 0.5 nM of estradiol, with a peak in PI-PLC levels at 0.25 nM in the cell lysates."
+      ],
+      "specimen": "cell lysates",
+      "cell_population": "Jurkat cells",
+      "assay": "ELISA",
+      "location": "Results, estradiol experiments",
+      "notes": "Control comparison and numeric data not specified in the text."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "ME PBMCs, low plasma SMPDL3B, vildagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs, low plasma SMPDL3B",
+      "direction": "not_reported",
+      "result": "No downregulation observed in this subgroup according to the exclusive statement.",
+      "evidence": [
+        "However, PLCXD1 downregulation was observed exclusively in patients with high plasma SMPDL3B levels and only in response to vildagliptin treatment (Fig. 5c)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Results, Fig. 5c",
+      "notes": "The text simultaneously reports pooled PLCXD1 reduction with saxagliptin in Fig. 5a; the apparent discrepancy is unresolved. Figure graphics unavailable. No downregulation does not establish that the comparison was null; exact direction and test result are unavailable."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "ME PBMCs, high plasma SMPDL3B, saxagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs, high plasma SMPDL3B",
+      "direction": "not_reported",
+      "result": "No downregulation observed in this subgroup according to the exclusive statement.",
+      "evidence": [
+        "However, PLCXD1 downregulation was observed exclusively in patients with high plasma SMPDL3B levels and only in response to vildagliptin treatment (Fig. 5c)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Results, Fig. 5c",
+      "notes": "The text simultaneously reports pooled PLCXD1 reduction with saxagliptin in Fig. 5a; the apparent discrepancy is unresolved. Figure graphics unavailable. No downregulation does not establish that the comparison was null; exact direction and test result are unavailable."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "ME PBMCs, low plasma SMPDL3B, saxagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs, low plasma SMPDL3B",
+      "direction": "not_reported",
+      "result": "No downregulation observed in this subgroup according to the exclusive statement.",
+      "evidence": [
+        "However, PLCXD1 downregulation was observed exclusively in patients with high plasma SMPDL3B levels and only in response to vildagliptin treatment (Fig. 5c)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Results, Fig. 5c",
+      "notes": "The text simultaneously reports pooled PLCXD1 reduction with saxagliptin in Fig. 5a; the apparent discrepancy is unresolved. Figure graphics unavailable. No downregulation does not establish that the comparison was null; exact direction and test result are unavailable."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "ME PBMCs with initially high plasma SMPDL3B, saxagliptin 100 µM",
+      "comparator": "vehicle-treated ME PBMCs with initially high plasma SMPDL3B",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "A significant decrease in plasma PI-PLC was observed in all patients following vildagliptin treatment, while saxagliptin specifically reduced soluble PI-PLC levels in patients with initially low SMPDL3B levels (Fig. 5i)."
+      ],
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "location": "Results, Fig. 5i",
+      "notes": "The source reports a reduction specifically in the low group; it does not explicitly state the high-group result. Caption identifies culture supernatant, while prose also uses plasma."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with saxagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with saxagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with saxagliptin 100 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with vildagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with vildagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with vildagliptin 100 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with saxagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with saxagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with saxagliptin 100 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with linagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with linagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with linagliptin 100 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with linagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with linagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "PLCXD1",
+      "property": "gene expression",
+      "compartment": null,
+      "readout": "relative expression normalized to GAPDH",
+      "group": "healthy PBMCs treated with linagliptin 100 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "d Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of vildagliptin. e Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of saxagliptin. f Gene expression levels of SMPDL3B and PLCXD1 in PBMCs treated with increasing doses of linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "cell_population": "PBMCs",
+      "assay": "RT-qPCR",
+      "location": "Figure 4d–f caption; Methods",
+      "notes": "Dose-specific result is in the unavailable figure; text reports only overall direction for some drugs."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "healthy PBMCs treated with vildagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "g Levels of membrane-bound SMPDL3B in monocytes after treatment with increasing doses of vildagliptin, saxagliptin and linagliptin (NT (no treatment), 25 µM, 50 µM, and 100 µM)."
+      ],
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "location": "Figure 4g caption",
+      "notes": "Figure is unavailable; text states direction for some doses or as an overall trend, but does not state this dose-specific result."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "healthy PBMCs treated with vildagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "g Levels of membrane-bound SMPDL3B in monocytes after treatment with increasing doses of vildagliptin, saxagliptin and linagliptin (NT (no treatment), 25 µM, 50 µM, and 100 µM)."
+      ],
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "location": "Figure 4g caption",
+      "notes": "Figure is unavailable; text states direction for some doses or as an overall trend, but does not state this dose-specific result."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "healthy PBMCs treated with saxagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "g Levels of membrane-bound SMPDL3B in monocytes after treatment with increasing doses of vildagliptin, saxagliptin and linagliptin (NT (no treatment), 25 µM, 50 µM, and 100 µM)."
+      ],
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "location": "Figure 4g caption",
+      "notes": "Figure is unavailable; text states direction for some doses or as an overall trend, but does not state this dose-specific result."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "healthy PBMCs treated with saxagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "g Levels of membrane-bound SMPDL3B in monocytes after treatment with increasing doses of vildagliptin, saxagliptin and linagliptin (NT (no treatment), 25 µM, 50 µM, and 100 µM)."
+      ],
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "location": "Figure 4g caption",
+      "notes": "Figure is unavailable; text states direction for some doses or as an overall trend, but does not state this dose-specific result."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "g Levels of membrane-bound SMPDL3B in monocytes after treatment with increasing doses of vildagliptin, saxagliptin and linagliptin (NT (no treatment), 25 µM, 50 µM, and 100 µM)."
+      ],
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "location": "Figure 4g caption",
+      "notes": "Figure is unavailable; text states direction for some doses or as an overall trend, but does not state this dose-specific result."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "g Levels of membrane-bound SMPDL3B in monocytes after treatment with increasing doses of vildagliptin, saxagliptin and linagliptin (NT (no treatment), 25 µM, 50 µM, and 100 µM)."
+      ],
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "location": "Figure 4g caption",
+      "notes": "Figure is unavailable; text states direction for some doses or as an overall trend, but does not state this dose-specific result."
+    },
+    {
+      "marker": "SMPDL3B",
+      "property": "membrane-bound protein level",
+      "compartment": "cell surface",
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin 100 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "g Levels of membrane-bound SMPDL3B in monocytes after treatment with increasing doses of vildagliptin, saxagliptin and linagliptin (NT (no treatment), 25 µM, 50 µM, and 100 µM)."
+      ],
+      "cell_population": "monocytes",
+      "assay": "flow cytometry",
+      "location": "Figure 4g caption",
+      "notes": "Figure is unavailable; text states direction for some doses or as an overall trend, but does not state this dose-specific result."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with vildagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "iLevels of soluble PI-PLC in cell culture supernatant of PBMCs following treatment with increasing doses of vildagliptin, saxagliptin and linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "location": "Figure 4i caption; Methods",
+      "notes": "Dose-specific result not reported in supplied text; figure unavailable."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with saxagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "iLevels of soluble PI-PLC in cell culture supernatant of PBMCs following treatment with increasing doses of vildagliptin, saxagliptin and linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "location": "Figure 4i caption; Methods",
+      "notes": "Dose-specific result not reported in supplied text; figure unavailable."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with saxagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "iLevels of soluble PI-PLC in cell culture supernatant of PBMCs following treatment with increasing doses of vildagliptin, saxagliptin and linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "location": "Figure 4i caption; Methods",
+      "notes": "Dose-specific result not reported in supplied text; figure unavailable."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin 25 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "iLevels of soluble PI-PLC in cell culture supernatant of PBMCs following treatment with increasing doses of vildagliptin, saxagliptin and linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "location": "Figure 4i caption; Methods",
+      "notes": "Dose-specific result not reported in supplied text; figure unavailable."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin 50 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "iLevels of soluble PI-PLC in cell culture supernatant of PBMCs following treatment with increasing doses of vildagliptin, saxagliptin and linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "location": "Figure 4i caption; Methods",
+      "notes": "Dose-specific result not reported in supplied text; figure unavailable."
+    },
+    {
+      "marker": "PI-PLC",
+      "property": "soluble protein level",
+      "compartment": null,
+      "readout": null,
+      "group": "healthy PBMCs treated with linagliptin 100 µM",
+      "comparator": "vehicle-treated healthy PBMCs",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "iLevels of soluble PI-PLC in cell culture supernatant of PBMCs following treatment with increasing doses of vildagliptin, saxagliptin and linagliptin.",
+        "PBMCs were treated with increasing concentrations (25, 50, and 100 µM) of vildagliptin (Cat. SML2302-50MG, Sigma-Aldrich), saxagliptin (Cat. 23697-10, Cayman Chemical’s, Ann Arbor, MI, USA), and linagliptin (Cat. SML3619-10MG, Sigma-Aldrich), all reconstituted in DMSO (Cat. D2650-100 mL, Sigma-Aldrich)."
+      ],
+      "specimen": "PBMC culture supernatant",
+      "assay": "ELISA",
+      "location": "Figure 4i caption; Methods",
+      "notes": "Dose-specific result not reported in supplied text; figure unavailable."
+    }
+  ],
+  "limitations": "Figure graphics and external supplementary material unavailable, including drug dose-specific and subgroup values. Fig. 4h prose calls soluble SMPDL3B while caption calls membrane-bound lymphocyte SMPDL3B; additional source inconsistencies are preserved in notes."
+}

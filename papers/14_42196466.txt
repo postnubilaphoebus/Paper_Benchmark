@@ -1,0 +1,628 @@
+[PACKAGING NOTE: Text rendered from the downloaded JATS XML. Table coordinates and bracketed availability notes are packaging annotations. Cell spans are retained; blank cells are not inferred. Figure graphics and external supplementary files are not included.]
+
+# Comprehensive Immunophenotyping of Monocytes and Dendritic Cells Suggests Distinct Pathophysiology in Chronic Fatigue Syndrome and Long COVID
+
+Authors: PetrovSteliyan; BozhkovaMartina; IvanovskaMariya; KalfovaTeodora; DudovaDobrina; TodorovaYana; DimitrovaRadostina; MurdjevaMarianna; TaskovHristo; NikolovaMaria; MaesMichael
+
+Source DOI: 10.3390/ijms27104488
+
+## Abstract
+
+Myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) and long Coronavirus Disease 2019 (long COVID) are complex chronic conditions that often follow infectious triggers with overlapping clinical features but poorly defined pathophysiological relationships. This study aimed to identify disease-specific immune signatures through multiparameter immunophenotyping of monocytes, dendritic cells, and T cell subsets. A total of 207 participants were included (ME/CFS: n = 103; long COVID: n = 63; healthy controls: n = 41). Peripheral blood mononuclear cells were analyzed using multiparameter flow cytometry. Statistical analyses included non-parametric testing, age-adjusted Analysis of covariance (ANCOVA), correlation network analysis, and principal component analysis (PCA). Long COVID was characterized by increased M2-like monocyte polarization, elevated CD80 expression across monocyte subsets, expansion of dendritic cells, and reduced expression of activation markers, indicating persistent immune activation with features of immune exhaustion. In contrast, ME/CFS exhibited reduced costimulatory molecule expression, impaired C-C chemokine receptor type 7 (CCR7)-mediated immune cell trafficking, and less coordinated activation patterns, consistent with a state of immune suppression. Correlation network analysis revealed more extensive and integrated immune interactions in long COVID, while PCA identified distinct immunophenotypic components and enabled moderate discrimination between the two conditions. These findings demonstrate that ME/CFS and long COVID are characterized by distinct immune profiles, supporting the concept of divergent immunopathological mechanisms. The identified signatures may contribute to biomarker development and guide targeted therapeutic approaches.
+
+## 1. Introduction [source id: sec1-ijms-27-04488]
+
+Myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) and long COVID are debilitating complex chronic conditions that often follow infectious triggers. They have emerged as significant public health challenges, affecting millions of individuals worldwide [1,2]. Both conditions share striking clinical similarities, including intractable fatigue, post-exertional malaise, cognitive dysfunction (“brain fog”), and dysautonomia with orthostatic intolerance [1,3,4]. The COVID-19 pandemic has dramatically increased awareness of post-viral syndromes, with approximately 10% of SARS-CoV-2-infected individuals developing long COVID, and a substantial proportion of patients meeting the diagnostic criteria for ME/CFS [5,6].
+
+The phenotypic similarities between ME/CFS and long COVID encompass multiple pathophysiological domains. Both conditions demonstrate autonomic dysfunction, with comparable rates of reduced orthostatic cerebral blood flow velocity, widespread autonomic failure, small fiber neuropathy, and postural orthostatic tachycardia syndrome [1,7,8,9,10]. It was hypothesized that the somatic and mental symptoms of both long COVID and CFS are underpinned by activated immune-inflammatory and oxidative and nitrosative stress (IO & NS) pathways, as a result of imbalanced immune regulatory mechanism [11,12]. Indeed, at the molecular level, both conditions exhibit elevated oxidative stress in peripheral blood lymphocytes, with aberrations in reactive oxygen species clearance pathways, elevated glutathione levels, and mitochondrial dysfunction [2]. Proteomic analyses of peripheral blood mononuclear cells have identified overlapping protein clusters and enriched molecular pathways, particularly involved in immune functions and mitochondrial energy production [5]. Several studies have tried to elucidate immune phenotypic and functional signatures describing this imbalance and possibly differentiating between the two conditions.
+
+Standard laboratory tests and routine clinical assessments consistently fail to distinguish between ME/CFS and long COVID. Novak et al. demonstrated that comprehensive laboratory analyses covering metabolic, inflammatory, autoimmune, and hormonal profiles did not differentiate between the two conditions [1]. Similarly, Kedor et al. found that disease severity and symptom burden were comparable between post-COVID-19 ME/CFS and non-COVID-19 ME/CFS patients, with standard biomarkers showing similar patterns [13]. This diagnostic limitation has significant clinical implications, as both conditions currently lack approved treatments and rely on symptom-based diagnostic criteria [2,14]. The absence of distinguishing biomarkers has fuelled debate about whether long COVID and ME/CFS represent the same condition with different triggers or partially distinct pathophysiological entities requiring different therapeutic approaches.
+
+Emerging evidence suggests that deeper immunological investigation may reveal important distinctions obscured by conventional testing. Gene expression analyses using immune exhaustion panels have demonstrated that ME/CFS is characterized by downregulated interferon signaling and immunoglobulin genes, suggesting a state of immune suppression or exhaustion, while long COVID exhibits dysregulated expression of genes related to antigen presentation, cytokine signaling, and persistent immune activation [15]. Single-cell RNA sequencing has revealed extensive peripheral immune remodeling in long COVID with ME/CFS features, including marked reduction in naïve T cells, regulatory T cells, MAIT cells, and γδT cells, accompanied by monocyte transcriptional skewing—alterations that are less pronounced in idiopathic ME/CFS [16].
+
+Understanding how different immune cell populations and activation states differ between these conditions may provide insights into the mechanisms driving chronic immune dysregulation. Monocytes and monocyte-derived dendritic cells are strategic immune components that participate all along the inducing, effector, and regulatory stages of adaptive immunity, and may contribute to its imbalance. While M1-like monocytes are activated by pathogen invasion and primarily promote inflammation and tissue damage, the M2-like subset, on the other hand, have anti-inflammatory properties, and are involved in angiogenesis, tissue repair and remodeling [17]. DCs are both involved in innate defense and the initiation and regulation of adaptive T cell responses [18]. Because persistent immune activation and T cell exhaustion have been implicated in both ME/CFS and long COVID, we additionally evaluated T cell differentiation subsets associated with naïve, central memory, and activation-prone phenotypes, including CD4+ and CD8+ populations expressing CD45RA, CD62L, and CD95. These markers were selected to assess adaptive immune remodeling and potential exhaustion-related changes accompanying monocyte and dendritic cell dysregulation. As monocytes and dendritic cells play crucial roles in the immune response to COVID-19, their dysfunction can contribute to immune imbalance underlying the persistence of symptoms [19]. Thus, long-term changes observed in the levels of certain monocyte and dendritic cell subsets, as well as the extensive epigenetic changes in monocytes from convalescent patients, exposing genes related to cytokine production and leukocyte activation were proposed to enhance chronic inflammation and tissue damage observed in long COVID [20,21]. Studies on monocyte subsets in chronic fatigue syndrome (CFS) also revealed significant changes in the balance between M1 and M2 subsets, and the expression of some monocyte specific markers [22]. However, comparative comprehensive characterization of these compartments in long COVID and ME/CFS are lacking.
+
+High-dimensional flow cytometry methods enabling simultaneous measurement of over 40 markers on individual cells provide comprehensive assessment of immune cell subsets and their functional states [23]. Such approaches have identified unique immunotypes within ME/CFS based on cerebrospinal fluid immune phenotyping, revealing distinct patient clusters with different pathogen exposure histories and inflammatory profiles despite similar clinical presentations [24]. Traditional flow cytometry studies (typically measuring 6–12 markers) have identified various immune alterations in ME/CFS, including changes in NK cell subsets, T cell populations, and dendritic cell function, but these have not consistently identified distinct immunotype clusters [25,26,27]. In long COVID, multidimensional immune profiling has identified distinguishing features including marked differences in circulating myeloid and lymphocyte populations, exaggerated humoral responses against SARS-CoV-2, elevated antibody responses against non-SARS-CoV-2 viral pathogens (particularly Epstein–Barr virus), and reduced cortisol levels [28]. Combining biomarkers of endothelial dysfunction and inflammation with clinical outcome measures has enabled differentiation between ME/CFS and long COVID using discriminant analysis of principal components, demonstrating that multiparametric approaches can achieve diagnostic separation where individual markers fail.
+
+The present study further addresses this critical knowledge gap by performing multiparameter immunophenotyping of monocyte subsets (M1-like and M2-like), dendritic cells, and T cell populations in patients with ME/CFS, and long COVID, in relation to the severity of psychosomatic symptoms, and healthy controls. We hypothesized that the implementation of correlation network analysis and principal component analysis might help identify disease-specific immune signatures that could serve as composite biomarkers and provide mechanistic insights into the distinct pathophysiology of ME/CFS and long COVID.
+
+## 2. Results [source id: sec2-ijms-27-04488]
+
+### 2.1. Participants [source id: sec2dot1-ijms-27-04488]
+
+A total of 207 participants were included in the study. The demographic characteristics of the subgroups are given in Table 1. The overall cohort included 54 males and 153 females. The sex distribution did not differ significantly between the study groups (χ2 = 0.454, df = 2, p = 0.797). As expected, a higher proportion of females was observed in the CFS group, consistent with the known female predominance of this condition reported in epidemiological studies. Age differed significantly between healthy subjects and the other two groups (Kruskal–Wallis H = 24.79, df = 2, p < 0.001), indicating heterogeneity in age distribution among healthy controls, CFS patients, and LC individuals (Table 1).
+
+Participants with CFS had a longer median duration since symptom onset (36 months) compared to those with long COVID (23 months, p = 0.001), with sex-specific medians of 24 and 36 months in men and women with CFS, and 25 and 20 months in men and women with long COVID, respectively.
+
+### 2.2. M2-like Monocytes [source id: sec2dot2-ijms-27-04488]
+
+The distribution of monocyte polarization subsets differed between groups. The proportion of M2-like monocytes (CD14+CD3−HLA-DR+CD206highCD163high) increased in chronic fatigue syndrome patients (median 0.10%), and even more so in LC patients (median 0.20%), with a statistically significant increase in LC as compared to HC (median 0.1%) (Figure 1A). Analysis of activation markers (Figure 1B) showed that the MFI of CD69+CD38 M2-like monocytes was significantly lower in LC (median 135155), while comparable levels were observed between HC (median 193425) and CFS (median 193851). The expression of the costimulatory molecule CD80 showed changes between the groups. Specifically, CD80 MFI on M2-like monocytes was highest in LC (median 230), statistically exceeding CFS (median 137.1), while HC showed intermediate levels (median 143.4) (Figure 1C). CD197 expression was lowest in CFS (MFI 345), as compared to LC (408) and HC (458), without reaching statistical significance.
+
+### 2.3. M1-like Monocytes [source id: sec2dot3-ijms-27-04488]
+
+A similar trend was observed for M1-like monocytes (CD14+CD3−HLA-DR+CD206low) in terms of CD80 MFI, which was increased in LC (median 157.8), as compared to HC (median 118.4) and CFS (median 112.2, p < 0.05) (Figure 2A). Chemokine receptor expression also differed between groups. LC and CFS were distinguished with a significantly decreased CD197 (CCR7) expression on M1-like cells: (median MFI) 236 and 280 for CFS and LC, vs. 315 for HC (Figure 2B). Likewise, CD69+CD38 expression decreased in CFS (11841), and LC (10249) as compared to HC (12508), without reaching statistical significance.
+
+### 2.4. Dendritic Cells [source id: sec2dot4-ijms-27-04488]
+
+The frequency of circulating dendritic cells (CD3−CD14−HLA-DR+) also differed across the study groups (Figure 3A). The highest levels were detected in LC patients (median 9.7%), significantly exceeding CFS (median 7%) and HC (median 7.5%). Activation marker analysis revealed that the expression of activation markers on dendritic cells was lower in CFS as compared to LC (CD38+CD69+ MFI) 2941 vs. 5532. Likewise, CD80 expression was lowest in CFS (MFI) 380 vs. 438 and 483 for LC and HC. (Figure 3B). A similar trend was observed for CD197 expression which was decreased in LC (median MFI 263) and CFS (266.5) as compared to HC (308.5).
+
+### 2.5. T Cell Differentiation and Activation Phenotypes [source id: sec2dot5-ijms-27-04488]
+
+Comparison of mild and moderate disease forms did not affect the interactions between M1-like/M-2 like parameters, but revealed significant differences in T cell phenotypes. Given the established interaction between antigen-presenting cells and adaptive immune responses, T cell differentiation phenotypes were additionally evaluated, based on surface expression of CD45-RA and CD62L. Patients with moderate disease exhibited significantly higher percentages of CD3+CD4+CD62L+ T cells (median for CFS 16.20%, median for LC 17.0%) compared with HC (median 11.3%) (Figure 4A). Conversely, the proportion of CD3+CD4+CD45RA+ T cells was significantly lower in moderate CFS and LC (medians CFS 20.05%, and LC 17.7% respectively) as compared to HC (median 24.1%) (Figure 4B).
+
+### 2.6. Association Between Symptom Severity and Immune Phenotypes [source id: sec2dot6-ijms-27-04488]
+
+A composite score was calculated based on the total number of points from the three questionnaires (HAM-A, HAM-D, FibroFatigue). Exploratory threshold was set at 50. People with a score above the threshold were considered to have moderate symptomatology, and those with a total score under 50 were considered as mild cases. Both CFS (median 51.50) and LC (median 48.00) had significantly higher total scores, compared to HC (median 25.00) (Figure 5).
+
+Additionally, patients with moderate LC showed significantly increased expression of CD69+CD38 activation markers on their DC as compared to mild cases and HC (median 6012 vs. 1259.5 and 3906). At the same time, CD80 expression was decreased on DC from moderate LC cases (median 89, 3) as compared to mild cases and HC (median 222.5 and 95.53 respectively). The patients with moderate CFS also showed significantly increased MFI of CD69+CD38+ dendritic cells (median 5486) and decreased CD80 expression (median 79.9) as compared to mild cases, and HC (84.10 and 95.53) (Figure 6).
+
+### 2.7. Correlation Analysis [source id: sec2dot7-ijms-27-04488]
+
+In CFS patients, strong positive correlations were observed between several activation markers within the monocyte compartment (Figure 7A). Notably, HLA-DR expression correlated between M2-like and M1-like monocytes, and CD80 expression showed a positive correlations with HLA-DR in both M1-like and M2-like populations. Additionally, CD80 expression of M1-like monocytes correlated positively with the total number of M2-like monocytes. Within M2-like cells, CD80 expression positively correlated with HLA-DR and CD197. Similarly, CD80 and CD197 expressions in M1-like cells showed a strong positive association. A strong positive correlation was also observed between CD95 expression on CD4+ and CD8+ T cells, as well as between naïve T cell populations defined as CD62L+CD45RA+ within CD4+ and CD8+ T cells. Several strong negative correlations were detected. The total number of DC inversely correlated with total M1-like monocytes. In addition, CD80 expression within M1-like monocytes negatively correlated with the total M1-like cell numbers. Within M2-like cells, CD80 expression negatively correlated with CD206 and CD69+CD38 expression, while CD197 expression negatively correlated with CD206. Score from the pHAM-D correlated negatively with HLA-DR and CD80 on M2-like monocytes and HLA-DR on M1-like monocytes. Positive correlation was established with CD69+CD38 on M1-like monocytes.
+
+The correlation network in LC patients was more extensive and involved both monocyte subsets and dendritic cells (Figure 7B). Strong positive correlations were observed between HLA-DR expression on M1-like monocytes and total M2-like numbers, as well as between HLA-DR expression on M1-like and M2-like monocytes. Activation markers were also coordinated across subsets, with CD69+CD38 expression on M1-like cells positively correlating with the same markers on M2-like cells. In addition, M2-like CD69+CD38 cells positively correlated with both M2-like CD206 expression and total M1-like numbers. Costimulatory signaling showed strong associations, with CD80 expression on M1-like cells positively correlating with HLA-DR, CD206, and CD197 expression across monocyte subsets. Similarly, CD197 expression was strongly correlated between M1-like and M2-like populations. DC were strongly integrated into this network. Total DC numbers positively correlated with total M2-like monocytes, HLA-DR expression on M1-like and M2-like cells, and CD80 expression across monocyte populations. Furthermore, CD69+CD38 DC expression correlated positively with activation markers (HLA-DR and CD80) in both M1-like and M2-like subsets. Several negative correlations were also detected in LC patients. Total M1-like monocytes inversely correlated with M1-like HLA-DR, M2-like CD80, and M2-like CD197 expression. Additionally, CD80 expression on M2-like cells negatively correlated with CD69+CD38 expression in both M1-like and M2-like populations. pHAM-D scores correlated negatively with CD80 on DC and M1-like monocytes, HLA-DR on both M1 and M2-like monocytes. Positive correlations were reported with CD206 on M2-like monocytes, as well as with CD69+CD38 on both M1 and M2-like monocytes. pHAM-A scores correlated positively with CD69+CD38 on DC.
+
+### 2.8. Principal Component Analysis [source id: sec2dot8-ijms-27-04488]
+
+Principal component analysis without rotation was performed on the selected immune biomarkers across all participants to identify underlying dimensions of immune function. The Kaiser–Meyer–Olkin measure of sampling adequacy was 0.774, indicating good suitability for factor analysis. Bartlett’s test of sphericity was significant (p < 0.001), confirming that the correlation matrix was appropriate for PCA. PCA identified four components with eigenvalues greater than 1, which together explained a substantial proportion of the total variance (Table 2). The first component was characterized by high positive loadings (>0.6) of monocyte-associated markers, including HLA-related measures (M2-like+HLA-DR, M1-like+HLA-DR) and CD80 expression, alongside negative loadings of activation markers such as CD69/CD38 (Table 3). The second component showed strong loadings of T cell differentiation markers, particularly CD4+ and CD8+ subsets reflecting naïve versus memory phenotypes (CD3+CD4+62L+CD45-RA-, CD3+CD4+CD45-RA+CD62L-, CD3+CD8+CD45-RA+CD62L-). The third component was defined by markers related to T cell activation and maturation, including CD62L/CD45RA.
+
+### 2.9. Associations Between Immune Components and Clinical Symptoms [source id: sec2dot9-ijms-27-04488]
+
+Multiple regression analysis was performed to examine the association between PCA-derived immune components and anxiety symptoms (HAM-A), controlling for age and sex.
+
+The model revealed that Component 1 (innate immune activation axis) was significantly and inversely associated with anxiety (β = −0.23, p = 0.015), while Component 2 (T cell differentiation axis) was positively associated with anxiety (β = 0.20, p = 0.035). Component 3, age, and sex were not significant predictors.
+
+A similar regression model was conducted for depressive symptoms (HAM-D).
+
+Component 1 showed a strong negative association with depression (β = −0.50, p < 0.001), whereas Component 2 was positively associated with depression severity (β = 0.31, p < 0.001). Additionally, sex was a significant predictor (β = 0.20, p = 0.011), while age and Component 3 were not significant.
+
+For fatigue (FF), the overall regression model was not statistically significant. However, Component 2 (T cell differentiation axis) remained a significant positive predictor of fatigue severity (β = 0.26, p = 0.007). No significant associations were observed for Component 1, Component 3, age, or sex.
+
+Partial least squares discriminant analysis was performed on the selected immune biomarkers in the clinically more homogeneous subgroup of participants with total questionnaire scores above 50 (Figure 8A).
+
+The model demonstrated moderate goodness-of-fit (R2Y = 0.393), indicating that approximately 39% of the variance in group classification was explained by the model. However, the predictive ability was limited (Q2 = 0.113, 7-fold cross-validation), suggesting modest generalizability to unseen data (Figure 8B).
+
+Permutation testing confirmed that the model performed significantly better than chance (empirical p < 0.01), indicating that the observed class discrimination was not due to random variation (Figure 8C). Additionally, receiver operating characteristic (ROC) analysis yielded an area under the curve (AUC) of 0.758 (95% CI: 0.633–0.88), indicating moderate discriminatory performance (Figure 8D). VIP scores identified several key biomarkers contributing to group discrimination. The most influential features included: CD4+CD62L+CD45RA−, CD4+CD45RA+CD62L+, CD69+CD38+ on M1 and M2 monocytes, DC%, CD95 expression on CD4+ T cells (Figure 8E).
+
+## 3. Discussion [source id: sec3-ijms-27-04488]
+
+The comprehensive phenotypic analysis of monocyte, dendritic and T cell subsets of LC and CFS patients with different severity of depression and anxiety symptoms, revealed significant differences in the activation, differentiation and functional status in comparison to healthy controls, as well as between the two pathological states.
+
+Our finding of progressive M2 dominance (HC < CFS < LC) with reciprocal M1 reduction aligns with emerging evidence of immune exhaustion and altered macrophage activation in both conditions [29]. The significantly increased M2 percentage in LC, combined with elevated M2+CD80 expression, suggests a paradoxical state where anti-inflammatory M2 cells express costimulatory molecules typically associated with immune activation. This may reflect the persistent low-grade inflammation and monocyte activation documented in LC, where monocytes exhibit mixed phenotypes with both pro-inflammatory and regulatory features [30].
+
+In contrast, CFS patients in our cohort showed intermediate M2 levels between healthy controls and LC, suggesting a distinct immunopathological trajectory. This finding is supported by recent single-cell RNA sequencing data from Sun et al., who observed a significant reduction in total monocyte numbers in ME/CFS patients, along with enhanced cell–cell communication networks converging on monocytes [31]. Furthermore, Zheng et al. identified monocytic dysregulation as a mechanism of fatigue in ME/CFS, with upregulation of inflammatory targets (IL1β, CCL2, TLR2, STAT1, IFIH1) predominantly enriched in classical monocytes [32]. This may suggest that while CFS exhibits monocyte activation, the pattern differs fundamentally from the M2-dominant, profibrotic phenotype characteristic of LC.
+
+The concept of “trained immunity” may partially explain the persistent M2 polarization in LC. Gu et al. demonstrated that severe COVID-19 induces extensive epigenetic reprogramming in hematopoietic stem and progenitor cells (HSPCs), leading to durable alterations in monocyte phenotypes that persist despite their short lifespan [33]. IL-6 appears pivotal for imprinting these epigenetic modifications during acute infection, potentially explaining the sustained M2 phenotype and elevated inflammatory markers observed months after initial SARS-CoV-2 infection [33]. This mechanism may be less prominent in CFS, where the initiating infectious triggers are often more remote in time, and diverse, potentially resulting in different patterns of HSPC reprogramming.
+
+Our finding of significantly elevated CD80 expression on both M1- like and M2- like monocytes in LC, in contrast to decreased CD80 in CFS, represents a critical distinction between these conditions. CD80 (B7-1) is a key costimulatory molecule that, together with CD86 (B7-2), provides essential signals for T cell activation through CD28 and CTLA-4 binding [34]. The upregulation of CD80 on both M1 and M2 monocytes in LC suggests ongoing antigen presentation and immune activation, consistent with Hopkins et al.’s observation of sustained CD86 expression on monocytes and dendritic cells 6–7 months post-COVID-19 [21].
+
+The paradoxical elevation of CD80 on M2 cells in LC is particularly intriguing. M2 macrophages are traditionally considered anti-inflammatory and involved in tissue repair, yet their expression of costimulatory molecules suggests a hybrid activation state. This may represent a “failed resolution phenotype” where anti-inflammatory M2 cells attempt to activate adaptive immunity but cannot effectively resolve inflammation. Pinto et al. demonstrated that CD86 expression on monocytes in chronic Chagas disease influences an immunomodulatory profile through CTLA-4 engagement and regulatory T cell activation [35]. A similar mechanism may operate in LC, where elevated M2+CD80 could engage CTLA-4 on T cells, contributing to T cell exhaustion while maintaining chronic low-grade inflammation.
+
+In contrast, the significantly decreased M1+CD80 expression in CFS suggests profoundly impaired immune induction ability rather than persistent activation. This aligns with Eaton-Fitch et al.’s gene expression analysis showing downregulated interferon signaling and immunoglobulin genes in ME/CFS, indicating a state of immune suppression distinct from the persistent activation observed in LC [15]. The reduced costimulatory capacity of monocytes in CFS may contribute to the immunodeficiency features frequently reported in this population, including increased susceptibility to infections and impaired NK cell function [26,36,37,38].
+
+The significantly decreased CD69+CD38 expression in LC, despite the high M2 numbers, provides compelling evidence for immune exhaustion in the monocyte compartment. CD69 is an early activation marker rapidly upregulated upon immune cell stimulation, while CD38 is a multifunctional ectoenzyme involved in calcium signaling and NAD+ metabolism [39]. The co-expression of these markers typically indicates recent activation, and their reduction in LC M2 cells might suggest either anergy or exhaustion despite other indicators of an ongoing low-grade inflammation.
+
+The above finding contrasts sharply with the elevated DC+CD38+CD69 expression in moderate LC. This compartment-specific activation pattern suggests that while dendritic cells remain activated and capable of antigen presentation, monocytes/macrophages have entered an exhausted or tolerized state. Aid et al. recently demonstrated that LC is characterized by persistent activation of proinflammatory and immune exhaustion pathways, including upregulation of JAK-STAT, IL-6, complement, and T cell exhaustion pathways [40]. Our data extend these findings to the myeloid compartment, raising the question whether immune exhaustion is not limited to T cells but affects multiple immune cell lineages.
+
+The reduction in CD38 expression may have additional metabolic implications. CD38 is a major NAD+ consumer, and its activity has been linked to cellular senescence and metabolic dysfunction [39]. Reduced CD38 expression on M2 cells in LC could represent an adaptive response to preserve NAD+ pools in the context of chronic inflammation and metabolic stress. However, this may come at the cost of impaired calcium signaling and immune cell function, contributing to the persistent symptoms, characteristic of LC.
+
+Our finding of decreased M1+CD197 (CCR7) in both pathological states, but more important in CFS represents a critical distinction in immune cell trafficking capacity between these conditions. CCR7 is essential for lymph node homing of T cells and dendritic cells, controlling their migration to areas where T cell priming and adaptive immune response initiation occur [41,42,43]. The progressive reduction in CCR7 expression suggests increasingly impaired immune cell trafficking, and immune response induction, most severe in CFS.
+
+The intermediate CCR7 expression in LC may reflect a partial recovery of the migratory capacity compared to CFS, but still represents significant impairment compared to healthy controls. Scott et al. demonstrated that LC patients with unresolved lung injury exhibit high monocyte expression of CXCR6 and preferential migration toward CXCL16, which is abundantly expressed in the lung [44]. This suggests a shift in chemokine receptor expression patterns, with reduced CCR7-mediated lymph node homing and increased tissue-specific chemokine receptor expression. Such altered trafficking patterns could contribute to persistent tissue inflammation while impairing systemic immune surveillance.
+
+Recent work by Chen et al. provides additional mechanistic insight, demonstrating that during inflammation, CCL21 is downregulated in lymph node high endothelial venules, and lymphocytes become dependent on oxysterols and the receptor EBI2 for inflamed lymph node entry [45]. This inflammatory switch in chemoattractant requirements may explain how immune cell trafficking is maintained despite reduced CCR7 expression in LC. However, in CFS, where CCR7 expression is most profoundly reduced, this compensatory mechanism may be insufficient, contributing to more severe immune trafficking defects.
+
+The correlation between reduced CCR7 expression and disease severity is supported by genome-wide association studies showing strong associations between the CCL21/CCR7 axis and disease severity in multiple autoimmune conditions, including rheumatoid arthritis, Sjögren’s syndrome, and systemic lupus erythematosus [46]. Therapeutic strategies targeting the CCR7 network have shown promise in regulating dendritic cell migration and managing inflammatory diseases, which raises the question whether CCR7 modulation could represent a potential therapeutic target in both CFS and LC [47].
+
+The elevated DC numbers in LC may reflect an ongoing process of antigen presentation and immune activation. Guerrera et al. identified an immunological signature of LC in some patients characterized by reduced plasmacytoid and conventional dendritic cell subsets, but with those remaining showing heightened activation [48]. This apparent contradiction may reflect heterogeneity within the LC population, with some patients showing DC depletion (similar to acute COVID-19) while others show DC expansion and activation. Our cohort appears to represent the latter phenotype, characterized by DC expansion and elevated costimulatory molecule expression.
+
+In CFS, the intermediate DC numbers suggest a different trajectory of immune dysregulation. Sun et al.’s single-cell RNA sequencing study reported significant reductions in conventional and plasmacytoid dendritic cells in ME/CFS patients, while our flow cytometry data show intermediate levels between healthy controls and long COVID [31]. This discrepancy may reflect differences in patient selection, disease duration, or methodological approaches. However, both studies agree that DC alterations are a prominent feature of CFS immunopathology.
+
+Our results show that moderate CFS and long COVID have significantly higher CD4+CD62L+CD45-RA- cells and lower CD4+CD45RA+CD62L- cells provide important insights into T cell dynamics in these conditions. This pattern may suggest a shift from naïve (CD45RA+) to central memory (CD62L+CD45RA-) phenotypes, representing ongoing immune activation and differentiation. The reduction in naïve T cells is consistent with T cell exhaustion and depletion of the naïve T cell pool, which may contribute to impaired responses to new antigens and ongoing immune dysregulation.
+
+Wiech et al. demonstrated that T cell remodeling during LC depends on the severity of the initial SARS-CoV-2 infection, with severe convalescents showing polarization toward exhausted/senescent CD4+ and CD8+ T cells, significant decrease in naïve cell populations, and increased terminal effector cells expressing CD57 [49]. Our data extend these observations to individuals with persistent moderate symptom burden, suggesting that naïve T cell depletion and altered differentiation may occur across a broader spectrum of post-viral chronic illness.
+
+Importantly, similar alterations in T cell metabolism, differentiation, and exhaustion have also been described in ME/CFS and other post-infectious syndromes, supporting the concept that chronic immune remodeling may represent a shared feature of prolonged post-viral disease states rather than a mechanism unique to Long COVID [16,50]. In this context, the observed reduction in naïve T cell populations together with increased activation- and apoptosis-associated markers may reflect persistent antigenic stimulation, inflammatory signaling, or impaired immune recovery following infection.
+
+Recent studies have further suggested that sustained inflammatory pathways involving IL-6 signaling, altered CD4+/CD8+ immune balance, and NK-cell dysregulation may contribute to long-term immune perturbations following SARS-CoV-2 infection, including effects extending beyond classical antiviral immunity [51]. Although our study did not directly assess cytokine signaling or NK-cell functionality, the coordinated alterations observed in monocyte, dendritic cell, and T cell compartments are consistent with the broader concept of persistent post-viral immune dysregulation.
+
+The increased CD4+CD62L+CD45-RA- cells in moderate disease may represent central memory T cells that have differentiated from naïve precursors. CD62L (L-selectin) is expressed on both naïve and central memory T cells and is essential for lymph node homing [27,52]. The expansion of CD62L+ cells despite reduced CD45RA+ naïve cells suggests active T cell differentiation and memory formation. However, this may come at the cost of depleting the naïve T cell pool, potentially impairing long-term immune competence.
+
+Berentschot et al. reported that LC is characterized by T-lymphocyte senescence, with increased exhausted CD8+ T-lymphocytes expressing markers of terminal differentiation [29]. The severity of fatigue correlated with increases in intermediate and non-classical monocytes and higher CD8+ T-lymphocyte counts, suggesting that T cell and monocyte activation are linked in LC pathophysiology [29]. Our finding of reduced naïve T cells in moderate disease supports this model, suggesting that ongoing immune activation drives T cell differentiation and exhaustion even in patients with moderate symptom severity.
+
+The negative correlation between CD4+CD62L+CD45RA+ naïve/central memory cells and CD4+CD95+ apoptosis-prone cells in LC suggests that naïve T cell depletion is associated with increased T cell apoptosis. CD95 (Fas) is a death receptor that mediates activation-induced cell death, and its upregulation on T cells indicates susceptibility to apoptosis [49]. This mechanism may contribute to the progressive depletion of naïve T cells observed in moderate and severe LC, potentially explaining the long-term immune dysfunction characteristic of this condition.
+
+The extensive correlation networks observed in both CFS and LC, with notably more complex patterns in LC, provide insights into the integrated nature of immune dysregulation in these conditions. In LC, the strong positive correlations between DC total numbers and M2-like populations, along with extensive correlations between CD80 expression across myeloid cell types, suggest coordinated activation of the myeloid compartment. This integration may reflect common upstream signals, such as persistent viral antigens, inflammatory cytokines, or metabolic factors that simultaneously affect multiple immune cell lineages.
+
+The negative correlations between total M1/M2-like cell numbers and their activation markers (HLA-DR, CD80) in LC suggest a homeostatic mechanism where increased cell numbers are associated with decreased per-cell activation. This pattern may represent an attempt to maintain overall immune function while limiting excessive inflammation. However, this compensation appears insufficient, as LC patients continue to experience persistent symptoms and immune dysregulation.
+
+In CFS, the correlation network reveals different patterns of immune dysregulation. The negative correlation between total DC and total M1 cells may reflect competitive differentiation pathways or reciprocal regulation between these cell types. The negative correlations between CD80/CD197 and CD69+CD38 in M2 cells suggest that activated cells have reduced costimulatory capacity and migratory potential, potentially contributing to impaired immune responses. These patterns differ fundamentally from LC, suggesting distinct immunopathological mechanisms.
+
+The correlation between CD8+CD62L+CD45RA+ and CD4+CD62L+CD45RA+ cells in CFS, and the negative correlation between CD4+CD62L+CD45RA+ and CD4+CD95+ in LC, highlight different patterns of T cell regulation. In CFS, naïve/central memory CD4+ and CD8+ T cells appear coordinately regulated, suggesting T cell homeostasis in CFS is less affected in comparison to LC. In LC, the inverse relationship between naïve/central memory cells and apoptosis-prone cells suggests that T cell depletion is driven by activation-induced cell death, a mechanism consistent with chronic antigen exposure and immune exhaustion [40,49].
+
+The positive association between T cell differentiation markers and anxiety, depression, and fatigue is well-supported by recent evidence. Studies demonstrate that ME/CFS patients exhibit altered T cell metabolism with reduced glycolysis and mitochondrial dysfunction, particularly in CD8+ T cells [50]. Severe ME/CFS is characterized by higher proportions of activated lymphocytes (CD69+, CD38+) and increased pro-inflammatory cytokine production (IFN-γ, TNF, IL-17), consistent with prolonged non-specific inflammation [53]. Long COVID with ME/CFS shows marked T cell exhaustion, expansion of effector T cells, and depletion of naïve CD4+ and CD8+ T cells [16]. These alterations correlate with fatigue severity and cognitive impairment [29,54].
+
+The T cell differentiation axis likely reflects chronic immune activation and exhaustion, a state where persistent antigen exposure or viral reactivation drives T cells toward terminal differentiation [15,55]. This process is associated with increased inflammatory cytokines (IL-1, TNF-α) that directly correlate with fatigue, mood symptoms, and autonomic dysfunction [56,57]. The finding that this axis predicts symptom severity across multiple domains supports a model where adaptive immune dysregulation is a central driver of the post-viral syndrome phenotype.
+
+The inverse relationship between monocyte HLA expression/antigen-presenting activity and psychiatric symptoms is indeed counterintuitive but has mechanistic precedent. While increased monocyte activation (intermediate and non-classical monocytes, CCL2/CCL7 expression) correlates with greater fatigue severity in Long COVID, the specific pattern of HLA-DR expression may reflect different functional states [29]. Recent single-cell analyses reveal that monocytes in Long COVID exhibit transcriptional skewing with reduced phagocytosis-associated genes and increased pro-inflammatory cytokine genes, suggesting functional heterogeneity within the innate compartment [16,30].
+
+The protective association observed may reflect several mechanisms. First, adequate HLA-mediated antigen presentation is critical for viral clearance; weak HLA-antigen binding to viral antigens is associated with ME/CFS susceptibility, potentially allowing viral persistence [58]. Second, certain monocyte activation states may represent compensatory anti-inflammatory responses rather than pathogenic inflammation. Third, the timing and phase of immune activation matters—early robust innate responses may prevent progression to chronic adaptive dysregulation [59].
+
+## 4. Materials and Methods [source id: sec4-ijms-27-04488]
+
+### 4.1. Patients’ Characteristics [source id: sec4dot1-ijms-27-04488]
+
+This study was conducted and reported following STROBE guidelines for observational research. The study included a total of 207 participants, divided into 3 subgroups: (i) CFS group (n = 103), consisting of 28 males (43.96 ± 13.33 y.o.) and 75 females (46.75 ± 12.36 y.o.); (ii) long COVID (LC) group (n = 63), consisting of 17 males (42.88 ± 10.30 y.o.) and 46 females (49.96 ± 11.9 y.o.); and (iii) healthy control (HC) group (n = 41), consisting of 9 males (28.69 ± 10.17 y.o.) and 32 females (36.09 ± 15.5 y.o.).
+
+### 4.2. Inclusion Criteria [source id: sec4dot2-ijms-27-04488]
+
+CFS patients were included in the study according to the diagnostic criteria proposed by the Institute of Medicine (IOM) in 2015, based on the following three symptoms: 1. Significant reduction or limitation in the ability to perform pre-illness levels of daily activities that persists for more than 6 months, accompanied by fatigue that is often profound, of recent or definite (not lifelong) onset, and is not substantially relieved by rest. 2. Post-exertional malaise. 3. Unrefreshing sleep. At least one of the following is also required—cognitive impairment or orthostatic intolerance [60]. LC group participants were categorized, based on a positive SARS-CoV-2 PCR test and persistence of symptoms (fatigue/post-exertional malaise, dyspnea, joint pain, cognitive impairment, sleep disturbances, cardiovascular and gastrointestinal symptoms) that cannot be explained by other conditions for more than 4 months after recovery [61,62]. Healthy subjects were enrolled based on the absence of an active SARS-CoV-2 infection, confirmed by positive PCR/anti-SARS-CoV-2 IgG, and absence of: LC/CFS symptoms; systemic autoimmune diseases, administration of immunostimulatory or immunosuppressive drugs, history of chronic disease (including diabetes, impaired renal or hepatic function), hospitalization or viral/bacterial infection in the last 2 months preceding the study, abnormal complete blood count and/or biochemical status, increased C-reactive protein, chronic HIV infection, alcohol addiction and other dependencies.
+
+### 4.3. Exclusion Criteria [source id: sec4dot3-ijms-27-04488]
+
+We excluded pregnant and breastfeeding women. Subjects who suffered from psychiatric disorders such as major depressive disorder, generalized anxiety disorder, bipolar disorder, panic disorder, schizo-affective disorder, schizophrenia, psycho-organic syndrome, autism spectrum disorder, and substance use disorders (except tobacco use disorder (TUD), in attempt to avoid excessive exclusion) were not included in the study. We also excluded patients with cancer, systemic autoimmune diseases such as rheumatoid arthritis, diabetes mellitus, psoriasis, inflammatory bowel disease, neurodegenerative diseases (e.g., multiple sclerosis, Parkinson’s or Alzheimer’s disease) and stroke, as well as those with renal and liver disease. Medication including antidepressants (SSRIs), low-dose naltrexone, antihistamines, corticosteroids, beta-blockers, and antivirals in the last 2 months preceding the study was an exclusion criterion for both patients groups.
+
+All participants signed a written consent form. The study was conducted in accordance with the Declaration of Helsinki, and approved by the Scientific Ethics Committee at the Medical University of Plovdiv, Protocol No. 3/30 May 2023, for studies involving humans.
+
+### 4.4. Clinical Examination [source id: sec4dot4-ijms-27-04488]
+
+The participants’ health status, including their physical, mental, and behavioral well-being, were assessed by an experienced team of immunology specialists using a methodical interview. Sociodemographic, clinical, and psychological details were gathered through semi-structured interviews. Hamilton depression rating scale (HDRS) and the Hamilton anxiety rating scale (HAMA) were used to measure the degree of depression and anxiety, respectively. For this study, no physical symptoms from HAMD-17 (pure HAMD, pHAMD) and HAMA-14 (pure HAMA, pHAMA) were considered to calculate only the scores for pure depression and anxiety. Using HAMD, we created two subdomains: physiosomatic HAMD, which included somatic anxiety, gastrointestinal (GIS) anxiety, genitourinary anxiety, and hypochondriasis; and pure depression HAMD: depressed mood, guilt feelings, suicidal thoughts, and loss of interest. The HAMA was also divided into two subdomains: physiosomatic pHAMA—somatic sensory, cardiovascular, genitourinary, and autonomic symptoms, as well as GIS; pure anxiety HAMA—anxious mood, tension, fears, anxiety, and anxious behavior during the interview [11]. Additionally, a pure FibroFatigue-12 (pFF) score was calculated by adding the following items to the pFF scale: muscular pain, muscle tension, fatigue, autonomous symptoms, GIS, headache, and flu-like malaise [11,63,64,65]. qSUM was also evaluated, representing the total score from the questionnaires. Scores on the pHAMA-14, pHAMD-17, and pFF-12 were interpreted using established severity thresholds [63,66,67,68,69,70,71]. To capture the overall burden of neuropsychiatric and physiosomatic symptoms, a composite score was constructed by integrating results from the pHAMD, pHAMA, and pFF questionnaires. The established severity thresholds for each instrument were used as reference points, and a combined threshold was defined to reflect the presence of clinically relevant symptomatology across domains. This approach was adopted to provide a more comprehensive assessment of symptom burden, given the overlap between affective and somatic symptoms in the studied population. As no validated composite index exists for these instruments, this metric should be considered exploratory. This approach was chosen to account for the multidimensional nature of the condition, where fatigue, anxiety, and depressive symptoms frequently co-occur and may not be adequately captured by a single scale.
+
+### 4.5. Sample Collection and Processing [source id: sec4dot5-ijms-27-04488]
+
+Whole peripheral blood (6 mL) was collected into sodium heparinized collection tubes between 9 a.m. and 12 a.m. Peripheral mononuclear cells were isolated by gradient centrifugation as previously described [72], cryopreserved in fetal bovine serum (FBS; Corning Inc., Corning, NY, USA) with 10% dimethyl sulfoxide (DMSO; Sigma Aldrich, St. Louis, MO, USA) and 60% RPMI 1640 media (Sigma Aldrich) and stored in liquid N2 until analysis. After thawing, cells were treated with 1ug/mL DNAse I (Roche Diagnostics, Basel, Switzerland, cat # 10104159001) and left for 2 h at RT in 10% RPMI before staining for flow cytometry analysis.
+
+### 4.6. Multicolor Phenotyping Analysis of Surface Markers [source id: sec4dot6-ijms-27-04488]
+
+Multiparameter flow cytometry was used on peripheral blood mononuclear cells (PBMCs) to identify specific subpopulation of monocytes, T cells and dendritic cells. A 12-parameter flow cytometry panel was designed including the following surface markers: CD4-BUV496 (clone SK3, cat #612937), CD3-BUV-395 (clone UCHT1, cat #563546), CD80-BV786 (clone SK1, cat #344732 ), CD163-BV711 (GHI/61, cat #333630), CD69+CD38-BV650 (clone FN50/HB-7, cat #310934/356620), CD45RA-BV605 (clone HI100, cat #304134), CD8-BV510 (clone SK1, cat #344732), CD14-BV421 (clone M5E2, cat #301830), CD27-AlexaFluor700 (clone M-T271, cat #356416), CD206-APC (clone 15-2, cat #321110), CD62L-PE-Cy7 (clone DREG-56, cat #304822), CD197-PE-Cy5.5 (clone G043H7, cat #353220), and anti-HLA-DR-PE (clone L243, cat #307606). Samples were stained by adding pre-titrated concentrations of directly conjugated antibodies suspended in staining buffer (cat# 342417, BD, San Jose, CA, USA), followed by 15 min incubation at room temperature in the dark, and repeated washing with PBS (Corning, cat # 21-031-CV). After preparation, samples were acquired immediately on FACS Aria II (BD Biosciences) and analyzed with FACS Diva v. 9.0.1 (BD Biosciences, San Jose, CA, USA) and FlowJo software v.10.8.1 (FlowJo, LLC).
+
+Gating strategy: singlets were isolated on a FSC-H vs. FSC-A plot, lymphocytes were defined on a FSC vs. SSC plot, and T cells were identified as CD3+ events. Monocytes and dendritic cells were gated initially on FSC vs. SSC plot and further identified as CD14+CD3- and CD3-CD14-HLA-DR+ events. Monocytes were identified as CD14+CD3−HLA-DR+ events. M1-like monocytes were defined as CD206low cells, whereas M2-like monocytes were identified based on high CD206 expression and confirmed by high CD163 expression. Dendritic cells were identified as CD3−CD14−HLA-DR+ events. T cell subsets were identified within CD3+ lymphocytes using CD4, CD8, CD45RA, CD62L, and CD95 markers to characterize naïve, memory, and activation-prone phenotypes (Suppl. Figure S1). Results for CD markers with continuous expression are presented as median fluorescence intensity (MFI). Fluorescence Minus One (FMO) controls were used for setting gates on markers with continuous expression (CD206, CD80, HLA-DR, CCR7).
+
+### 4.7. Statistical Analysis [source id: sec4dot7-ijms-27-04488]
+
+Statistical analyses were performed using IBM SPSS Statistics version 23.0 (IBM Corp., Armonk, NY, USA). Graphical representations were generated using GraphPad Prism version 8.0 (GraphPad Software, San Diego, CA, USA). Normality of data distribution was assessed using the Shapiro–Wilk test. As most variables did not show normal distribution, continuous data are presented as median with interquartile range (Q1–Q3). Group comparisons were performed using the Kruskal–Wallis test for continuous variables and the Chi-square test for categorical variables such as sex distribution. Effect sizes were calculated for non-parametric comparisons using rank-based measures to estimate the magnitude of observed differences. Associations between variables were assessed using Spearman’s rank correlation. To account for differences in age between groups, a rank-transformed analysis of covariance (ANCOVA) was applied for selected parameters where age was identified as a potential confounding factor. Outcome variables were rank-transformed and entered into a general linear model with group as the main factor and age as the covariate. To control for multiple comparisons, false discovery rate (FDR) correction was applied using the Benjamini–Hochberg procedure. FDR correction was performed separately for each family of related statistical tests. Post hoc power analyses were conducted and demonstrated that all evaluated parameters had sufficient statistical power (≥0.80) to detect the observed differences. A p-value < 0.05 was considered statistically significant. Principal component analysis (PCA) was performed to explore multivariate relationships among measured biomarkers and clinical parameters. PCA was conducted for all subjects using standardized variables, and components with eigenvalues greater than 1 were retained according to the Kaiser criterion. PCA score plots were used to visualize clustering patterns and relationships among variables. Cases with missing values were excluded pairwise from the relevant analyses, and no data imputation was performed. Partial least squares discriminant analysis (PLS-DA) was conducted using MetaboAnalyst ver. 6.0. to assess group discrimination based on selected immune biomarkers. Data were log-transformed and auto-scaled prior to analysis. Model performance was evaluated using 7-fold cross-validation, and statistical significance was assessed using permutation testing. Variable importance in projection (VIP) scores were used to identify the most influential features.
+
+## 5. Conclusions [source id: sec5-ijms-27-04488]
+
+These findings suggest partially divergent immune profiles despite substantial clinical overlap between ME/CFS and long COVID. Long COVID shows features of persistent immune activation characterized by progressive M2-like monocyte polarization, increased costimulatory molecule expression (particularly CD80), dendritic cell expansion, and immune exhaustion, suggesting a “failed resolution” state with possible ongoing antigen presentation. In contrast, CFS exhibits immune suppression with reduced M1-like costimulatory capacity, impaired CCR7-mediated immune cell trafficking, and more integrated systemic immune dysregulation, indicating defects in immune activation and migration rather than chronic overstimulation. Differences in T cell composition, dendritic cell activity, and correlation network structure further support distinct immunological architectures between the diseases. Together, these findings raise the question whether these two conditions represent differentially weighted immune pathways, with implications for biomarker development, patient stratification, and the design of disease-specific therapeutic strategies targeting the underlying immune pathways, if validated in independent prospective cohorts.
+
+## 6. Limitations [source id: sec6-ijms-27-04488]
+
+Several limitations of this study warrant consideration. COVID-19 vaccination status was not included in the analysis. Although participants in the CFS cohort had no reported history of SARS-CoV-2 infection, and approximately half reported symptom onset prior to the COVID-19 pandemic, vaccination-related immune effects cannot be completely excluded. The cross-sectional design limits assessing temporal dynamics of immune changes, and longitudinal studies are needed to determine whether the observed patterns represent stable disease states or evolving processes. The sample size, while adequate for identifying major immunophenotypic differences, may be insufficient to detect subtle variations or to fully characterize disease heterogeneity within CFS and long COVID populations with different disease severity. Phenotypic data would be more convincing if completed with functional assays. Additionally, our study is focused on peripheral blood immune cells, while tissue-resident immune populations may exhibit different patterns of activation and exhaustion.
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+
+## Supplementary Materials [source id: app1-ijms-27-04488]
+
+The following supporting information can be downloaded at: https://www.mdpi.com/article/10.3390/ijms27104488/s1.
+
+[Supplementary material pointer; external file not included]
+
+Source link or filename: ijms-27-04488-s001.zip
+
+## Author Contributions
+
+Conceptualization, S.P., H.T. and M.N.; methodology, S.P. and Y.T.; validation, S.P., M.N., Y.T. and R.D.; formal analysis, S.P.; investigation, S.P., Y.T., R.D. and M.N.; data curation, S.P.; writing—original draft preparation, S.P.; writing—review and editing, M.N., Y.T., R.D., M.I., T.K., D.D., M.B., M.M. (Marianna Murdjeva), M.M. (Michael Maes) and H.T.; visualization, S.P.; supervision, M.N. and H.T. All authors have read and agreed to the published version of the manuscript.
+
+## Institutional Review Board Statement
+
+The study was conducted in accordance with the Declaration of Helsinki and approved by the Scientific Ethics Committee at Medical University of Plovdiv, Protocol No. 3/30, 30 May 2023, for studies involving humans.
+
+## Informed Consent Statement
+
+Informed consent was obtained from all subjects involved in the study.
+
+## Data Availability Statement
+
+Data are contained within the article.
+
+## Conflicts of Interest
+
+The authors declare no conflicts of interest.
+
+## Abbreviations
+
+The following abbreviations are used in this manuscript: ME/CFSMyalgic encephalomyelitis/chronic fatigue syndromeCOVIDCoronavirus diseasePCAPrincipal Component AnalysisDCDendritic cellsMAITMucosal-associated invariant T cellsNKNatural killer cellsHDRSHamilton depression rating scaleHAMAHamilton anxiety rating scaleTUDTobacco use disorderHIVHuman immunodeficiency virusPBMCsperipheral blood mononuclear cellsMFIMedian fluorescence intensityFSCForward scatterSSCSide scatterFMOFluorescence minus oneANCOVAanalysis of covarianceFDRFalse discovery ratePLS-DAPartial least squares discriminant analysisVIPVariable importance in projectionLCLong COVID-19FFFibro fatigueILinterleukinRNARibonucleic acidCDCluster of differentiationCCRCC chemokine receptorCXCLchemokine (C-X-C motif) ligandIFNinterferonTNFTumor necrosis factorHLAHuman leukocyte antigenCTLACytotoxic T-lymphocyte associated protein
+
+## References — cited literature, not original study results
+
+[B1-ijms-27-04488] 1.NovakP. SystromD.M. WitteA. MarcianoS.P. FelsensteinD. MilunskyJ.M. MilunskyA. KrierJ. FishmanM.C.Shared autonomic phenotype of long COVID and myalgic encephalomyelitis/chronic fatigue syndromePLoS ONE202621e034127810.1371/journal.pone.034127841576003PMC12829881
+
+[B2-ijms-27-04488] 2.ShankarV. WilhelmyJ. CurtisE.J. MichaelB. CervantesL. MallajosyulaV. DavisR.W. SnyderM. YounisS. RobinsonW.H.Oxidative stress is a shared characteristic of ME/CFS and Long COVIDProc. Natl. Acad. Sci. USA2025122e242656412210.1073/pnas.242656412240627396PMC12280928
+
+[B3-ijms-27-04488] 3.JosephP. SinghI. OliveiraR. CaponeC.A. MullenM.P. CookD.B. StovallC.A. SquiresJ. MadsenK. WaxmanA.B.Exercise Pathophysiology in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome and Postacute Sequelae of SARS-CoV-2: More in Common Than Not?Chest202316471772610.1016/j.chest.2023.03.04937054777PMC10088277
+
+[B4-ijms-27-04488] 4.AnnesleyS.J. MissailidisD. HengB. JosevE.K. ArmstrongC.W.Unravelling shared mechanisms: Insights from recent ME/CFS research to illuminate long COVID pathologiesTrends Mol. Med.20243044345810.1016/j.molmed.2024.02.00338443223
+
+[B5-ijms-27-04488] 5.PeppercornK. EdgarC.D. KleffmannT. TateW.P.A pilot study on the immune cell proteome of long COVID patients shows changes to physiological pathways similar to those in myalgic encephalomyelitis/chronic fatigue syndromeSci. Rep.2023132206810.1038/s41598-023-49402-938086949PMC10716514
+
+[B6-ijms-27-04488] 6.VernonS.D. ZhengT. DoH. MarconiV.C. JasonL.A. SingerN.G. NatelsonB.H. SherifZ.A. BonillaH.F. TaylorE.Incidence and Prevalence of Post-COVID-19 Myalgic Encephalomyelitis: A Report from the Observational RECOVER-Adult StudyJ. Gen. Intern. Med.2025401085109410.1007/s11606-024-09290-939804551PMC11968624
+
+[B7-ijms-27-04488] 7.NovakP. MukerjiS.S. AlabsiH.S. SystromD. MarcianoS.P. FelsensteinD. MullallyW.J. PilgrimD.M.Multisystem Involvement in Post-Acute Sequelae of Coronavirus Disease 19Ann. Neurol.20229136737910.1002/ana.2628634952975PMC9011495
+
+[B8-ijms-27-04488] 8.FalcoP. LitewczukD. Di StefanoG. GalosiE. LeoneC. De StefanoG. Di PietroG. TramontanaL. CiardiM.R. PasculliP.Small fibre neuropathy frequently underlies the painful long-COVID syndromePain20241652002201010.1097/j.pain.000000000000325938723183
+
+[B9-ijms-27-04488] 9.AzcueN. Del PinoR. AceraM. Fernández-ValleT. Ayo-MentxakatorreN. Pérez-ConchaT. Murueta-GoyenaA. LafuenteJ.V. PradaA. Lopez de MunainA.Dysautonomia and small fiber neuropathy in post-COVID condition and Chronic Fatigue SyndromeJ. Transl. Med.20232181410.1186/s12967-023-04678-337968647PMC10648633
+
+[B10-ijms-27-04488] 10.GopinathannairR. OlshanskyB. ChungM.K. GordonS. JoglarJ.A. MarcusG.M. MarP.L. RussoA.M. SrivatsaU.N. WanE.Y.Cardiac Arrhythmias and Autonomic Dysfunction Associated With COVID-19: A Scientific Statement From the American Heart AssociationCirculation2024150e44910.1161/CIR.000000000000129039397661PMC11734731
+
+[B11-ijms-27-04488] 11.Al-HakeimH.K. Al-RubayeH.T. AlmullaA.F. Al-HadrawiD.S. MaesM.Chronic Fatigue, Depression and Anxiety Symptoms in Long COVID Are Strongly Predicted by Neuroimmune and Neuro-Oxidative Pathways Which Are Caused by the Inflammation during Acute InfectionJ. Clin. Med.20231251110.3390/jcm1202051136675440PMC9865328
+
+[B12-ijms-27-04488] 12.MaesM. KuberaM. KotańskaM.Aberrations in the Cross-Talks Among Redox, Nuclear Factor-κB, and Wnt/β-Catenin Pathway Signaling Underpin Myalgic Encephalomyelitis and Chronic Fatigue SyndromeFront. Psychiatry20221382238210.3389/fpsyt.2022.82238235599774PMC9120845
+
+[B13-ijms-27-04488] 13.KedorC. FreitagH. Meyer-ArndtL. WittkeK. HanitschL.G. ZollerT. SteinbeisF. HaffkeM. RudolfG. HeideckerB.A prospective observational study of post-COVID-19 chronic fatigue syndrome following the first pandemic wave in Germany and biomarkers associated with symptom severityNat. Commun.2022135104Correction in Nat. Commun. 2022, 13, 600910.1038/s41467-022-32507-636042189PMC9426365
+
+[B14-ijms-27-04488] 14.MaksoudR. MagawaC. Eaton-FitchN. ThapaliyaK. Marshall-GradisnikS.Biomarkers for myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS): A systematic reviewBMC Med.20232118910.1186/s12916-023-02893-937226227PMC10206551
+
+[B15-ijms-27-04488] 15.Eaton-FitchN. RuddP. ErT. HoolL. HerreroL. Marshall-GradisnikS.Immune exhaustion in ME/CFS and long COVIDJCI Insight20249e18381010.1172/jci.insight.18381039435656PMC11529985
+
+[B16-ijms-27-04488] 16.ShahbazS. BozorgmehrN. RahmatiA. AboudaA. SyedH. OsmanM. ElahiS.Single-cell analysis reveals immune remodeling of monocytes, NK cells, T cell exhaustion, and Galectin-9-associated depletion of gamma delta and mucosal-associated invariant T cells in Long COVID with ME/CFSFront. Immunol.202617174593310.3389/fimmu.2026.174593341822518PMC12975919
+
+[B17-ijms-27-04488] 17.FukuiS. IwamotoN. TakataniA. IgawaT. ShimizuT. UmedaM. NishinoA. HoraiY. HiraiY. KogaT.M1 and M2 Monocytes in rheumatoid arthritis: A contribution of imbalance of M1/M2 monocytes to osteoclastogenesisFront. Immunol.2018830769810.3389/fimmu.2017.01958PMC576699729375576
+
+[B18-ijms-27-04488] 18.AbbaszadehM. NaseriB. Taghizadeh-TeymorloeiM. MardiA. JavanM.R. MasoumiJ. GhorbaninezhadF. Hatami-SadrA. TuralS. BaradaranB.Overview of dendritic cells subsets and their involvement in immune-related pathological diseaseBioImpacts2025153067110.34172/bi.3067140256217PMC12008504
+
+[B19-ijms-27-04488] 19.WinheimE. RinkeL. LutzK. ReischerA. LeutbecherA. WolframL. RauschL. KranichJ. WratilP.R. HuberJ.E.Impaired function and delayed regeneration of dendritic cells in COVID-19PLoS Pathog.202117e100974210.1371/journal.ppat.100974234614036PMC8523079
+
+[B20-ijms-27-04488] 20.Godoy-TenaG. BarmadaA. Morante-PalaciosO. de la Calle-FabregatC. Martins-FerreiraR. Ferreté-BonastreA.G. CiudadL. Ruiz-SanmartinA. Martinez-GalloM. FerrerR.Epigenetic and transcriptomic reprogramming in monocytes of severe COVID-19 patients reflects alterations in myeloid differentiation and the influence of inflammatory cytokinesGenome Med.20221413410.1186/s13073-022-01137-436443794PMC9706884
+
+[B21-ijms-27-04488] 21.HopkinsF.R. GovenderM. SvanbergC. NordgrenJ. WallerH. Nilsdotter-AugustinssonÅ. HenningssonA.J. Hag-bomM. SjowallJ. NystromS.Major alterations to monocyte and dendritic cell subsets lasting more than 6 months after hospitalization for COVID-19Front. Immunol.202313108291210.3389/fimmu.2022.108291236685582PMC9846644
+
+[B22-ijms-27-04488] 22.HengB. GunasegaranB. KrishnamurthyS. BustamanteS. PiresA.S. ChowS. AhnS.B. Paul-HengM. MaciverY. SmithK.Mapping the complexity of ME/CFS: Evidence for abnormal energy metabolism, altered immune profile, and vascular dysfunctionCell Rep. Med.2025610251410.1016/j.xcrm.2025.10251441406947PMC12765951
+
+[B23-ijms-27-04488] 23.GibsonA. ChometonT.Q. DamaniT. BrooksA.E.S.Deep Immunophenotyping in ME/CFS Using Spectral Flow CytometryMethods Mol. Biol.20252920598210.1007/978-1-0716-4498-0_540372678
+
+[B24-ijms-27-04488] 24.BastosV.C. GreeneK.A. TabachnikovaA. BhattacharjeeB. SjogrenP. BertilsonB. ReifertJ. ZhangM. KamathK. ShonJ.Cerebrospinal fluid immune phenotyping reveals distinct immunotypes of myalgic encephalomyelitis/chronic fatigue syndromeJ. Immunol.20252141539155110.1093/jimmun/vkaf08740373264PMC12311384
+
+[B25-ijms-27-04488] 25.RivasJ.L. PalenciaT. FernándezG. GarcíaM.Association of T and NK cell phenotype with the diagnosis of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)Front. Immunol.2018934149310.3389/fimmu.2018.01028PMC595408729867995
+
+[B26-ijms-27-04488] 26.CliffJ.M. KingE.C. LeeJ.S. SepúlvedaN. WolfA.S. KingdonC. BowmanE. DockrellH.M. NaculL. LacerdaE.Cellular Immune Function in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)Front. Immunol.20191079610.3389/fimmu.2019.0079631057538PMC6477089
+
+[B27-ijms-27-04488] 27.HardcastleS.L. BrenuE.W. JohnstonS. NguyenT. HuthT. WongN. RamosS. StainesD. Marshall-GradisnikS.Characterisation of cell functions and receptors in Chronic Fatigue Syndrome/Myalgic Encephalomyelitis (CFS/ME)BMC Immunol.2015163510.1186/s12865-015-0101-426032326PMC4450981
+
+[B28-ijms-27-04488] 28.KleinJ. WoodJ. JaycoxJ.R. DhodapkarR.M. LuP. GehlhausenJ.R. TabachnikovaA. GreeneK. TabacofL. MalikA.A.Distinguishing features of long COVID identified through immune profilingNature202362313914810.1038/s41586-023-06651-y37748514PMC10620090
+
+[B29-ijms-27-04488] 29.BerentschotJ.C. DrexhageH.A. Aynekulu MershaD.G. WijkhuijsA.J.M. GeurtsvanKesselC.H. KoopmansM.P.G. VoermansJ.J.C. HendriksR.W. NagtzaamN.M.A. de BieM.Immunological profiling in long COVID: Overall low grade inflammation and T-lymphocyte senescence and increased monocyte activation correlating with increasing fatigue severityFront. Immunol.202314125489910.3389/fimmu.2023.125489937881427PMC10597688
+
+[B30-ijms-27-04488] 30.KumarS. LiC. ZhouL. ZhanQ. AlaswadA. VollandS. CostaB. KroosS.A. KlefenzI. SchmausH.A distinct monocyte transcriptional state links systemic immune dysregulation to pulmonary impairment in long COVIDNat. Immunol.20262720021210.1038/s41590-025-02387-141535626PMC12864029
+
+[B31-ijms-27-04488] 31.SunY. ZhangZ. QiaoQ. ZouY. WangL. WangT. LouB. LiG. XuM. WangY.Immunometabolic changes and potential biomarkers in CFS peripheral immune cells revealed by single-cell RNA sequencingJ. Transl. Med.20242292510.1186/s12967-024-05710-w39394558PMC11468054
+
+[B32-ijms-27-04488] 32.ZhengD. LiX. WangP. ZhuQ. HuangZ. ZhaoT.Exploring the shared mechanism of fatigue between systemic lupus erythematosus and myalgic encephalomyelitis/chronic fatigue syndrome: Monocytic dysregulation and drug repurposingFront. Immunol.202415144092210.3389/fimmu.2024.144092239845969PMC11752880
+
+[B33-ijms-27-04488] 33.GuJ. LiuQ. ZhangJ. XuS.COVID-19 and trained immunity: The inflammatory burden of long covidFront. Immunol.202314129495910.3389/fimmu.2023.129495938090572PMC10713746
+
+[B34-ijms-27-04488] 34.ReiserH. StadeckerM.J.Costimulatory B7 Molecules in the Pathogenesis of Infectious and Autoimmune DiseasesN. Engl. J. Med.19963351369137710.1056/NEJM1996103133518078857022
+
+[B35-ijms-27-04488] 35.PintoB.F. MedeirosN.I. Teixeira-CarvalhoA. Eloi-SantosS.M. Fontes-CalT.C.M. RochaD.A. DutraW.O. Correa-OliveiraR. GomesJ.A.S.CD86 Expression by Monocytes Influences an Immunomodulatory Profile in Asymptomatic Patients with Chronic Chagas DiseaseFront. Immunol.2018945410.3389/fimmu.2018.0045429599775PMC5857740
+
+[B36-ijms-27-04488] 36.DudovaD. BozhkovaM. PetrovS. NikolovaR. KalfovaT. IvanovskaM. VasevaK. NikolovaM. IvanovI.N.Insights into the Complex Biological Network Underlying Myalgic Encephalomyelitis/Chronic Fatigue SyndromeInt. J. Mol. Sci.20262726810.3390/ijms2701026841516145PMC12785471
+
+[B37-ijms-27-04488] 37.BjørklundG. DadarM. PivinaL. DoşaM.D. SemenovaY. MaesM.Environmental, Neuro-immune, and Neuro-oxidative Stress Interactions in Chronic Fatigue SyndromeMol. Neurobiol.2020574598460710.1007/s12035-020-01939-w32761353
+
+[B38-ijms-27-04488] 38.BrenuE.W. HuthT.K. HardcastleS.L. FullerK. KaurM. JohnstonS. RamosS.B. StainesD.R. Marshall-GradisnikS.M.Role of adaptive and innate immune cells in chronic fatigue syndrome/myalgic encephalomyelitisInt. Immunol.20142623324210.1093/intimm/dxt06824343819
+
+[B39-ijms-27-04488] 39.HorensteinA.L. FainiA.C. MalavasiF.CD38 in the age of COVID-19: A medical perspectivePhysiol. Rev.20211011457148610.1152/physrev.00046.202033787351PMC8313238
+
+[B40-ijms-27-04488] 40.AidM. Boero-TeyssierV. McMahanK. DongR. DoyleM. BelabbaciN. BorducchiE. ColloerA.Y. MullingtonJ. BarouchD.H.Long COVID involves activation of proinflammatory and immune exhaustion pathwaysNat. Immunol.2026276171Correction in Nat. Immunol. 2026, 27, 63710.1038/s41590-025-02353-x41388153PMC12764429
+
+[B41-ijms-27-04488] 41.FörsterR. Davalos-MisslitzA.C. RotA.CCR7 and its ligands: Balancing immunity and toleranceNat. Rev. Immunol.20088362371Erratum in Nat. Immunol. 2026, 27, 61–71. https://doi.org/10.1038/nri229710.1038/nri229718379575
+
+[B42-ijms-27-04488] 42.CharoI.F. RansohoffR.M.The Many Roles of Chemokines and Chemokine Receptors in InflammationN. Engl. J. Med.200635461062110.1056/NEJMra05272316467548
+
+[B43-ijms-27-04488] 43.HauserM.A. LeglerD.F.Common and biased signaling pathways of the chemokine receptor CCR7 elicited by its ligands CCL19 and CCL21 in leukocytesJ. Leukoc. Biol.20169986988210.1189/jlb.2MR0815-380R26729814
+
+[B44-ijms-27-04488] 44.ScottN.A. PearmainL. KnightS.B. BrandO. MorganD.J. JaggerC. HarbachS. KhanS. ShuwaH.A. FranklinM.Monocyte migration profiles define disease severity in acute COVID-19 and unique features of long COVIDEur. Respir. J.202361220222610.1183/13993003.02226-202236922030PMC10040898
+
+[B45-ijms-27-04488] 45.ChenK.Y. De GiovanniM. XuY. AnJ. KirthivasanN. LuE. JiangK. BrooksS. RanucciS. YangJ.Inflammation switches the chemoattractant requirements for naive lymphocyte entry into lymph nodesCell202518810191035.e2210.1016/j.cell.2024.11.03139708807PMC11845304
+
+[B46-ijms-27-04488] 46.HanL. ZhangL.CCL21/CCR7 axis as a therapeutic target for autoimmune diseasesInt. Immunopharmacol.202312111043110.1016/j.intimp.2023.11043137331295
+
+[B47-ijms-27-04488] 47.HongW. YangB. HeQ. WangJ. WengQ.New Insights of CCR7 Signaling in Dendritic Cell Migration and Inflammatory DiseasesFront. Pharmacol.20221384168710.3389/fphar.2022.84168735281921PMC8914285
+
+[B48-ijms-27-04488] 48.GuerreraG. SambucciM. TimperiE. PicozzaM. MisitiA. PlacidoR. CorbisieroS. D’OrsoS. TermineA. FabrizioC.Identification of an immunological signature of long COVID syndromeFront. Immunol.202415150293710.3389/fimmu.2024.150293739845978PMC11750999
+
+[B49-ijms-27-04488] 49.WiechM. ChroscickiP. SwatlerJ. StepnikD. De BiasiS. HampelM. Brewinska-OlchowikM. MaliszewskaA. SklindaK. DurlikM.Remodeling of T Cell Dynamics During Long COVID Is Dependent on Severity of SARS-CoV-2 InfectionFront. Immunol.20221388643110.3389/fimmu.2022.88643135757700PMC9226563
+
+[B50-ijms-27-04488] 50.MandaranoA.H. MayaJ. GiloteauxL. PetersonD.L. MaynardM. GottschalkC.G. HansonM.R.Myalgic encephalomyelitis/chronic fatigue syndrome patients exhibit altered T cell metabolism and cytokine associationsJ. Clin. Investig.20201301491150510.1172/JCI13218531830003PMC7269566
+
+[B51-ijms-27-04488] 51.ChiaS.B. JohnsonB.J. HuJ. Valenca-PereiraF. Chadeau-HyamM. GuntoroF. MontgomeryH. BoorgulaM.P. SreekanthV. GoodspeedA.Respiratory viral infections awaken metastatic breast cancer cells in lungsNature202564549650610.1038/s41586-025-09332-040739350PMC12422975
+
+[B52-ijms-27-04488] 52.StrausS.E. FritzS. DaleJ.K. GouldB. StroberW.Lymphocyte phenotype and function in the chronic fatigue syndromeJ. Clin. Immunol.199313304010.1007/BF009206338095270
+
+[B53-ijms-27-04488] 53.LeeJ.S. LacerdaE. KingdonC. AbkenE. SusanniniG. DockrellH.M. NaculL. CliffJ.M.Abnormal T-Cell activation and cytotoxic T-Cell frequency discriminate symptom severity in myalgic encephalomyelitis/chronic fatigue syndromeJ. Transl. Med.2025246810.1186/s12967-025-07507-x41373029PMC12801500
+
+[B54-ijms-27-04488] 54.ElahiS. RezaeifarM. OsmanM. ShahbazS.Exploring the role of galectin-9 and artemin as biomarkers in long COVID with chronic fatigue syndrome: Links to inflammation and cognitive functionFront. Immunol.202415144336310.3389/fimmu.2024.144336339386210PMC11461188
+
+[B55-ijms-27-04488] 55.GuptaG. BuonsensoD. WoodJ. MohandasS. WarburtonD.Mechanistic Insights Into Long Covid: Viral Persistence, Immune Dysregulation, and Multi-Organ DysfunctionCompr. Physiol.202515e7001910.1002/cph4.7001940474772
+
+[B56-ijms-27-04488] 56.MasoodiW.T.M.A. RadhiS.W. AbdalsadaH.K. NiuM. Al-HakeimH.K. MaesM.Increased galanin-galanin receptor 1 signaling, inflammation, and insulin resistance are associated with affective symptoms and chronic fatigue syndrome due to long COVIDPLoS ONE202520e031637310.1371/journal.pone.031637340048451PMC11884674
+
+[B57-ijms-27-04488] 57.MaesM. TwiskF.N.M. KuberaM. RingelK.Evidence for inflammation and activation of cell-mediated immunity in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS): Increased interleukin-1, tumor necrosis factor-α, PMN-elastase, lysozyme and neopterinJ. Affect. Disord.201213693393910.1016/j.jad.2011.09.00421975140
+
+[B58-ijms-27-04488] 58.GeorgopoulosA.P. JamesL.M. PetersonP.K.HLA and pathogens in myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) and other post-infection conditionsSci. Rep.2025153730310.1038/s41598-025-21230-z41136524PMC12552462
+
+[B59-ijms-27-04488] 59.RaijmakersR.P.H. Lund BervenL. KeijmelS.P. RodrigoC. WyllerV.B.B. KatzB.Z. BuchwaldD. EvansR.A. Ger-ardinP. KnoopH.Immunological associations in post-infective fatigue syndromes including Long COVID—A systematic review and meta-analysiseBioMedicine202512110597010.1016/j.ebiom.2025.10597041151241PMC12596658
+
+[B60-ijms-27-04488] 60.Committee on the Diagnostic Criteria for Myalgic Encephalomyelitis/Chronic Fatigue Syndrome Board on the Health of Select Populations Institute of MedicineBeyond Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: Redefining an IllnessNational Academies PressWashington, DC, USA2015128210.17226/1901225695122
+
+[B61-ijms-27-04488] 61.YongS.J.Long COVID or post-COVID-19 syndrome: Putative pathophysiology, risk factors, and treatmentsInfect. Dis.20215373775410.1080/23744235.2021.192439734024217PMC8146298
+
+[B62-ijms-27-04488] 62.DavisH.E. McCorkellL. VogelJ.M. TopolE.J.Long COVID: Major findings, mechanisms and recommendationsNat. Rev. Microbiol.202321133Correction in Nat. Rev. Microbiol. 2023, 21, 40810.1038/s41579-022-00846-236639608PMC9839201
+
+[B63-ijms-27-04488] 63.ZachrissonO. ReglandB. JahreskogM. KronM. GottfriesC.G.A rating scale for fibromyalgia and chronic fatigue syndrome (the FibroFatigue scale)J. Psychosom. Res.20025250150910.1016/S0022-3999(01)00315-412069875
+
+[B64-ijms-27-04488] 64.HamiltonM.A rating scale for depressionJ. Neurol. Neurosurg. Psychiatry196023566210.1136/jnnp.23.1.5614399272PMC495331
+
+[B65-ijms-27-04488] 65.HamiltonM.The Assessment of Anxiety States by RatingBr. J. Med. Psychol.195932505510.1111/j.2044-8341.1959.tb00467.x13638508
+
+[B66-ijms-27-04488] 66.MatzaL.S. MorlockR. SextonC. MalleyK. FeltnerD.Identifying HAM-A cutoffs for mild, moderate, and severe generalized anxiety disorderInt. J. Methods Psychiatr. Res.20101922323210.1002/mpr.32320718076PMC6878292
+
+[B67-ijms-27-04488] 67.ShapiroC.M. MollerH.J.Chronic fatigue: Listen and measureJ. Psychosom. Res.20025242743610.1016/S0022-3999(02)00419-112069865
+
+[B68-ijms-27-04488] 68.ZimmermanM. MartinezJ.H. YoungD. ChelminskiI. DalrympleK.Severity classification on the Hamilton depression rating scaleJ. Affect. Disord.201315038438810.1016/j.jad.2013.04.02823759278
+
+[B69-ijms-27-04488] 69.TolentinoJ.C. SchmidtS.L.DSM-5 criteria and depression severity: Implications for clinical practiceFront. Psychiatry2018941275210.3389/fpsyt.2018.00450PMC617611930333763
+
+[B70-ijms-27-04488] 70.Al-JassasH.K. Al-HakeimH.K. MaesM.Intersections between pneumonia, lowered oxygen saturation percentage and immune activation mediate depression, anxiety, and chronic fatigue syndrome-like symptoms due to COVID-19: A nomothetic network approachJ. Affect. Disord.202129723310.1016/j.jad.2021.10.03934699853PMC8541833
+
+[B71-ijms-27-04488] 71.Al-HadrawiD.S. Al-RubayeH.T. AlmullaA.F. Al-HakeimH.K. MaesM.Lowered oxygen saturation and increased body temperature in acute COVID-19 largely predict chronic fatigue syndrome and affective symptoms due to Long COVID: A precision nomothetic approachActa Neuropsychiatr.202335768710.1017/neu.2022.2136134517
+
+[B72-ijms-27-04488] 72.PatroneD. AlessioN. AntonucciN. BrigidaA.L. PelusoG. GalderisiU. SiniscalcoD.Optimization of Peripheral Blood Mononuclear Cell Extraction from Small Volume of Blood Samples: Potential Implications for Children-Related DiseasesMethods Protoc.202252010.3390/mps502002035314657PMC8938807
+
+## Floating figures and tables
+
+[Figure 1; source id: ijms-27-04488-f001]
+
+Immunophenotypic characterization of M2-like monocytes (CD14+CD3−HLA-DR+CD206highCD163high): (A) Distribution in the three studied groups (HC, n = 41; CFS, n = 103; LC, n = 63): (B) CD69+CD38 expression (MFI) (C) CD80 expression (MFI). Individual values are presented (circles), together with median values and interquartile ranges (whiskers); Exact p values (Age-adjusted ANCOVA test results) are provided.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Figure 2; source id: ijms-27-04488-f002]
+
+Immunophenotypic characterization of M1-like monocytes (CD14+CD3−HLA-DR+CD206low) in the three studied groups (HC, n = 41; CFS, n = 103; LC, n = 63): (A) CD80 expression (MFI) (B) CD197 expression (MFI, η2p = 0.004). Individual values are presented, together with median values and interquartile ranges; Exact p values (Age-adjusted ANCOVA) are provided.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Figure 3; source id: ijms-27-04488-f003]
+
+Immunophenotypic characterization of dendritic cells (CD3−CD14−HLA-DR+) in the three studied groups (HC, n = 41; CFS, n = 103; LC, n = 63): (A) Total DC in the three studied groups; (B) CD69+CD38 (MFI). Individual values are presented (circles), together with median values and interquartile ranges (whiskers); Exact p values (Age-adjusted ANCOVA) are provided.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Figure 4; source id: ijms-27-04488-f004]
+
+Effect of symptoms severity on T cell differentiation status in the three studied groups. (A) Percentage of CD3+CD4+CD62L+ T cells, (B) percentage of CD3+CD4+CD45RA+ T cells. Results are presented as median values and interquartile ranges. Exact p values from age-adjusted ANCOVA are provided.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Figure 5; source id: ijms-27-04488-f005]
+
+Results from age-adjusted ANCOVA, showing total score from the three questionnaires in the three studied groups (HC, n = 41; CFS, n = 103; LC, n = 63). Exact p values are provided. Results are presented as median values and interquartile ranges (whiskers).
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Figure 6; source id: ijms-27-04488-f006]
+
+Effect of symptoms severity on DC functional status in the three studied groups. (A) Percentage of CD69+CD38+ expression (MFI), (B) CD80 expression (MFI). Results are presented as median values and interquartile ranges. Exact p values from age-adjusted ANCOVA are provided.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Figure 7; source id: ijms-27-04488-f007]
+
+Heatmaps generated from a correlation matrix displaying pairwise correlations between the different phenotypic markers for CFS (A) and LC (B) samples. Colors indicate the strength and direction of the correlations (blue = negative, red = positive). Correlation coefficients were calculated using Spearman’s method. Significance levels were adjusted for multiple comparisons using the FDR correction. Relationships are shown between.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Figure 8; source id: ijms-27-04488-f008]
+
+(A) Scatter plot of predicted class probabilities for individual samples. Each point represents a participant, with colors indicating group membership (HC vs. LC/CFS); (B) Permutation test for model validation. The original model (blue line) demonstrates a higher predictive performance compared to permuted models (orange points), with intercept values indicating that the model is not overfitted (empirical p < 0.01); (C) cross-validated predictive accuracy across different numbers of features. Model performance improves with increasing feature number, reaching an accuracy of approximately 69%, indicating moderate classification capability. (D) ROC curve for the PLS-DA model. The model achieved an area under the curve (AUC) of 0.758 (95% CI: 0.633–0.88), reflecting moderate discriminative performance; (E) variable importance in projection scores identifying the most influential biomarkers contributing to group separation.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Table 1; source id: ijms-27-04488-t001]
+
+Demographic characteristics of the study population.
+
+R1C1 [header]: Variable
+R1C2 [header]: HC (n = 41)
+R1C3 [header]: CFS (n = 103)
+R1C4 [header]: LC (n = 63)
+R1C5 [header]: p Value
+R2C1: Male, n(%)
+R2C2: 9 (22.0)
+R2C3: 28 (27.2)
+R2C4: 17 (27.0)
+R2C5: 0.797
+R3C1: Female, n(%)
+R3C2: 32 (78.0)
+R3C3: 75 (72.8)
+R3C4: 46 (73.0)
+R3C5: [empty cell]
+R4C1: Age, median (IQR)
+R4C2: 27 (22)
+R4C3: 48 (20)
+R4C4: 48 (19)
+R4C5: <0.001
+
+[Table 2; source id: ijms-27-04488-t002]
+
+Total variance explained by PCA.
+
+R1C1 [header; spans through row 2]: Component
+R1C2-C4 [header]: Initial Eigenvalues
+R1C5-C7 [header]: Extraction Sums of Squared Loadings
+R2C2 [header]: Total
+R2C3 [header]: % of Variance
+R2C4 [header]: Cumulative %
+R2C5 [header]: Total
+R2C6 [header]: % of Variance
+R2C7 [header]: Cumulative %
+R3C1: 1
+R3C2: 4.737
+R3C3: 31.577
+R3C4: 31.577
+R3C5: 4.737
+R3C6: 31.577
+R3C7: 31.577
+R4C1: 2
+R4C2: 2.562
+R4C3: 17.079
+R4C4: 48.656
+R4C5: 2.562
+R4C6: 17.079
+R4C7: 48.656
+R5C1: 3
+R5C2: 1.769
+R5C3: 11.796
+R5C4: 60.452
+R5C5: 1.769
+R5C6: 11.796
+R5C7: 60.452
+R6C1: 4
+R6C2: 1.095
+R6C3: 7.298
+R6C4: 67.750
+R6C5: [empty cell]
+R6C6: [empty cell]
+R6C7: [empty cell]
+R7C1: 5
+R7C2: 0.940
+R7C3: 6.270
+R7C4: 74.020
+R7C5: [empty cell]
+R7C6: [empty cell]
+R7C7: [empty cell]
+R8C1: 6
+R8C2: 0.767
+R8C3: 5.110
+R8C4: 79.130
+R8C5: [empty cell]
+R8C6: [empty cell]
+R8C7: [empty cell]
+R9C1: 7
+R9C2: 0.629
+R9C3: 4.191
+R9C4: 83.321
+R9C5: [empty cell]
+R9C6: [empty cell]
+R9C7: [empty cell]
+R10C1: 8
+R10C2: 0.506
+R10C3: 3.373
+R10C4: 86.694
+R10C5: [empty cell]
+R10C6: [empty cell]
+R10C7: [empty cell]
+R11C1: 9
+R11C2: 0.454
+R11C3: 3.028
+R11C4: 89.722
+R11C5: [empty cell]
+R11C6: [empty cell]
+R11C7: [empty cell]
+R12C1: 10
+R12C2: 0.375
+R12C3: 2.500
+R12C4: 92.222
+R12C5: [empty cell]
+R12C6: [empty cell]
+R12C7: [empty cell]
+R13C1: 11
+R13C2: 0.345
+R13C3: 2.299
+R13C4: 94.521
+R13C5: [empty cell]
+R13C6: [empty cell]
+R13C7: [empty cell]
+R14C1: 12
+R14C2: 0.249
+R14C3: 1.657
+R14C4: 96.178
+R14C5: [empty cell]
+R14C6: [empty cell]
+R14C7: [empty cell]
+R15C1: 13
+R15C2: 0.224
+R15C3: 1.491
+R15C4: 97.669
+R15C5: [empty cell]
+R15C6: [empty cell]
+R15C7: [empty cell]
+R16C1: 14
+R16C2: 0.193
+R16C3: 1.286
+R16C4: 98.956
+R16C5: [empty cell]
+R16C6: [empty cell]
+R16C7: [empty cell]
+R17C1: 15
+R17C2: 0.157
+R17C3: 1.044
+R17C4: 100.000
+R17C5: [empty cell]
+R17C6: [empty cell]
+R17C7: [empty cell]
+
+Extraction Method: Principal Component Analysis. PCA of selected immune biomarkers identified four components with eigenvalues greater than 1, accounting for a cumulative 67.75% of the total variance. The first component explained 31.57% of the variance, followed by the second (17.08%), and third (11.79%) components.
+
+[Table 3; source id: ijms-27-04488-t003]
+
+Component matrix showing loadings of monocyte, dendritic cell, and T cell immune phenotypes on the extracted principal components.
+
+R1C1-C4 [header]: Component Matrix
+R2C1 [spans through row 3]: [empty cell]
+R2C2-C4: Component
+R3C2: 1
+R3C3: 2
+R3C4: 3
+R4C1: DC+CD80
+R4C2: 0.520
+R4C3: −0.151
+R4C4: 0.055
+R5C1: M2-like+HLA-DR
+R5C2: 0.741
+R5C3: −0.017
+R5C4: −0.239
+R6C1: M1-like+HLA-DR
+R6C2: 0.680
+R6C3: −0.004
+R6C4: −0.273
+R7C1: M2-like+CD69+CD38+
+R7C2: −0.738
+R7C3: 0.297
+R7C4: 0.189
+R8C1: M1-like+CD69+CD38+
+R8C2: −0.799
+R8C3: 0.181
+R8C4: 0.250
+R9C1: M1-like+CD80
+R9C2: 0.783
+R9C3: −0.199
+R9C4: −0.137
+R10C1: CD3+CD4+CD95
+R10C2: −0.328
+R10C3: 0.288
+R10C4: −0.767
+R11C1: CD3+CD4+CD62L+CD45-RA-
+R11C2: 0.136
+R11C3: 0.797
+R11C4: −0.238
+R12C1: CD3+CD4+CD62L+CD45-RA+
+R12C2: 0.614
+R12C3: 0.268
+R12C4: 0.594
+R13C1: CD3+CD4+45RA+CD62L-
+R13C2: −0.217
+R13C3: −0.858
+R13C4: 0.249
+R14C1: CD3+CD8+CD62L+CD45-RA+
+R14C2: 0.626
+R14C3: 0.323
+R14C4: 0.543
+R15C1: DC+CD69+CD38+
+R15C2: −0.516
+R15C3: 0.141
+R15C4: 0.319
+
+M1-like monocytes were defined as CD14+CD3−HLA-DR+CD206low cells, whereas M2-like monocytes were defined as CD14+CD3−HLA-DR+CD206highCD163high cells. Dendritic cells were identified as CD3−CD14−HLA-DR+ events.

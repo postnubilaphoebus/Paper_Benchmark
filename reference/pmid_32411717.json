@@ -1,0 +1,204 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:32411717",
+  "measurements": [
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 12 carriers of either allele, 28 noncarriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-DQB1*03:03 and/or HLA-C*07:04",
+      "property": "carrier frequency",
+      "readout": "patients carrying either allele",
+      "group": "ME/CFS trial participants",
+      "comparator": null,
+      "direction": "detected",
+      "result": "12 of 40 patients (30.0%).",
+      "evidence": [
+        "Twelve of the 40 patients (30.0%) carried either of the two specific HLA risk alleles. Ten of the 12 patients (83.3%) positive for HLA alleles DQB1*03:03 and/or C*07:04 had a response, compared to 12 out of 28 patients (42.9%) negative for these HLA alleles (OR = 6.67; p = 0.028; Figure 6). The allele HLA-C*07:04 was present in four out of 40 patients (10.0%), and three (75.0%) of these were responders. HLA-DQB1*03:03 was detected in 10 out of 40 patients (25.0%), and 9 out of 10 (90.0%) were responders, compared to 13 out of 30 HLA-DQB1*03:03 negative patients (43.3%); OR = 11.8, p = 0.013.",
+        "High-resolution HLA genotyping was conducted as part of a larger study (30). In short, HLA-A, -B, -C, -DRB1, -DQB1, -DQA1, and -DPB1 alleles were genotyped using NGSgo kits and NGSengine software from GenDX (Utrecht, the Netherlands), and 2 ×150 bp paired-end sequencing on a Miseq instrument (Illumina, San Diego, USA) at the Norwegian Sequencing Centre, Oslo. The association analysis between HLA risk alleles and clinical response was not specified in the protocol, and was performed retrospectively in the data analysis phase. Only the potential HLA risk alleles identified by Lande et al. (30), i.e., HLA-C*07:04 and HLA-DQB1*03:03, were investigated."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing"
+    },
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 12 carriers of either allele, 28 noncarriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-DQB1*03:03",
+      "property": "carrier frequency",
+      "readout": "patients carrying allele",
+      "group": "ME/CFS trial participants",
+      "comparator": null,
+      "direction": "detected",
+      "result": "10 of 40 patients (25.0%).",
+      "evidence": [
+        "Twelve of the 40 patients (30.0%) carried either of the two specific HLA risk alleles. Ten of the 12 patients (83.3%) positive for HLA alleles DQB1*03:03 and/or C*07:04 had a response, compared to 12 out of 28 patients (42.9%) negative for these HLA alleles (OR = 6.67; p = 0.028; Figure 6). The allele HLA-C*07:04 was present in four out of 40 patients (10.0%), and three (75.0%) of these were responders. HLA-DQB1*03:03 was detected in 10 out of 40 patients (25.0%), and 9 out of 10 (90.0%) were responders, compared to 13 out of 30 HLA-DQB1*03:03 negative patients (43.3%); OR = 11.8, p = 0.013."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing"
+    },
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 12 carriers of either allele, 28 noncarriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-C*07:04",
+      "property": "carrier frequency",
+      "readout": "patients carrying allele",
+      "group": "ME/CFS trial participants",
+      "comparator": null,
+      "direction": "detected",
+      "result": "4 of 40 patients (10.0%).",
+      "evidence": [
+        "Twelve of the 40 patients (30.0%) carried either of the two specific HLA risk alleles. Ten of the 12 patients (83.3%) positive for HLA alleles DQB1*03:03 and/or C*07:04 had a response, compared to 12 out of 28 patients (42.9%) negative for these HLA alleles (OR = 6.67; p = 0.028; Figure 6). The allele HLA-C*07:04 was present in four out of 40 patients (10.0%), and three (75.0%) of these were responders. HLA-DQB1*03:03 was detected in 10 out of 40 patients (25.0%), and 9 out of 10 (90.0%) were responders, compared to 13 out of 30 HLA-DQB1*03:03 negative patients (43.3%); OR = 11.8, p = 0.013."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing"
+    },
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 12 carriers of either allele, 28 noncarriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-DQB1*03:03 and/or HLA-C*07:04",
+      "property": "association of carrier status with clinical response",
+      "readout": "response frequency and odds ratio",
+      "group": "Carriers",
+      "comparator": "Noncarriers",
+      "direction": "positive_association",
+      "result": "10/12 (83.3%) vs 12/28 (42.9%); OR 6.67; p=0.028.",
+      "evidence": [
+        "Twelve of the 40 patients (30.0%) carried either of the two specific HLA risk alleles. Ten of the 12 patients (83.3%) positive for HLA alleles DQB1*03:03 and/or C*07:04 had a response, compared to 12 out of 28 patients (42.9%) negative for these HLA alleles (OR = 6.67; p = 0.028; Figure 6). The allele HLA-C*07:04 was present in four out of 40 patients (10.0%), and three (75.0%) of these were responders. HLA-DQB1*03:03 was detected in 10 out of 40 patients (25.0%), and 9 out of 10 (90.0%) were responders, compared to 13 out of 30 HLA-DQB1*03:03 negative patients (43.3%); OR = 11.8, p = 0.013.",
+        "High-resolution HLA genotyping was conducted as part of a larger study (30). In short, HLA-A, -B, -C, -DRB1, -DQB1, -DQA1, and -DPB1 alleles were genotyped using NGSgo kits and NGSengine software from GenDX (Utrecht, the Netherlands), and 2 ×150 bp paired-end sequencing on a Miseq instrument (Illumina, San Diego, USA) at the Norwegian Sequencing Centre, Oslo. The association analysis between HLA risk alleles and clinical response was not specified in the protocol, and was performed retrospectively in the data analysis phase. Only the potential HLA risk alleles identified by Lande et al. (30), i.e., HLA-C*07:04 and HLA-DQB1*03:03, were investigated."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing"
+    },
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 10 DQB1*03:03 carriers and 30 noncarriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-DQB1*03:03",
+      "property": "association of carrier status with clinical response",
+      "readout": "response frequency and odds ratio",
+      "group": "Carriers",
+      "comparator": "Noncarriers",
+      "direction": "positive_association",
+      "result": "9/10 (90.0%) vs 13/30 (43.3%); OR 11.8; p=0.013.",
+      "evidence": [
+        "Twelve of the 40 patients (30.0%) carried either of the two specific HLA risk alleles. Ten of the 12 patients (83.3%) positive for HLA alleles DQB1*03:03 and/or C*07:04 had a response, compared to 12 out of 28 patients (42.9%) negative for these HLA alleles (OR = 6.67; p = 0.028; Figure 6). The allele HLA-C*07:04 was present in four out of 40 patients (10.0%), and three (75.0%) of these were responders. HLA-DQB1*03:03 was detected in 10 out of 40 patients (25.0%), and 9 out of 10 (90.0%) were responders, compared to 13 out of 30 HLA-DQB1*03:03 negative patients (43.3%); OR = 11.8, p = 0.013.",
+        "High-resolution HLA genotyping was conducted as part of a larger study (30). In short, HLA-A, -B, -C, -DRB1, -DQB1, -DQA1, and -DPB1 alleles were genotyped using NGSgo kits and NGSengine software from GenDX (Utrecht, the Netherlands), and 2 ×150 bp paired-end sequencing on a Miseq instrument (Illumina, San Diego, USA) at the Norwegian Sequencing Centre, Oslo. The association analysis between HLA risk alleles and clinical response was not specified in the protocol, and was performed retrospectively in the data analysis phase. Only the potential HLA risk alleles identified by Lande et al. (30), i.e., HLA-C*07:04 and HLA-DQB1*03:03, were investigated."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing"
+    },
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 4 C*07:04 carriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-C*07:04",
+      "property": "clinical response among carriers",
+      "readout": "response frequency",
+      "group": "Carriers",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "3 of 4 carriers (75.0%) responded.",
+      "evidence": [
+        "Twelve of the 40 patients (30.0%) carried either of the two specific HLA risk alleles. Ten of the 12 patients (83.3%) positive for HLA alleles DQB1*03:03 and/or C*07:04 had a response, compared to 12 out of 28 patients (42.9%) negative for these HLA alleles (OR = 6.67; p = 0.028; Figure 6). The allele HLA-C*07:04 was present in four out of 40 patients (10.0%), and three (75.0%) of these were responders. HLA-DQB1*03:03 was detected in 10 out of 40 patients (25.0%), and 9 out of 10 (90.0%) were responders, compared to 13 out of 30 HLA-DQB1*03:03 negative patients (43.3%); OR = 11.8, p = 0.013."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing"
+    },
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 12 carriers of either allele, 28 noncarriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-DQB1*03:03 and/or HLA-C*07:04",
+      "property": "association of carrier status with Fatigue score trajectory",
+      "readout": "time-by-group interaction",
+      "group": "Carriers",
+      "comparator": "Noncarriers",
+      "direction": "positive_association",
+      "result": "Higher improvement over 18 months; p=0.05.",
+      "evidence": [
+        "Changes in Fatigue score during 18 months follow-up, with comparisons of mean Fatigue score at each 3-month interval to baseline are shown in Figure 2, for all patients (Figure 2A), rituximab-naïve patients (Figure 2B), patients with a response (Figure 2C), and no response during follow-up (Figure 2D). Repeated measures of Fatigue score showed significant increases from baseline, with similar improvements among the rituximab-naïve patients as observed in all patients. The Fatigue score increased significantly from baseline to 9 months after start of treatment and further through 18 months follow-up. Among the 18 patients with no response, the Fatigue score decreased significantly from baseline to 3 and 6 months, and thereafter returned to near baseline level. Figure 2 also shows the courses of mean Fatigue score through 18 months' follow-up, subgrouped by ME/CFS disease severity (Figure 2E), and by presence/absence of HLA risk alleles (Figure 2F) in which patients with HLA-DQB1*03:03 and/or HLA-C*07:04 reported higher improvements of Fatigue score through follow-up than those negative for these alleles (p = 0.05).",
+        "Fatigue score (primary end point), means with 95% CI at time points through 18 months follow-up, from self-reported symptom scores every second week. The scale is 0–6, where 3 indicates no change from baseline and higher scores indicate less fatigue. (A): All included patients (n = 40). (B): Treatment-naïve patients (not previously exposed to rituximab, n = 25). (C): Responders during follow-up (n = 22). (D) Non-responders during follow-up (n = 18). P-values from General Linear Model repeated measures assessing changes in Fatigue score from baseline. (E,F) show mean Fatigue score (with 95% CI) through 18 months' follow-up, subgrouped by ME/CFS disease severity (E), and presence/absence of HLA risk alleles (F). P-values from General Linear Model for interaction time-by-group, assessing difference between subgroups in repeated measures of Fatigue score over time compared to baseline. P-values: * <0.05; ** <0.01; *** <0.001. CI, confidence intervals."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing",
+      "timepoint": "18 months"
+    },
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 12 carriers of either allele, 28 noncarriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-DQB1*03:03 and/or HLA-C*07:04",
+      "property": "association of carrier status with SF-36 Physical Function trajectory",
+      "readout": "time-by-group interaction",
+      "group": "Carriers",
+      "comparator": "Noncarriers",
+      "direction": "positive_association",
+      "result": "Higher improvement over follow-up; p=0.05.",
+      "evidence": [
+        "Out of nine patients included in the trial who had received previous rituximab treatment without reporting improvement of ME/CFS symptoms, four achieved a clinical response after cyclophosphamide intervention. Patients with HLA alleles HLA-DQB1*03:03 and/or HLA-C*07:04 reported higher improvements of SF-36-PF through follow-up than those negative for these alleles (p = 0.05) (Figure 4F).",
+        "SF-36 Physical Function (SF-36-PF), means with 95% CI through 18 months follow-up, by subgroups. P-values from General Linear Model for interaction time-by-group, assessing differences between the subgroups in repeated measures of SF-36-PF over time, compared to baseline. (A): By men vs. women; (B) By ME/CFS severity; (C): By ME/CFS disease duration; (D) With or without self-reported infection prior to ME/CFS; (E) With or without previous rituximab treatment; (F): With or without HLA risk alleles (HLA DQB1*03:03 and/or HLA C*07:04). SF-36, Short Form 36; CI, confidence intervals; HLA, Human Leukocyte Antigen."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing",
+      "timepoint": "18 months"
+    },
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 12 carriers of either allele, 28 noncarriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-DQB1*03:03 and/or HLA-C*07:04",
+      "property": "association of carrier status with ME/CFS severity",
+      "readout": "severity category distribution",
+      "group": "Carriers",
+      "comparator": "Noncarriers",
+      "direction": "mixed",
+      "result": "Mild-to-moderate, moderate, moderate-to-severe: 7/12, 3/12, 2/12 vs 7/28, 10/28, 11/28; p=0.05.",
+      "evidence": [
+        "Among 12 patients with the HLA alleles DQB1*03:03 and/or C*07:04, 7 (58.3%) had mild-to-moderate, 3 (25%) had moderate, and 2 (16.7%) had moderate-to-severe ME/CFS. Contrary, among 28 patients without these HLA alleles, 7 (25.0%) had mild-to-moderate, 10 (35.7%) had moderate, and 11 (39.3%) had moderate-to-severe ME/CFS (p = 0.05). Eleven out of 12 patients (91.7%) with HLA alleles DQB1*03:03 and/or C*07:04 were female, compared to 20 out of 28 patients (71.4%) without these alleles (p = 0.23)."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing"
+    },
+    {
+      "compartment": null,
+      "specimen": null,
+      "assay": "High-resolution HLA genotyping using NGSgo kits and NGSengine software, paired-end sequencing",
+      "sample_size": "40 ME/CFS patients; 12 carriers of either allele, 28 noncarriers",
+      "conditions": "Open-label cyclophosphamide trial; retrospective allele association analysis",
+      "notes": "The association analysis was not prespecified; no randomized untreated comparator.",
+      "marker": "HLA-DQB1*03:03 and/or HLA-C*07:04",
+      "property": "association of carrier status with sex",
+      "readout": "female frequency",
+      "group": "Carriers",
+      "comparator": "Noncarriers",
+      "direction": "no_detected_difference",
+      "result": "11/12 (91.7%) vs 20/28 (71.4%); p=0.23.",
+      "evidence": [
+        "Among 12 patients with the HLA alleles DQB1*03:03 and/or C*07:04, 7 (58.3%) had mild-to-moderate, 3 (25%) had moderate, and 2 (16.7%) had moderate-to-severe ME/CFS. Contrary, among 28 patients without these HLA alleles, 7 (25.0%) had mild-to-moderate, 10 (35.7%) had moderate, and 11 (39.3%) had moderate-to-severe ME/CFS (p = 0.05). Eleven out of 12 patients (91.7%) with HLA alleles DQB1*03:03 and/or C*07:04 were female, compared to 20 out of 28 patients (71.4%) without these alleles (p = 0.23)."
+      ],
+      "location": "Results: HLA Data; Methods: HLA Typing"
+    }
+  ],
+  "limitations": "Figure images and external supplementary data are unavailable in the supplied text."
+}

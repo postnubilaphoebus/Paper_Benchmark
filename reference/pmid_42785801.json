@@ -1,0 +1,1921 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:42785801",
+  "measurements": [
+    {
+      "marker": "SARS-CoV-2 N protein",
+      "property": "concentration in concentrated BAL supernatant",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference in concentrated BAL supernatant SARS-CoV-2 N protein concentration was detected (p=0.65).",
+      "specimen": "concentrated bronchoalveolar lavage supernatant",
+      "assay": "anti-N SARS-CoV-2 ELISA",
+      "evidence": [
+        "No significant difference in concentrated BAL supernatant SARS-CoV-2 N protein concentration was detected (p=0.65)."
+      ],
+      "location": "Results, Bronchoscopy cohort demographics, page 5",
+      "sample_size": "7 PLC and 7 controls for BAL scRNAseq cohort",
+      "compartment": null,
+      "readout": null,
+      "notes": " Reported p-value: 0.65; adjustment status is not clear from the reported value."
+    },
+    {
+      "marker": "SARS-CoV-2 mRNA",
+      "property": "detection in BAL by transcriptomic mapping to the viral transcriptome",
+      "group": "pulmonary long COVID (PLC) and controls",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "None of the samples contained residual SARS-CoV-2 mRNA based on transcriptomic mapping to the viral transcriptome.",
+      "specimen": "bronchoalveolar lavage",
+      "assay": "transcriptomic mapping to the SARS-CoV-2 viral transcriptome",
+      "evidence": [
+        "None of the samples contained residual SARS-CoV-2 mRNA based on transcriptomic mapping to the viral transcriptome."
+      ],
+      "location": "Results, Bronchoscopy cohort demographics, page 5",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD4+ T-cells",
+      "property": "cell proportion in BAL scRNAseq",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "CD4+ T-cells were credibly increased based on the sc-CODA algorithm.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "CD4+ T-cells",
+      "assay": "single-cell RNA sequencing with sc-CODA compositional analysis",
+      "evidence": [
+        "However, CD4+ T-cells were credibly increased based on the sc-CODA algorithm."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 5",
+      "notes": "sc-CODA uses a Bayesian model rather than p-values; cell types increased ≥50% of the time were considered statistically credible.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD4+ T-cells",
+      "property": "cell proportion in BAL scRNAseq",
+      "group": "pulmonary long COVID (PLC) participants with higher SGRQ total score",
+      "comparator": "SGRQ total score",
+      "direction": "positive_association",
+      "result": "Significant positive correlation between SGRQ scores and CD4+ T-cell proportions in PLC patients (R=0.83, p=0.021).",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "CD4+ T-cells",
+      "assay": "single-cell RNA sequencing; Spearman correlation",
+      "evidence": [
+        "Notably, there was a significant positive correlation between SGRQ scores and CD4+ T-cell proportions in PLC patients (R=0.83, p=0.021), as shown in Supplemental Figure 3."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 5; Supplemental Figure 3, page 40",
+      "notes": "Correlation is within PLC participants; each point represents one participant. Reported p-value: 0.021; adjustment status is not clear from the reported value.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD4+ T-cells",
+      "property": "cell proportion in BAL CyTOF",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "CyTOF of the BAL revealed a non-significant increase of CD4+ T-cells in PLC patients.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "CD4+ T-cells",
+      "assay": "CyTOF",
+      "evidence": [
+        "Additionally, CyTOF of the BAL revealed a non-significant increase of CD4+ T-cells in PLC patients (Supplemental Figure 4)."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 5; Supplemental Figure 4, page 41",
+      "sample_size": "7 BAL samples for CyTOF: 4 PLC and 3 controls",
+      "notes": "Direction is described as a non-significant increase; no p-value reported in text.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "ISG15",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC) alveolar macrophages",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Alveolar macrophages showed an increase in gene expression of ISG15.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "alveolar macrophages",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "Specifically, alveolar macrophages showed an increase in gene expression of ISG15, IFIT2, IFIT3, and IFITM2."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "IFIT2",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC) alveolar macrophages",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Alveolar macrophages showed an increase in gene expression of IFIT2.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "alveolar macrophages",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "Specifically, alveolar macrophages showed an increase in gene expression of ISG15, IFIT2, IFIT3, and IFITM2."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "IFIT3",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC) alveolar macrophages",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Alveolar macrophages showed an increase in gene expression of IFIT3.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "alveolar macrophages",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "Specifically, alveolar macrophages showed an increase in gene expression of ISG15, IFIT2, IFIT3, and IFITM2."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "IFITM2",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC) alveolar macrophages",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Alveolar macrophages showed an increase in gene expression of IFITM2.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "alveolar macrophages",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "Specifically, alveolar macrophages showed an increase in gene expression of ISG15, IFIT2, IFIT3, and IFITM2."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "ISG15",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC) plasmacytoid dendritic cells",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Plasmacytoid dendritic cells showed higher gene levels of ISG15.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "plasmacytoid dendritic cells",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "Plasmacytoid dendritic cells showed higher gene levels of ISG15, IFITM2, and IFITM3."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "IFITM2",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC) plasmacytoid dendritic cells",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Plasmacytoid dendritic cells showed higher gene levels of IFITM2.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "plasmacytoid dendritic cells",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "Plasmacytoid dendritic cells showed higher gene levels of ISG15, IFITM2, and IFITM3."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "IFITM3",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC) plasmacytoid dendritic cells",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Plasmacytoid dendritic cells showed higher gene levels of IFITM3.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "plasmacytoid dendritic cells",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "Plasmacytoid dendritic cells showed higher gene levels of ISG15, IFITM2, and IFITM3."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CCL4",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC) CD4+ T-cells",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Pseudobulk analysis revealed that CD4+ T-cells in particular displayed increased CCL4 expression.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "CD4+ T-cells",
+      "assay": "pseudobulk differential gene expression analysis",
+      "evidence": [
+        "A pseudobulk analysis revealed that CD4+ T-cells in particular displayed increased CCL4 expression (Supplemental Figure 5)."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8; Supplemental Figure 5, page 42",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "inflammatory pathways",
+      "property": "derived gene set enrichment (GSEA) in alveolar macrophages",
+      "group": "pulmonary long COVID (PLC) alveolar macrophages",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Alveolar macrophages had the most significantly (FDR < 0.05) upregulated inflammatory pathways.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "alveolar macrophages",
+      "assay": "GSEA against Reactome 2022 pathway database",
+      "evidence": [
+        "Alveolar macrophages had the most significantly (FDR < 0.05) upregulated inflammatory pathways."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "notes": "Derived pathway enrichment result, not direct measurement of individual pathway members.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "interferon signaling pathway",
+      "property": "derived gene set enrichment (GSEA) in dendritic cells",
+      "group": "pulmonary long COVID (PLC) dendritic cells",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "DCs only had one significantly upregulated pathway, which was related to interferon signaling.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "dendritic cells",
+      "assay": "GSEA against Reactome 2022 pathway database",
+      "evidence": [
+        "DCs only had one significantly upregulated pathway, which was related to interferon signaling."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "notes": "Derived pathway enrichment result.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD8+ T-cell interactions",
+      "property": "derived cell-cell interaction analysis",
+      "group": "pulmonary long COVID (PLC) CD8+ T-cells",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "CD8+ T-cells in PLC patients interacted significantly with other T-cells, natural killer cells, and alveolar macrophage subtypes; most interactions involved chemokine ligand-receptor pairs including CCL2/CCR2, CCL17/CCR4, CCL5/CCR4, CCL4/CCR5, CCL5/CCR5 and TNF/TNFRSF1B.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "CD8+ T-cells",
+      "assay": "CellPhoneDB cell-cell interaction analysis",
+      "evidence": [
+        "CD8+T-cells in PLC patients interacted significantly with other T-cells (including CD4+ T-cells and proliferating T-cells), natural killer cells, and alveolar macrophage subtypes.",
+        "Most of these interactions were between chemokine ligands and their receptors, including CCL2/CCR2, CCL17/CCR4, CCL5/CCR4, CCL4/CCR5, CCL5/CCR5 as well as tumour necrosis factor (TNF) ligand and receptor (TNF/TNFRSF1B) (Supplemental Figure 6)."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8; Supplemental Figure 6, page 43",
+      "notes": "Derived ligand-receptor interaction analysis based on expression, not direct measurement of interaction.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "SARS-CoV-2 N protein",
+      "property": "serum concentration",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant difference; the source reports p=0.65 and p=0.76 in two passages.",
+      "specimen": "serum",
+      "assay": "anti-N SARS-CoV-2 ELISA",
+      "evidence": [
+        "Serum SARS-CoV-2 N protein was not significantly different between controls and PLC participants (p=0.65)."
+      ],
+      "location": "Results, Peripheral blood mononuclear cell acquisition and demographics, page 6",
+      "notes": "Source reports conflicting p-values for the serum comparison; adjustment status is unclear.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD8+ CD4+ double-positive αβ T-cells",
+      "property": "cell proportion in PBMCs",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "PLC patients had a higher proportion of αβ T-cells expressing both CD8 and CD4 (double positive T-cells, p=0.0154).",
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "αβ T-cells expressing both CD8 and CD4",
+      "assay": "CyTOF",
+      "evidence": [
+        "PLC patients had a higher proportion of αβ T-cells expressing both CD8 and CD4 (double positive T-cells, p=0.0154), and a lower proportion of plasmacytoid DCs"
+      ],
+      "location": "Results, CyTOF of peripheral blood mononuclear cells and serum auto-antibodies, page 6",
+      "sample_size": "30 participants with PBMCs: 17 PLC and 13 controls",
+      "compartment": null,
+      "readout": null,
+      "notes": " Reported p-value: 0.0154; adjustment status is not clear from the reported value."
+    },
+    {
+      "marker": "plasmacytoid dendritic cells",
+      "property": "cell proportion in PBMCs",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "lower",
+      "result": "PLC patients had a lower proportion of plasmacytoid DCs (p=0.027).",
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "plasmacytoid dendritic cells",
+      "assay": "CyTOF",
+      "evidence": [
+        "PLC patients had a higher proportion of αβ T-cells expressing both CD8 and CD4 (double positive T-cells, p=0.0154), and a lower proportion of plasmacytoid DCs",
+        "(p=0.027; Figure 5B)."
+      ],
+      "location": "Results, CyTOF of peripheral blood mononuclear cells and serum auto-antibodies, pages 6-7",
+      "sample_size": "30 participants with PBMCs: 17 PLC and 13 controls",
+      "compartment": null,
+      "readout": null,
+      "notes": " Reported p-value: 0.027; adjustment status is not clear from the reported value."
+    },
+    {
+      "marker": "plasmacytoid dendritic cells",
+      "property": "absolute cell count in PBMCs",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "lower",
+      "result": "Absolute counts showed a decrease in plasmacytoid dendritic cells in the PLC group (p=0.048).",
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "plasmacytoid dendritic cells",
+      "assay": "CyTOF",
+      "evidence": [
+        "Absolute counts did not show any differences other than a decrease in plasmacytoid dendritic cells in the PLC group (p=0.048) (Supplemental Figure 7)."
+      ],
+      "location": "Results, CyTOF of peripheral blood mononuclear cells and serum auto-antibodies, page 7; Supplemental Figure 7, page 44",
+      "sample_size": "30 participants with PBMCs: 17 PLC and 13 controls",
+      "compartment": null,
+      "readout": null,
+      "notes": " Reported p-value: 0.048; adjustment status is not clear from the reported value."
+    },
+    {
+      "marker": "CD138",
+      "property": "protein expression in CD8+ γδ T-cells",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "lower",
+      "result": "CD8+ γδ T-cells showed a decrease in CD138 protein expression in PLC participants according to pseudobulk analysis (FDR=0.0112).",
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD8+ γδ T-cells",
+      "assay": "CyTOF pseudobulk analysis",
+      "q_value": "FDR=0.0112",
+      "evidence": [
+        "However, CD8+ γδ T-cells and natural killer T-cells showed a decrease in CD138 protein expression in PLC participants according to the pseudobulk analysis (FDR=0.0112, FDR=0.0282, respectively)."
+      ],
+      "location": "Results, CyTOF of peripheral blood mononuclear cells and serum auto-antibodies, page 7",
+      "sample_size": "30 participants with PBMCs: 17 PLC and 13 controls",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "CD138",
+      "property": "protein expression in natural killer T-cells",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "lower",
+      "result": "Natural killer T-cells showed a decrease in CD138 protein expression in PLC participants according to pseudobulk analysis (FDR=0.0282).",
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "natural killer T-cells",
+      "assay": "CyTOF pseudobulk analysis",
+      "q_value": "FDR=0.0282",
+      "evidence": [
+        "However, CD8+ γδ T-cells and natural killer T-cells showed a decrease in CD138 protein expression in PLC participants according to the pseudobulk analysis (FDR=0.0112, FDR=0.0282, respectively)."
+      ],
+      "location": "Results, CyTOF of peripheral blood mononuclear cells and serum auto-antibodies, page 7",
+      "sample_size": "30 participants with PBMCs: 17 PLC and 13 controls",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "anti-genomic DNA IgG autoantibody",
+      "property": "serum autoantibody signal intensity",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Antibodies against genomic DNA were significantly increased in PLC (p=0.026).",
+      "specimen": "serum",
+      "assay": "IgG autoantibody microarray",
+      "evidence": [
+        "These were antibodies against genomic DNA (p=0.026), collagen II (p=0.048), and transcription intermediary factor gamma (TIF-γ, p=0.0049)."
+      ],
+      "location": "Results, CyTOF of peripheral blood mononuclear cells and serum auto-antibodies, page 7; Supplemental Figure 9, page 46",
+      "sample_size": "40 participants: 22 PLC and 18 controls",
+      "notes": "The methods state that p-values were adjusted to false-discovery rates for multiple comparisons, but the reported p-values are not labeled as adjusted in the results; adjustment status is therefore unclear. Reported p-value: 0.026; adjustment status is not clear from the reported value.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "anti-collagen II IgG autoantibody",
+      "property": "serum autoantibody signal intensity",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Antibodies against collagen II were significantly increased in PLC (p=0.048).",
+      "specimen": "serum",
+      "assay": "IgG autoantibody microarray",
+      "evidence": [
+        "These were antibodies against genomic DNA (p=0.026), collagen II (p=0.048), and transcription intermediary factor gamma (TIF-γ, p=0.0049)."
+      ],
+      "location": "Results, CyTOF of peripheral blood mononuclear cells and serum auto-antibodies, page 7; Supplemental Figure 9, page 46",
+      "sample_size": "40 participants: 22 PLC and 18 controls",
+      "notes": "The methods state that p-values were adjusted to false-discovery rates for multiple comparisons, but the reported p-values are not labeled as adjusted in the results; adjustment status is therefore unclear. Reported p-value: 0.048; adjustment status is not clear from the reported value.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "anti-TIF-γ IgG autoantibody",
+      "property": "serum autoantibody signal intensity",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Antibodies against transcription intermediary factor gamma (TIF-γ) were significantly increased in PLC (p=0.0049).",
+      "specimen": "serum",
+      "assay": "IgG autoantibody microarray",
+      "evidence": [
+        "These were antibodies against genomic DNA (p=0.026), collagen II (p=0.048), and transcription intermediary factor gamma (TIF-γ, p=0.0049)."
+      ],
+      "location": "Results, CyTOF of peripheral blood mononuclear cells and serum auto-antibodies, page 7; Supplemental Figure 9, page 46",
+      "sample_size": "40 participants: 22 PLC and 18 controls",
+      "notes": "The methods state that p-values were adjusted to false-discovery rates for multiple comparisons, but the reported p-values are not labeled as adjusted in the results; adjustment status is therefore unclear. Reported p-value: 0.0049; adjustment status is not clear from the reported value.",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "HLA-DRB5",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Increased expression in dendritic cells in PLC compared with controls.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "dendritic cells",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "Both DCs and alveolar macrophages exhibited elevated levels of the HLA-DRB5 marker."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "HLA-DRB5",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Increased expression in alveolar macrophages in PLC compared with controls.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "alveolar macrophages",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "Both DCs and alveolar macrophages exhibited elevated levels of the HLA-DRB5 marker."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "MTRNR2L12",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Increased expression in T-cells in PLC compared with controls.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "T-cells",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "In PLC participants, all three of these cell types demonstrated increased expression of MTRNR2L12- a paralog of protein-coding gene."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "MTRNR2L12",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Increased expression in alveolar macrophages in PLC compared with controls.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "alveolar macrophages",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "In PLC participants, all three of these cell types demonstrated increased expression of MTRNR2L12- a paralog of protein-coding gene."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "MTRNR2L12",
+      "property": "gene expression",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Increased expression in dendritic cells in PLC compared with controls.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "dendritic cells",
+      "assay": "single-cell RNA sequencing differential gene expression",
+      "evidence": [
+        "In PLC participants, all three of these cell types demonstrated increased expression of MTRNR2L12- a paralog of protein-coding gene."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "compartment": null,
+      "readout": null
+    },
+    {
+      "marker": "BAL cells",
+      "property": "absolute count",
+      "compartment": null,
+      "readout": "absolute cell count",
+      "group": "pulmonary long COVID (PLC)",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "Absolute counts did not differ.",
+      "evidence": [
+        "Absolute counts did not differ between PLC and control participants (Supplemental Figure 1)."
+      ],
+      "specimen": "bronchoalveolar lavage",
+      "location": "Results, single-cell sequencing of BAL cells"
+    },
+    {
+      "marker": "GM-CSF",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "GM-CSF",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IFN-γ",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IFN-γ",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-1β",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-1β",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-4",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-4",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-5",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-5",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-6",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-6",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-8",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-8",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-10",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-10",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-12p70",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-12p70",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "TNF-α",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "TNF-α",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IFN-α2a",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IFN-α2a",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IFN-β",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IFN-β",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-1Rα",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-1Rα",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-7",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-7",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL29/IFN-λ1",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL29/IFN-λ1",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "MIP-1α",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "MIP-1α",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "MIP-1β",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "MIP-1β",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-9",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "serum",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "IL-9",
+      "property": "cytokine abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "study participants",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Cytokines in serum and concentrated BAL supernatant were then plated on a U-Plex multi-plex cytokine\n      assay (Meso Scale Diagnostics, Maryland, USA). Analytes measured include GM-CSF, IFN-γ, IL-1β, IL-\n      4, IL-5, IL-6, IL-8, IL-10, IL-12p70, TNF-α, IFN-α2a, IFN-β, IL-1Rα, IL-7, IL29/IFN-λ1, MIP-1α, MIP-\n      1β, and IL-9."
+      ],
+      "specimen": "concentrated BAL supernatant",
+      "assay": "U-Plex multiplex cytokine assay",
+      "location": "Methods, cytokine assay",
+      "notes": "The available source does not supply an analyte-specific result."
+    },
+    {
+      "marker": "TCR-signaling",
+      "property": "derived gene set enrichment",
+      "group": "pulmonary long COVID (PLC) T-cells",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Reported enriched in T cells from PLC participants.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "T-cells",
+      "assay": "GSEA against Reactome 2022 pathway database",
+      "evidence": [
+        "Meanwhile, T-cells pathways were enriched for TCR-signaling, generation of second messenger molecules, and stimulation by CD28 family of cells."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "notes": "Derived pathway enrichment result.",
+      "compartment": null,
+      "readout": "pathway enrichment"
+    },
+    {
+      "marker": "generation of second messenger molecules",
+      "property": "derived gene set enrichment",
+      "group": "pulmonary long COVID (PLC) T-cells",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Reported enriched in T cells from PLC participants.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "T-cells",
+      "assay": "GSEA against Reactome 2022 pathway database",
+      "evidence": [
+        "Meanwhile, T-cells pathways were enriched for TCR-signaling, generation of second messenger molecules, and stimulation by CD28 family of cells."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "notes": "Derived pathway enrichment result.",
+      "compartment": null,
+      "readout": "pathway enrichment"
+    },
+    {
+      "marker": "stimulation by CD28 family of cells",
+      "property": "derived gene set enrichment",
+      "group": "pulmonary long COVID (PLC) T-cells",
+      "comparator": "controls",
+      "direction": "higher",
+      "result": "Reported enriched in T cells from PLC participants.",
+      "specimen": "bronchoalveolar lavage",
+      "cell_population": "T-cells",
+      "assay": "GSEA against Reactome 2022 pathway database",
+      "evidence": [
+        "Meanwhile, T-cells pathways were enriched for TCR-signaling, generation of second messenger molecules, and stimulation by CD28 family of cells."
+      ],
+      "location": "Results, Single-Cell Sequencing of the BAL cells, page 8",
+      "notes": "Derived pathway enrichment result.",
+      "compartment": null,
+      "readout": "pathway enrichment"
+    },
+    {
+      "marker": "CD38",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD38                       106Cd                       HIT2                       BioLegend               BL348202",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD45RA",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD45RA                     110Cd                       HI100                      BioLegend               BL304102",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD45RO",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD45RO                     112Cd                       UCHL1                      BioLegend               BL304202",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "HLA-DR",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      HLA-DR                     115Ln                       L242                       BioLegend               BL307602",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "IgD",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      IgD                        116Cd                       IA6-2                      BioLegend               eBS12-5993-85",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD8b",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD8b                       141Pr                       SIDI8BEE                   eBioscience             TF14-5273-82",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD19",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD19                       142Nd                       HIB19                      BioLegend               BL302202",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD3e",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD3e                       143Nd                       OKT3                       BioLegend               BL317302",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "a-KLRG1",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      a-KLRG1                    144Nd                       SA231A2                    BioLegend               BL367702",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD31",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD31                       145Nd                       WM59                       BioLegend               BL303102",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD11c",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD11c                      147Sm                       Bu15                       BioLegend               BL337202",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD56",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD56                       148Nd                       NCAM16.2                   BD Bioscience           BD559043",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD138",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD138                      149Sm                       DL-101                     BioLegend               BL352302",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The authors separately report a CD138 pseudobulk decrease in two specific cell types."
+    },
+    {
+      "marker": "CD116",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD116                      150Nd                       4H1                        BioLegend               eTH14-1169-82",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD14",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD14                       151Eu                       M5E2                       BioLegend               BL301802",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "TCRgd",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      TCRgd                      152Sm                       B1                         BioLegend               BL331202",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD1c",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD1c                       153Eu                       L161                       BioLegend               BL331502",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD301",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD301",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "TCRab",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      TCRab                      155Gd                       T10B9.1A-31",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD34",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD34                       156Gd                       581   BioLegend                                    BL343502",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD16",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD16                       158Gd                       3G8   BioLegend                                    BL302002",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD161",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD161                      159Tb                       HP-3G10",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD32",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD32                160Gd                IV.3                Technologies                                 SC60012",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD94 (NKG2C)",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD94 (NKG2C)        161Dy                DX22                BioLegend                                    BL30550",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD218a (IL-18Ra)",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD218a (IL-18Ra) 162Dy                   H44                 BioLegend                                    BL313804",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD294 (CRTH2)",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD294 (CRTH2)       163Dy                BM16                BioLegend                                    BL350102",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD123",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD123               164Dy                6H6                 BioLegend                                    BL306002",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD127",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD127               165Ho                A019D5              BioLegend                                    BL351302",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD8a",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD8a                168Er                SK1                 BioLegend                                    BL344702",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD25",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD25                169Tm                BC96                BioLegend                                    BL302602",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD117",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD117               170Er                104D2               BioLegend                                    BL313202",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD197 (CCR7)",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD197 (CCR7)        171Yb                G043H7              BioLegend                                    BL353202",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD304 (NRP1)",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD304 (NRP1)        172Yb                12C2                BioLegend                                    BL354502",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD200R",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD200R              173Yb                0X-108              BioLegend                                    BL329302",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD4",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD4                 174Yb                SK3                 BioLegend                                    BL344602",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD27",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD27                175Lu                O323                BioLegend                                    BL302802",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "FceRa1",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      FceRa1              176Yb                AER-37              BioLegend                                    BL334602",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "CD45",
+      "property": "protein expression",
+      "compartment": null,
+      "readout": null,
+      "group": "pulmonary long COVID",
+      "comparator": "controls",
+      "direction": "no_detected_difference",
+      "result": "No significant differential expression in the overall marker-protein analysis.",
+      "evidence": [
+        "      CD45                89Y                  HI30                BioLegend                                    BL304002",
+        "None of the 38 marker proteins showed significant differential expression between PLC and control groups."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "CyTOF",
+      "location": "Results, CyTOF of PBMCs; supplementary Table 1",
+      "notes": "The source does not identify a marker-specific p-value or cell population for this overall analysis."
+    },
+    {
+      "marker": "M2 alveolar macrophages",
+      "property": "cell proportion",
+      "compartment": null,
+      "readout": "cell proportion",
+      "group": "pulmonary long COVID participants in the highest SGRQ tertile",
+      "comparator": "pulmonary long COVID participants in the lowest SGRQ tertile",
+      "direction": "lower",
+      "result": "Proportion decreased with each SGRQ tertile.",
+      "evidence": [
+        "CD4+ T-cells increase with each tertile, while alveolar M2 macrophages decrease."
+      ],
+      "specimen": "bronchoalveolar lavage",
+      "assay": "single-cell RNA sequencing",
+      "location": "Supplemental Figure 2 caption",
+      "notes": "The caption describes a trend but does not state a marker-specific significance test."
+    }
+  ],
+  "limitations": "This supplied version is a preprint. Figure graphics are unavailable; some supplemental captions and tables are present, but individual results visible only in plots and unavailable external data cannot be recovered."
+}

@@ -1,0 +1,2033 @@
+[PACKAGING NOTE: Existing PDF-derived text; original spacing and OCR strings retained. Page boundaries are packaging annotations. Figure graphics and separate supplementary files are not included.]
+
+[EXTRACTED PDF PAGE 1]
+Madrid, Balnis, et.al.
+
+
+                         Whole-genome methylation sequencing uncovers PASC signature
+
+                          elicited by T4 lymphocytes, shared with pulmonary fibrosis risk
+
+
+
+Andy Madrida,1,2, Joseph Balnisa,3,4, Lisa A. Drake3,4, Anupama Tiwari3, Vraj J. Patel3, Paul J. Feustel5, Jihua Liu6, Sündüz
+
+Keleş6, Fangxiu Xu7, Chris L. Wright7, Alvaro G. Hernandez7, Recai Yucel8, Marc A. Judson3, Harold A. Singer4, Reid S.
+
+Alischb,2, Ariel Jaitovich*b,3
+
+1Hackensack Meridian Health, Center for Discovery and Innovation, Nutley, NJ, USA
+
+
+2Department of Neurological Surgery, University of Wisconsin, Madison, WI, USA
+
+
+3Division of Pulmonary and Critical Care Medicine, Albany Medical Center, Albany, NY, USA
+
+
+4Department of Molecular and Cellular Physiology, Albany Medical College, Albany, NY, USA
+
+
+5Department of Neuroscience and Experimental Therapeutics, Albany Medical College, NY, USA
+
+
+6Department of Statistics, Medical Sciences Center, University of Wisconsin, Madison, Wisconsin, USA
+
+
+7 Roy J. Carver Biotechnology Center, University of Illinois at Urbana-Champaign, IL, USA
+
+
+8Department of Epidemiology and Biostatistics, Temple University, PA, USA
+
+
+
+
+aThese authors share first authorship
+
+
+bLead authors
+
+
+*Corresponding author
+
+
+
+
+Footnote: The funders had no role in study design, data collection and analysis, decision to publish, or
+
+preparation of the manuscript.
+
+                                                             1
+
+
+[EXTRACTED PDF PAGE 2]
+Madrid, Balnis, et.al.
+
+
+Abstract:
+
+Background. Long-COVID, or post-acute sequelae of COVID-19 (PASC), leads to debilitating physical
+
+and cognitive deficits. No PASC molecular signature present in patients with diverse symptoms has
+
+been described. While PASC engages pathways regulating pro-fibrotic programs, no comparison of
+
+PASC with fibrosis-associated epigenetic landscapes has been reported at the bulk or single-cell level.
+
+We hypothesize that a subset of DNA methylation changes are present in PASC patients from multiple
+
+cohorts, predominate in specific immune or inflammatory cell-types, and overlap with the epigenetic
+
+profile of patients at risk of pulmonary fibrosis.
+
+Methods. Two distinct prospective cohorts, in 2021 and in 2022-24, involving 203 patients with PASC
+
+underwent bulk whole genome methylation sequencing (WGMS). Single-cell WGMS data was
+
+generated from an independent PASC cohort. Sixty-eight pre-pandemic patients with conditions
+
+elevating risk of pulmonary fibrosis development were compared with PASC.
+
+Results. Sixteen differentially methylated regions distinguished PASC versus multiple independent,
+
+healthy controls. Single-cell analysis of these regions indicated trending relative hypermethylation at
+
+multiple cell types, with T4 lymphocytes eliciting hypermethylation at most of the sequences identified
+
+to be PASC-specific DMRs in the bulk analysis. Patients at risk of pulmonary fibrosis development
+
+elicited DNA methylation changes overlapping PASC.
+
+Conclusion. In two independent prospective cohorts, blood WGMS identifies differentially methylated
+
+regions associated with PASC. Hypermethylation of these regions is predominantly, although not
+
+exclusively, associated with T4 lymphocytes and overlap with changes present in pre-pandemic
+
+pulmonary fibrosis at-risk patients.
+
+Funding. National Institutes of Health award HL160661 (AJ); and AI173035 (AJ and RSA).
+
+
+                                                     2
+
+
+[EXTRACTED PDF PAGE 3]
+Madrid, Balnis, et.al.
+
+
+Introduction: Over 400 million people surviving acute COVID-19 infection have developed long-COVID
+
+or post-acute sequelae of COVID-19 (PASC) at some point in their lives (1-5), with an estimated annual
+
+impact of approximately 1% on the global economy (5). PASC involves cognitive and physical deficits
+
+that undermine individuals’ quality of life, reinsertion to work, and other adverse outcomes (6-8). Given
+
+the diversity of PASC-associated deficits, this entity has been extraordinarily difficult to characterize
+
+accurately (9, 10). It is unclear if PASC elicits consistent features across multiple clinical manifestations.
+
+Moreover, recent evidence shows that PASC upregulates profibrotic signatures in pulmonary alveolar
+
+macrophages (11) and peripheral blood (12, 13). Severe COVID-19 infection may display molecular
+
+and histoarchitectural features reminiscent of end-stage idiopathic pulmonary fibrosis (IPF) (14, 15),
+
+and peripheral blood RNA transcriptomes of both IPF and COVID-19 are highly overlapping (16). While
+
+COVID-19 appears to be associated with an elevated risk of future pulmonary fibrosis development
+
+(17-19), no systematic comparison of molecular landscapes from PASC and subjects at risk of
+
+pulmonary fibrosis development has been conducted.
+
+Methylation of cytosine-phospho-guanine (CpG) dinucleotide positions is an epigenetic modification
+
+induced by environmental and other cues, which results in altered gene expression and cellular
+
+phenotype (20, 21). Perturbed DNA methylation profiles characterize various organ deficits displayed
+
+by most patients with PASC: pulmonary deterioration (22, 23), cognitive dysfunction (24, 25), chronic
+
+fatigue (26), sleep disturbances (27), anosmia (28), and postural orthostatic tachycardia syndrome
+
+(POTS) (29). COVID-19 infection regulates DNA methylation (30, 31), and because these epigenetic
+
+marks can persist long after the resolution of the inciting insult (32, 33), they may plausibly covary with
+
+lingering PASC deficits. Whole-genome methylation sequencing (WGMS), which tests all possible CpG
+
+dinucleotides in each patient (>25 million unique CpGs), provides about 30-fold higher resolution than
+
+microarray technologies to capture persistent COVID-19-induced DNA methylation changes (34). Thus,
+
+
+
+                                                      3
+
+
+[EXTRACTED PDF PAGE 4]
+Madrid, Balnis, et.al.
+
+
+WGMS may reveal nuanced PASC-induced methylome changes that better resolve PASC-associated
+
+features (35).
+
+We previously reported WGMS from 103 patients revealing 39 differentially methylated regions (DMRs)
+
+specific to PASC, each harboring an average of 15 consecutive positions. These 39 regions differentiate
+
+patients with PASC from healthy controls and from previously COVID-19-infected patients who did not
+
+develop PASC (36). Here, we conducted a new, independent prospective cohort study of 94 PASC
+
+subjects, whose blood underwent WGMS using the same epigenotyping platform as the first study’s.
+
+This time, results were validated against our internal healthy cohort and compared with additional
+
+healthy participants from two external cohorts. We tested the hypothesis that a limited number of
+
+differentially methylated regions (DMRs) in circulating blood cells’ DNA would comprehensively classify
+
+PASC patients across a diverse symptomatology, and that these changes would be predominantly
+
+associated with a distinct cell population. To ascertain the blood cell type associated with critical DNA
+
+methylation changes, comorbidity-free PASC subjects and age- and sex-matched controls were
+
+independently enrolled to conduct single-cell DNA methylation sequencing (scDNAm seq). Finally, we
+
+hypothesized that there would be a similarity between DNA methylation features associated with PASC
+
+and changes present in pre-pandemic subjects at risk of pulmonary fibrosis. To test that, we re-
+
+consented 68 participants of a pre-pandemic study with multiple conditions associated with increased
+
+risk of pulmonary fibrosis including scleroderma, sarcoidosis and others. As blood samples from these
+
+patients were originally obtained in 2015-17, observed methylation changes could not have been
+
+elicited by COVID-19. These pre-pandemic, pre-pulmonary fibrosis participants’ blood underwent
+
+WGMS, and data was compared with PASC and healthy participants. We show that PASC circulating
+
+blood cells elicit DNA hypermethylation features predominantly, yet not exclusively, associated with T4
+
+lymphocyte dysregulation, partially reminiscent of pre-pandemic subjects at risk of pulmonary fibrosis.
+
+
+
+                                                   4
+
+
+[EXTRACTED PDF PAGE 5]
+Madrid, Balnis, et.al.
+
+
+Results: From February through June 2021 (cohort 1), and from July 2022 through December 2024
+
+(cohort 2) we conducted two independent prospective cohort studies in which we collected blood
+
+samples from adult patients with self-reported PASC deficits coming to the Pulmonary Medicine
+
+Outpatient Clinic at the Albany Medical Center, in Albany, NY. Information on the enrollment consort
+
+chart can be found in Figure 1. We also enrolled a total of 27 healthy and otherwise asymptomatic
+
+individuals as a control group (supplementary file 1). All 27 healthy subjects lacked symptoms affecting
+
+quality of life and attested that at the time of enrollment and since the start of the pandemic, they had
+
+never contracted COVID-19 or suffered from a flu-like syndrome that may have represented an
+
+undiagnosed COVID-19 infection. The 17 healthy subjects enrolled in 2022-2024 were fully vaccinated
+
+against COVID-19 infection at the time of enrollment. Two external and previously published cohorts,
+
+one from Colorado (USA) (37), and the other from Israel (38) were also used as healthy references.
+
+Data pertinent to these subjects is included in Tables 1 and 2 and in previous publications (37, 38).
+
+A total of 829 subjects were considered eligible for cohort 1 and 694 for cohort 2. Of these, 103 (12%;
+
+PASC-1) and 94 (13%; PASC-2) eligible participants were included, respectively (Figures 1 and 2). The
+
+demographic data is presented in Tables 1 and 2, and in supplementary file 2. The average ages of
+
+PASC cohorts 1 and 2 were 49.7 and 50.4 years, respectively. Females comprised 80% of PASC-1 and
+
+63% of PASC-2. Seventeen and 9% of PASC patients had required COVID-19 hospitalization in cohorts
+
+1 and 2, respectively. The time elapsed between the last COVID-19 infection and patients’ enrollment
+
+was 5.1 and 12.4 months in cohorts 1 and 2, respectively. According to New York State reports (39),
+
+COVID-19 original and alpha strains were most prevalent during the initial enrollment period (PASC-1),
+
+while delta and Omicron strains were dominant during enrollment period 2 (PASC-2). Quality of life as
+
+measured by total, across-domains SF-36 score was 367.4 and 391.3 in PASC cohorts 1 and 2,
+
+respectively, which was about 60% reduced in reference to the ideal score of 900. The mean FACIT-
+
+
+
+                                                   5
+
+
+[EXTRACTED PDF PAGE 6]
+Madrid, Balnis, et.al.
+
+
+Fatigue, PSQI and Epworth sleepiness scores were only collected for PASC cohort 2 and presented in
+
+Table 1 and supplementary figure 1 along with the rest of the demographic information.
+
+In addition to aggregation of various clinical and demographic data, a 10-milliliter blood sample was
+
+obtained at the time of enrollment, which was immediately aliquoted in cryopreservation tubes and
+
+stored in a -80C freezer to be later used for sequencing. Procedures for single-cell DNA methylation
+
+enrollment and sample processing are described separately.
+
+PASC-specific differential methylation persists in the validation cohort, even after comparison
+
+with two external healthy subjects’ cohorts. To ascertain if originally identified DMRs (36) are
+
+present in PASC subjects enrolled at a different time and following COVID-19 infection due to a
+
+predominantly different viral strain (39), we compared PASC cohort 2 (PASC-2) with the original
+
+prospectively enrolled Albany healthy control group (designated AH). This analysis revealed that 27
+
+DMRs (71% of original) were still present in PASC-2 patients (Figure 2 and supplementary file 3). To
+
+rule out the chance that these changes were driven by an unknown bias of the AH cohort, we conducted
+
+further analyses, this time including two previously published external healthy cohorts, from Colorado
+
+(designated CH) and Israel (designated IH) (37, 38) (Table 2). A very modest yet statistically significant
+
+difference was found in global DNA methylation between PASC-2 patients and the three control groups
+
+used, with about 1-2% lower methylation in Colorado (CH) and Israel (IH) vs the Albany (AH and PASC-
+
+2) samples (Figure 3-A). Pairwise comparisons of PASC-2 with each of the three independent healthy
+
+cohorts (AH, CH, and IH) found that most of the DMRs were located at intergenic regions, and while
+
+similarly distributed across chromosomes, the vast majority of the changes were caused by DNA
+
+hypermethylation (Figure 3-B-C and supplementary file 3).
+
+We then sought to test whether these DMRs replicate across multiple healthy control cohorts. While 27
+
+PASC-specific DMRs were found using the AH control group, 16 of these (55%) remained in pairwise
+
+                                                    6
+
+
+[EXTRACTED PDF PAGE 7]
+Madrid, Balnis, et.al.
+
+
+comparisons comprising any of the three control groups (CH, and IH). These overlapping regions were
+
+similarly differentially hypermethylated, and occurred at multiple annotated genes, including DHX32
+
+and FANK1 (Figure 4-A-B). Notably, we employed a very conservative threshold, requiring DMRs to
+
+comprise consecutive differentially methylated positions in the same polar direction between groups,
+
+resulting in an average of 16 CpG positions per DMR (range 5-40; Figure 4-B and supplementary file
+
+3). Finally, when comparing Albany-healthy with PASC-1 and 2 samples, 773 DMRs were identified
+
+exclusively in the PACS-2 cohort, suggesting features elicited by processes associated with that group
+
+of individuals. Gene ontology analysis of these regions identified cellular adhesion and T cell
+
+differentiation, while KEGG pathway analysis identified terms relating to the immune system and
+
+cancer, such as T cell receptor signaling pathway and Hepatocellular carcinoma (Figure 4-B and
+
+supplementary file 4).
+
+Single-cell whole-genome methylation sequencing suggests PASC-associated dysregulation of
+
+multiple cell lines including, yet not limited to, T lymphocytes. To test whether there PASC-specific
+
+DNA methylation at a single cell level, we enrolled three new female PASC patients and a sex- and
+
+age-matched control group not participating in the previous cohorts. The PASC patients had PASC but
+
+specifically denied any prior comorbidity that might elicit symptoms overlapping with PASC. All six
+
+participants were deliberately relatively younger females to focus on the sex where PASC is most
+
+prevalent (40), and to avoid the confounding effect of older age (41). Single-cell whole-genome DNA
+
+methylation sequencing data identified consistent CpG coverage and DNA methylation per cell,
+
+indicating sufficient sample generation, library preparation, and sequencing quality (Figure 5-A-B).
+
+Visual representation of sequencing data into a low-dimensional uniform manifold approximation and
+
+projection (UMAP) plots by both cell types and diagnoses (PASC versus healthy) suggest differences
+
+predominately in T4 (CD4+ T) but also present in Natural Killer (NK) lymphocytes, granulocytes and
+
+monocytes (Figure 5-C-D, supplementary figure 2 and 3, and supplementary file 4). PASC diagnosis is
+                                                  7
+
+
+[EXTRACTED PDF PAGE 8]
+Madrid, Balnis, et.al.
+
+
+not associated with changes in cell-type numbers relative to healthy subjects (Figure 5-E). We then
+
+queried specifically the 16 regions previously found to be differentially methylated in bulk WGMS
+
+analyses and found that these were predominantly hypermethylated and mostly associated with T4
+
+lymphocytes: 14/16 in T4 lymphocytes; 11/16 in granulocytes; 9/16 in monocytes; and 5/16 in NK cells
+
+(Figure 5-F). These data suggest a predominant, yet not exclusive, T4 lymphocyte-associated DNA
+
+hypermethylation signature characterizing ongoing PASC deficits.
+
+PASC-specific differential methylation overlaps with pre-pandemic, pre-pulmonary fibrosis
+
+peripheral blood epigenetic landscape. Given that PASC has been shown to elicit a profibrotic profile
+
+in pulmonary alveolar macrophages (11) and peripheral blood (12, 13), we sought to test whether the
+
+peripheral blood methylome from patients with conditions portending higher risk of pulmonary fibrosis
+
+would demonstrate DMRs overlapping with PASC. Importantly, many of these patients, such as the
+
+ones with a diagnosis of scleroderma, had systemic fibrosis already present at the time of enrollment
+
+yet had not developed pulmonary deterioration.
+
+Out of the 173 recontacted pre-pandemic, pre-pulmonary fibrosis (PPPF) participants, whose blood
+
+samples had originally been obtained in 2015-2017 and thus could not have elicited DNA methylation
+
+changes due to COVID-19, 70 consented to have their previously collected blood sample sequenced
+
+for this study (Figure 6-A-B, and Supplementary table 1). PPPF participants’ blood samples underwent
+
+bulk WGMS, and there were no statistically significant differences in global DNA methylation levels
+
+between these patients and PASC-2 (Figure 6-C and supplementary figure 4). Moreover, when querying
+
+the 39 DMRs characterizing the initial cohort (PASC-1) (36), we found that all 39 DMRs were similarly
+
+differentially methylated in the PPPF cohort; notably, five of these were further statistically significantly
+
+dysregulated in the same direction of PASC, suggesting overlap between PPPF and PASC (Figure 6-
+
+D-E and supplementary file 6). These five DMRs are part of the 16 DMRs present in the most
+
+conservative analysis combining all PASC and control groups (i.e., AH, CH and IH), and involve genes
+                                                8
+
+
+[EXTRACTED PDF PAGE 9]
+Madrid, Balnis, et.al.
+
+
+identified predominantly, yet not exclusively, associated with T4 lymphocytes in the single-cell DNA
+
+sequencing analysis. These data suggest that the DNA methylation profile driven by PASC is
+
+reminiscent of changes present in subjects at risk of pulmonary fibrosis and enrolled before the COVID-
+
+19 pandemic.
+
+
+
+
+                                                  9
+
+
+[EXTRACTED PDF PAGE 10]
+Madrid, Balnis, et.al.
+
+
+Discussion: In this single-center, prospective, multi-cohort study, we tested the hypothesis that a
+
+limited number of differentially methylated regions (DMRs) in circulating blood cell DNA would classify
+
+PASC patients across a diverse symptomatology, and that these changes would be associated with a
+
+distinct cell population. Additionally, we hypothesized that DNA methylation features associated with
+
+PASC would mirror changes present in people at risk for pulmonary fibrosis.
+
+While we originally reported PASC-specific DNA methylation changes in a single cohort (36), we have
+
+replicated many of these DMRs in an independent cohort of subjects that developed PASC following
+
+infection with a predominantly different strains of COVID-19 (36). To increase the generalizability of our
+
+findings, we also compared the second PASC cohort to two external (healthy) control groups, one from
+
+a different continent. In all, we provide whole-genome methylation sequencing data from more than 300
+
+patients involving pre- and post-COVID-19 pandemic.
+
+One central feature present in the previous and current cohorts is hypermethylation of fibronectin type
+
+III and ankyrin repeat domains 1 (FANK1), a gene coding for an antiapoptotic protein(42). FANK1
+
+hypermethylation is robustly enriched in T4 lymphocytes in the single-cell sequencing analysis and we
+
+have recently found that it correlates with expression of RNA product in samples from PASC patients
+
+(36). Another gene of interest is DEAH-box helicase 32 (DHX32), also found significantly
+
+hypermethylated in bulk and robustly enriched single-cell sequencing analyses. This gene has been
+
+reported to control expression levels of ACE2 and TMPRSS2, key elements regulating COVID-19 cell
+
+entry mechanism (43). We emphasize that while these associations may suggest a plausible role of
+
+these genes in regulating DNA architecture and accessibility, portending functional implications for
+
+PASC pathophysiology, future gain- and loss-of-function studies are needed to test this postulation.
+
+Our single-cell DNA sequencing analysis did not find abnormal leukocytes sub-type distributions in
+
+PASC participants, which contrasts with a previous report indicating reduction of NK cells in this setting
+
+                                                   10
+
+
+[EXTRACTED PDF PAGE 11]
+Madrid, Balnis, et.al.
+
+
+(44). Our analysis was generated with a limited independent cohort of relatively younger women with
+
+no comorbidities, which reduced the potential influence of age, sex or other factors. Remarkably, this
+
+limited number of subjects elicited hypermethylation in most of the positions belonging to the DMRs
+
+identified in bulk analyses of nearly 200 patients and revealed a preferential clustering of these features
+
+in T4 lymphocytes (CD4+ T cell). This predominant clustering is defined by higher hypermethylation
+
+and number of PASC-specific CpGs involved, yet it should not be assumed as an exclusive cell-specific
+
+signature given that other cell types replicate a similar pattern, to a lower extent. Future single-cell DNA
+
+methylation studies involving larger cohorts and diversified demographic features including sex, age
+
+and ancestry background will be needed to corroborate these findings and test replication of recently
+
+reported COVID-associated differentially accessible regions (DARs), and the COVID-associated
+
+differentially methylated (DM) cCREs in CD14+ monocytes, CD8+ T cells and other cells (45).
+
+While this is the first report of single-cell DNA methylation sequencing data from PASC, recent research
+
+using single-cell RNA sequencing data has indeed suggested dysregulation of T lymphocytes in PASC
+
+(46-50). Importantly, persistent inflammation following COVID-19 has been shown to alter the chromatin
+
+accessibility landscape and imprint CD4 T cell memory, influencing long-term immunity (51). Analysis
+
+of peripheral blood has also revealed T cell dysregulation in PASC and suggested abnormal
+
+coordination between cellular and humoral adaptive immunity (52). In contrast to another study
+
+suggesting that T cell immunity is not affected in PASC (53), our data indicates that locus-specific
+
+regulation of DNA methylation in T4 lymphocytes may lead to gene expression changes without
+
+influencing cell number per se. While we primarily focused our single-cell DNA methylation analyses
+
+on features previously found to be conserved across multiple cohorts, we also identified multiple other
+
+changes not related to the bulk sequencing findings. Data is also made available for future evaluation
+
+of single cell-DNA methylation not focused on our posited hypothesis, which will likely reveal epigenetic
+
+
+
+                                                    11
+
+
+[EXTRACTED PDF PAGE 12]
+Madrid, Balnis, et.al.
+
+
+dysregulation involving other cell lines. To our knowledge, this is the first single-cell DNA methylation
+
+sequencing analysis reported in the PASC literature.
+
+Accumulating evidence suggests that both acute COVID-19 and PASC engage pathways regulating
+
+fibrosis development (12, 13, 17-19, 54, 55). For instance, recent reports indicate that PASC elicits a
+
+profibrotic signature in pulmonary alveolar macrophages (11) and peripheral blood (12, 13), and
+
+pioneering observations made after lung transplantation indicate that severe COVID-19 induces
+
+histopathological hallmarks highly reminiscent of pulmonary fibrosis (14, 15). Moreover, acute COVID-
+
+19 appears to portend increased risk of pulmonary fibrosis development (17), and limited set of
+
+transcripts present in peripheral blood predicts both idiopathic pulmonary fibrosis and COVID-19
+
+outcomes (16). Here, we conducted bulk WGMS from a pre-pandemic cohort of patients with elevated
+
+risk of pulmonary fibrosis development. This cohort was constituted by diverse and heterogeneous
+
+conditions associated with variable risks and clinical trajectories, and was enrolled before the COVID-
+
+19 pandemic, which eliminated the chance that any overlap may be due to misattribution of previously
+
+COVID-19-infected individuals. After analyzing the 39 DMRs characterizing the initial cohort (PASC-1),
+
+we found that all 39 DMRs were similarly differentially methylated in the PPPF cohort. To our surprise,
+
+about 30% of these PASC-associated hypermethylated regions were further hypermethylated in the
+
+PPPF patients, suggesting that a PASC molecular signature may represent an attenuated form of
+
+differential methylation characterizing fibrosis. Interestingly, previous studies involving scleroderma
+
+have reported T cells with both hypomethylation (56) and hypermethylation (57). These data suggest
+
+that DNA methylation of different subsets of T4 lymphocytes may merit further investigation in dedicated
+
+analyses of PASC patients.
+
+The use of very conservative criteria of DMRs identifications (i.e., consecutive CpGs, differentially
+
+methylated in the same polar direction, with a mean number of 16 positions per region), makes these
+
+findings unlikely to have occurred serendipitously. To our knowledge, no methylome comparison
+                                               12
+
+
+[EXTRACTED PDF PAGE 13]
+Madrid, Balnis, et.al.
+
+
+between PASC and person at risk of pulmonary fibrosis has ever been conducted, and this data offers
+
+a powerful rationale to further investigate epigenetic regulation of fibrotic programs in the
+
+pathophysiology of PASC.
+
+While more than 200 health conditions have been attributed to PASC, symptoms of these are
+
+overlapping with preexisting long-term conditions, making a specific characterization of PASC
+
+extremely challenging (58). We enrolled PASC patients who complained of diverse physical and
+
+cognitive deficiencies. Indeed, in our patients’ levels of fatigue, insomnia, somnolence; and quality of
+
+life and pulmonary function scores span a wide range from minimally to heavily abnormal; thus, we
+
+believe the presented findings may be representative of diverse PASC populations. Moreover, first and
+
+second PASC cohorts differ in the viral strain originally causing the acute infection (59), medications
+
+received including antivirals, predicted household income as determined by ZIP CodeTM, and
+
+vaccination status. Indeed, PASC-1 was enrolled in early 2021 and thus these PASC patients
+
+developed acute COVID-19 infection when vaccines were still not available (i.e., first COVID-19
+
+vaccines were approved in December 2020). Because vaccination status before COVID-19 infection is
+
+associated with reduced incidence of PASC (59), our data suggests that DNA methylation covaries with
+
+PASC in cohorts with heterogeneous immunization status. Finally, the time elapsed between last
+
+COVID-19 infection and enrollment was robustly different between cohorts, suggesting that DNA
+
+methylation signatures remain present, at least, as long as PASC symptoms are present.
+
+Our study has some limitations that need to be considered. First, these data were generated from a
+
+single center, and to our knowledge there are no external cohorts of PASC patient samples that have
+
+undergone WGMS bulk or single cell. While the enrollment of an independent prospective PASC and
+
+external healthy cohorts both partially mitigate the limitation, future studies will be needed to fully
+
+corroborate our findings. Second, the racial/ancestry distribution of our patients is predominantly White,
+
+which may potentially introduce a bias to the analysis. Third, while PASC is a multisystemic condition,
+                                                  13
+
+
+[EXTRACTED PDF PAGE 14]
+Madrid, Balnis, et.al.
+
+
+our patients were enrolled in a clinic with multidisciplinary approach yet run by pulmonary and critical
+
+care medicine physicians, which might have introduced a selection bias. The aggregation of
+
+comorbidities and other data with validated instruments partially mollifies this problem by highlighting
+
+the diversity of the involved population. Fourth, while the majority of patients with scleroderma develop
+
+some level of pulmonary fibrosis (60), only about 20% of sarcoidosis patients develop marked fibrosis
+
+(61), which may limit the predictive value of the DNA methylation signature for individual patients at risk
+
+of pulmonary fibrosis. Fifth, the external control cohorts are skewed towards older ages (Colorado) and
+
+female sex (Israeli). While these variables were statistically accounted for during DMR identification,
+
+these biases need to be considered when interpreting the presented data. Sixth, as mentioned above,
+
+the single cell DNA methylation study is limited due to the small cohort size, single sex, and younger
+
+age. Future studies with more diversified population will be needed to corroborate the presented
+
+findings. Seventh, while our study suggests a signature elicited by the methylome across multiple PASC
+
+settings, it is not indicative of an underlying mechanism regulating PASC. Functional studies involving
+
+gene ablations and over expressions may elucidate PASC methylome regulation.
+
+Conclusion: In two independent prospective cohorts, whole-genome methylation sequencing of
+
+peripheral blood identifies limited differentially methylated regions that are associated with PASC.
+
+Single-cell DNA methylation sequencing indicates that these epigenetic changes occur mainly at T4
+
+lymphocytes. Moreover, these epigenetic changes overlap with pre-pandemic pandemic pre-fibrotic
+
+(PPPF) individuals at increased risk of pulmonary fibrosis.
+
+
+
+
+                                                    14
+
+
+[EXTRACTED PDF PAGE 15]
+Madrid, Balnis, et.al.
+
+
+Methods:
+
+Blood collection, DNA isolation, and whole-genome methylation sequencing: After subject
+
+enrollment, blood was collected using a K2 EDTA-coated BD Vacutainer® (BD, 366643). Within 30
+
+minutes from collection, blood was aliquoted and stored frozen at -80°C until further processing. DNA
+
+was isolated from 250µL of fresh-frozen whole blood using the GeneJET whole blood kit (Thermo Fisher
+
+Scientific, K0782) following manufacturer’s protocols. The isolated DNA was contributed chiefly by
+
+circulating leukocytes as they are normally the only nucleated cells in circulation. DNA concentration
+
+was determined using a Qubit fluorometer (Thermo Fisher Scientific) and normalized to 20ng/µL for
+
+sequencing. Two hundred nanograms of high molecular weight genomic DNA was forwarded to the
+
+University of Illinois at Urbana-Champaign Roy J. Carver Biotechnology Center for DNA sequence
+
+library construction, using the NEBNext Enzymatic Methyl-seq (EM-seq™) kit (New England Biolabs,
+
+#E7120L), and whole-genome sequencing on a Next-Generation sequencer (Illumina NovaSeq6000).
+
+This approach yields ~500 million 150 bp-sequence reads for each library, thereby providing the
+
+methylation status of >25 million candidate CpG sites in the linear DNA sequence of bases along its 5’
+
+→ 3' direction when a cytosine nucleotide is followed by a guanine nucleotide (i.e., CpG sites), with a
+
+coverage depth of ~40 sequence reads.
+
+Sequencing quality control and mapping: Raw FASTQ files were independently assessed for quality
+
+assurance using FastQC (v0.11.8) to evaluate per-base sequence quality, per-base sequence content,
+
+GC content, and duplication levels. Following quality assessment, no samples were discarded due to
+
+low-quality sequencing. Paired-end FASTQ files were trimmed for quality and adapter contamination
+
+using trim_galore (v0.6.7) in paired-end mode using a quality score cutoff of 30 and minimum read
+
+length of 30 base pairs (bp). Trimmed reads were aligned to the hg38 version of the human genome
+
+with gemBS (v3.5.5) which was run in paired-end mode with all other parameters set to default.
+
+Following alignment, methylated and unmethylated read counts were both collapsed across strands for
+                                               15
+
+
+[EXTRACTED PDF PAGE 16]
+Madrid, Balnis, et.al.
+
+
+each patient. As blood-based biospecimens comprise a composite of different white blood cell types,
+
+to adjust for cell-type heterogeneity in patients, cell-type proportions were estimated using the
+
+reference-free deconvolution of subpopulations existing in methylation data (DXM) algorithm (62). CpG
+
+read counts were imported into the R environment (v4.3.1). CpGs were kept for further analysis if all
+
+patients had at minimum 5x coverage and were associated with autosomal chromosomes (N =
+
+19,971,143 CpGs). Principal components were calculated for each sample using the top 5% of the
+
+most variable CpGs.
+
+Whole-genome methylation sequencing analysis: Newly generated WGMS samples were
+
+processed using the DRAGEN pipeline (60). For external cohorts, whole-genome bisulfite sequencing
+
+data from whole blood samples from healthy control individuals were downloaded from GSE270454 (N
+
+= 25, referred to as Colorado Controls hereafter) and GSE186458 (N = 23, referred to as Israeli controls
+
+hereafter). Notably, the data set the Colorado controls were obtained from additionally profiled DNA
+
+methylation in individuals with mild cognitive impairment and Alzheimer’s disease; only the middle aged
+
+and older healthy cognitively unimpaired individuals were used for our analyses. These external cohorts
+
+were processed separately from the newly generated WGMS data. This separate processing included
+
+quality control using FastQC, trimming of reads using trim_galore, and aligning trimmed reads to the
+
+hg38 version of the human genome using gemBS(63), like our previous publication (36). For DRAGEN-
+
+processed and gemBS-processed data, CpGs were collapsed across strands using in-house scripts
+
+and imported to the R environment (v4.4.2). Data were combined across the various cohorts, which
+
+included the Albany Healthy Controls (AH, N = 27), Colorado Controls (CH, N = 25), Israeli Controls
+
+(IH, N = 23), and the second PASC cohort (PASC-2, N = 94). CpGs were filtered from further analysis
+
+if any sample had less than 3x coverage or if they were derived from sex chromosomes, leaving 17.9
+
+million CpGs for further downstream analysis.
+
+
+
+                                                  16
+
+
+[EXTRACTED PDF PAGE 17]
+Madrid, Balnis, et.al.
+
+
+Principal component analysis was performed on the top 5% of variable CpGs and the top two PCs were
+
+retained as covariates in downstream analyses. Cell composition of whole blood samples was
+
+performed using methylCC (64). As these data were aligned to the hg38 version of the human genome,
+
+CpG        coordinates   were   lifted   to   the        hg19   build   using    R   package   oliveR
+
+(https://github.com/andymadrid/oliveR) to be compatible with methylCC. R package dmrseq was used
+
+to identify differentially methylated regions (DMRs) of the second PASC cohort against the various
+
+control cohorts individually (37, 38). DMRs were identified using a minimum of 5 CpGs in the tested
+
+region, >5% difference between groups, and a q-value cutoff of 0.05 over 20 permutations. Models
+
+included age, sex, estimated cell proportions, and the first two PCs as covariates. DMRs were
+
+annotated to genes using R package ChIPseeker (65). DMRs that were conserved across all three
+
+control cohorts and that overlapped our previously reported DMRs from the first PASC cohort (N = 39)
+
+were identified using R package GenomicRanges and only kept if the direction of change was
+
+consistent in all four comparisons (e.g., hypermethylated in all comparisons).
+
+Construction of Single Cell Whole Genome Methylation Libraries: Single cell whole genome
+
+methylation libraries were constructed and sequenced on the Illumina NovaSeq X at the Roy J. Carver
+
+Biotechnology Center at the University of Illinois at Urbana-Champaign. Nuclei were isolated
+
+immediately from freshly collected whole blood following the 10x Genomics (Pleasanton, CA)
+
+recommended protocol, fixed using 0.75% formaldehyde for 10 minutes at room temperature, followed
+
+by quenching with 2.5 M glycine. Fixed nuclei were stored at -80°C in Nuclei Storage Buffer until all
+
+samples were collected. Prior to library construction, nuclei were thawed on ice, washed in
+
+MetWashBuffer+, and subjected to nucleosome disruption at 37°C for 20 minutes. Nuclei were then
+
+tagmented using the Single Cell Methylation Kit v1.1 Large (10X Genomics), following the
+
+manufacturer’s protocol. Six samples were distributed across three 96-well Met Tagment Barcode
+
+Plates at 1,000 to 5,000 nuclei per well, providing 288 unique tagmentation barcodes for sample
+                                                    17
+
+
+[EXTRACTED PDF PAGE 18]
+Madrid, Balnis, et.al.
+
+
+identification. Tagmentation was performed at 55°C for 15 minutes. Following tagmentation, nuclei were
+
+pooled, stained with DNA dye, and sorted by FACS using a Bigfoot sorter (Thermo Fisher Scientific,
+
+Waltham, MA) into sorting plates at 24 nuclei per well using a 100 μm nozzle in a 4°C sorting chamber.
+
+Sorted nuclei were lysed at 50°C for 20 minutes.
+
+
+Bisulfite conversion was then performed to convert unmethylated cytosine to uracil while methylated
+
+cytosines were protected and thus remained unconverted. Conversion was carried out at 98°C for 8
+
+minutes followed by 64°C for 3.5 hours. Post-conversion cleanup was performed using DNA Spin Plates
+
+with a series of wash and elution steps. Eluted DNA was denatured at 95°C for 3 minutes and ligated
+
+with Met Adaptor Primers at 37°C for 45 minutes, followed by heat inactivation at 65°C for 20 minutes
+
+to add amplification adaptors. A second barcode was introduced across the plates in an indexed PCR
+
+reaction using one of eight Met Index PCR Plates per ligation plate, with 15 cycles of amplification.
+
+Completed libraries were purified using the NucleoSpin Gel and PCR Clean-up Kit followed by two
+
+rounds of 0.8X SPRIselect bead cleanup (Agilent Technologies, Santa Clara, CA). The final libraries
+
+were quantitated with Qubit (Thermo Fisher Scientific), and the average cDNA fragment sizes were
+
+determined on a Fragment Analyzer (Agilent Technologies). The libraries were diluted to 10 nM and
+
+further quantitated by qPCR on a CFX Connect Real Time qPCR system (Bio-Rad Laboratories,
+
+Hercules, CA) for accurate pooling of barcoded libraries and maximization of the number of clusters in
+
+the flow cell.
+
+Single-cell sequencing: Libraries were sequenced on twelve 25B lanes on the Illumina NovaSeq X
+
+as paired-end reads with 150 cycles for Read 1 and Read 2, and 10 cycles each for Index 1 and Index
+
+2. Read 1 captured converted genomic DNA, while Read 2 captured the tagmentation barcode and
+
+converted genomic DNA. The FASTQ files were generated and demultiplexed with bcl-convert v4.1.7
+
+(Illumina, San Diego, CA).
+
+
+                                                   18
+
+
+[EXTRACTED PDF PAGE 19]
+Madrid, Balnis, et.al.
+
+
+Single-cell DNA methylation sequencing analysis: Single-cell DNA methylation sequencing
+
+(scDNAm-seq) was performed on whole blood samples from six female individuals using the
+
+ScaleMethyl platform. Raw FASTQ files were downloaded via FTP. ScaleBio's pipeline, ScaleMethyl,
+
+was used for processing of the single-cell DNA methylation data via nextflow using default parameters.
+
+R package amethyst v1.0.4 (66) was used for import, quality control, cell filtering, doublet detection,
+
+and promoter-level methylation quantification. Region definition, dimension reduction, and clustering
+
+were performed with MethSCAn v1.1.0 (67), and all differential methylation testing was performed with
+
+R package limma(68). All coordinates were based on hg38.
+
+QC and filtering: ScaleMethyl output was imported to R using amethyst via per-cell HDF5 cytosine-
+
+level reports. Cells passing the ScaleMethyl pass filter were retained and filtered further at the 0.5th
+
+and 99.5th percentiles of global CpG methylation and of the fraction of high-methylation CH reads,
+
+resulting in 16,367 cells passing filtration. Median coverage was 264,171 unique CpGs per cell
+
+(interquartile range 133,552-467,657), corresponding to approximately 0.94% of genomic CpGs. Non-
+
+standard contigs, mitochondrial CpGs, and CpGs originating from the Y chromosome were removed
+
+from further analysis. Doublets were identified and removed by artificially introducing synthetic doublets
+
+(simulated fraction 0.25), recomputing the embedding, and running a random forest classifier on the
+
+new embedding, removing 87 cells (0.53%) from further analysis. No cluster of doublet cells was
+
+identified. A total of 12,192 cells carried a validated lineage call and survived doublet removal, and
+
+these cells were used for all downstream analysis.
+
+Region definition, dimension reduction and clustering: Per-cell CpG reports were exported from
+
+the HDF5 files and processed with MethSCAn v1.1.0 (67). Counts were loaded with methscan prepare,
+
+pooled methylation was kernel-smoothed with methscan smooth using a 1kb bandwidth, and variably
+
+methylated regions (VMRs) were discovered with methscan scan using a 2kb bandwidth, 100bp step,
+
+variance threshold of 0.02, and a minimum of six cells, which retains windows who’s between-cell
+                                              19
+
+
+[EXTRACTED PDF PAGE 20]
+Madrid, Balnis, et.al.
+
+
+methylation variance exceeds the threshold. This yielded 94,971 VMRs. No cell-type label, marker set,
+
+or group assignment entered VMR discovery. VMRs were then quantified per cell with methscan matrix
+
+as mean shrunken residuals, and the 30,204 VMRs covered in at least 20% of cells were retained,
+
+giving a 12,192 x 30,204 matrix that was 71.4% missing. Missing values were imputed iteratively by
+
+initializing entries at their column mean, computing 15 principal components with IRLBA, replacing
+
+missing entries with the rank-15 reconstruction, and repeating the cycle five times. Louvain clustering
+
+was performed on the principal components with the k parameter set to 25, resulting in 26 clusters, and
+
+UMAP embeddings were computed using 30 neighbors and a distance of 0.1. Cluster assignments
+
+were matched back to cells by barcode rather than by position, as the runCluster function of amethyst
+
+returns metadata in sorted barcode order. Embedding quality was scored by kNN purity, defined as the
+
+mean fraction of each cell's 30 nearest neighbors sharing its lineage.
+
+Annotation: Cluster annotation was performed per cell, as cluster membership does not correspond
+
+to cell type uniformly across lineages. Marker blocks were taken from a recent whole-genome bisulfite
+
+sequencing methylation atlas (38), comprising 250 blocks per lineage for granulocytes, monocytes, T
+
+cells, NK cells, and B cells. For each cell and each lineage, methylated and total base counts were
+
+summed across that lineage's marker blocks from the HDF5 files, requiring a minimum of five CpGs,
+
+and each score was expressed relative to the same cell's mean across all marker blocks in order to
+
+remove per-cell differences in global methylation and in coverage depth. Because a lineage is
+
+unmethylated at its own markers, cells were classified by lowest relative score, requiring scores for at
+
+least four of the five lineages. CD4 and CD8 T cells were separated using regions built from
+
+FlowSorted.BloodExtended.EPIC (69) in which every constituent probe discriminates CD4 from CD8 in
+
+the same direction, requiring a minimum of three probes within 1kb and a mean absolute beta difference
+
+of 0.15. The resulting composition was 46.8% granulocytes, 20.2% CD4+ T cells, 13.3% CD8+ T cells,
+
+9.6% monocytes, 5.2% NK cells, and 5.0% B cells.
+                                                  20
+
+
+[EXTRACTED PDF PAGE 21]
+Madrid, Balnis, et.al.
+
+
+Delineation of granulocyte and T cell subsets: Subsets were resolved at the cluster level rather than
+
+the cell level, as pooling a cluster raises coverage at a given locus by approximately three orders of
+
+magnitude over a single cell. For each cluster, methylated and total counts were pooled across its cells
+
+at the discriminating probes of FlowSorted.BloodExtended.EPIC, using the probe's own CpG on either
+
+strand and requiring a minimum of ten covered CpG calls per probe. Each cluster was assigned an
+
+identity by centered correlation against the reference profiles, in which each probe is centered across
+
+reference cell types so that only the discriminating component of the signal contributes, and its
+
+composition was separately estimated by non-negative least squares. Identities were confirmed
+
+independently by promoter methylation, taken as 2kb upstream to 0.5kb downstream of the
+
+transcription start site and requiring a minimum of 20 covered CpG calls, at canonical subset-defining
+
+genes with no reference involved. The candidate eosinophil cluster was tested formally against the
+
+remaining nine granulocyte clusters pooled, by Fisher's exact test on pooled counts at eosinophil,
+
+basophil, and neutrophil marker promoters. Regulatory T cells were identified by methylation at the
+
+FOXP3 Treg-specific demethylated region (TSDR).
+
+PASC versus control differential methylation analysis: Methscan diff was not used for this contrast,
+
+as permuting cells at three cases versus three controls would treat 12,192 cells as independent
+
+replicates of a six-donor design. Instead, per-donor methylation was computed for each region within
+
+each cell type by pooling that donor's cells as the sum of methylated calls divided by the sum of covered
+
+calls, never as a mean of per-cell beta values, requiring a minimum of 20 covered CpG calls per donor
+
+per region and a minimum of five cells per donor. Regions with no between-donor variance were
+
+removed and the remaining 3 versus 3 donor matrix was tested with R package limma. Regions were
+
+deemed candidate DMRs if they reached a nominal P-value of 0.05 and had >10% difference between
+
+the PASC cases and the controls. This was applied to the six aggregated cell types and, separately, to
+
+
+
+                                                   21
+
+
+[EXTRACTED PDF PAGE 22]
+Madrid, Balnis, et.al.
+
+
+the delineated subsets. For the subset analysis, clusters were pooled by identity rather than tested
+
+individually.
+
+Gene annotation and gene ontology analysis: Candidate DMRs were annotated to the nearest gene
+
+using TxDb.Hsapiens.UCSC.hg38.knownGene and org.Hs.eg.db, with an assignment cap of 10kb.
+
+Gene ontology enrichment was performed with R package clusterProfiler(70) using enrichGO. The
+
+universe was restricted to genes within 10kb of a region actually tested in that cell type, rather than all
+
+human genes, as coverage determines which regions are testable and is not uniform across the
+
+genome. Because genes near a candidate DMR were 1.8 to 4.1 times longer than the universe median
+
+depending on cell type, the raw enrichment results were confounded by gene length. A length-matched
+
+empirical null was therefore constructed by drawing 10,000 random gene sets from the same universe
+
+matched on gene-length decile, computing the hypergeometric P-value for every term in every draw,
+
+and taking the empirical P-value for each term as the proportion of draws in which its overlap equaled
+
+or exceeded the observed value, followed by Benjamini-Hochberg correction.
+
+Comparison to the single-cell immune epigenome atlas: The single-nucleus chromatin accessibility
+
+atlas (45) was obtained, comprising the full catalog of 303,780 candidate cis-regulatory elements
+
+(cCREs), 923 COVID-associated differentially accessible regions and 2,073 COVID-associated
+
+differentially methylated cCREs in CD14+ monocytes, and 4,928 cCREs distinguishing CD8+ T cell
+
+states, all in hg38. Overlap was tested against the regions actually tested in the corresponding cell type
+
+rather than against the genome, as variably methylated regions are not uniformly distributed.
+
+Significance was assessed by Fisher's exact test on the resulting contingency table and, independently,
+
+by drawing 10,000 random region sets from the same background matched on width decile. To establish
+
+that the comparison had the power to detect enrichment where it exists, the procedure was first applied
+
+to the top 2,000 cell-type differential methylation calls per lineage, whose biology is established, before
+
+being applied to the candidate PASC DMRs.
+                                                    22
+
+
+[EXTRACTED PDF PAGE 23]
+Madrid, Balnis, et.al.
+
+
+Statistics: The largest part of this report identifies differentially methylated regions (DMRs) from bulk
+
+and single-cell DNA methylation datasets. For bulk analysis, R package dmrseq implements a
+
+generalized least squares regression model with nested autoregressive corelated error structure,
+
+followed by permutation testing (across 20 permutations) to calculate q-values for each candidate DMR
+
+was used for each pairwise comparison of interest (e.g., PASC cohort 2 vs Albany controls). DMRs
+
+meeting a q-value < 0.05 and >5% difference was kept for downstream analyses. For single-cell DMRs,
+
+a pseudobulk analysis was performed by pooling methylation levels for a given cell type per donor in
+
+variably methylated regions, followed by using R package limma which employs a linear model to each
+
+region, using a nominal p-value threshold of 0.05 and >10% difference between PASC vs control donors
+
+to identify candidate DMRs. Pairwise Wilcoxon rank-sum tests were used to identify significant
+
+differences in global methylation from bulk DNA methylation data, adjusting p-values and using a 0.05
+
+significance threshold. Two-sided t-tests were used when appropriate to determine significant
+
+differences in donor cell composition for single-cell DNA methylation data. Multiple testing correction
+
+was utilized when applicable.
+
+Study approval: Sex as a biological variable: Our study examined male and female participants, and
+
+combined findings are reported for both sexes.
+
+Human subject enrollment ethics: PASC cohort: In compliance with the Albany Medical College
+
+Committee on Research Involving Human Subjects (AMC IRB Study No. 5670), we conducted a single-
+
+center, multi-cohort observational study. Informed consent was obtained from all participants in this
+
+study. Self-referred adult patients coming to the Outpatient Pulmonary Clinic at Albany Medical Center
+
+in Albany, NY complaining of symptoms of PASC were considered for enrollment. While the clinic
+
+operated at the Pulmonary Medicine outpatient’s facility, we offered global and comprehensive clinical
+
+evaluation to patients who sought advice regarding diverse symptoms associated with PASC, even
+
+those superseding pulmonary conditions. Definition of PASC was ongoing, relapsing, or new symptoms
+                                                 23
+
+
+[EXTRACTED PDF PAGE 24]
+Madrid, Balnis, et.al.
+
+
+or conditions present 60 or more days after confirmed COVID-19 infection, and not attributable to other
+
+causes (71).
+
+Enrollment took place in two distinct periods, between February 15, 2021, and June 22, 2021 (PASC
+
+1); and between July 2022 and December 2024 (PASC 2). Patients were eligible for enrollment if they
+
+were older than 18 years, had previously tested positive for COVID-19, and reported lingering
+
+symptoms after disease recovery. Exclusion criteria were presence of a known comorbidity with active
+
+symptoms that could be attributable to PASC, including decompensated pulmonary diseases,
+
+depression, known cognitive dysfunction preceding COVID-19 infection, new diagnosis of fibromyalgia,
+
+and others; more than stage 1 cancer; recent infection other than COVID-19; current or recent
+
+pregnancy; intake of immunosuppressive medications including mycophenolate, corticosteroids, and
+
+others; or inability to provide consent. All patients expressed variable chronic disease burdens including
+
+fatigue, sleep disturbances, cognitive dysfunction, and reduced general health scores. Fatigue,
+
+sleepiness and insomnia scores were only obtained from patients in the PASC 2 cohort. Race and
+
+ethnicity were logged based on patient-reported information following current NHLBI TOPMed
+
+guidelines (72). Subject sex was self-reported by study participants.
+
+Comorbidities scores and PASC-associated deficiencies questionnaires were aggregated with the
+
+following tests, that were administered by a dedicated research team member during the enrollment
+
+visit: Short Form Health Survey (SF-36): This instrument, that has been extensively used to score
+
+deterioration of quality of life after acute illness (73-75), consists in nine categorical domains that each
+
+contribute a maximum of 100 points, with higher scores indicating better health status; and a score of
+
+900 indicating no quality-of-life limitation (76). Fatigue: Functional Assessment of Chronic Illness
+
+Therapy/Fatigue Scale (FACIT-Fatigue, version 4), which is a 26-question assessment of self-reported
+
+fatigue and its impact upon daily activities and function (77). Epworth Sleepiness Scale (ESS), which
+
+consists in eight questions measuring the subject average daytime sleepiness or "sleep propensity" in
+                                                  24
+
+
+[EXTRACTED PDF PAGE 25]
+Madrid, Balnis, et.al.
+
+
+common daily situations, and ranges from 0 to 24 (78). Pittsburgh Sleep Quality Index (PSQI), which is
+
+a questionnaire assessing sleep quality over one month using 19 independent items (79). Patients were
+
+provided with the time to read and answer the questions, and after completion, if there was a question
+
+that remained unanswered, the team member requested that patients complete that. Spirometry tests
+
+were conducted on the day of enrollment at the pulmonary function test laboratory following standard
+
+procedures, with cutoffs values using Hankinson criteria (80-82). Spirometry of the pre-pandemic cohort
+
+was conducted at the time of blood sample (2015-2017). Single-cell DNA sequencing was
+
+accomplished in an independent group of female participants and healthy age- and sex-matched
+
+controls. These controls had developed acute COVID-19 infection at 6 or more months before their
+
+enrollment, were fully vaccinated at the time of enrollment and denies ever having developed symptoms
+
+consistent with PASC.
+
+Pre-pandemic, pre-pulmonary fibrosis (PPPF) cohort: Participant subjects were originally enrolled in a
+
+study testing the association between a single site genetic polymorphism, rs3746951, and risk of
+
+pulmonary fibrosis development. The cohort involved patients with systemic conditions portending risk
+
+of pulmonary involvement. Some of these conditions, such as scleroderma, are associated with
+
+systemic fibrosis that was present at enrollment, yet they portend elevated risk of pulmonary fibrosis
+
+(83). Enrollment and blood sample collection took place between June 2015 and March 2017 and was
+
+framed by IRB Study No. 4135. Whole blood aliquots were stored in a -80C freezer, and participants
+
+underwent pulmonary function tests and dedicated chest imaging. To allow these participants’ inclusion
+
+in the present study, IRB and New York State regulatory guidelines mandated that participants be
+
+mailed an opt-out letter with a pre-stamped return envelope allowing them to decline a later phone call
+
+by the study team. If letters were not returned with the opt-out request within 30 days of mailing, a team
+
+member was permitted to contact potential participants by phone to describe the study and offer
+
+
+
+                                                   25
+
+
+[EXTRACTED PDF PAGE 26]
+Madrid, Balnis, et.al.
+
+
+inclusion. If the initial offer was accepted, a copy of the informed consent was reviewed with the subject
+
+and a signature obtained physically or electronically.
+
+For all cohorts, patients’ sex and race was self-reported. For race, if unknown or not disclosed it was
+
+recorded as unavailable.
+
+Data availability: The datasets generated during and/or analyzed during the current study will be
+
+publicly available under the dbGaP accession number phs003658 and GEO GSE341094. Supporting
+
+data values have been supplied as part of this submission in the supplemental “Supporting data values”
+
+XLS file.
+
+Code availability: Code used to analyze the presented data has been deposited on
+
+https://github.com/andymadrid/PASC_WGMS_Analysis
+
+
+
+
+                                                   26
+
+
+[EXTRACTED PDF PAGE 27]
+Madrid, Balnis, et.al.
+
+
+
+
+Manuscript information:
+
+Author contribution: First author position is shared between A.M. and J.B. for which order was
+
+determined by mutual agreement. Designing research study: A.M., J.B., R.S.A., and A.J. Subject
+
+enrollment: A.T., V. J. P., M. A. J., and A. J. Code writing and analysis pipeline: A.M., J. L., S.K., and
+
+R.S.A. Formal analysis: A.M., J.B., J.L., S.K., and R.S.A. Investigation: J.B., L.A.D., A.T., P.J.F., F.X.,
+
+C.L.W., A.G.H., R.Y., H.A.S., R.S.A., and A.J. Resources: A.G.H., R.Y., H.A.S., R.S.A., and A.J. Data
+
+curation: J.B. and A.M. Writing, original draft: A.J. Writing, review/editing: A.M., J.B., L.A.D., A.T., V.J.P,
+
+P.J.F., J.L., S.K., F.X., C.L.W., A.G.H., R.Y., M.A.J., H.A.S., R.S.A., and A.J. Data review and verification:
+
+A.J. and R.S.A.
+
+AI disclosure: The authors declare that no AI tools were used in the original research for or writing of
+
+this article.
+
+Conflict-of-interest statement: Authors AM, RA and AJ share pending patent application
+
+(20220364187): “Detecting, predicting severity of, and/or predicting treatment response to respiratory
+
+virus infection”. Remaining authors declare no conflicts of interest exist.
+
+Funding support: This work is the result of NIH funding, in whole or in part, and is subject to the NIH
+
+Public Access Policy. Through acceptance of this federal funding, the NIH has been given a right to
+
+make the work publicly available in PubMed Central. National Institutes of Health award HL160661
+
+(AJ); and AI173035 (AJ and RSA).
+
+Acknowledgments: The authors would like to express their sincere gratitude to all the patients and
+
+their families who volunteered to participate in this study.
+
+Address for correspondence: Ariel Jaitovich, MD, Division of Pulmonary and Critical Care Medicine,
+
+Albany Medical Center, 43 New Scotland Ave., Albany, NY 12208, USA, jaitova@amc.edu
+
+
+                                                      27
+
+
+[EXTRACTED PDF PAGE 28]
+Madrid, Balnis, et.al.
+
+
+References
+
+1.       O'Mahoney LL, et al. The prevalence and long-term health effects of Long Covid among
+         hospitalised and non-hospitalised populations: A systematic review and meta-analysis.
+         EClinicalMedicine. 2023;55:101762.
+2.       Group CMP-CC. Multiorgan MRI findings after hospitalisation with COVID-19 in the UK (C-MORE):
+         a prospective, multicentre, observational cohort study. Lancet Respir Med. 2023;11(11):1003-19.
+3.       Zhang H, et al. 3-year outcomes of discharged survivors of COVID-19 following the SARS-CoV-2
+         omicron (B.1.1.529) wave in 2022 in China: a longitudinal cohort study. Lancet Respir Med.
+         2024;12(1):55-66.
+4.       Davis HE, et al. Long COVID: major findings, mechanisms and recommendations. Nat Rev
+         Microbiol. 2023;21(3):133-46.
+5.       Al-Aly Z, et al. Long COVID science, research and policy. Nat Med. 2024;30(8):2148-64.
+6.       Xie Y, et al. Burdens of post-acute sequelae of COVID-19 by severity of acute infection,
+         demographics and health status. Nat Commun. 2021;12(1):6571.
+7.       Huang L, et al. Health outcomes in people 2 years after surviving hospitalisation with COVID-19: a
+         longitudinal cohort study. Lancet Respir Med. 2022;10(9):863-76.
+8.       Hampshire A, et al. Cognition and Memory after Covid-19 in a Large Community Sample. N Engl J
+         Med. 2024;390(9):806-18.
+9.       Amin-Chowdhury Z, and Ladhani SN. Causation or confounding: why controls are critical for
+         characterizing long COVID. Nat Med. 2021;27(7):1129-30.
+10.      McCorkell L, and Peluso MJ. Long COVID research risks losing momentum - we need a moonshot.
+         Nature. 2023;622(7983):457-60.
+11.      Bailey JI, et al. Profibrotic monocyte-derived alveolar macrophages are expanded in patients with
+         persistent respiratory symptoms and radiographic abnormalities after COVID-19. Nat Immunol.
+         2024;25(11):2097-109.
+12.      Bailey JI, and Sala MA. The Pandemic within the Pandemic: Predicting Pulmonary Fibrosis after
+         COVID-19. Am J Respir Cell Mol Biol. 2023;69(3):253-4.
+13.      Mulet A, et al. Biomarkers of Fibrosis in Patients with COVID-19 One Year After Hospital Discharge:
+         A Prospective Cohort Study. Am J Respir Cell Mol Biol. 2023;69(3):321-7.
+14.      Bharat A, et al. Lung transplantation for patients with severe COVID-19. Sci Transl Med.
+         2020;12(574).
+15.      Kurihara C, et al. Clinical Characteristics and Outcomes of Patients With COVID-19-Associated
+         Acute Respiratory Distress Syndrome Who Underwent Lung Transplant. JAMA. 2022;327(7):652-
+         61.
+16.      Juan Guardela BM, et al. 50-gene risk profiles in peripheral blood predict COVID-19 outcomes: A
+         retrospective, multicenter cohort study. EBioMedicine. 2021;69:103439.
+17.      Najjar-Debbiny R, et al. Association Between COVID-19 Infection and Pulmonary Fibrosis: A
+         Nested Case-Control Study. Am J Med. 2023;136(11):1087-93 e2.
+18.      Spagnolo P, et al. Pulmonary fibrosis secondary to COVID-19: a call to arms? Lancet Respir Med.
+         2020;8(8):750-2.
+19.      Mylvaganam RJ, et al. Recovering from a pandemic: pulmonary fibrosis after SARS-CoV-2
+         infection. Eur Respir Rev. 2021;30(162).
+20.      Singer BD. A Practical Guide to the Measurement and Analysis of DNA Methylation. Am J Respir
+         Cell Mol Biol. 2019;61(4):417-28.
+                                                        28
+
+
+[EXTRACTED PDF PAGE 29]
+Madrid, Balnis, et.al.
+
+
+21.      Morales-Nebreda L, et al. DNA methylation as a transcriptional regulator of the immune system.
+         Transl Res. 2019;204:1-18.
+22.      Morrow JD, et al. DNA Methylation Is Predictive of Mortality in Current and Former Smokers. Am J
+         Respir Crit Care Med. 2020;201(9):1099-109.
+23.      Lee M, et al. Pulmonary Function and Blood DNA Methylation: A Multiancestry Epigenome-Wide
+         Association Meta-analysis. Am J Respir Crit Care Med. 2022;206(3):321-36.
+24.      Guiza F, et al. Effect of early parenteral nutrition during paediatric critical illness on DNA
+         methylation as a potential mediator of impaired neurocognitive development: a pre-planned
+         secondary analysis of the PEPaNIC international randomised controlled trial. Lancet Respir Med.
+         2020;8(3):288-303.
+25.      Coppens G, et al. Abnormal DNA methylation within HPA-axis genes years after paediatric critical
+         illness. Clin Epigenetics. 2024;16(1):31.
+26.      Helliwell AM, et al. Changes in DNA methylation profiles of myalgic encephalomyelitis/chronic
+         fatigue syndrome patients reflect systemic dysfunctions. Clin Epigenetics. 2020;12(1):167.
+27.      Kim J, et al. DNA methylation in inflammatory genes among children with obstructive sleep apnea.
+         Am J Respir Crit Care Med. 2012;185(3):330-8.
+28.      Aslan ES, et al. An Epigenetic Locus Associated with Loss of Smell in COVID-19. Diagnostics
+         (Basel). 2024;14(24).
+29.      Bayles R, et al. Epigenetic modification of the norepinephrine transporter gene in postural
+         tachycardia syndrome. Arterioscler Thromb Vasc Biol. 2012;32(8):1910-6.
+30.      Balnis J, et al. Blood DNA methylation and COVID-19 outcomes. Clin Epigenetics. 2021;13(1):118.
+31.      Castro de Moura M, et al. Epigenome-wide association study of COVID-19 severity with respiratory
+         failure. EBioMedicine. 2021:103339.
+32.      Saint-Andre V, et al. Smoking changes adaptive immunity with persistent effects. Nature. 2024.
+33.      Balnis J, et al. Persistent blood DNA methylation changes one year after SARS-CoV-2 infection.
+         Clin Epigenetics. 2022;14(1):94.
+34.      Balnis J, et al. Whole-Genome Methylation Sequencing Reveals that COVID-19-induced
+         Epigenetic Dysregulation Remains 1 Year after Hospital Discharge. Am J Respir Cell Mol Biol.
+         2023;68(5):594-7.
+35.      Balnis J, et al. Peripheral Blood Omics and Other Multiplex-based Systems in Pulmonary and
+         Critical Care Medicine. Am J Respir Cell Mol Biol. 2023;69(4):383-90.
+36.      Balnis J, et al. Blood DNA methylation in post-acute sequelae of COVID-19 (PASC): a prospective
+         cohort study. EBioMedicine. 2024;106:105251.
+37.      Cavalier AN, et al. Epigenetic dysregulation of transposable elements in cognitive impairment and
+         Alzheimer's disease. Geroscience. 2025;47(6):6731-48.
+38.      Loyfer N, et al. A DNA methylation atlas of normal human cell types. Nature. 2023;613(7943):355-
+         64.
+39.      York SoN. Coronavirus data NY. https://coronavirushealthnygov/covid-19-variant-data. 2022.
+40.      Shah DP, et al. Sex Differences in Long COVID. JAMA Netw Open. 2025;8(1):e2455430.
+41.      Fain MJ, et al. Age-Related Changes in the Clinical Picture of Long COVID. J Am Geriatr Soc.
+         2025;73(10):3123-37.
+42.      Wang H, et al. Fank1 interacts with Jab1 and regulates cell apoptosis via the AP-1 pathway. Cell
+         Mol Life Sci. 2011;68(12):2129-39.
+43.      Xu F, et al. Ace2 and Tmprss2 Expressions Are Regulated by Dhx32 and Influence the
+         Gastrointestinal Symptoms Caused by SARS-CoV-2. J Pers Med. 2021;11(11).
+                                                    29
+
+
+[EXTRACTED PDF PAGE 30]
+Madrid, Balnis, et.al.
+
+
+44.      Tsao T, et al. Long COVID is associated with lower percentages of mature, cytotoxic NK cell
+         phenotypes. J Clin Invest. 2024;135(4).
+45.      Gunduz IB, et al. Dissecting the epigenome dynamics in human immune cells upon viral and
+         chemical exposure by multimodal single-cell profiling. bioRxiv. 2025.
+46.      Paniskaki K, et al. Increased SARS-CoV-2 reactive low avidity T cells producing inflammatory
+         cytokines in pediatric post-acute COVID-19 sequelae (PASC). Pediatr Allergy Immunol.
+         2023;34(12):e14060.
+47.      Littlefield KM, et al. SARS-CoV-2-specific T cells associate with inflammation and reduced lung
+         function in pulmonary post-acute sequalae of SARS-CoV-2. PLoS Pathog. 2022;18(5):e1010359.
+48.      Venegoni C, et al. Post-COVID-19 sequelae are associated with sustained SARS-CoV-2-specific
+         CD4(+) immune responses. Int Immunopharmacol. 2025;148:114103.
+49.      Visvabharathy L, et al. Neuro-PASC is characterized by enhanced CD4+ and diminished CD8+ T
+         cell responses to SARS-CoV-2 Nucleocapsid protein. Front Immunol. 2023;14:1155770.
+50.      Santa Cruz A, et al. Post-acute sequelae of COVID-19 is characterized by diminished peripheral
+         CD8(+)beta7 integrin(+) T cells and anti-SARS-CoV-2 IgA response. Nat Commun.
+         2023;14(1):1772.
+51.      Gray-Gaillard SL, et al. SARS-CoV-2 inflammation durably imprints memory CD4 T cells. Sci
+         Immunol. 2024;9(96):eadj8526.
+52.      Yin K, et al. Long COVID manifests with T cell dysregulation, inflammation and an uncoordinated
+         adaptive immune response to SARS-CoV-2. Nat Immunol. 2024;25(2):218-25.
+53.      Gao Y, et al. Identification of soluble biomarkers that associate with distinct manifestations of
+         long COVID. Nat Immunol. 2025;26(5):692-705.
+54.      Dhooria S, et al. High-dose versus low-dose prednisolone in symptomatic patients with post-
+         COVID-19 diffuse parenchymal lung abnormalities: an open-label, randomised trial (the
+         COLDSTER trial). Eur Respir J. 2022;59(2).
+55.      Myall KJ, et al. Persistent Post-COVID-19 Interstitial Lung Disease. An Observational Study of
+         Corticosteroid Treatment. Ann Am Thorac Soc. 2021;18(5):799-806.
+56.      Wang Y, et al. Hypomethylation and overexpression of ITGAL (CD11a) in CD4(+) T cells in systemic
+         sclerosis. Clin Epigenetics. 2014;6(1):25.
+57.      Wang YY, et al. DNA hypermethylation of the forkhead box protein 3 (FOXP3) promoter in CD4+ T
+         cells of patients with systemic sclerosis. Br J Dermatol. 2014;171(1):39-47.
+58.      Khunti K, et al. The bidirectional complexity of multiple long-term conditions and post-COVID-19
+         condition. Lancet Respir Med. 2025;13(6):487-9.
+59.      Xie Y, et al. Postacute Sequelae of SARS-CoV-2 Infection in the Pre-Delta, Delta, and Omicron
+         Eras. N Engl J Med. 2024;391(6):515-25.
+60.      Illumina. DRAGEN secondary analysis (Version 4.3) 2024.
+61.      Baughman RP, et al. Clinical characteristics of patients in a case control study of sarcoidosis. Am J
+         Respir Crit Care Med. 2001;164(10 Pt 1):1885-9.
+62.      Fong J, et al. Determining subpopulation methylation profiles from bisulfite sequencing data of
+         heterogeneous samples using DXM. Nucleic Acids Res. 2021;49(16):e93.
+63.      Merkel A, et al. gemBS: high throughput processing for DNA methylation data from bisulfite
+         sequencing. Bioinformatics. 2019;35(5):737-42.
+64.      Hicks SC, and Irizarry RA. methylCC: technology-independent estimation of cell type composition
+         using differentially methylated regions. Genome Biol. 2019;20(1):261.
+
+                                                      30
+
+
+[EXTRACTED PDF PAGE 31]
+Madrid, Balnis, et.al.
+
+
+65.      Yu G, et al. ChIPseeker: an R/Bioconductor package for ChIP peak annotation, comparison and
+         visualization. Bioinformatics. 2015;31(14):2382-3.
+66.      Rylaarsdam LE, et al. Single-cell DNA methylation analysis tool Amethyst resolves distinct non-
+         CG methylation patterns in human astrocytes and oligodendrocytes. Commun Biol.
+         2025;8(1):1468.
+67.      Kremer LPM, et al. Analyzing single-cell bisulfite sequencing data with MethSCAn. Nature
+         methods. 2024;21(9):1616-23.
+68.      Ritchie ME, et al. limma powers differential expression analyses for RNA-sequencing and
+         microarray studies. Nucleic acids research. 2015;43(7):e47.
+69.      Salas LA, et al. Enhanced cell deconvolution of peripheral blood using DNA methylation for high-
+         resolution immune profiling. Nature communications. 2022;13(1):761.
+70.      Yu G, et al. clusterProfiler: an R package for comparing biological themes among gene clusters.
+         Omics : a journal of integrative biology. 2012;16(5):284-7.
+71.      Thaweethai T, et al. Development of a Definition of Postacute Sequelae of SARS-CoV-2 Infection.
+         JAMA. 2023;329(22):1934-46.
+72.      Khan AT GS, McHugh CP, Stilp AM, Sofer T, Bowers ML, Wong,Q L. Cupples A, Hidalgo B, Johnson
+         AD, McDonald MLN, McGarvey ST, Taylor MRG, Fullerton SM. Recommendations on the use and
+         reporting of race, ethnicity, and ancestry in genetic research: Experiences from the NHLBI TOPMed
+         program. Cell Genomics. 2022;2(8):100155.
+73.      Herridge MS, et al. Functional disability 5 years after acute respiratory distress syndrome. N Engl J
+         Med. 2011;364(14):1293-304.
+74.      Herridge MS, et al. One-year outcomes in survivors of the acute respiratory distress syndrome. N
+         Engl J Med. 2003;348(8):683-93.
+75.      Patel BK, et al. Effect of early mobilisation on long-term cognitive impairment in critical illness in
+         the USA: a randomised controlled trial. Lancet Respir Med. 2023;11(6):563-72.
+76.      Brazier JE, et al. Validating the SF-36 health survey questionnaire: new outcome measure for
+         primary care. BMJ. 1992;305(6846):160-4.
+77.      Butt Z, et al. Measurement of fatigue in cancer, stroke, and HIV using the Functional Assessment
+         of Chronic Illness Therapy - Fatigue (FACIT-F) scale. J Psychosom Res. 2013;74(1):64-8.
+78.      Johns MW. A new method for measuring daytime sleepiness: the Epworth sleepiness scale. Sleep.
+         1991;14(6):540-5.
+79.      Buysse DJ, et al. Quantification of subjective sleep quality in healthy elderly men and women
+         using the Pittsburgh Sleep Quality Index (PSQI). Sleep. 1991;14(4):331-8.
+80.      Hankinson JL, et al. Use of forced vital capacity and forced expiratory volume in 1 second quality
+         criteria for determining a valid test. Eur Respir J. 2015;45(5):1283-92.
+81.      Miller MR, et al. Standardisation of spirometry. Eur Respir J. 2005;26(2):319-38.
+82.      Hankinson JL, et al. Spirometric reference values from a sample of the general U.S. population.
+         Am J Respir Crit Care Med. 1999;159(1):179-87.
+83.      Tashkin DP, et al. Cyclophosphamide versus placebo in scleroderma lung disease. N Engl J Med.
+         2006;354(25):2655-66.
+
+
+
+
+                                                       31
+
+
+[EXTRACTED PDF PAGE 32]
+Madrid, Balnis, et.al.
+
+        Variables                                          PASC-1 (n=103)        PASC-2 (n=94)         P-value
+        Time between COVID-19 infection and enrollment
+          Months elapsed, mean (IQR)                       5.1 (2.3-5.8)         12.4 (4.0-18.3)       <0.001*
+        Quality of life score
+          SF-36 score out of 900, mean (IQR)               367.4 (250.4-469.5)   391.3 (262.2-532.5)   0.35
+          PSQI sleep score out of 21, mean (IQR)           Not scored            8.6 (5.0-12.0)        n/a
+          Epworth sleepiness score out of 24, mean (IQR)   Not scored            10.5 (6.0-14.0)       n/a
+          FACIT fatigue score out of 150, mean (IQR)       Not scored            87.4 (65.0-107.8)     n/a
+        Sex - n (%)
+          Male                                             23 (22.3%)            31 (33.0%)            0.12
+          Female                                           80 (77.7%)            63 (67.0%)            0.12
+        Age - year
+          Mean (IQR)                                       49.7 (41.0-58.0)      50.4 (40.3-62.0)      0.63
+        Median income by primary ZIP CodeTM
+                                                           82234.20 (66314.50-   94136.90 (84268.00-
+          Mean (IQR), (USD, $)                                                                         <0.001***
+                                                           96701.00)             105495.00)
+        Pulmonary functional tests (PFTs)
+           Forced vital capacity (FVC,%), mean (IQR)       90.9 (85.0-100.0)     96.6 (88.0-105.8)     <0.05*
+           Forced expiratory volume 1 (FEV1,%), mean
+                                                           90.8 (68.0-97.3)      93.5 (84.8-103.0)     0.20
+        (IQR)
+        Other variables
+           Body mass index (BMI), mean (IQR)               31.0 (26.4-35.7)      29.9 (25.9-32.8)      0.23
+           COVID vaccine before enrollment, n (%)          0 (0.0%)              72 (76.6%)            <0.001***
+           COVID-19 hospitalization, n (%)                 17 (16.5%)            9 (9.6%)              0.16
+        Comorbidities, n (%)
+           Coronary artery disease                         2 (1.9%)              3 (3.2%)              0.56
+           Cancer                                          4 (3.9%)              10 (10.6%)            0.06
+           Heart failure                                   1 (0.9%)              2 (2.1%)              0.46
+           Vascular disease                                1 (0.9%)              1 (1.1%)              0.89
+           Stroke                                          4 (3.9%)              1 (1.1%)              0.22
+           Pulmonary disease                               16 (15.5%)            8 (8.5%)              0.14
+           Rheumatologic disease                           7 (6.8%)              0 (0.0%)              <0.05*
+           Peptic ulcer                                    2 (1.9%)              1 (1.1%)              0.65
+           Liver disease                                   1 (0.9%)              7 (7.4%)              <0.05*
+           Diabetes                                        9 (8.7%)              13 (13.8%)            0.24
+           Renal disease                                   2 (1.9%)              0 (0.0%)              0.18
+           HIV/AIDS                                        1 (0.9%)              0 (0.0%)              0.36
+        Number of symptom complaints per patient
+           Mean (IQR)                                      3.5 (2.0-4.0)         3.9 (3.0-5.0)         0.11
+        Reason for consult, n (%)
+           Dyspnea and respiratory related issues          73 (20.1%)            61 (16.7%)            0.24
+           Fatigue and lack of energy                      54 (14.8%)            68 (18.7%)            0.16
+           Thoracic pain and discomfort                    55 (15.1%)            24 (6.4%)             <0.01**
+           Cough and ear, nose and throat complaints       34 (9.4%)             25 (7.0%)             0.24
+           Brain fog, cognitive dysfunction                38 (10.5%)            56 (15.6%)            <0.05*
+           Headaches and sleep-related issues              22 (6.1%)             23 (6.4%)             0.87
+           Anosmia, ageusia                                14 (3.9%)             9 (2.5%)              0.29
+           Body pains including joint pains                33 (9.1%)             10 (2.8%)             <0.001***
+           Mood disorders                                  13 (3.6%)             8 (2.2%)              0.26
+           Other                                           27 (7.4%)             78 (21.7%)            <0.001***
+Table 1: Demographic characteristics of PASC 1 and 2 cohorts. IQR: interquartile range. Significance
+
+was determined by two-tailed student’s t-test or population z-score where appropriate. P-value <0.05
+
+was considered significant.
+                                                                    32
+
+
+[EXTRACTED PDF PAGE 33]
+Madrid, Balnis, et.al.
+
+
+                                                                                                                             Pre-pandemic
+                                                                                           Colorado
+           Variables         PASC cohort 1      PASC cohort 2      Albany healthy                         Israel healthy      pre-fibrotic
+                                                                                            healthy
+                                                                                                                                (PPPF)
+
+ Number of patients (n)      103                94                 27                 25                 23                 68
+ Enrollment period (years)   2021               2022-2024          2021-2022          2016-2023          2020-2023          2015-2016
+   Age, mean (IQR)           49.7 (41.0-58.0)   50.4 (40.3-62.0)   45.4 (37.7-53.0)   69.6 (62.0-77.0)   56.8 (45.8-68.5)   52.5 (48.4-59.3)
+              2
+   BMI kg/m , mean (IQR)     31.0 (26.4-35.7)   29.9 (25.9-32.8)   27.0 (22.6-30.9)   Not reported       27.7 (23.5-28.7)   Unavailable
+ Sex, n (%)
+   Male                      23 (22.3%)         31 (33.0%)         13 (48.1%)         11 (44.0%)         2 (8.7%)           17 (25.0%)
+   Female                    80 (77.7%)         63 (67.0%)         14 (51.9%)         14 (56.0%)         21 (91.3%)         51 (75.0%)
+ Ethnicity, n (%)
+   White                     93 (90.3%)         83 (88.3%)         19 (70.4%)         Not reported       17 (73.9%)         64 (94.0%)
+   Black                     5 (4.9%)           5 (5.3%)           1 (3.7%)           Not reported       6 (26.1%)          4 (6.0%)
+   Asian                     4 (3.9%)           2 (2.1%)           6 (22.2%)          Not reported       0 (0.0%)           0 (0.0%)
+   Unavailable               1 (0.9%)           4 (4.3%)           1 (3.7%)           Not reported       0 (0.0%)           0 (0.0%)
+
+Table 2: Demographic characteristics of PASC 1 and 2 cohorts, as compared with healthy and PPPF
+
+cohorts. Significance was determined by two-tailed student’s t-test or population z-score where
+
+appropriate. P-value <0.05 was considered significant.
+
+
+
+
+                                                                    33
+
+
+[EXTRACTED PDF PAGE 34]
+Madrid, Balnis, et.al.
+
+
+
+
+Figure 1: Enrollment timing and external cohorts. Note that color shades depict temporal and
+
+geographical heterogeneity of the cohorts’ makeup. This study involved analysis of whole genome DNA
+
+methylation sequencing from 348 patients.
+
+
+
+
+                                                34
+
+
+[EXTRACTED PDF PAGE 35]
+Madrid, Balnis, et.al.
+
+
+
+
+Figure 2: Validation of PASC-specific DNA methylation signature. A: Flowchart illustrates the
+
+makeup of the Albany cohorts’ enrollment over the years. B: 27 differentially methylated regions remain
+
+present when analyzing cohorts 1 and 2, before the inclusion of the external control cohorts. This study
+
+involved analysis of whole genome DNA methylation sequencing from 224 patients. R package dmrseq
+
+was utilized to identify differentially methylated regions (DMRs) between PASC cohort 2 and Albany
+
+healthy controls which fits a generalized least squares regression model with nested autoregressive
+
+corelated error structure, followed by permutation testing (across 20 permutations) to calculate q-values
+
+for each candidate DMR. DMRs meeting a q-value < 0.05 and >5% difference were kept for
+
+downstream analyses.
+
+
+
+
+                                                   35
+
+
+[EXTRACTED PDF PAGE 36]
+Madrid, Balnis, et.al.
+
+
+
+
+Figure 3: General DNA methylation characteristics of the involved patients. A: Violin plots showing
+
+the percent mean methylation level (y-axis) for each cohort (x-axis). Each dot within each violin
+                                                36
+
+
+[EXTRACTED PDF PAGE 37]
+Madrid, Balnis, et.al.
+
+
+represents an individual. Global methylation levels between cohorts are presented. A very modest yet
+
+statistically significant difference was found in global DNA methylation between PASC-2 and the three
+
+control groups used, with about 1-2% lower methylation in Colorado (CH) and Israel (IH) vs the Albany
+
+(AH and PASC-2) samples. B: Differential methylation and location on genomic regions across multiple
+
+comparisons. C: Manhattan plots depicting hyper- and hypo-methylated; and unchanged regions in
+
+three comparisons: PASC 2 versus Albany, New York-healthy (AH, left), PASC 2 versus Colorado-
+
+healthy (CH, middle), and PASC 2 versus Isael-healthy (IH, right). The y-axis indicates the chromosome
+
+location of the DMRs, and dotted lines are the statistical significance thresholds after correction for
+
+multiple comparisons. Pairwise Wilcoxon rank-sum tests with Bonferroni correction were used to
+
+identify significant changes in global methylation between groups, using an adjusted p-value threshold
+
+0.05. R package dmrseq was utilized to identify differentially methylated regions (DMRs) between PASC
+
+cohort 2 and various control cohorts which fits a generalized least squares regression model with
+
+nested autoregressive corelated error structure, followed by permutation testing (across 20
+
+permutations) to calculate q-values for each candidate DMR. DMRs meeting a q-value < 0.05 and >5%
+
+difference were kept for downstream analyses.
+
+
+
+
+                                                  37
+
+
+[EXTRACTED PDF PAGE 38]
+Madrid, Balnis, et.al.
+
+
+
+
+Figure 4: Overlapping PASC-specific DMRs using external validation cohorts. A: Comparison of
+
+three cohorts accounting for methylation status (hyper-hypo, unchanged), effect size and significance
+
+level. Blue dots are significantly dysregulated DMRs. Red dots are significantly dysregulated DMRs
+
+across all three comparisons. Note that all the red dots correspond to hypermethylated regions. B:
+
+Description of chromosomes, number of consecutive positions involved, symbol, and annotation of
+
+previously depicted DMRs indicated by red dots.
+
+
+
+
+                                                  38
+
+
+[EXTRACTED PDF PAGE 39]
+Madrid, Balnis, et.al.
+
+
+
+
+                         39
+
+
+[EXTRACTED PDF PAGE 40]
+Madrid, Balnis, et.al.
+
+
+Figure 5: Single-cell DNA methylation sequencing (scDNAm). A-B: CpG coverage and methylation
+
+level per cell, indicating good sample and library preparation qualities. C-D: UMAP by annotated cell
+
+type and diagnosis (PASC versus healthy). E: Cell type composition in PASC versus healthy are not
+
+significantly different. F: scDNAm analysis of PASC-specific DMRs suggest trending relative
+
+hypermethylation at multiple cell types, with T4 lymphocytes eliciting hypermethylation at most of the
+
+sequences identified to be PASC-specific DMRs in bulk analysis. Welch’s two-sample t-test (two-sided)
+
+with Benjamini-Hochberg correction were used to test for significant differences between cell
+
+composition between PASC and Control donors. A two-sided binomial test followed by Benjamini-
+
+Hochberg correction was used to determine if regions from specific cell types exhibited greater levels
+
+of methylation in the 16 prioritized DMRs identified from whole-genome methylation sequencing
+
+cohorts. An adjusted p-value < 0.05 was used to determine significance.
+
+
+
+
+                                                 40
+
+
+[EXTRACTED PDF PAGE 41]
+Madrid, Balnis, et.al.
+
+
+
+
+Figure 6: Pre-pandemic, pre-pulmonary fibrosis (PPPF) cohort. A: Flowchart illustrates the makeup
+
+of the cohort enrollment and re-consenting over the years. B: Diagnosis makeup of patients
+
+participating in the PPPF cohort. C: Global DNA methylation changes are not significantly different
+
+between PASC 2 and PPPF. D: Heat map showing the DNA methylation status of Albany, New York-
+
+healthy (AH) and compared with 39 DMRs originally described to be PASC-specific(36) and with PPPF.
+
+Note the color-coding indicating that the last two groups are much closer to each other, and the
+
+hypermethylation level (orange) of PPPP is of higher intensity in reference to PASC. E: Tabulation of
+
+five regions that overlap between PPPF and the most stringent selection of PASC, this time using all
+
+the healthy control cohorts (AH, CH, and IH). Note that FANK1 and DHX32, both associated with T4
+
+lymphocytes in single-cell DNA sequencing, remain present in this comparison. A Wilcoxon rank-sum
+
+test was used to identify significant changes in global methylation between groups, using a nominal p-
+
+value threshold 0.05. No significant difference was identified. R package dmrseq was utilized to identify
+
+                                                   41
+
+
+[EXTRACTED PDF PAGE 42]
+Madrid, Balnis, et.al.
+
+
+differentially methylated regions (DMRs) between PPPF and Albany controls which fits a generalized
+
+least squares regression model with nested autoregressive corelated error structure, followed by
+
+permutation testing (across 20 permutations) to calculate q-values for each candidate DMR. DMRs
+
+meeting a q-value < 0.05 and >5% difference were kept for downstream analyses. Shown are five of
+
+the 39 DMRs (originally identified between PASC cohort 1 vs Albany controls) that are further
+
+dysregulated in PPPF participants.
+
+
+
+
+                                               42
+
+
+[EXTRACTED PDF PAGE 43]
+Madrid, Balnis, et.al.
+
+
+Supplementary figure legends, table, and file descriptions:
+
+             Variables                                                 PASC-2 (n=94)       PPPF (n=68)        P-value
+             Enrollment period                                         2022-2024           2014-2015          n/a
+             Sex - n (%)
+                Male                                                   31 (33.0%)          17 (25.0%)         0.32
+                Female                                                 63 (67.0%)          51 (75.0%)         0.32
+             Age - year
+                Mean (IQR)                                             50.4 (40.3-62.0)    52.5 (48.4-59.3)   0.32
+             Etnicity - n (%)
+                White                                                  83 (88.3%)          64 (94.0%)         0.20
+                Black                                                  5 (5.3%)            4 (6.0%)           0.89
+                Asian                                                  2 (2.1%)            0 (0.0%)           0.22
+                Unavailable                                            4 (4.3%)            0 (0.0%)           0.08
+             Pulmonary functional tests (PFTs)
+                Forced vital capacity (FVC,%), mean (IQR)              96.6 (88.0-105.8)   82.4 (68.3-95.8)   <0.001*
+                Forced expiratory volume 1 (FEV1,%), mean (IQR)        93.5 (84.8-103.0)   79.2 (65.3-93.8)   <0.001*
+
+Supplementary table 1: Characteristics, including spirometry values, of PASC 2 versus PPPF cohorts.
+
+Significance was determined by two-tailed student’s t-test or population z-score where appropriate. P-
+
+value <0.05 was considered significant.
+
+Supplementary file 1: Demographic data of the Albany healthy (AH) cohort.
+
+Supplementary file 2: Aggregated demographic data of the PASC 1 and PASC 2 cohorts.
+
+Supplementary file 3: Bulk differentially methylated regions (DMRs) and associated data.
+
+Supplementary file 4: Gene ontology (GO) enrichment of the PASC 2 vs. Albany Healthy unique bulk
+
+differentially methylated regions (DMRs).
+
+Supplementary file 5: Single-cell subject demographic and clinical metadata.
+
+Supplementary file 6: Single-cell differentially methylated regions (DMRs) and associated data across
+
+comparisons.
+
+Supplementary file 7: Gene ontology (GO) enrichment of single-cell differentially methylated regions
+
+(DMRs).
+
+Supplementary file 8: Single-cell differentially methylated regions (DMRs) from granulocyte and CD4+
+
+T-cell subtypes.
+
+                                                                  43
+
+
+[EXTRACTED PDF PAGE 44]
+Madrid, Balnis, et.al.
+
+
+Supplementary file 9: PPPF cohort clinical metadata.
+
+Supplementary Figure 1: Distribution of questionnaire values in the population included in this study,
+
+indicating a diverse disease and symptomatic burden.
+
+Supplementary Figure 2: Heatmaps of the identified single-cell level DMRs within A: B cells, B: CD8+
+
+T cells, C: monocytes, and D: NK cells. E: UMAP plot zoomed in on the granulocyte cluster identified
+
+sub-populations. F: Heatmaps of the identified single-cell level DMRs within granulocyte sub-
+
+populations. G: UMAP plot zoomed in on the CD4+ T cell cluster identified sub-populations. H-J:
+
+Heatmaps of the identified single-cell level DMRs within CD4+ T cell sub-populations. For heatmaps,
+
+columns represent individual samples and tiles are redder when relatively hypermethylated and bluer
+
+when relatively hypomethylated compared to healthy controls. DMRs plotted in the heatmap were called
+
+at the single-cell level using R package limma which places a linear model on the data, using a nominal
+
+p-value threshold of 0.05 and >10% difference between PASC vs Control cells.
+
+Supplementary Figure 3: Bar plot shows the odds ratio enrichment of sc-DNAm cell-type DMRs in
+
+relation to cell-type specific cis-regulatory elements (cCREs) (green) and PASC-specific candidate
+
+DMRs in relation to cCREs (red), previously identified in a deposited gene atlas (GSE306525).
+
+Significance of the overlap of single-cell cell-type DMRs and PASC-associated DMRs with known
+
+cCREs was tested by Fisher’s exact test, drawing 10,000 random region sets from the same
+
+background matched on width, using a p-value < 0.05 to determine significance.
+
+Supplementary Figure 4: Principal component analysis (PCA) of all samples used in the bulk
+
+sequencing study.
+
+
+
+
+                                                  44

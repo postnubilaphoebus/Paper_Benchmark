@@ -1,0 +1,1025 @@
+[PACKAGING NOTE: Text rendered from the downloaded JATS XML. Table coordinates and bracketed availability notes are packaging annotations. Cell spans are retained; blank cells are not inferred. Figure graphics and external supplementary files are not included.]
+
+# Treg and Oxidative Stress Biomarker Profiles in Long COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome
+
+Authors: TodorovaYana; DimitrovaRadostina; KalfovaTeodora; PetrovSteliyan; BozhkovaMartina; IvanovskaMariya; DudovaDobrina; MurdjevaMariana; TaskovHristo; MaesMichael; NikolovaMaria
+
+Source DOI: 10.3390/ijms27219422
+
+## Abstract
+
+Chronic immune dysregulation is the possible pathophysiological mechanism in myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) and long coronavirus infectious disease (long COVID, LC). However, a detailed characterization of regulatory and effector T-cell subsets in these conditions remains limited. To assess and compare T-cell subsets in relation to serum biomarkers of chronic activation and oxidative/nitrosative stress in an attempt to differentiate between LC and ME/CFS patients. Peripheral blood mononuclear cells (PMNC) from LC patients (n = 89), ME/CFS patients (n = 125), and healthy controls (HC, n = 80) were analyzed using multiparameter flow cytometry. The frequencies of naïve (CD45RA+), effector (CD45RA-), CD31+, CD39+, CD73+, GARP+, PI16+, CD15s/CD161+, and CD147+ Treg subsets were determined in relation to CD4+ and CD8+ T-cell differentiation, activation, and effector subsets. Catalase (CAT), superoxide dismutase 1 (SOD1), glutathione peroxidase 1 (GPX1), malondialdehyde (MDA), nitric oxide synthase 1 and 3 (NOS1, NOS3), zonulin, lipopolysaccharide (LPS), immunoglobulin G (IgG) against lipopolysaccharide (IgG-LPS), Toll-like receptor 4 (TLR4), indoleamine 2,3-dioxygenase (IDO), and Dickkopf-related protein 1 (DKK1) were measured in serum by ELISA. Clinical symptom scores (HAMA, HAMD, FF, dePol) were additionally assessed. The immune-serum biomarkers distinguishing LC, ME/CFS, and HC comprised Th17, CD15s+CD161−eTreg, and CD161+ Treg. The five-marker signature retained significance after adjustment for age, BMI, and sex. Altered T-cell subsets were strongly associated with markers of oxidative (GPX1) and nitrosative (NOS3) stress but not directly with symptom severity. ME/CFS showed a strong separation from HC across Random Forest (AUC = 0.907) and logistic regression (AUC = 0.924). The modest distinction of LC from HC (AUC = 0.727 and 0.577 respectively) possibly reflected important endotypic diversity, though differences in disease duration, vaccination history, biomarker selection, and other cohort characteristics might add to it. MDA was an independent predictor for three-class classification, ME/CFS vs. HC, and LC vs. HC pairwise comparisons, while GPX1 discriminated between ME/CFS and LC. In spite of shared biomarkers of oxidative stress and T-cell response dysregulation, our results support the hypothesis that LC and ME/CFS differ in the extent of cellular damage and the exhaustion of compensatory mechanisms.
+
+## 1. Introduction [source id: sec1-ijms-27-09422]
+
+Myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) and long COVID (LC) represent two of the most prevalent, disabling, and poorly understood post-viral syndromes of the modern era. Both conditions are associated with high rates of occupational disability, social isolation, and significant deterioration in health-related quality of life, yet neither currently has a validated biological diagnostic marker or an approved disease-modifying therapy [1].
+
+Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) is the specific cause of LC, while a variety of infectious or non-infectious stressors have been proposed to trigger ME/CFS. On the other hand, the clinical presentation of LC may differ importantly in relation to acute infection severity, vaccination status or pandemic wave [2]. Despite this heterogeneity, the two conditions share a convergent clinical phenotype: profound, non-refreshing fatigue; post-exertional malaise; orthostatic intolerance in the form of postural orthostatic tachycardia syndrome or related autonomic dysfunction; unrefreshing sleep; and cognitive impairment termed ‘brain fog’ [3,4]. In fact, a significant proportion of LC patients fulfill diagnostic criteria for ME/CFS [5].
+
+At the biological level, ME/CFS and LC share a range of immunological, metabolic, and neuroendocrine abnormalities that suggest disruption of fundamental homeostatic mechanisms [3,6]. Persistent immune activation—characterized by aberrant cytokine profiles, CD8+ T-cell exhaustion, natural killer (NK) cell cytotoxic impairment, and evidence of autoantibody generation—has been documented in both conditions [3,7,8]. Shared immune exhaustion gene expression profiles in peripheral blood mononuclear cells (PBMCs) from ME/CFS and LC patients further support the existence of convergent immune pathology [9]. A unifying hypothesis is that an initial infectious trigger sets in motion a self-perpetuating immune dysregulation [6,10].
+
+Antigen-driven T-cell differentiation provides effector subsets to efficiently remove pathogens, long-living memory subsets to perpetuate immunity, and regulatory subsets to dampen excessive immune activation [9]. The balance between effector, memory and regulatory subsets is critical for a protective immune response to infection. Effector Th cell subsets producing different cytokines are involved in protective immunity to different pathogens, including Th1, Th2, Th17 and related Th22, T follicular helper (Tfh) and ThG cell clones [9,10,11,12]. Naïve CD4 T cells can also differentiate into regulatory T cells (Tregs), defined by high expression of the master transcription factor Forkhead Box Protein P3 (FOXP3), along with high expression of CD25 (IL-2 receptor alpha-chain) and low/absent CD127 (IL-7 receptor alpha-chain). Tregs exert non-specific suppression on effector immune responses through multiple non-redundant mechanisms [13] and are indispensable for the maintenance of peripheral immune tolerance and prevention of autoimmunity [14]. In addition, Tregs modulate innate immune cell activation—including microglia, mast cells, and innate lymphoid cells—and interact bidirectionally with the autonomic nervous system (ANS) and the hypothalamic–pituitary–adrenal (HPA) axis, placing them at the intersection of immune and neuroendocrine regulation [15]. Therefore, among the immunoregulatory mechanisms whose dysfunction may underpin the persistent immune dysregulation observed in ME/CFS and LC, regulatory T cells (Tregs) appear to be of particular mechanistic importance.
+
+Importantly, Th differentiation profiles are not epigenetically fixed. Under conditions of chronic or intense activation, the FoxP3 locus can be methylated, and Tregs converted to pro-inflammatory ‘ex-Treg’ phenotypes with Th17-like properties [16]. Moreover, Tregs are not a homogeneous population but comprise multiple subsets with differential contributions to immune regulation [17]. Peripherally induced Tregs are major down-regulators of pathogen-specific immune responses, and their malfunction has been associated with persistent immune activation in HIV and other chronic infections [9]. Naïve or resting (CD45RA+FoxP3low) vs. effector (CD45RA−FoxP3high) fractions carry distinct functional properties and disease associations [17]. Among activated effector Treg subsets, the associated expression of CD73 and CD39 enzymes generates immunosuppressive adenosine and characterizes a highly suppressive Treg subset implicated in autoimmune and post-viral pathology [18]. Peptidase inhibitor PI-16 identifies a memory Treg subset that can migrate to sites of inflammation and regulate pro-inflammatory responses [19]. Glycoprotein A repetitions predominant (GARP) is a transmembrane protein on the surface of Tregs, promoting the release of active TGF-β to suppress immune responses [20]. CD147/Basigin maintains Foxp3 protein levels and Treg inhibitory function, making it crucial for preventing excessive inflammation [21]. Highly suppressive effector Tregs are CD15s (Sialyl Lewis X antigen), while the CD15s-CD161+ phenotype suggests a distinct, more immature subset with increased “plasticity”, CD161 itself being a marker of Treg subsets capable of producing proinflammatory cytokines [22,23]. CD31 has a critical role in modulating Treg migration and metabolism, particularly through the regulation of glucose metabolism [24].
+
+Current published results are largely restricted to the analysis of bulk Tregs without systematic subpopulation characterization. In ME/CFS, altered circulating Tregs have been frequently reported, though the direction and magnitude of these changes vary across cohorts [25,26]. Sepúlveda et al. [27] proposed that in ME/CFS, Tregs suppress anti-viral effector responses while simultaneously failing to resolve chronic immune activation—a paradox that has not been resolved by functional studies. In LC, deep immunophenotyping by Yin, Peluso, and Roan et al. [28] identified elevated total Treg frequencies alongside exhausted SARS-CoV-2-specific CD8+ T cells eight months post-infection, consistent with chronic antigenic stimulation driving compensatory regulatory expansion. Galan et al. [29] demonstrated significant reductions in circulating Treg proportions and CD39+Treg frequencies specifically in female LC patients meeting ME/CFS diagnostic criteria. None of these studies comprehensively characterized the full spectrum of Treg subpopulations. Moreover, the relationship between subpopulation-specific Treg abnormalities and the clinical heterogeneity of these conditions has not been explored.
+
+The present study was designed to address the above gaps through comprehensive characterization of T-cell immunometabolic biomarkers in well-defined cohorts of ME/CFS and LC patients compared to healthy controls. We aimed to quantify the frequencies of phenotypically defined Treg subsets (CD45RA−, CD39+, CD73+ GARP+ PI16+, CD15s-CD161+, CD31+, CD147+ and GARP+) in peripheral blood, evaluate their association with effector Th subset composition, and correlate Treg subpopulation profiles with objective parameters of immune inflammation, gut permeability, cell metabolism, autonomic nervous system function and HPA axis activity. The findings of this study are intended to identify specific immune and metabolic parameters with the potential to differentiate between ME/CFS and LC.
+
+## 2. Results [source id: sec2-ijms-27-09422]
+
+### 2.1. Demographic Characteristics of the Study Groups [source id: sec2dot1-ijms-27-09422]
+
+The demographic characteristics of the study groups are given in Table 1. Overall, 85 males and 209 females were included. The sex distribution did not differ significantly between the study groups (χ2 = 1.32, df = 2, p = 0.52). Although not reaching statistical significance in this sample, a higher proportion of females was observed in the ME/CFS group, consistent with the known female predominance of this condition reported in epidemiological studies. Age and BMI differed significantly between healthy subjects and the other two groups (p < 0.001 and p < 0.05, respectively) (Table 1). Therefore, both variables were included as covariates in subsequent adjusted analyses of immune markers.
+
+Participants with long COVID had a shorter median disease duration (23 months) compared to those with ME/CFS (36 months, p = 0.001), with sex-specific medians of 25 and 20 months in men and women with long COVID, and 24 and 36 months in men and women with ME/CFS, respectively. Few participants with co-morbidities were included in the study: one in the LC group with recurrent Herpes zoster infection, and 7 in the ME/CFS group, as follows: 2 with reactivated Epstein–Barr virus infection, 1 with cerebrovascular disease, 1 with cardiovascuar disease, 1 with dysthymia, and 1 with reactive arthritis. Two donors with LC reported antihypertensive treatment and two ME/CFS donors were on antiacid medication during enrollment. Practically all LC and ME/CFS participants reported having taken some supplements during a certain period after the symptoms onset or the positive COVID-19 test (most often vitamin C, A, E, D or combined forms, L-lysine, glutathion, melatonine). Significantly lower shares of LC and ME/CFS participants were vaccinated for COVID-19 compared with HC, most with at least two doses. All LC participants reported mild to moderate COVID-19 symptoms, and no one had been hospitalized. Regarding the period of primary infection, 24% were infected at the end of 2020–beginning of 2021 (alpha variant); 18.8% between July 2021 and December 2021 (delta variant); 58% after December 2021 (Omicron).
+
+### 2.2. Characterization of the T-Cell Pool in LC, and ME/CFS [source id: sec2dot2-ijms-27-09422]
+
+This stage was intended to identify candidate markers showing overall group differences. The phenotypically defined differentiation status of peripheral blood CD4 and CD8 T cells reflects the presence of acute/chronic immune inflammation as well as the regulatory potential of the immune system. Initial immune-marker screening was performed using one-way ANOVA to compare immunological variables across the three groups.
+
+We determined the shares of naïve (N), central memory (CM), effector memory (EM), terminal effector (TE), CD95-expressing and activated (HLA-DR+/CD38+) CD4 and CD8 T in both syndrome groups in comparison to HC. In addition, the effector (Th1, Th2, Th17, Th22, Th9, ThG, Tfh), regulatory (Treg) and transitory (Th1-, Th2-, Th17-, Th22-like) subsets were evaluated. Initial screening (one-way ANOVA or Kruskal–Wallis) identified multiple immune markers that differed significantly among the three groups. The most prominent candidates included Tfh1, Th1, Th17, CD38-HLA-DR+, CD38+HLA-DR+, CD38+HLA-DR-, CD38-HLA-DR-, CD73+nTreg, CD31+eTreg, CD38+eTreg, CD73+eTreg, CD147+eTreg, CD1611+eTreg, GARP+eTreg, PI16+eTreg, CD15s+CD161-eTreg, Th1-like, Tfr, CD4+N, CD4+EM, CD4+CD95+, and CD8+N. After Benjamini–Hochberg FDR correction, the following parameters remained significant: Th17, CD38-HLA-DR+, CD38+HLA-DR-, CD31+eTreg, CD161+eTreg, GARP+eTreg, CD15s+CD161-eTreg, and CD4+CD95+ (Supplementary Table S1). Because age, BMI and sex were potential confounders of immune-cell phenotypes, they were included as covariates in Quade’s ANCOVA for the FDR-prioritized immune markers, with diagnostic groups as the fixed factor. After adjustment, few biomarkers remained significantly associated with diagnostic groups (Table 2). The Th17 subset was decreased in both syndrome groups, reaching statistical significance only for LC compared to HC, median [Q1–Q3]: 0.73 [0.21–1.41] vs. 2.40 [1.15–3.55], p = 0.003. LC donors displayed a significantly increased CD15s+CD161-Treg subset: 14.74 [10.27–18.73] vs. 9.87 [6.28–14.97] for ME/CFS and 5.25 [4.28–9.10] for HC (p = 0.005; and p = 0.010, respectively). In contrast, CD161+eTreg decreased in both LC (5.45 [3.54–6.47]) and ME/CFS (4.50 [2.20–6.50]) compared to HC (6.30 [5.78–7.28]) (p = 0.029 and p = 0.004, respectively) (Figure 1A–C, Table 2, Supplementary Table S1).
+
+Thus, in both pathologic conditions, LC in particular, a decrease in Th effectors producing inflammatory Th17 cytokines was observed, alongside an excess of Treg with a phenotype attributed to strong and stable suppressors. These changes were at the expense of the CD161+Treg subset characterized by plasticity and proinflammatory activity [22,23].
+
+### 2.3. T-Cell Subsets, Chronic Activation and Immune Cell Metabolism [source id: sec2dot3-ijms-27-09422]
+
+To further study the state of chronic immune activation and related metabolic changes, we evaluated established soluble markers of increased intestinal permeability and activation (LPS, IgG-LPS, zonulin, TLR4); redox and repair potential (GPX1, SOD1, CAT, DKK1); and oxidative and nitrosative stress (MDA, NOS1, NOS3). While most studied serum markers were significantly altered in patient groups (Supplementary Table S1), only a few survived age/BMI/sex adjustments (Table 2). MDA (median [Q1–Q3]: 233.60 [96.23–419.08]) and GPX1 (38.15 [24.38–59.71]) were significantly increased in ME/CFS compared to both LC (15.62 [15.62–141.60], 8.97 [8.97–29.54]) and HC (15.62 [15.62–26.22], 8.97 [8.97–13.25]), while high levels of NOS3 (478.55 [272.10–1506.75]) distinguished LC donors from the other two groups (604.75 [306.20–978.85], 255.70 [101.20–473.80]) (Supplementary Table S1). MDA, GPX1 and NOS3 remained significantly associated with diagnostic groups after adjustment for age and BMI, while IgG-LPS showed significant age and BMI associations (Table 2, Figure 2).
+
+To further address the potential influence of age, BMI, and sex on the findings, ANCOVA surviving biomarkers were reanalyzed using overlap-restricted samples. Only participants aged 30 to 65 years (Table 3), with a BMI of 18 to 30 (Table 4), or of similar gender were included in these analyses (Supplementary Figures S1 and S2). MDA, GPX1, Th17, CD161+Treg and CD15s+CD161−eTreg remained significantly different between the age- and BMI-restricted groups. In contrast, NOS3 was age-dependent, while CD161+eTreg differentiated only between ME/CFS and HC after BMI restriction. All biomarkers remained significantly different between the study groups in the male-only and female-only cohorts.
+
+We further looked for specific associations between the studied T-cell subsets and soluble markers. In the whole cohort, a direct significant association was observed between CD38−HLA-DR+ T and NOS3 (r = 0.340, p < 0.001). Tfh17 correlated strongly and inversely with GPX1 (rho = −0.504; p < 0.001), and GARP+ nTreg showed significant inverse associations with IgG-LPS (rho = −0.312, p < 0.001) and GPX1 (rho = −0.271, p < 0.01), (Figure 3A–C). Since Th17 T and GARP+e Treg did not remain independently significant after age/BMI adjustment, the latter findings were interpreted as exploratory.
+
+### 2.4. T-Cell Subsets and Clinical Symptoms Measures [source id: sec2dot4-ijms-27-09422]
+
+Next, we looked for a possible association between altered T-cell subsets and clinical symptom severity. PS-HAMA, T-FF, Pu-FF, DePol-Tot, and T-HAMA differed significantly among the LC, ME/CFS, and HC groups (one-way ANOVA and FDR correction): PS-HdAMA, DePol-Tot and T-HAMA were higher in both disease groups compared with HC, without a significant difference between LC and ME/CFS. In contrast, T-FF and Pu-FF showed a graded pattern, with LC having the highest scores, ME/CFS having intermediate scores, and HC having the lowest scores. Spearman correlations were calculated between selected immune biomarkers (differentiating between groups) and the five FDR-significant mental health variables. The analysis was performed in the whole cohort and in the disease cohort only, including LC and ME/CFS subjects and excluding HC. Benjamini–Hochberg FDR correction was applied separately in each cohort across 30 correlations. No immune–mental health correlation survived FDR correction at q < 0.05 (Table 5).
+
+### 2.5. Classification Analyses of Identified T-Cell and Soluble Biomarkers [source id: sec2dot5-ijms-27-09422]
+
+The five biomarkers surviving the age- and BMI-restricted comparison—Th17, CD15s+CD161−eTreg, CD161+eTreg, MDA and GPX1—were further analyzed for their classification performance. An exploratory three-class Random Forest with nested cross-validation performance and multiple imputation by chained equations (MICE) inside every fold model showed moderate global classification performance of the selected markers, with a mean accuracy of 0.595, a balanced accuracy of 0.576, an F1 (95% CI) of 0.567 (0.514–0.614), and an AUC (95% CI) of 0.812 (0.778–0.843) (Supplementary Table S2). The following degree of missingness was present: Th17, CD161+eTreg, and CD15s+CD161−eTreg in 119 participants (40.5%), and MDA and GPX1 in 45 other participants each (15.3%). Among 80 HC participants, 56 were classified correctly as HC, 10 as LC, and 14 as ME/CFS. Among 89 LC participants, only 30 were classified correctly, whereas 34 were classified as HC and 25 as ME/CFS. Among 125 ME/CFS participants, 92 were correctly classified, with 13 classified as HC and 20 as LC. In the three-class model, GPX1 and MDA were the two dominant features, with permutation importance values ± SD of 0.121 ± 0.038 and 0.112 ± 0.025, respectively. CD15s+CD161−eTreg ranked third (0.023 ± 0.012), followed by CD161+eTreg (0.012 ± 0.018) and Th17 (0.010 ± 0.014) (Table 6, Supplementary Table S3).
+
+In pairwise Random Forest models for LC vs. HC, ME/CFS vs. HC, and ME/CFS vs. LC, the strongest discrimination was observed between ME/CFS and HC. In 205 participants, the repeated cross-validation balanced accuracy was 0.802, with an overall accuracy of 0.809 and an AUC (95% CI) of 0.907 (0.865–0.944). For ME/CFS versus HC, MDA was clearly dominant, with a permutation importance ± SD of 0.210 ± 0.033, markedly exceeding GPX1 (0.059 ± 0.020), CD161+eTreg (0.008 ± 0.006), Th17 (0.002 ± 0.006) and CD15s+CD161−eTreg (0.000 ± 0.005) (Table 6, Supplementary Tables S2 and S3).
+
+Discrimination between ME/CFS and LC was also substantial, although weaker than that between ME/CFS and HC. Among 214 participants, the balanced accuracy was 0.759, overall accuracy 0.761, and AUC (95% CI) 0.862 (0.814–0.904). Conversely, GPX1 became the leading discriminator of ME/CFS versus LC, with an importance ± SD of 0.188 ± 0.037, followed by MDA (0.080 ± 0.023), CD15s+CD161-eTreg (0.015 ± 0.012), Th17 (0.003 ± 0.006) and CD161+eTreg (0.000 ± 0.004) (Table 6, Supplementary Tables S2 and S3).
+
+The most difficult binary comparison was LC versus HC. Among 169 participants, the balanced accuracy was 0.664, accuracy 0.662, and AUC (95% CI) 0.727 (0.658–0.791). For LC versus HC, MDA had the highest permutation importance ± SD (0.095 ± 0.043), followed by CD15s+CD161−eTreg (0.037 ± 0.032), Th17 (0.033 ± 0.023), GPX1 (0.024 ± 0.021), and CD161+eTreg (0.006 ± 0.017) (Table 6, Supplementary Tables S2 and S3).
+
+Based on the above results, the chosen biomarker set was informative regarding group membership, but the classification produced was not accurate enough to be interpreted as a stand-alone diagnostic classifier.
+
+Keeping in mind the high degree of data missingness and the artificial structure of imputed data, we preferred to avoid logistic regression analysis of the whole data set. Instead, a binary logistic regression was performed with the two most complete data sets, MDA and GPX1, without any imputations. The ME/CFS vs. HC model was the strongest logistic regression model (χ2 (2) = 123.38, p <0.0001), with excellent discrimination. The model explained approximately 67.0% of the variance (Nagelkerke R2 = 0.670) and correctly classified 92.4% of cases. Both MDA (OR = 8.300, 95% CI [4.417–15.597]) and GPX1 (OR = 1.719, 95% CI [1.089–2.713]) were independent predictors. The ME/CFS vs. LC model was significant but weaker than the ME/CFS vs. HC model (χ2 (2) = 50.82, p < 0.001) and correctly classified 75.9% of cases. MDA was the only significant independent predictor (OR = 3.074, 95% CI [2.063–4.581]), whereas GPX1 (OR = 1.304, 95% CI [0.900–1.890]) was not significant. Finally, the LC vs. HC model was significant (χ2 (2) = 12.65, p = 0.002) but weaker than the other two models. The model explained approximately 11.1% of the variance (Nagelkerke R2 = 0.111) and correctly classified 57.7% of cases. MDA (OR = 1.831, 95% CI [1.163–2.883]) was an independent predictor, whereas GPX1 (OR = 1.070, 95% CI [0.702–1.629]) was not significant. Thus, logistic regression identified MDA as the most consistent independent predictor across all pairwise comparisons. In addition, the high accuracy of the ME/CFS vs. HC comparison (AUC 0.924) confirmed that the Random Forest result AUC = 0.907 was biologically consistent, and not an imputation artifact (Table 7, Supplementary Table S4).
+
+## 3. Discussion [source id: sec3-ijms-27-09422]
+
+In this cross-sectional study, we hypothesized that the principal pathological mechanism underlying LC and ME/CFS is a failure of immune regulation associated with ongoing immune activation, leading to profound changes in immune cell metabolism. By performing a detailed analysis of T-cell subsets and soluble biomarkers, we identified a biologically coherent immune-serum signature distinguishing LC, ME/CFS, and HC, comprising Th17, CD15s+CD161−eTreg, CD161+eTreg, MDA, and GPX1. The present findings are consistent with an expanding body of evidence demonstrating that ME/CFS and long COVID are multisystem post-infectious disorders involving immune, redox, vascular, autonomic, and metabolic abnormalities rather than purely psychiatric or functional syndromes [15,30]. A study directly comparing lymphocyte subsets and cytokine profiles in 190 participants found that ME/CFS and long COVID display comparable immune and inflammatory profiles, with no significant differences between the two disease groups in most tested biomarkers [31]. More recently, a systematic transcriptomic analysis showed that shared molecular pathways—particularly those involving immune regulation, mitochondrial function, and energy metabolism—underlie both conditions [32].
+
+Both ME/CFS and LC are multifaceted conditions. A number of factors add to the inherent heterogeneity of these pathologies, possibly leading to different and even contradictory immune profiles. Age and BMI are major confounders, as they are naturally associated with chronic inflammation and immune activation, supposedly driving the pathogenesis of CFS and LC. The female preponderance in both ME/CFS and LC suggests that biological sex significantly influences disease susceptibility, symptom severity, and underlying pathophysiology [33].
+
+In our study, age represented a substantial potential confounder because healthy controls were significantly younger than both disease groups. Sensitivity analyses confirmed that several markers did not remain independently associated with the diagnostic group after age/BMI/sex adjustment. This was especially evident for CD38+/HLA-DR+ T subsets, NOS3, CD31+eTreg, and GARP+eTreg, which should therefore be considered secondary age-sensitive immune features rather than core diagnostic biomarkers.
+
+In contrast, the five-marker signature (MDA, GPX1, Th17, CD15s+CD161−eTreg, and CD161+eTreg) remained significant after demographic adjustment.
+
+Although the cohort showed marked female predominance, sex distribution did not differ significantly across diagnostic groups, and all five primary biomarkers remained significantly associated with the diagnostic group after sex adjustment. Our results indicate that the main diagnostic-group findings were not driven by sex composition. However, it should be acknowledged that the very small number of male participants can mask significant between-group differences, and therefore, this conclusion requires confirmation in a more balanced cohort.
+
+In addition, a number of factors were shown to shape the post-COVID state, including the number and severity of SARS-CoV-2 infections, pandemic wave, and vaccination status [2,33]. We have previously shown that long-term T-cell memory to SARS-CoV-2 after natural and combined exposure has different characteristics [34], and may therefore affect the pathophysiology of LC. Although a small number of LC donors reported COVID vaccination, they could have attributed to the heterogeneity of the studied group and may have influenced immune phenotypes and related serum biomarkers. This fact is acknowledged as a limitation of the study.
+
+The multitude of cellular and serum markers analyzed in this study cover several consequently related biological domains: pathogen- and microbial-translocation-related immune reactivity, the resulting T-cell activation, regulatory T-cell alterations, Th17/Treg axis disbalance, and systemic oxidative stress. Notably, the finally selected panel was associated with the last three, indicating that LC and ME/CFS result from continuous and lasting changes.
+
+Th17 and Tregs are functionally opposed CD4+ T-cell lineages whose reciprocal differentiation from naïve precursors is governed by the competing transcription factors RORγt and Foxp3. Th17/Treg imbalance disrupts immune tolerance, promotes mucosal inflammation, and amplifies responses to gut-derived microbial signals [35]. In the present study, Th17 displayed one of the largest ANCOVA age- and BMI-adjusted group effects of all five core biomarkers (partial η2 = 0.253 and 0.241), with a significant decrease in LC compared to ME/CFS and HC. Flow-cytometric analyses in ME/CFS have previously documented an increase in the Th17 population and reduced cytokine production in other T-cell subsets, features interpreted as signatures of chronic immune exhaustion [36]. A study simultaneously profiling ME/CFS and LC using transcriptomics found that Treg abundance was significantly lower in ME/CFS than in LC, while exhausted CD8 T-cell profiles showed the opposite pattern [37], highlighting the complementarity of Th17/Treg profiling for disease differentiation.
+
+Long COVID was associated with a Th2/Th17 bias, consistent with a loss of immune tolerance that may be driven by molecular mimicry or persistent viral antigens [38]. Decreased Treg numbers and impaired Treg function have also been linked to Treg/Th17 imbalance and respiratory failure in acute severe COVID-19 [39]. Notably, in line with our results, Wiech et al. demonstrated a significant decrease in IL-17 alongside Th1 cytokines, persisting in moderate COVID-19 convalescents at 3 and 6 months post-infection. This was accompanied by an increase in naïve Tregs, suggesting that the Th17/Treg dysregulation observed chronically in ME/CFS and LC cohorts may represent a maintained post-infectious immune state [40]. Th17 cells play an important role in mucosal immunity, epithelial barrier maintenance, and protection against extracellular pathogens [41]. While several studies of acute COVID-19 have demonstrated elevated Th17-associated cytokines during severe infection [42,43], the reduced Th17 frequencies observed in the present LC cohort may indicate a transition from acute inflammatory activation toward a state of chronic immune exhaustion or compensatory downregulation. Persistent inflammatory stimulation may ultimately impair Th17 maintenance and differentiation, resulting in reduced adaptive flexibility and impaired tissue immune surveillance.
+
+A major finding of the present study is that total Treg frequencies did not differ significantly between LC, ME/CFS, and HC, whereas substantial alterations were detected within Treg subsets. This observation supports the concept that qualitative rather than quantitative Treg abnormalities may drive chronic immune dysregulation [16].
+
+The most pronounced between-group differences were observed for CD15s+CD161−eTreg, CD161+eTreg, GARP+eTreg and CD31+eTreg. Importantly, the changes in the first two subsets were age/BMI independent. The CD15s+CD161−eTreg phenotype is of particular interest, as it has been shown to define the most highly differentiated, stable, and potently suppressive subpopulation of effector human Tregs [22,23]. On the other hand, CD161 (NKR-P1) expression defines a Th17-biased progenitor “plastic” state in Tregs [23]. The significantly increased CD15s+CD161−eTreg in both pathologies, particularly in LC, at the expense of CD161+eTreg, suggests an effort to counteract important and continuous activation signals that might affect plasticity and the capacity for prompt protective immune response to new stimuli. Notably, CD15s+CD161− and Th17 phenotypes contributed most significantly to LC vs. HC discrimination, suggesting that Treg and Th17 subsets are significant biomarkers.
+
+Although the IgG-LPS elevation observed in ME/CFS donors did not survive age and BMI adjustment, it should be kept in mind as an essential driving factor for immune inflammation. IgG-LPS is an established indirect marker of gut-barrier dysfunction and microbial translocation. IgA responses against the LPS of commensal enterobacteria in ME/CFS patients have been shown to correlate with illness severity [44] and to predict long COVID status [45]. A more recent multicenter cross-sectional study measuring LPS alongside anti-beta-lactoglobulin antibodies, zonulin-1, and soluble CD14 in 22 fibromyalgia (FM), 30 ME/CFS, and 26 HC participants found significantly elevated levels of all gut-barrier biomarkers in ME/CFS relative to HC, with strong ROC curve discrimination (LPS AUC = 0.806 [46].
+
+Correspondingly, in the present study, we identified significant associations between GARP+nTreg and IgG-LPS (rho = −0.312, q = 0.0135) on one hand, and between GARP+nTreg and TLR4 (rho = 0.276, q = 0.0416) on the other, suggesting that microbial-translocation-related signaling modulates Treg phenotype.
+
+CD38 and HLA-DR co-expression on T cells has long served as a phenotypic hallmark of late-stage T-cell activation and is characteristic of antigen-driven immune responses. In the present study, the CD38−HLA-DR+ disease-associated activation phenotype was rather superimposed on an age-related immune-activation background. Importantly, however, this activation phenotype correlated with NOS3 (Spearman’s rho = 0.340, q = 0.007), linking T-cell activation to the endothelial-redox pathway, consistent with the known capacity of IFN-γ produced by activated T cells to upregulate endothelial NOS3 expression while simultaneously promoting its uncoupled, superoxide-generating state [47].
+
+The CD38+HLA-DR+ double-positive phenotype has been identified as a marker of hyper-immune activation in severe COVID-19 [48] and is independently associated with long COVID symptom burden [49]. Phetsouphanh et al. found elevated levels of activated innate immune cells and T-cell perturbations for up to eight months after initial mild-to-moderate SARS-CoV-2 infection [50]. These data corroborate the present finding that elevated CD38−HLA-DR+ (more importantly in LC than in ME/CFS) characterizes the two syndrome groups relative to HC.
+
+Interestingly, CD38 expression was lowest in LC, suggesting a potentially atypical activation profile associated with prolonged immune stimulation and dysfunctional immune adaptation syndrome. Persistent antigen exposure may induce atypical activation profiles, as already demonstrated after viral infections [26,27]. We propose that the dissociation between elevated HLA-DR expression and reduced CD38 levels may reflect possible exhaustion-associated dysregulation and progressive functional dysregulation.
+
+An important aspect of the present study is the identification of associations between altered T-cell subsets and oxidative/nitrosative stress pathways. Oxidative stress has been increasingly recognized as a key contributor to chronic inflammation and post-viral symptom persistence [51]. The inverse immune–serum correlation between Tfh17 and GPX1 (rho = −0.504, q = 0.0135) is mechanistically consistent with the known antagonistic relationship between Th17 activity and antioxidant defense: IL-17-mediated ROS production depletes glutathione peroxidase substrates, while GPX1-mediated clearance of hydrogen peroxide reduces Th17 differentiation signals. A mechanistic hypothesis consistent with the findings integrates the Th17 and MDA axes into a single pathophysiological circuit in which Th17 expansion depletes antioxidant capacity, thereby permitting further lipid peroxidation and MDA accumulation, which in turn sustains oxidative-stress-driven immune activation. The increased CD38-HLA-DR+ T-cell subset correlated significantly with NOS3, suggesting that ongoing immune activation observed in LC is related nitrosative to stress. Nitrosative stress has previously been implicated in mitochondrial dysfunction, autonomic dysregulation, and neurocognitive symptoms in ME/CFS [52]. In addition, the inverse correlation of GARP+nTreg with IgG-LPS links the changes in phenotypic regulatory subsets to microbial LPS-specific immune response and mechanistically supports the above-discussed concept of lost immune regulation capacity in response to microbial translocation and continuous immune activation.
+
+In our study, MDA, GPX1, and NOS3 were the best differentiating serum biomarkers, with significant elevations in symptom groups. ME/CFS exceeded LC in MDA and GPX1 expression, while NOS3 was the most elevated in LC. Importantly, the elevated expression of MDA and GPX1 in ME/CFS and of NOS3 in LC proved independent of age, BMI and sex in ANCOVA analysis, while age-restricted analysis showed that NOS3 is age-sensitive. MDA, the principal end-product of lipid peroxidation and a biomarker of oxidative damage, was repeatedly found elevated in ME/CFS relative to HC, implicating dysregulation of lipid metabolism, mitochondrial function, and antioxidant defenses [53,54,55]. Significant increases in MDA described in ME/CFS patients were associated with alterations in erythrocyte morphology, consistent with oxidative membrane damage [56]. In the context of LC, MDA and related lipid-peroxidation markers were shown to persist in subjects with previous COVID-19 infection relative to asymptomatic post-COVID controls, and a Random Forest classifier using MDA serum levels achieved the best separation of long-COVID from asymptomatic post-COVID subjects [57]. This finding closely parallels the present study, in which MDA ranked first in permutation importance for the ME/CFS versus HC and LC vs. HC pairwise comparisons, and second in the three-class classification, together with GPX1 (permutation importance values 0112 vs. 0.121).
+
+GPX is a Se-dependent enzyme that reduces hydroperoxides by oxidizing glutathione and consequently protects cells from oxidative damage. In patients with LC, GPX1 deficiency was associated with the accumulation of free radicals, lipid peroxidation and protein damage. It was shown that the impact of acute COVID-19 on the symptoms of long COVID is partly mediated by impaired antioxidant mechanisms, including lowered GPX [58]. Certain genetic variants of GPX1, independently or in combination with others, have been shown to affect the probability of long-COVID manifestations, particularly “brain fog” [59]. In a study by Maes et al., GPX activity was significantly lower in depressed patients than in normal controls, while in the context of ME/CFS, no significant differences were found [60]. Interestingly, according to our results, GPX1 levels in LC were comparable to HC, while the ME/CFS group was distinguished by significantly elevated GPX1 levels independent of any demographic parameters, in parallel with elevated MDA. This apparent paradox reveals that the association between GPX1plasma level, GPX1 activity, and oxidative stress damage is not so straightforward. A plausible explanation may be that, in the long run, 1. the availability of glutathione decreases, while GPX1 needs glutathione in order to function, or 2. in spite of high serum concentration, the enzyme is not active/functional. Thus, the simultaneous accumulation of GPX1 and MDA may characterize an advanced stage of cellular metabolic dysregulation in ME/CFS.
+
+This concept is confirmed by the excellent discriminatory power of the binary MDA/GPX1 logistic model for ME/CFS vs. HC. Both MDA (OR = 8.300, 95% CI [4.417–15.597]) and GPX1 (OR = 1.719, 95% CI [1.089–2.713]) were independent predictors.
+
+MDA also independently separated ME/CFS from LC (OR = 3.074, 95% CI [2.063–4.581]), raising the possibility that the oxidative stress burden is more pronounced or more firmly established in ME/CFS than in the LC cohort. On the other hand, LC vs. HC separation involved, in addition to MDA, two T-cell subsets: CD15sCD161-Treg and Th17, indicating a different (earlier?) level of dysregulation, which may still be compensated through corrections of Treg/Th17 balance. Based on these results, it is tempting to speculate that the observed differences represent temporal progression, consistent with the longer average disease duration in ME/CFS patients in the present sample. Previous research has already shown that immune changes in ME/CFS vary significantly based on disease duration, from a highly active hyper-inflammatory state to a state of immune exhaustion or depletion over time [61,62]. Although T-cell biomarkers seemed considerably less powerful as predictors, this could also be a consequence of the high level of data missingness affecting these two subsets in particular. Therefore, external validation with adequate sample sizes and matched disease durations is required to determine whether MDA reliably differentiates ME/CFS from LC beyond the present cohort.
+
+Increasing evidence links persistent immune activation and inflammatory cytokine signaling to depression and anxiety following viral infection [60,63]. Pro-inflammatory mediators can influence neurotransmitter metabolism, microglial activation, hypothalamic–pituitary–adrenal axis regulation, and neural network function, thereby contributing to mood disturbances and cognitive dysfunction [52]. In this context, altered Treg functionality may play a central role by failing to adequately suppress persistent inflammatory and oxidative pathways post-infection.
+
+The mental health analyses identified a focused set of five FDR-significant variables: PS-HAMA (somatic anxiety), T-HAMA (total anxiety), DePol-Tot (total depolarization score), T-FF (total FibroFatigue score), and Pu-FF (pure FibroFatigue). These variables were strongly intercorrelated. Notably, T-FF and Pu-FF showed a graded LC > ME/CFS > HC pattern, whereas PS-HAMA, T-HAMA, and DePol-Tot were elevated in both disease groups relative to HC, suggesting that fatigue symptoms are more specific than general anxiety or autonomic perturbation measures.
+
+A critical finding of the present study is that no immune–mental health correlation survived FDR correction in either the whole cohort or the disease-only (LC + ME/CFS) analysis, despite important group differences in both domains. Our results are inconsistent with a simple model in which immune biomarkers directly drive or proportionally reflect symptom severity. Elevated MDA or altered Th17/Treg ratios cannot explain the observed anxiety and fatigue burden through direct neuro-immune pathways. The fact that Maes et al. demonstrated that oxidative indices in LC post-viral syndrome were associated with the physio-affective phenomena (fatigue, depression, anxiety) [58] suggests that the relationship depends on biomarker selection, population, and analytical stringency.
+
+Published data does not uniformly predict strong immune–symptom correlations in ME/CFS or long COVID. A systematic review by Wortinger et al. in ME/CFS found that whereas cytokines (IL-1, IL-2, IL-6, TNF-α) showed some correlations with executive function, emotion regulation, and sleep quality, findings were inconsistent across studies, effect sizes were modest, and there was an almost complete absence of longitudinal data [63]. Crucially, the present study measured flow cytometry-derived T-cell phenotypes rather than soluble cytokines—which may have a more distal relationship with moment-to-moment symptom experience than circulating inflammatory mediators. The moderate nominal correlation between MDA and DePol-Tot (rho = 0.218, raw p = 0.029) in the whole cohort, which did not survive FDR correction and disappeared in the disease-only cohort, may have been driven partly by disease-control contrast rather than genuine within-patient symptom coupling. In fact, the symptom-burden cluster may be more directly driven by neural, autonomic, metabolic, or microstructural brain alterations than by peripheral immune biomarkers, consistent with emerging evidence for neuroinflammatory and neurometabolic correlates of fatigue and cognitive impairment in ME/CFS and long COVID [1,64,65]. Also, individual variability in symptom reporting scales, illness adaptation, and comorbid psychological conditions may introduce noise into cross-sectional immune–symptom associations that would only resolve with longitudinal repeated-measures designs.
+
+The present finding therefore supports a two-domain model: the immune-serum markers define a biological disease phenotype, while the mental health and symptom burden variables define a clinical experience phenotype. These domains are likely linked through complex, indirect, and potentially non-linear pathways that cross-sectional correlation analyses in heterogeneous mixed cohorts may lack the power to detect.
+
+A central question in post-infectious syndrome research is whether ME/CFS and LC are immunologically distinct entities, overlapping post-viral phenotypes, or endotypes within a broader spectrum of post-acute infection syndromes. According to the present classification analyses, ME/CFS showed strong, consistent separation from HC across Random Forest (AUC = 0.907) and logistic regression (AUC = 0.924), whereas LC showed substantially more modest separation from HC (AUC = 0.727 and 0.577 respectively), and the pairwise ME/CFS versus LC comparison yielded intermediate discrimination (Random Forest AUC = 0.862; logistic AUC = 0.777). In the three-class confusion matrix, only 57% of LC cases were correctly classified. The possible interpretation is that LC is a biologically heterogeneous syndrome; the pathophysiological mechanisms driving LC symptomatology may vary across patients and may not uniformly engage the oxidative-stress and Th17/Treg pathways targeted by the present panel; or additional factors (time since infection, SARS-CoV-2 viral load, vaccination history) may dilute the biomarker signal in LC [33]. In line with our findings, Dhingra et al. identified three inflammatory LC clusters: a limited immune activation cluster, an innate immune activation cluster, and a systemic immune activation cluster, with no single inflammatory profile characterizing all LC patients [66] Similarly, three clinically distinct LC phenotypes were described at 3–6 months post-infection [67]. A systematic review of LC studies identified considerable endotypic diversity, reflecting the heterogeneous recruitment strategies, timepoints, and outcome measures employed [68].
+
+By contrast, ME/CFS showed greater immunological homogeneity in the present data, possibly reflecting the longer chronicity of the disease or a restricted set of triggering infectious events. This hypothesis is supported by data that ME/CFS immune abnormalities—including NK cell dysfunction, cytokine alterations, and T-cell changes—show moderate reproducibility across independent cohorts, whereas LC immune profiles show greater inter-study heterogeneity [32]. The convergence of MDA elevation across both diseases, with greater magnitude in ME/CFS, evokes the hypothesis that oxidative stress may represent a shared pathological mechanism, though more advanced in ME/CFS. Since the cross-sectional design of the study does not allow for determining whether the observed differences represent temporal progression, distinct pathophysiological processes, or cohort differences, such a hypothesis should be further tested in longitudinal studies.
+
+Collectively, the present study supports the concept that LC and ME/CFS are characterized by persistent immune remodeling involving both adaptive immune activation and dysfunction of regulatory pathways. LC demonstrated a more pronounced phenotypically altered Treg profile and Treg/Th17 disbalance, potentially reflecting ongoing post-SARS-CoV-2 immune perturbation. On the other hand, ME/CFS was characterized by a parallel elevation of GPX1 and MDA, evoking seriously perturbed metabolic regulation.
+
+Finally, the identified disease-related biomarkers justify future studies on biologically informed personalized therapeutic approaches in ME/CFS and long COVID. Thus, high MDA and GPX1 would justify antioxidant supplementation trials (N-acetylcysteine, CoQ10, glutathione precursors), while targeting CD15s+CD161−eTreg could alleviate suppression and restore the effector T-cell pool plasticity.
+
+Of course, the above-described prediction models are entirely exploratory and require external validation in an independent cohort with balanced age, BMI, and disease-duration distributions. Furthermore, longitudinal studies should determine whether the selected 5 markers—MDA, GPX1, Th17 and CD15sCD161-Treg—are stable disease traits.
+
+## 4. Materials and Methods [source id: sec4-ijms-27-09422]
+
+### 4.1. Patient Characteristics and Study Design [source id: sec4dot1-ijms-27-09422]
+
+This study was conducted and reported following STROBE guidelines for observational research. It was a cross-sectional comparative study designed to evaluate T-cell subpopulation differences among three groups: long COVID syndrome, ME/CFS, and healthy controls. The dataset included demographic variables, clinical variables, mental health and symptom-related indicators, serum/soluble biomarkers, and flow cytometry-derived T-cell subpopulation variables. The study included a total of 294 participants, divided into 3 subgroups: LC (n = 89), ME/CFS (n = 125) and healthy controls (HC) (n = 80) (Supplementary Figure S3). Participants were recruited between June 2023 and December 2024 at the National Centre of Infectious and Parasitic Diseases, Sofia, Bulgaria and Medical University Plovdiv, Plovdiv, Bulgaria, after signing informed consent. The study was conducted in accordance with the Declaration of Helsinki and approved by the Scientific Ethics Committee at the Medical University of Plovdiv, Protocol No. 3/30 May 2023, for studies involving humans.
+
+#### 4.1.1. Inclusion Criteria [source id: sec4dot1dot1-ijms-27-09422]
+
+ME/CFS patients were included in the study according to the diagnostic criteria proposed by the Institute of Medicine (IOM) in 2015, based on the following three symptoms: 1. Significant reduction or limitation in the ability to perform pre-illness levels of daily activities that persists for more than 6 months, accompanied by fatigue that is often profound, of recent or definite (not lifelong) onset, and not substantially relieved by rest. 2. Post-exertional malaise. 3. Unrefreshing sleep. At least one of the following was also required: cognitive impairment or orthostatic intolerance [3,4,5]. LC group participants were categorized based on a positive SARS-CoV-2 PCR test and persistence of symptoms (fatigue/post-exertional malaise, dyspnea, joint pain, cognitive impairment, sleep disturbances, cardiovascular and gastrointestinal symptoms) that cannot be explained by other conditions for more than 3 months after recovery [3,4,5]. Healthy subjects were enrolled based on the absence of an active SARS-CoV-2 infection, confirmed by negative PCR/anti-SARS-CoV-2 IgG, and absence of: LC/CFS symptoms, systemic autoimmune diseases, administration of immunostimulatory or immunosuppressive drugs, history of chronic disease (including diabetes, impaired renal or hepatic function), hospitalization or viral/bacterial infection in the last 2 months preceding the study, abnormal complete blood count and/or biochemical status, increased C-reactive protein, chronic HIV infection, alcohol addiction and other dependencies.
+
+#### 4.1.2. Exclusion Criteria [source id: sec4dot1dot2-ijms-27-09422]
+
+Pregnant and breastfeeding women and subjects who suffered from psychiatric disorders such as major depressive disorder, generalized anxiety disorder, bipolar disorder, panic disorder, schizo-affective disorder, schizophrenia, psycho-organic syndrome, and substance use disorders (except tobacco use disorder (TUD)) were excluded from the study. We also excluded patients with cancer, systemic autoimmune diseases, neurodegenerative diseases (e.g., multiple sclerosis, Parkinson’s or Alzheimer’s disease) and stroke, as well as those with renal and liver disease. Medication, including antidepressants (SSRIs), low-dose naltrexone, antihistamines, corticosteroids, beta-blockers, and antivirals in the last 2 months preceding the study, was an exclusion criterion for both patient groups.
+
+### 4.2. Sample Collection and Processing [source id: sec4dot2-ijms-27-09422]
+
+Whole peripheral blood (6 mL) was collected into sodium heparinized collection tubes between 9 a.m. and 12 p.m. Peripheral mononuclear cells (PMNC) were isolated by gradient centrifugation, frozen in 10% DMSO medium and stored in liquid N2 until analysis. Before analysis, the cells were thawed quickly in a 37 °C water bath until a tiny ice crystal remained, then diluted slowly with warm media containing DNase I (to prevent DNA-induced clumping), washed twice, and left for 2 h at RT in 10% RPMI before staining.
+
+### 4.3. Multicolor Phenotyping Analysis of Surface Markers [source id: sec4dot3-ijms-27-09422]
+
+Two multiparameter flow cytometry panels were used to identify T-cell subpopulations. Panel 1 was designed with the following surface markers: CD3-BUV395 (clone UCHT1, cat# 563548, BD Horizon, Franklin Lakes, NJ, USA), CD4-BUV496 (clone SK3, cat# 612936, BD Horizon), CD15s-BV510 (clone CSLEX1, cat# 563529, BD Horizon), CD25-BV421 (clone M-A251, cat# 356114, BioLegend, San Diego, CA, USA), CD31-BV605 (clone WM59, cat# 562855, BD Horizon), CD45RA-PE-Cy7 (clone L48, cat# 337186, BD), CD127-BB700 (clone HIL-7R-M21, cat# 566396, BD Horizon), CD161-PE (clone DX12, cat# 556081, BD Pharmingen, San Diego, CA, USA), CD183-BV711 (clone 1C6/CXCR3, cat# 563156, BD Horizon), CD185-BB515 (clone RF8B2, cat# 564624, BD Horizon), CD194-BV786 (clone 1G1, cat# 744141, BD OptiBuild, Franklin Lakes, NJ, USA), CD196-R718 (clone 11A9, cat# 752203, BD OptiBuild), CCR10-APC (clone 1B5, cat# 564711, BD Pharmingen).
+
+Panel 2 included: CD3-BUV395 (clone UCHT1, cat# 563548, BD Horizon), CD4-BUV496 (clone SK3, cat# 612936, BD Horizon), CD15s-BV510 (clone CSLEX1, cat# 563529, BD Horizon), CD25-BV421 (clone M-A251, cat# 356114, BioLegend), CD38-BV650 (clone HB-7, cat# 356620, BioLegend), CD39-BV711 (clone TU66, cat# 563680, BD Horizon), CD45RA-PE-Cy7 (clone L48, cat# 337186, BD), CD71-FITC (clone M-A712, cat# 555536, BD Pharmingen), CD73-PE-CF594 (clone AD2, cat# 562817, BD Horizon), CD127-BB700 (clone HIL-7R-M21, cat# 566396, BD Horizon), CD147-BV786 (clone HIM6, cat# 742630, BD OptiBuild), CD161-PE (clone DX12, cat# 556081, BD Pharmingen), GARP-APC (clone 7B11, cat# 562341, BD Pharmingen), HLA-DR-R718 (clone G46-6, cat# 567035, BD Horizon), PI16-BV605 (clone CRCBT-02-001, cat# 745153, BD OptiBuild).
+
+In addition, CD4-BUV496 (clone SK3, cat# 612936, BD Horizon), CD8a-BV510 (clone RPA-T8, cat# 301048, BioLegend), CD62L-PE-Cy7 (clone DREG-56, cat# 304822, BioLegend), CD45RA-BV605 (clone HI100, cat# 304134, BioLegend), and CD95-AF488 (clone DX2, cat#305616, BioLegend) were used to characterize CD4 and CD8 naïve, central memory, effector memory and terminally differentiated effector memory subsets.
+
+Samples were stained by adding pre-titrated concentrations of directly conjugated antibodies suspended in staining buffer (Brilliant Stain Buffer Plus, cat# 566385, BD Horizon, San Jose, CA, USA), followed by a 15 min incubation at room temperature in the dark, and washed with PBS (cat# TMS-012, Merck KGaA, Darmstadt, Germany). A viability dye—DAPI Solution (cat# BDB564907, BD Biosciences, San Jose, CA, USA)—at a concentration of 0.5 µg/mL was added 2 to 5 min before acquiring the sample on FACS Aria Fusion (equipped with blue, red, violet and UV lasers, BD Biosciences) and analyzed with FACS Diva v. 9.0.1 (BD Biosciences, San Jose, CA, USA) and FlowJo software v.10.10.0 (FlowJo, LLC, Ashland, OR, USA). At least 5 000 Treg events were acquired. Fluorescence Minus One (FMO) controls were used for accurate gating of positive populations. Cytometer Setup & Tracking Beads (BD CST, cat # 642412) were used before sample acquisition.
+
+Since analyses were performed at the two recruitment sites, the following conditions were ensured to minimize bias in analysis: similar flow cytometers (FACSARia III), identical working and cleaning solutions, calibration beads, daily maintenance procedures, and SOPs for processing and immunophenotyping of blood samples were employed. All monoclonal antibodies included in panel 1 and panel 2 were obtained through the same tender procedure in double quantities and shared between the centers. Preliminary titration of each antibody was performed to determine the optimal working concentration, maximizing the signal-to-noise ratio. After calibration and test runs of the panels, instrument settings and analysis results were shared to ensure the consistency of results. Daily calibration was performed to maintain stable laser and detector settings; the same antibody reagents (manufacturer, lot numbers) and working concentrations were used throughout the study; a uniform gating strategy across all data files was applied to ensure that data remained directly comparable. Operators at the two sites were blinded to the acquired samples. The analysis of acquired data (FloJo) was performed entirely in Sofia to eliminate additional sources of variation.
+
+#### Gating Strategy for Treg and Effector Th Subsets
+
+Time vs. FSC was plotted to check for fluidic instability or pressure drops; a FSC-A vs. SSC-A plot was used to exclude the heavy debris cloud in the bottom-left corner; singlets were isolated on a FSC-H vs. FSC-A plot, and the viability dye-stained cells were excluded. Subsequently, lymphocytes were defined on a FSC vs. SSC plot, and CD4 T cells were further identified as CD3+CD4+ events. Regulatory T cells (Tregs) and conventional T cells (non-Tregs) were identified based on differential expression of CD127 and CD25. From the non-Treg gate, antigen-primed T and T follicular helper (Tfh) cells were defined as CD45RA–CD185– and CD45RA–CD185+ cells, respectively. Tfh cells were further dissected into CD183+CD196– Tfh1, CD183–CD196– Tfh2 and CD183–CD196+ Tfh17 subsets. CD45RA- T cells were further dissected into Th1 (CD183+CD194–CD196–), Th2 (CD183–CD194+CD196–CCR10–), Th17 (CD183–CD194+CD196+CCR10–), Th22 (CD183–CD194+CD196+CCR10+), Th9 (CD194–CD196+) and ThG (CD183–CD194+CD196–CCR10+) subsets. Within the Treg gate, T follicular regulatory cells (Tfr) were defined as CD45RA–CD185+ cells, while CD45RA-Tregs were further dissected into Th1-like (CD183+ CD196–), Th2-like (CD183–CD196–), Th17-like (CD183+/–CD196+CD194+CCR10–) and Th22-like (CD183+/–CD196+CD194+CCR10+) subsets (Supplementary Figure S1).
+
+According to the expression of CD45RA, Tregs were defined as naïve (CD45RA+) and effector (CD45RA-) Tregs, respectively. Fluorescence Minus One (FMO) controls were used for setting gates on markers with continuous expression (CD38, CD39, CD71, CD73, CD147, GARP, HLA-DR and PI16) on both naïve (nTreg) and effector Tregs (eTreg). Within the eTreg gate, the discrete subsets of CD15s+ and CD161 subsets were identified, which were previously characterized as highly activated and inflammatory cytokine-producing, respectively. Activation of non-Tregs was determined based on the expression of CD38 and HLA-DR (Supplementary Figure S2).
+
+From the lymphocyte gate, CD4 and CD8 T cells were identified as CD3+CD4+ and CD3+CD8+ events and further dissected into CD45RA+CD62L+naïve (N), CD45RA–CD62L+ central memory (CM), CD45RA–CD62L– effector memory (EM), and CD45RA+CD62L– terminally differentiated effector (TE) subsets.
+
+### 4.4. Serum Biomarker Assessment [source id: sec4dot4-ijms-27-09422]
+
+The following biochemical and immunological markers were measured using enzyme-linked immunosorbent assay (ELISA), according to the manufacturer’s instructions: catalase (2–600 kU/L, BT LAB, Jiaxing, Zhejiang, China, cat# E3053Hu), superoxide dismutase 1 (SOD1, 0.5–180 ng/mL, BT LAB, Jiaxing, Zhejiang, China, cat# E4502Hu), glutathione peroxidase 1 (GPX1, 31.25–2000 pg/mL, Elabscience, Wuhan, Hubei, China, cat# E-EL-H5410), malondialdehyde (31.25–2000 ng/mL, Elabscience/Wuhan, Hubei, China, cat# E-EL-0060), nitric oxide synthase 1 (NOS1, 0.156–10 ng/mL, USCN/SEA815Hu), nitric oxide synthase 3 (NOS3, 62.5–4000 pg/mL, Elabscience, Wuhan, Hubei, China, cat# E-EL-H0755), zonulin (2–600 ug/mL, BT LAB, Jiaxing, Zhejiang, China, cat# E1117Hu), lipopolysaccharide (LPS, 0.47–30 ng/mL, USCN, Houston, TX, USA, cat# USEB526Hu), immunoglobulin G (IgG) against lipopolysaccharide (3.12–200 ng/mL, USCN/Houston, USA, cat# AEB526Ge), Toll-like receptor 4 (TLR4, 0.05–15 ng/mL ng/mL, BT LAB/Jiaxing, Zhejiang, China cat# E0346Hu), indoleamine 2,3-dioxygenase (IDO, 0.3–90 ng/mL, BT LAB/Jiaxing, Zhejiang Province, cat# E0796Hu), and Dickkopf-related protein 1 (DKK1, 0.5–150 ng/mL, BT LAB/Jiaxing, Zhejiang Province, China, cat# E0630Hu).
+
+### 4.5. Clinical Examination [source id: sec4dot5-ijms-27-09422]
+
+To assess the subjective severity of symptoms, all participants completed the following standardized and validated scales.
+
+#### 4.5.1. FibroFatigue Scale (FFS) [source id: sec4dot5dot1-ijms-27-09422]
+
+It includes 12 clinical parameters covering pain-related, autonomic, and cognitive complaints. Each item is rated from 0 to 6, with higher scores indicating more severe symptom expression [67].
+
+#### 4.5.2. Hamilton Anxiety Rating Scale (HAMA-14) [source id: sec4dot5dot2-ijms-27-09422]
+
+It measures anxiety across two domain subscales: Psychic Anxiety (psychological symptoms such as tension, fear, insomnia, and depressive mood) and Somatic Anxiety (somatic manifestations including muscle tension, autonomic, and gastrointestinal symptoms). The total score is calculated as the sum of 14 items [30].
+
+#### 4.5.3. Hamilton Depression Rating Scale (HAMD-17) [source id: sec4dot5dot3-ijms-27-09422]
+
+It assesses the severity of depressive symptoms and associated somatic manifestations, including subscales for depressed mood, guilt, insomnia, anxiety, and somatic and gastrointestinal symptoms. It was used as a tool for excluding severe affective disorders and for stratification according to the depressive component [30].
+
+#### 4.5.4. DePaul Symptom Questionnaire [source id: sec4dot5dot4-ijms-27-09422]
+
+This self-report tool assesses and screens for myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) and related post-viral conditions [68].
+
+In addition, refined scores focusing on core symptom domains (pHAMA, pHAMD, and pFF) were considered in the composite evaluation to reduce the influence of overlapping somatic features, in accordance with previously published approaches for symptom domain separation in post-infectious and chronic fatigue-related conditions [15,30]. Two subdomains of the HAMD were used; the first was pure depressive symptoms (pure HAMD), which was the sum of sad mood, feelings of guilt, suicidal thoughts, and loss of interest; the second was physio-somatic HAMD (physiosom HAMD), which was the sum of somatic anxiety, gastrointestinal (GIS) anxiety, genitourinary anxiety, and hypochondriasis. Likewise, two subdomains of the HAMA were computed: namely, pure anxiety symptoms (pure HAMA), the sum of anxious mood, tension, fears, anxiety, and anxious behavior during the interview, and physio-somatic HAMA symptoms (physiosom HAMA), the sum of somatic sensory, cardiovascular, genitourinary, and autonomic symptoms, as well as GIS. Furthermore, after omitting items reflecting cognitive and affective symptoms in the FF scale, a pure physio-somatic FF (pure FF) score was computed as the sum of muscular pain, muscle tension, fatigue, autonomous symptoms, GIS, headache, and flu-like malaise [30,69,70]. The derived psychometric variables were subsequently used in statistical analyses, including correlation analysis and age- and sex-adjusted ANCOVA models, in order to assess their association with biochemical parameters and to evaluate differences between subgroups and healthy controls.
+
+### 4.6. Statistical Analysis [source id: sec4dot6-ijms-27-09422]
+
+Statistical analyses were performed using IBM SPSS Statistics version 23.0 (IBM Corp., Armonk, NY, USA). Graphical representations were generated using GraphPad Prism version 9.0 (GraphPad Software, San Diego, CA, USA). The normality of data distribution was assessed using the Shapiro–Wilk test. Continuous baseline variables were compared using one-way ANOVA or appropriate/nonparametric alternatives when assumptions were not adequately met. Categorical variables were compared using chi-square tests where applicable. To control for multiple comparisons, the Benjamini–Hochberg false discovery rate (FDR) procedure was applied. Markers surviving FDR correction were further evaluated using age/BMI/sex-adjusted ANCOVA models to analyze covariance. Associations between variables were assessed using the Spearman’s rank correlation test. Nominal correlations that did not survive FDR correction were interpreted as exploratory only.
+
+Finally, Random Forest classification was used as an exploratory machine learning approach followed by logistic regression analyses to evaluate the classification potential and independent contribution of selected biomarkers.
+
+The RF classifier consisted of 150 decision trees and used the Gini impurity criterion for node splitting. Balanced class weights were applied to account for unequal group sizes.
+
+Three pairwise binary classification models were fitted: LC vs. HC, ME/CFS vs. HC, and LC vs. ME/CFS. In addition, a three-class RF model was fitted to simultaneously discriminate among LC, ME/CFS, and HC participants. For the binary models, the positive class used for the calculation of sensitivity was defined as LC for the LC vs. HC comparison, ME/CFS for the ME/CFS vs. HC comparison, and ME/CFS for the LC vs. ME/CFS comparison.
+
+Model performance was evaluated using a nested cross-validation framework to minimize optimism arising from model selection and hyperparameter tuning. In the outer loop, stratified five-fold cross-validation was repeated twice using different fold assignments, resulting in 10 held-out test folds for each pairwise comparison and for the three-class model. Stratification was used to preserve the relative distribution of the outcome classes across the cross-validation folds.
+
+Within each outer training set, hyperparameter optimization was performed using stratified three-fold cross-validation. The hyperparameters evaluated were the number of features considered at each split (max_features: 1, 2, or 3) and the minimum number of observations required in a terminal node (min_samples_leaf: 1, 3, or 6). Hyperparameter combinations were selected according to the highest mean area under the receiver operating characteristic curve (AUC) obtained during the inner cross-validation. For the three-class model, performance during hyperparameter selection was assessed using macro-averaged one-vs-rest AUC.
+
+Missing data were handled using multiple imputation, with five imputed datasets. To prevent information leakage, the imputation model was fitted separately within each training subset of the corresponding cross-validation split. During the inner cross-validation procedure, the imputer was refitted within each inner training split and subsequently applied to the corresponding validation split. Thus, information from validation or test observations was not used to estimate imputation parameters.
+
+Following hyperparameter selection, a separate RF model was fitted for each of the five imputed datasets using the complete outer training set and the hyperparameters selected in the inner cross-validation. The outer test fold was then imputed using the imputation model fitted exclusively to the corresponding outer training set, and predictions were generated for the held-out observations. Predicted class probabilities were subsequently averaged across the five imputed datasets to obtain pooled predictions for each participant (prediction pooling).
+
+The pooled predicted probabilities were used for the primary calculation of classification performance, while the variability of AUC estimates across the five imputations was reported separately to characterize the sensitivity of model performance to the imputation procedure (Supplementary Table S2).
+
+This nested cross-validation and prediction-pooling framework ensured that hyperparameter selection, imputation, model fitting, and performance estimation were conducted without information leakage from the held-out test observations.
+
+Logistic regression was used to identify which Random Forest-prioritized biomarkers retained independent linear associations with group status. A binary logistic regression was performed with the two most complete datasets, MDA and GPX1, without any imputations.
+
+Missing data were handled according to the specific analysis. For one-way ANOVA and ANCOVA, cases were included when valid data were available for the dependent variable and model variables. For Spearman correlations, pairwise deletion was used. Logistic regression analyses used complete cases for the predictors included in each model.
+
+## 5. Conclusions [source id: sec5-ijms-27-09422]
+
+This cross-sectional study on well-defined LC, ME/CFS and HC groups identified five serum and T-cell biomarkers: MDA, GPX1, Th17, CD15s+CD161−eTreg, and CD161+eTreg that differentiated between the groups, independent of age, BMI and sex. ME/CFS patients displayed significantly elevated MDA and GPX1, while LC patients were distinguished by a significant decrease in Th17 at the expense of CD15s+CD161−eTreg, regulatory (GARP+nTreg) and effector (CD38-HLA-DR+ CD4, Tfh17) subsets, which correlated with serum biomarkers of oxidative stress (Ig-LPS, NOS3). However, no immune–mental health correlations were established. In exploratory Random Forest models, MDA and GPX1 accurately discriminated ME/CFS from both HC and LC. A possible interpretation of the differential biomarkers’ expression in the syndrome groups is that ME/CFS and LC differ biochemically in the extent of cellular damage and oxidative stress compensation capacity.
+
+## 6. Strengths and Limitations of the Study [source id: sec6-ijms-27-09422]
+
+The study addresses a significant and unsolved problem: identification of phenotypic cellular/serum biomarkers with diagnostic potential. The study groups were well defined and evaluated by medical doctors. A comprehensive analysis of effector and regulatory T-cell subsets was performed, combined with detailed questionnaires for clinical evaluation.
+
+At the same time, a number of limitations should be acknowledged:
+
+The cross-sectional design limits conclusions regarding temporal dynamics and causality. The sample size was moderate, particularly within subgroup analyses, and may limit statistical power for detecting smaller effects. The eligibility criteria applied to healthy controls were very stringent and may have increased the observed differences between the control group and the patient groups. An additional limitation is that the COVID-19 vaccination status of participants was not included in the analysis. Despite the fact that participants in the ME/CFS group had no reported history of SARS-CoV-2 infection, and in most cases their symptoms preceded the pandemic, vaccination-related immune effects cannot be completely excluded. Analyses were entirely phenotypic and restricted to peripheral blood, and thus may not fully reflect functional or tissue-specific immune alterations. Freeze-thawing of PBMCs may have altered the expressions of some surface markers. Information on smoking status was not collected, though it can influence oxidative-stress biomarkers. Altogether, the findings of the study should be interpreted as exploratory and hypothesis-generating.
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.
+
+## Supplementary Materials [source id: app1-ijms-27-09422]
+
+The following supporting information can be downloaded at https://www.mdpi.com/article/10.3390/ijms27219422/s1.
+
+[Supplementary material pointer; external file not included]
+
+Source link or filename: ijms-27-09422-s001.zip
+
+## Author Contributions
+
+Conceptualization, M.N. and H.T.; methodology, Y.T. and R.D. validation, M.N., Y.T., R.D., T.K. and S.P., formal analysis, Y.T., R.D., T.K. and S.P.; investigation, Y.T., R.D., M.N. and T.K.; writing—original draft preparation, M.N. and H.T. writing—review and editing, M.N., Y.T., R.D., M.I., T.K., S.P., M.B., D.D., M.M. (Mariana Murdjeva), M.M. (Michael Maes) and H.T.; visualization, Y.T., R.D. and T.K.; supervision, M.N. and H.T. All authors have read and agreed to the published version of the manuscript.
+
+## Institutional Review Board Statement
+
+The study was conducted in accordance with the Declaration of Helsinki and approved by the Scientific Ethics Committee at the Medical University of Plovdiv, Protocol No. 3/30, approved on 30 May 2023, for studies involving humans.
+
+## Informed Consent Statement
+
+Informed consent was obtained from all subjects involved in the study.
+
+## Data Availability Statement
+
+Requests for access to the study data can be submitted to the corresponding author.
+
+## Conflicts of Interest
+
+The authors declare no conflicts of interest.
+
+## Abbreviations
+
+The following abbreviations are used in this manuscript: ME/CFSMyalgic encephalomyelitis/chronic fatigue syndromeCOVIDCoronavirus infectious diseaseLCLong coronavirus infectious diseaseSARS-CoV-2Severe acute respiratory syndrome coronavirus 2ELISAEnzyme-linked immunosorbent assayHAMAHamilton anxiety rating scaleHAMDHamilton depression rating scaleFFFibro fatiguePEMPost-exertional malaisePOTSPostural orthostatic tachycardia syndromeCDCluster of differentiationNKNatural killerPBMCPeripheral blood mononuclear cellThT helper cellTfhT follicular helper cellTregT regulatory cellTfrT follicular regulatory cellILInterleukinANSAutonomic nervous systemHPAHypothalamic–pituitary–adrenalHIVHuman immunodeficiency virusPIPeptidase inhibitorGARPGlycoprotein A repetitions predominantIOMInstitute of MedicineHCHealthy controlsIgGImmunoglobulin GTUDTobacco use disorderSSRIsSelective serotonin reuptake inhibitorsDMSODimethyl sulfoxideDNaseDeoxyribonucleaseFSCForward scatterSSCSide scatterHLAHuman leukocyte antigenCCRCC chemokine receptornTregsNaïve T regulatory cellseTregsEffector T regulatory cellsCATCatalaseSODSuperoxide dismutaseGPXGlutathione peroxidaseNOSNitric oxide synthaseMDAMalondialdehydeLPSLipopolysaccharideTLRToll-like receptor 4IDOIndoleamine 2,3-dioxygenaseDKK1Dickkopf-related protein 1FFSFibroFatigue scaleqSUMCombined questionnaire scoreANOVAAnalysis of varianceANCOVAAnalysis of covarianceFDRFalse discovery rateNNaïveCMCentral memoryEMEffector memoryTETerminal effectorIQRInterquartile range
+
+## References — cited literature, not original study results
+
+[B1-ijms-27-09422] 1.Al-AlyZ. DavisH. McCorkellL. SoaresL. Wulf-HansonS. IwasakiA. TopolE.J.Long COVID science, research and policyNat. Med.2024302148216410.1038/s41591-024-03173-639122965
+
+[B2-ijms-27-09422] 2.ChudzikM. BabickiM. KapustaJ. KołatD. KałuzińskaŻ. Mastalerz-MigasA. JankowskiP.Do the Successive Waves of SARS-CoV-2, Vaccination Status and Place of Infection Influence the Clinical Picture and COVID-19 Severity among Patients with Persistent Clinical Symptoms? The Retrospective Study of Patients from the STOP-COVID Registry of the PoLoCOV-StudyJ. Pers. Med.2022127063562913210.3390/jpm12050706PMC9145629
+
+[B3-ijms-27-09422] 3.GrabowskaA.D. WestermeierF. NaculL. LacerdaE. SepúlvedaN.The importance of estimating prevalence of ME/CFS in future epidemiological studies of Long COVIDFront. Public Health202311127582710.3389/fpubh.2023.127582738026427PMC10654790
+
+[B4-ijms-27-09422] 4.HayesL.D. Sanal-HayesN.E.M. McLaughlinM. BerryE.C.J. SculthorpeN.F.People with Long COVID and ME/CFS exhibit similarly impaired balance and physical capacity: A case-case-control studyAm. J. Med.202313814014710.1016/j.amjmed.2023.06.02837490948
+
+[B5-ijms-27-09422] 5.DehliaA. GuthridgeM.A.The persistence of myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) after SARS-CoV-2 infection: A systematic review and meta-analysisJ. Infect.20248910629710.1016/j.jinf.2024.10629739353473
+
+[B6-ijms-27-09422] 6.AstinR. BanerjeeA. BakerM.R. DaniM. FordE. HullJ.H. LimP.B. McNarryM. MortenK. O’SUllivanO.Long COVID: Mechanisms, risk factors and recoveryExp. Physiol.2023108122710.1113/EP09080236412084PMC10103775
+
+[B7-ijms-27-09422] 7.AltmannD.M. WhettlockE.M. LiuS. ArachchillageD.J. BoytonR.J.The immunology of long COVIDNat. Rev. Immunol.202323618634Erratum in Nat. Rev. Immunol. 2023, 23, 69710.1038/s41577-023-00904-737433988
+
+[B8-ijms-27-09422] 8.MontoyaJ.G. HolmesT.H. AndersonJ.N. MaeckerH.T. Rosenberg-HassonY. ValenciaI.J. ChuL. YoungerJ.W. TatoC.M. DavisM.M.Cytokine signature associated with disease severity in chronic fatigue syndrome patientsProc. Natl. Acad. Sci. USA2017114E7150E715810.1073/pnas.171051911428760971PMC5576836
+
+[B9-ijms-27-09422] 9.NikolovaM. CarriereM. JenabianM.A. LimouS. YounasM. KökA. HuëS. SeddikiN. HulinA. DelaneauO.CD39/adenosine pathway is involved in AIDS progressionPLoS Pathog.20117e10021102175067410.1371/journal.ppat.1002110PMC3131268
+
+[B10-ijms-27-09422] 10.SherifZ.A. GomezC.R. ConnorsT.J. HenrichT.J. ReevesW.B.RECOVER Mechanistic Pathway Task Force—Pathogenic mechanisms of post-acute sequelae of SARS-CoV-2 infection (PASC)eLife202312e8600210.7554/eLife.8600236947108PMC10032659
+
+[B11-ijms-27-09422] 11.ZhuJ.T Helper Cell Differentiation, Heterogeneity, and PlasticityCold Spring Harb. Perspect. Biol.201810a0303382884790310.1101/cshperspect.a030338PMC6169815
+
+[B12-ijms-27-09422] 12.CrottyS.T follicular helper cell differentiation, function, and roles in diseaseImmunity2014415295422536757010.1016/j.immuni.2014.10.004PMC4223692
+
+[B13-ijms-27-09422] 13.WingJ.B. TanakaA. SakaguchiS.Human FOXP3+ regulatory T cell heterogeneity and function in autoimmunity and cancerImmunity20195030231610.1016/j.immuni.2019.01.02030784578
+
+[B14-ijms-27-09422] 14.NirmalaS.J. KayaniK. GliwińskiM. HuY. Iwaszkiewicz-GrześD. Piotrowska-MieczkowskaM. SakowskaJ. TomaszewiczM. MoralesJ.M.M. LakshmiK.Beyond FOXP3: A 20-year journey unravelling human regulatory T-cell heterogeneityFront. Immunol.202414132122810.3389/fimmu.2023.132122838283365PMC10811018
+
+[B15-ijms-27-09422] 15.MorrisG. AndersonG. MaesM.Hypothalamic-pituitary-adrenal hypofunction in myalgic encephalomyelitis (ME)/chronic fatigue syndrome (CFS) as a consequence of activated immune-inflammatory and oxidative and nitrosative pathwaysMol. Neurobiol.2017546806681910.1007/s12035-016-0170-227766535
+
+[B16-ijms-27-09422] 16.BornaS. MeffreE. BacchettaR.FOXP3 deficiency, from the mechanisms of the disease to curative strategiesImmunol. Rev.202432224425810.1111/imr.1328937994657
+
+[B17-ijms-27-09422] 17.MiyaraM. YoshiokaY. KitohA. ShimaT. WingK. NiwaA. ParizotC. TaflinC. HeikeT. ValeyreD.Functional delineation and differentiation dynamics of human CD4+ T cells expressing the FoxP3 transcription factorImmunity20093089991110.1016/j.immuni.2009.03.01919464196
+
+[B18-ijms-27-09422] 18.DeaglioS. DwyerK.M. GaoW. FriedmanD. UshevaA. EratA. ChenJ.-F. EnjyojiK. LindenJ. OukkaM.Adenosine generation catalyzed by CD39 and CD73 expressed on regulatory T cells mediates immune suppressionJ. Exp. Med.20072041257126510.1084/jem.2006251217502665PMC2118603
+
+[B19-ijms-27-09422] 19.NicholsonI.C. MavrangelosC. BirdD.R.G. Bresatz-AtkinsS. Eastaff-LeungN.G. GroseR.H. GundsambuuB. HillD. MillardD.J. SadlonT.J.PI16 is expressed by a subset of human memory Treg with enhanced migration to CCL17 and CCL20Cell. Immunol.2012275121810.1016/j.cellimm.2012.04.00222533972
+
+[B20-ijms-27-09422] 20.Van MeerbeeckP. MaatouguiD. de StreelG. VahertoN. MarbaixE. NanaF.A. EyndeM.V.D. DevauxA. CarrascoJ. NoelA.GARP-expressing Tregs as a source of immunosuppressive TGF-β1 in human tumorsCancer Immunol. Immunother.20257430810.1007/s00262-025-04157-240944768PMC12433403
+
+[B21-ijms-27-09422] 21.GengJ. ChenR. YangF. LinP. ZhuY.-M. FuX. WangK. FengZ. WuJ. ZhangH.CD98-induced CD147 signaling stabilizes the Foxp3 protein to maintain tissue homeostasisCell Mol. Immunol.2021182618263110.1038/s41423-021-00785-734759371PMC8632965
+
+[B22-ijms-27-09422] 22.MiyaraM. ChaderD. SageE. SugiyamaD. NishikawaH. BouvryD. ClaërL. HingoraniR. BalderasR. RohrerJ.Sialyl Lewis x (CD15s) identifies highly differentiated and most suppressive FOXP3high regulatory T cells in humansProc. Natl. Acad. Sci. USA2015112722572302601557210.1073/pnas.1508224112PMC4466753
+
+[B23-ijms-27-09422] 23.PesenackerA.M. BendingD. UrsuS. WuQ. NistalaK. WedderburnL.R.CD161 defines the subset of FoxP3+ T cells capable of producing proinflammatory cytokinesBlood20131212647265810.1182/blood-2012-08-44347323355538PMC3617631
+
+[B24-ijms-27-09422] 24.LiuM. HuangW. ChenX. MengZ. YangJ. AzevedoL.R. ZhengX. ShenH. JiaW. LyuA.CD31 regulates metabolic switch in Treg migration attenuates rheumatoid arthritisClin. Transl. Med.202515e7044110.1002/ctm2.7044140817604PMC12356826
+
+[B25-ijms-27-09422] 25.RamosS. BrenuE. BroadleyS. KwiatekR. NgJ. NguyenT. FreemanS. StainesD. Marshall-GradisnikS.Regulatory T, natural killer T and γδ T cells in multiple sclerosis and chronic fatigue syndrome/myalgic encephalomyelitis: A comparisonAsian Pac. J. Allergy Immunol.2016343003052700165910.12932/AP0733
+
+[B26-ijms-27-09422] 26.BrenuE.W. van DrielM.L. StainesD.R. AshtonK.J. RamosS.B. KeaneJ. KlimasN.G. Marshall-GradisnikS.M.Immunological abnormalities as potential biomarkers in chronic fatigue syndrome/myalgic encephalomyelitisJ. Transl. Med.201198110.1186/1479-5876-9-8121619669PMC3120691
+
+[B27-ijms-27-09422] 27.SepúlvedaN. CarneiroJ. LacerdaE. NaculL.Myalgic encephalomyelitis/chronic fatigue syndrome as a hyper-regulated immune system driven by an interplay between regulatory T cells and chronic human herpesvirus infectionsFront. Immunol.201910268410.3389/fimmu.2019.0268431824487PMC6883905
+
+[B28-ijms-27-09422] 28.YinK. PelusoM.J. LuoX. ThomasR. ShinM.-G. NeidlemanJ. AndrewA. YoungK.C. MaT. HohR.Long COVID manifests with T cell dysregulation, inflammation and an uncoordinated adaptive immune response to SARS-CoV-2Nat. Immunol.20242521822510.1038/s41590-023-01724-638212464PMC10834368
+
+[B29-ijms-27-09422] 29.ShahbazS. OsmanM. SyedH. MasonA. RosychukR.J. Cohen TervaertJ.W. ElahiS.Integrated immune, hormonal, and transcriptomic profiling reveals sex-specific dysregulation in long COVID patients with ME/CFSCell Rep. Med.2025610244910.1016/j.xcrm.2025.10244941205594PMC12711683
+
+[B30-ijms-27-09422] 30.Al-HakeimH.K. Al-RubayeH.T. AlmullaA.F. Al-HadrawiD.S. MaesM.Chronic Fatigue, Depression and Anxiety Symptoms in Long COVID Are Strongly Predicted by Neuroimmune and Neuro-Oxidative Pathways Which Are Caused by the Inflammation during Acute InfectionJ. Clin. Med.20231251110.3390/JCM1202051136675440PMC9865328
+
+[B31-ijms-27-09422] 31.PetrovS. BozhkovaM. IvanovskaM. KalfovaT. DudovaD. NikolovaR. VasevaK. TodorovaY. AleksovaM. NikolovaM.Comparable immune alterations and inflammatory signatures in ME/CFS and Long COVIDBiomedicines202513300110.3390/biomedicines13123001PMC1273056941463013
+
+[B32-ijms-27-09422] 32.AnnesleyS.J. MissailidisD. HengB. JosevE.K. ArmstrongC.W.Unravelling shared mechanisms: Insights from recent ME/CFS research to illuminate Long COVID pathologiesTrends Mol. Med.20243044345810.1016/j.molmed.2024.02.00338443223
+
+[B33-ijms-27-09422] 33.BabickiM. KapustaJ. Pieniawska-ŚmiechK. Kałuzińska-KołatŻ. KołatD. Mastalerz-MigasA. JankowskiP. ChudzikM.Do COVID-19 Vaccinations Affect the Most Common Post-COVID Symptoms? Initial Data from the STOP-COVID Register-12-Month Follow-UpViruses202315137010.3390/v15061370PMC1030455137376668
+
+[B34-ijms-27-09422] 34.AleksovaM. TodorovaY. EmilovaR. BaymakovaM. YanchevaN. AndonovaR. ZashevaA. GrifoniA. WeiskopfD. SetteA.Virus-Specific Stem Cell Memory CD8+ T Cells May Indicate a Long-Term Protection against Evolving SARS-CoV-2Diagnostics202313128010.3390/diagnostics1307128037046496PMC10093371
+
+[B35-ijms-27-09422] 35.WanY.Y. FlavellR.A.How diverse—CD4 effector T cells and their functionsJ. Mol. Cell Biol.20091203610.1093/jmcb/mjp00119482777PMC2841031
+
+[B36-ijms-27-09422] 36.MayaJ.Surveying the Metabolic and Dysfunctional Profiles of T Cells and NK Cells in Myalgic Encephalomyelitis/Chronic Fatigue SyndromeInt. J. Mol. Sci.2023241193710.3390/ijms24151193737569313PMC10418326
+
+[B37-ijms-27-09422] 37.Eaton-FitchN. RuddP. ErT. HoolL. HerreroL. Marshall-GradisnikS.Immune exhaustion in ME/CFS and long COVIDJCI Insight20249e18381010.1172/jci.insight.18381039435656PMC11529985
+
+[B38-ijms-27-09422] 38.KorobovaZ.R. ArsentievaN.A. ButenkoA.A. KudryavtsevI.V. RubinsteinA.A. TurenkoA.S. OstankovaY.V. BoevaE.V. KnizhnikovaA.A. NorkaA.O.T Cell Dynamics in COVID-19, Long COVID and Successful RecoveryInt. J. Mol. Sci.202526725810.3390/ijms2615725840806391PMC12346483
+
+[B39-ijms-27-09422] 39.SeyedM.M. AlirezaA. MaedehR. RaminS. NafisehE.Decrease of Tregs cells and increase of exhausted Treg cells as the predictors of COVID19 severityJ. Clin. Virol. Plus.2024410018910.1016/j.jcvp.2024.100189
+
+[B40-ijms-27-09422] 40.WiechM. ChikinaM. BobrowiczM. ChroscickiP. SwatlerJ. StepnikD. De BiasiS. HampelM. Brewinska-OlchowikM. MaliszewskaA.Remodeling of T cell dynamics during long COVID is dependent on severity of SARS-CoV-2 infectionFront. Immunol.20221388643110.3389/fimmu.2022.88643135757700PMC9226563
+
+[B41-ijms-27-09422] 41.SchnellA. LittmanD.R. KuchrooV.K.TH17 cell heterogeneity and its role in tissue inflammationNat. Immunol.202324192910.1038/s41590-022-01387-936596896PMC10795475
+
+[B42-ijms-27-09422] 42.JovanovicM. SekulicS. JocicM. JurisevicM. GajovicN. ArsenijevicN. JovanovicM. MijailovicM. MilosavljevicM. JovanovicI.Increased Pro Th1 and Th17 Transcriptional Activity in Patients with Severe COVID-19Int. J. Med. Sci.2023205305413705721310.7150/ijms.80498PMC10087634
+
+[B43-ijms-27-09422] 43.PourgholaminejadA. PahlavanneshanS. BasiriM.COVID-19 immunopathology with emphasis on Th17 response and cell-based immunomodulation therapy: Potential targets and challengesScand. J. Immunol.20229513715210.1111/sji.1313134936112
+
+[B44-ijms-27-09422] 44.MaesM. TwiskF.N. KuberaM. RingelK. LeunisJ.C. GeffardM.Increased IgA responses to the LPS of commensal bacteria is associated with inflammation and activation of cell-mediated immunity in chronic fatigue syndromeJ. Affect. Disord.201213690991710.1016/j.jad.2011.09.01021967891
+
+[B45-ijms-27-09422] 45.MaesM. AlmullaA.F. TangX. StoyanovaK. VojdaniA.From human herpes virus-6 reactivation to autoimmune reactivity against tight junctions and neuronal antigens, to inflammation, depression, and chronic fatigue syndrome due to Long COVIDJ. Med. Virol.202496e2986410.1002/jmv.2986439158051
+
+[B46-ijms-27-09422] 46.MartínF. Blanco-SuárezM. Castro-MarreroJ. ZambranoP. CáceresO. AlmirallM. Alegre-MartínJ. LoboB. González-CastroA.M. SantosJ.Increased gut permeability and bacterial translocation are associated with fibromyalgia and myalgic encephalomyelitis/chronic fatigue syndrome: Implications for disease-related biomarker discoveryFront. Immunol.202314125312110.3389/fimmu.2023.125312137744357PMC10512706
+
+[B47-ijms-27-09422] 47.FörstermannU. SessaW.C.Nitric oxide synthases: Regulation and functionEur. Heart J.20123382983710.1093/eurheartj/ehr30421890489PMC3345541
+
+[B48-ijms-27-09422] 48.DuJ. WeiL. LiG. HuaM. SunY. WangD. HanK. YanY. SongC. SongR.Persistent high percentage of HLA-DR+CD38high CD8+ T cells associated with immune disorder and disease severity of COVID-19Front. Immunol.20211273512510.3389/fimmu.2021.73512534567001PMC8458852
+
+[B49-ijms-27-09422] 49.SantopaoloM. GregorovaM. HamiltonF. ArnoldD. LongA. LaceyA. OliverE. HallidayA. BaumH. HamiltonK.Prolonged T-cell activation and long COVID symptoms independently associate with severe COVID-19 at 3 monthseLife202312e8500910.7554/eLife.8500937310006PMC10319436
+
+[B50-ijms-27-09422] 50.PhetsouphanhC. DarleyD.R. WilsonD.B. HoweA. MunierC.M.L. PatelS.K. JunoJ.A. BurrellL.M. KentS.J. DoreG.J.Immunological dysfunction persists for 8 months following initial mild-to-moderate SARS-CoV-2 infectionNat. Immunol.20222321021610.1038/s41590-021-01113-x35027728
+
+[B51-ijms-27-09422] 51.MorrisG. BerkM. GaleckiP. MaesM.The emerging role of autoimmunity in myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS)Mol. Neurobiol.20174974175610.1007/s12035-013-8553-024068616
+
+[B52-ijms-27-09422] 52.MorrisG. MaesM.Myalgic encephalomyelitis/chronic fatigue syndrome and encephalomyelitis disseminata: Inflammatory pathways and neuroimmune mechanismsNeuro Endocrinol. Lett.201334615633
+
+[B53-ijms-27-09422] 53.DavisL. HiggsM. SnaithA. LodgeT.A. StrongJ. Espejo-OltraJ.A. KujawskiS. ZalewskiP. PretoriusE. HoergerM.Dysregulation of lipid metabolism, energy production, and oxidative stress in myalgic encephalomyelitis/chronic fatigue syndrome, Gulf War Syndrome and fibromyalgiaFront. Neurosci.202519149898110.3389/fnins.2025.149898140129725PMC11931034
+
+[B54-ijms-27-09422] 54.KennedyG. SpenceV.A. McLarenM. HillA. UnderwoodC. BelchJ.J.Oxidative stress levels are raised in chronic fatigue syndrome and are associated with clinical symptomsFree Radic. Biol. Med.20053958458910.1016/j.freeradbiomed.2005.04.02016085177
+
+[B55-ijms-27-09422] 55.LeeJ.-S. KimH.-G. LeeD.-S. SonC.G.Oxidative stress is a convincing contributor to idiopathic chronic fatigueSci. Rep.201881289010.1038/s41598-018-31270-330150620PMC6110864
+
+[B56-ijms-27-09422] 56.RichardsR.S. RobertsT.K. McGregorN.R. DunstanR.H. ButtH.L.Blood parameters indicative of oxidative stress are associated with symptom expression in chronic fatigue syndromeRedox Rep.20005354110.1179/rer.2000.5.1.3510905542
+
+[B57-ijms-27-09422] 57.StufanoA. IsgròC. PaleseL.L. CarettaP. De MariaL. LovreglioP. SardanelliA.M.Oxidative damage and post-COVID syndrome: A cross-sectional study in a cohort of Italian workersInt. J. Mol. Sci.202324744510.3390/ijms2408744537108606PMC10139201
+
+[B58-ijms-27-09422] 58.Al-HakeimH.K. Al-RubayeH.T. Al-HadrawiD.S. AlmullaA.F. MaesM.Long-COVID post-viral chronic fatigue and affective symptoms are associated with oxidative damage, lowered antioxidant defenses and inflammation: A proof of concept and mechanism studyMol. Psychiatry20232856457810.1038/s41380-022-01836-936280755PMC9589528
+
+[B59-ijms-27-09422] 59.ErcegovacM. AsaninM. Savic-RadojevicA. RaninJ. MaticM. DjukicT. CoricV. JeroticD. TodorovicN. MilosevicI.Antioxidant Genetic Profile Modifies Probability of Developing Neurological Sequelae in Long-COVIDAntioxidants2022119543562481810.3390/antiox11050954PMC9138155
+
+[B60-ijms-27-09422] 60.MaesM. MihaylovaI. KuberaM. UytterhoevenM. VrydagsN. BosmansE.Lower whole blood glutathione peroxidase (GPX) activity in depression, but not in myalgic encephalomyelitis/chronic fatigue syndrome: Another pathway that may be associated with coronary artery disease and neuroprogression in depressionNeuro Endocrinol. Lett.20113213314021552194
+
+[B61-ijms-27-09422] 61.HornigM. MontoyaJ.G. KlimasN.G. LevineS. FelsensteinD. BatemanL. PetersonD.L. GottschalkC.G. SchultzA.F. CheX.Distinct plasma immune signatures in ME/CFS are present early in the course of illnessSci. Adv.20151e14001212607900010.1126/sciadv.1400121PMC4465185
+
+[B62-ijms-27-09422] 62.NaculL. O’BoyleS. PallaL. NaculF.E. MudieK. KingdonC.C. CliffJ.M. ClarkT.G. DockrellH.M. LacerdaE.M.How Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) Progresses: The Natural History of ME/CFSFront. Neurol.2020118263284925210.3389/fneur.2020.00826PMC7431524
+
+[B63-ijms-27-09422] 63.de MelloA.J. MorettiM. RodriguesA.L.S.SARS-CoV-2 consequences for mental health: Neuroinflammatory pathways linking COVID-19 to anxiety and depressionWorld J. Psychiatry2022128748833605159610.5498/wjp.v12.i7.874PMC9331446
+
+[B64-ijms-27-09422] 64.PalladiniM. Gennaro MazzaM. De LorenzoR. SpadiniS. AggioV. BessiM. CalesellaF. BraviB. Rovere-QueriniP. BenedettiF.Circulating inflammatory markers predict depressive symptomatology in COVID-19 survivorsCytokine202518615683910.1016/j.cyto.2024.15683939700666
+
+[B65-ijms-27-09422] 65.RaanesE.F.W. StilesT.C.Associations between psychological and immunological variables in chronic fatigue syndrome/myalgic encephalomyelitis: A systematic reviewFront. Psychiatry20211271632010.3389/fpsyt.2021.71632034887782PMC8650213
+
+[B66-ijms-27-09422] 66.DhingraS. FuJ. ClohertyG. MallonP. WasseH. MoyJ. LandayA. KennyG.Identification of inflammatory clusters in long-COVID through analysis of plasma biomarker levelsFront. Immunol.202415138585810.3389/fimmu.2024.138585838745674PMC11091280
+
+[B67-ijms-27-09422] 67.BlankestijnJ.M. Abdel-AzizM.I. BaalbakiN. BazdarS. BeekersI. BeijersR.J.H.C.G. BloemsmaL.D. CornelissenM.E.B. GachD. HouwelingL.Long COVID exhibits clinically distinct phenotypes at 3–6 months post-SARS-CoV-2 infection: Results from the P4O2 consortiumBMJ Open Respir. Res.202411e00190710.1136/bmjresp-2023-00190738663887PMC11043734
+
+[B68-ijms-27-09422] 68.WangB. LuoX. WuM. WangZ. ZhangJ. WangZ. ShiQ. LiuJ. CaoW. GuX.Identifying subtypes of Long COVID: A systematic revieweClinicalMedicine20259110370510.1016/j.eclinm.2025.10370541509610PMC12774694
+
+[B69-ijms-27-09422] 69.ZachrissonO. ReglandB. JahreskogM. KronM. GottfriesC.G.A rating scale for fibromyalgia and chronic fatigue syndrome (the FibroFatigue scale)J. Psychosom. Res.20025250150910.1016/s0022-3999(01)00315-412069875
+
+[B70-ijms-27-09422] 70.JasonL.A. BennerS. FurstJ. CatheyP.Developing and validating a brief screening scale for ME/CFSFatigue Biomed. Health Behav.20231117618710.1080/21641846.2023.2252613
+
+## Floating figures and tables
+
+[Figure 1; source id: ijms-27-09422-f001]
+
+T-cell subsets differentiating between LC (n = 50), ME/CFS (n = 87) and HC (n = 38): scatter plots of Th17 (A), CD15s+CD161− Treg (B), and CD161+ eTreg (C). Bar chart and error bars representing median and interquartile range. Statistically significant differences were determined by the Kruskal–Wallis test, and Dunn–Bonferroni adjustment was applied (ns, not significant, * p < 0.05; ** p < 0.01; *** p < 0.001).
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Figure 2; source id: ijms-27-09422-f002]
+
+Serum levels of MDA (A), NOS3 (B), GPX1 (C) and IgG-LPS (D) in participants with LC (n = 69), ME/CFS (n = 104) and HC (n = 75) shown in scatter plots with bar charts and errors bars representing the median and interquartile range. Statistically significant differences were determined by the Kruskal–Wallis test, and Dunn–Bonferroni adjustment was applied (ns, not significant, **** p < 0.0001).
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Figure 3; source id: ijms-27-09422-f003]
+
+Correlations between T-cell subsets and soluble markers of cellular metabolism and chronic activation: NOS3 (A), GPX1 (B) and IgG-LPS (C). Correlation coefficients were calculated using Spearman’s method. Significance levels were adjusted for multiple comparisons using the FDR correction.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Table 1; source id: ijms-27-09422-t001]
+
+Demographic and medical characteristics of participants.
+
+R1C1 [header]: Variable/Group
+R1C2 [header]: LC
+R1C3 [header]: ME/CFS
+R1C4 [header]: HC
+R1C5 [header]: p Value
+R2C1: Samples (n)
+R2C2: 89
+R2C3: 125
+R2C4: 80
+R2C5: [empty cell]
+R3C1: Sex M (n/%)
+R3C2: 25/28.1
+R3C3: 33/26.4
+R3C4: 27/33.8
+R3C5: p = 0.52
+R4C1: Sex F (n/%)
+R4C2: 64/71.9
+R4C3: 92/73.6
+R4C4: 53/66.2
+R4C5: [empty cell]
+R5C1: Age (mean ± SD) / Median [Q1–Q3]
+R5C2: 48.67 ± 11.81 / 48.0 [39.5–58.8]
+R5C3: 44.84 ± 13.06 / 44.0 [36.0–55.0]
+R5C4: 30.28 ± 12.99 / 26.0 [22.0–43.0]
+R5C5: p < 0.001
+R6C1: BMI (mean ± SD)
+R6C2: 24.96 ± 4.81
+R6C3: 24.66 ± 5.15
+R6C4: 22.51 ± 4.64
+R6C5: p = 0.015 / (LC vs. HC) / p = 0.028 / (ME/CFS vs. HC)
+R7C1: Disease duration * (months) / Median [Q1–Q3]
+R7C2: 24 [16.0–30.0]
+R7C3: 36 [6.0–84.0]
+R7C4: na
+R7C5: p < 0.0001
+R8C1: Reported co-morbidities
+R8C2: 1/89
+R8C3: 7/125
+R8C4: 0/80
+R8C5: p = 0.089
+R9C1: Reported current medication
+R9C2: 2/89
+R9C3: 2/125
+R9C4: 0/80
+R9C5: p = 0.432
+R10C1: COVID-19 Vaccination
+R10C2: 7/89
+R10C3: 19/125
+R10C4: 22/80
+R10C5: p <0.01
+
+* For LC: time since positive test result; for ME/CFS: time since symptoms onset. BMI = body mass index, LC = long COVID, ME/CFS = myalgic encephalomyelitis/chronic fatigue syndrome, HC = healthy controls.
+
+[Table 2; source id: ijms-27-09422-t002]
+
+Unadjusted and age/BMI/sex-adjusted ANCOVA results for FDR-prioritized biomarkers.
+
+R1C1 [header]: Marker
+R1C2 [header]: Raw p
+R1C3 [header]: Age F
+R1C4 [header]: Age p
+R1C5 [header]: Age Partial η2
+R1C6 [header]: BMI F
+R1C7 [header]: BMI p
+R1C8 [header]: BMI Partial η2
+R1C9 [header]: Sex F
+R1C10 [header]: Sex p
+R1C11 [header]: Sex Partial η2
+R2C1: MDA
+R2C2: 0.000
+R2C3: 4.549
+R2C4: 0.018
+R2C5: 0.211
+R2C6: 5.681
+R2C7: 0.007
+R2C8: 0.250
+R2C9: 5.717
+R2C10: 0.007
+R2C11: 0.252
+R3C1: IgG-LPS
+R3C2: 0.000
+R3C3: 2.845
+R3C4: 0.072
+R3C5: 0.143
+R3C6: 3.068
+R3C7: 0.060
+R3C8: 0.153
+R3C9: 3.307
+R3C10: 0.049
+R3C11: 0.163
+R4C1: NOS3
+R4C2: 0.000
+R4C3: 4.417
+R4C4: 0.020
+R4C5: 0.206
+R4C6: 4.513
+R4C7: 0.018
+R4C8: 0.210
+R4C9: 4.284
+R4C10: 0.022
+R4C11: 0.201
+R5C1: GPX1
+R5C2: 0.000
+R5C3: 3.457
+R5C4: 0.043
+R5C5: 0.169
+R5C6: 4.184
+R5C7: 0.024
+R5C8: 0.198
+R5C9: 4.056
+R5C10: 0.026
+R5C11: 0.193
+R6C1: CAT
+R6C2: 0.001
+R6C3: 0.239
+R6C4: 0.789
+R6C5: 0.014
+R6C6: 0.249
+R6C7: 0.781
+R6C8: 0.014
+R6C9: 0.367
+R6C10: 0.696
+R6C11: 0.021
+R7C1: SOD1
+R7C2: 0.013
+R7C3: 2.817
+R7C4: 0.074
+R7C5: 0.142
+R7C6: 2.717
+R7C7: 0.080
+R7C8: 0.138
+R7C9: 3.233
+R7C10: 0.052
+R7C11: 0.160
+R8C1: TLR4
+R8C2: 0.000
+R8C3: 0.799
+R8C4: 0.458
+R8C5: 0.045
+R8C6: 0.715
+R8C7: 0.496
+R8C8: 0.040
+R8C9: 0.766
+R8C10: 0.473
+R8C11: 0.043
+R9C1: ZONULIN
+R9C2: 0.000
+R9C3: 2.338
+R9C4: 0.112
+R9C5: 0.121
+R9C6: 2.398
+R9C7: 0.106
+R9C8: 0.124
+R9C9: 2.331
+R9C10: 0.113
+R9C11: 0.121
+R10C1: Th17
+R10C2: 0.004
+R10C3: 5.749
+R10C4: 0.007
+R10C5: 0.253
+R10C6: 5.402
+R10C7: 0.009
+R10C8: 0.241
+R10C9: 5.336
+R10C10: 0.010
+R10C11: 0.239
+R11C1: CD38−HLA-DR+
+R11C2: 0.000
+R11C3: 1.745
+R11C4: 0.190
+R11C5: 0.093
+R11C6: 1.981
+R11C7: 0.153
+R11C8: 0.104
+R11C9: 1.644
+R11C10: 0.208
+R11C11: 0.088
+R12C1: CD38+HLA-DR-
+R12C2: 0.004
+R12C3: 1.482
+R12C4: 0.241
+R12C5: 0.080
+R12C6: 0.556
+R12C7: 0.579
+R12C8: 0.032
+R12C9: 0.825
+R12C10: 0.447
+R12C11: 0.046
+R13C1: CD31+eTreg
+R13C2: 0.013
+R13C3: 1.793
+R13C4: 0.182
+R13C5: 0.095
+R13C6: 0.979
+R13C7: 0.386
+R13C8: 0.054
+R13C9: 0.825
+R13C10: 0.447
+R13C11: 0.046
+R14C1: CD161+eTreg
+R14C2: 0.004
+R14C3: 5.806
+R14C4: 0.007
+R14C5: 0.255
+R14C6: 7.113
+R14C7: 0.003
+R14C8: 0.295
+R14C9: 5.885
+R14C10: 0.006
+R14C11: 0.257
+R15C1: GARP+eTreg
+R15C2: 0.004
+R15C3: 0.913
+R15C4: 0.411
+R15C5: 0.051
+R15C6: 0.900
+R15C7: 0.416
+R15C8: 0.050
+R15C9: 1.335
+R15C10: 0.277
+R15C11: 0.073
+R16C1: CD15s+CD161−eTreg
+R16C2: 0.000
+R16C3: 13.905
+R16C4: 0.000
+R16C5: 0.450
+R16C6: 14.139
+R16C7: 0.000
+R16C8: 0.454
+R16C9: 14.986
+R16C10: 0.000
+R16C11: 0.469
+R17C1: CD4+CD95+ *
+R17C2: 0.001
+R17C3: 9.896
+R17C4: 0.002
+R17C5: 0.055
+R17C6: 0.649
+R17C7: 0.422
+R17C8: 0.004
+R17C9: 0.225
+R17C10: 0.636
+R17C11: 0.001
+
+* Unadjusted differences (raw p) identified by Kruskal–Wallis/one-way ANOVA, BMI = body mass index, MDA = malondialdehyde, IgG-LPS = immunoglobulin G against lipopolysaccharide, NOS3 = nitric oxide synthase, GPX1 = glutathione peroxidase 1, CAT = catalase, SOD1 = superoxide dismutase, TLR4 = toll-like receptor 4, zonulin Th17 = T helper cells 17, eTregs = effector regulatory T cells. Statistically significant differences between groups and the corresponding markers are bolded.
+
+[Table 3; source id: ijms-27-09422-t003]
+
+Pairwise comparison of age/BMI-adjusted ANCOVA biomarkers.
+
+R1C1 [header; spans through row 2]: Marker
+R1C2-C5 [header]: LC vs. ME/CFS
+R1C6-C9 [header]: LC vs. HC
+R1C10-C13 [header]: ME/CFS vs. HC
+R2C2 [header]: Age p
+R2C3 [header]: Age adj. p
+R2C4 [header]: BMI p
+R2C5 [header]: BMI adj. p
+R2C6 [header]: Age p
+R2C7 [header]: Age adj. p
+R2C8 [header]: BMI p
+R2C9 [header]: BMI adj. p
+R2C10 [header]: Age p
+R2C11 [header]: Age adj. p
+R2C12 [header]: BMI p
+R2C13 [header]: BMI adj. p
+R3C1: MDA
+R3C2: 0.17
+R3C3: 0.52
+R3C4: 0.13
+R3C5: 0.40
+R3C6: 0.24
+R3C7: 0.72
+R3C8: 0.19
+R3C9: 0.56
+R3C10: 0.01
+R3C11: 0.02
+R3C12: 0.00
+R3C13: 0.01
+R4C1: NOS3
+R4C2: 0.40
+R4C3: 1.00
+R4C4: 0.44
+R4C5: 1.00
+R4C6: 0.01
+R4C7: 0.03
+R4C8: 0.01
+R4C9: 0.03
+R4C10: 0.02
+R4C11: 0.07
+R4C12: 0.02
+R4C13: 0.06
+R5C1: GPX1
+R5C2: 0.50
+R5C3: 1.00
+R5C4: 0.40
+R5C5: 1.00
+R5C6: 0.14
+R5C7: 0.41
+R5C8: 0.12
+R5C9: 0.35
+R5C10: 0.01
+R5C11: 0.04
+R5C12: 0.01
+R5C13: 0.02
+R6C1: Th17
+R6C2: 0.14
+R6C3: 0.41
+R6C4: 0.13
+R6C5: 0.38
+R6C6: 0.00
+R6C7: 0.01
+R6C8: 0.00
+R6C9: 0.01
+R6C10: 0.03
+R6C11: 0.08
+R6C12: 0.04
+R6C13: 0.11
+R7C1: CD161+eTreg
+R7C2: 0.13
+R7C3: 0.38
+R7C4: 0.06
+R7C5: 0.18
+R7C6: 0.19
+R7C7: 0.56
+R7C8: 0.21
+R7C9: 0.62
+R7C10: 0.00
+R7C11: 0.01
+R7C12: 0.00
+R7C13: 0.00
+R8C1: CD15s+CD161−eTreg
+R8C2: 0.05
+R8C3: 0.14
+R8C4: 0.03
+R8C5: 0.10
+R8C6: 0.00
+R8C7: 0.00
+R8C8: 0.00
+R8C9: 0.00
+R8C10: 0.00
+R8C11: 0.00
+R8C12: 0.00
+R8C13: 0.00
+
+BMI = body mass index, MDA = malondialdehyde, NOS3 = nitric oxide synthase, GPX1 = glutathione peroxidase 1, Th17= T helper cells 17, eTregs = effector regulatory T cells, LC = long COVID, ME/CFS = myalgic encephalomyelitis/chronic fatigue syndrome, HC = healthy controls.
+
+[Table 4; source id: ijms-27-09422-t004]
+
+(A) Age-restricted comparison of ANCOVA surviving biomarkers (Kruskal–Wallis). (B) BMI-restricted comparison of ANCOVA surviving biomarkers (Kruskal-Wallis).
+
+R1C1-C8: (A)
+R2C1: [empty cell]
+R2C2: [empty cell]
+R2C3-C5: Age restr. p
+R2C6-C8: Age restr. adj. p
+R3C1: Biomarker
+R3C2: Age group restr. p
+R3C3: LC vs. ME/CFS
+R3C4: LC vs. HC
+R3C5: ME/CFS vs. HC
+R3C6: LC vs. ME/CFS
+R3C7: LC vs. HC
+R3C8: ME/CFS vs. HC
+R4C1: MDA
+R4C2: 0.000
+R4C3: 0.000
+R4C4: 0.039
+R4C5: 0.000
+R4C6: 0.000
+R4C7: 0.161
+R4C8: 0.000
+R5C1: NOS3
+R5C2: 0.530
+R5C3: 0.949
+R5C4: 0.289
+R5C5: 0.290
+R5C6: 0.997
+R5C7: 0.456
+R5C8: 0.456
+R6C1: GPX1
+R6C2: 0.000
+R6C3: 0.000
+R6C4: 0.122
+R6C5: 0.000
+R6C6: 0.000
+R6C7: 0.366
+R6C8: 0.000
+R7C1: Th17
+R7C2: 0.021
+R7C3: 0.056
+R7C4: 0.008
+R7C5: 0.200
+R7C6: 0.169
+R7C7: 0.024
+R7C8: 0.599
+R8C1: CD161+eTreg
+R8C2: 0.003
+R8C3: 0.650
+R8C4: 0.005
+R8C5: 0.001
+R8C6: 1.000
+R8C7: 0.015
+R8C8: 0.003
+R9C1: CD15s+CD161−eTreg
+R9C2: 0.003
+R9C3: 0.005
+R9C4: 0.003
+R9C5: 0.274
+R9C6: 0.016
+R9C7: 0.008
+R9C8: 0.821
+R10C1-C8: (B)
+R11C1: [empty cell]
+R11C2: [empty cell]
+R11C3-C5: BMI restr. p
+R11C6-C8: BMI restr. adj. p
+R12C1: Biomarker
+R12C2: BMI group restr. p
+R12C3: LC vs. ME/CFS
+R12C4: LC vs. HC
+R12C5: ME/CFS vs. HC
+R12C6: LC vs. ME/CFS
+R12C7: LC vs. HC
+R12C8: ME/CFS vs. HC
+R13C1: MDA
+R13C2: 0.000
+R13C3: 0.000
+R13C4: 0.067
+R13C5: 0.000
+R13C6: 0.000
+R13C7: 0.202
+R13C8: 0.000
+R14C1: NOS3
+R14C2: 0.000
+R14C3: 0.803
+R14C4: 0.001
+R14C5: 0.000
+R14C6: 1.000
+R14C7: 0.003
+R14C8: 0.001
+R15C1: GPX1
+R15C2: 0.000
+R15C3: 0.000
+R15C4: 0.143
+R15C5: 0.000
+R15C6: 0.000
+R15C7: 0.430
+R15C8: 0.000
+R16C1: Th17
+R16C2: 0.000
+R16C3: 0.084
+R16C4: 0.000
+R16C5: 0.006
+R16C6: 0.254
+R16C7: 0.000
+R16C8: 0.017
+R17C1: CD161+eTreg
+R17C2: 0.051
+R17C3: 0.465
+R17C4: 0.090
+R17C5: 0.015
+R17C6: 0.326
+R17C7: 0.094
+R17C8: 0.031
+R18C1: CD15s+CD161−eTreg
+R18C2: 0.000
+R18C3: 0.012
+R18C4: 0.000
+R18C5: 0.012
+R18C6: 0.036
+R18C7: 0.000
+R18C8: 0.037
+
+BMI = body mass index, MDA = malondialdehyde, NOS3 = nitric oxide synthase, GPX1 = glutathione peroxidase 1, Th17 = T helper cells 17, eTregs = effector regulatory T cells, LC = long COVID, ME/CFS = myalgic encephalomyelitis/chronic fatigue syndrome, HC = healthy controls.
+
+[Table 5; source id: ijms-27-09422-t005]
+
+Nominal immune–mental health correlations before FDR correction.
+
+R1C1 [header]: Cohort
+R1C2 [header]: Immune Marker
+R1C3 [header]: Mental-Health Variable
+R1C4 [header]: Spearman rho
+R1C5 [header]: Raw p
+R1C6 [header]: FDR q
+R2C1: Whole cohort
+R2C2: MDA
+R2C3: DePol-Tot
+R2C4: 0.218
+R2C5: 0.029
+R2C6: 0.480
+R3C1: Whole cohort
+R3C2: MDA
+R3C3: PS-HAMA
+R3C4: 0.199
+R3C5: 0.032
+R3C6: 0.480
+R4C1: LC + ME/CFS
+R4C2: IgG-LPS
+R4C3: T-FF
+R4C4: −0.300
+R4C5: 0.002
+R4C6: 0.060
+R5C1: LC + ME/CFS
+R5C2: IgG-LPS
+R5C3: Pu-FF
+R5C4: −0.234
+R5C5: 0.019
+R5C6: 0.285
+R6C1: LC + ME/CFS
+R6C2: IgG-LPS
+R6C3: T-HAMA
+R6C4: −0.205
+R6C5: 0.041
+R6C6: 0.410
+
+LC = long COVID, ME/CFS = myalgic encephalomyelitis/chronic fatigue syndrome, HC = healthy controls, MDA = malondialdehyde, IgG-LPS = immunoglobulin G against lipopolysaccharide, DePol-Tot = total depolarization score, PS-HAMA = somatic Hamilton anxiety rating score, T-FF = total FibroFatigue score, Pu-FF = pure FibroFatigue score, T-HAMA = total Hamilton anxiety rating score.
+
+[Table 6; source id: ijms-27-09422-t006]
+
+Top Random Forest predictors by pairwise comparison.
+
+R1C1 [header]: Comparison
+R1C2 [header]: Rank 1
+R1C3 [header]: Rank 2
+R1C4 [header]: Rank 3
+R2C1: LC vs. HC
+R2C2: MDA
+R2C3: CD15s+CD161−eTreg
+R2C4: Th17
+R3C1: ME/CFS vs. HC
+R3C2: MDA
+R3C3: GPX1
+R3C4: CD161+eTreg
+R4C1: ME/CFS vs. LC
+R4C2: GPX1
+R4C3: MDA
+R4C4: CD15s+CD161−eTreg
+
+LC = long COVID, ME/CFS = myalgic encephalomyelitis/chronic fatigue syndrome, HC = healthy controls, MDA = malondialdehyde, GPX1 = glutathione peroxidase 1, eTregs = effector regulatory T cells, Th17 = T helper cells 17.
+
+[Table 7; source id: ijms-27-09422-t007]
+
+Logistic regression model performance summary.
+
+R1C1 [header]: Model
+R1C2 [header]: Positive Class
+R1C3 [header]: χ2
+R1C4 [header]: df
+R1C5 [header]: p-Value
+R1C6 [header]: Nagelkerke R2
+R1C7 [header]: Hosmer–Lemeshow p
+R1C8 [header]: Correct Classification
+R1C9 [header]: AUC
+R1C10 [header]: 95% CI for AUC
+R2C1: LC vs. HC
+R2C2: LC
+R2C3: 12.65
+R2C4: 2
+R2C5: 0.002
+R2C6: 0.111
+R2C7: <0.0001
+R2C8: 57.4%
+R2C9: 0.577
+R2C10: 0.492–0.659
+R3C1: ME/CFS vs. HC
+R3C2: ME/CFS
+R3C3: 123.38
+R3C4: 2
+R3C5: <0.001
+R3C6: 0.670
+R3C7: 0.061
+R3C8: 86.1%
+R3C9: 0.924
+R3C10: 0.883–0.958
+R4C1: LC vs. ME/CFS
+R4C2: ME/CFS
+R4C3: 50.82
+R4C4: 2
+R4C5: <0.001
+R4C6: 0.342
+R4C7: 0.104
+R4C8: 75.9%
+R4C9: 0.777
+R4C10: 0.702–0.849
+
+LC = long COVID, ME/CFS = myalgic encephalomyelitis/chronic fatigue syndrome, HC = healthy controls.

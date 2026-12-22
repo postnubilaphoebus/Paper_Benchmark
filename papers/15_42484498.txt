@@ -1,0 +1,729 @@
+[PACKAGING NOTE: Text rendered from the downloaded JATS XML. Table coordinates and bracketed availability notes are packaging annotations. Cell spans are retained; blank cells are not inferred. Figure graphics and external supplementary files are not included.]
+
+# Altered TRPM3‐Dependent Cytosolic and Mitochondrial Calcium Influx in Natural Killer Cells of Post‐COVID‐19 Condition Patients
+
+Authors: MagawaChandi Tabeth; Eaton‐FitchNatalie; MurakiKatsuhiko; Marshall‐GradisnikSonya
+
+Source DOI: 10.1002/eji.70240
+
+## ABSTRACT
+
+According to the World Health Organization (WHO), approximately 6% of COVID‐19 cases develop serious long‐term sequelae referred to as post‐COVID‐19 condition (PCC). Immunological disturbances such as persistent activation of immune cells and reduced cytotoxicity by natural killer (NK) cells are reported as key aspects in PCC. Recently, electrophysiological studies by our group demonstrated impairment of transient receptor potential melastatin 3 (TRPM3) ion channels in NK cells from PCC patients. The significant reduction in TRPM3 channel function and reduced functional activity by NK cells warrants further investigation. Hence, using live cell calcium (Ca2+) imaging ex vivo, we examined the downstream impact of TRPM3 ion channel dysfunction on intracellular and mitochondrial Ca2+ mobilization in NK cells from N = 8 PCC patients, age and sex matched to N = 8 PCC healthy controls (HC). Our findings provide new evidence of altered passive and TRPM3‐mediated Ca2+ influx, significantly impacting cytoplasmic and mitochondrial Ca2+ mobilization in PCC. Passive cytosolic Ca2+ influx amplitude (p < 0.0001) was significantly reduced in PCC; however, passive mitochondrial Ca2+ mobilization (p < 0.0001) was significantly increased. Importantly, cytoplasmic and mitochondrial response rates (slope, p < 0.001) to pregnenolone sulphate stimulation were significantly reduced in PCC. Consequently, TRPM3‐dependent cytosolic (p < 0.001) and mitochondrial (p < 0.0005) Ca2+ mobilization were significantly reduced in PCC compared with HC. Altered ion channel Ca2+ signalling can severely impact both the immune system and bioenergetic processes, potentially leading to broader systemic dysregulations underpinning the pathomechanism of the PCC condition, and warrants further investigations.
+
+## Abstract [source id: eji70240-abs-0001]
+
+Immunological disturbances such as persistent activation of immune cells and reduced cytotoxicity by natural killer (NK) cells are reported as key aspects in post‐COVID‐19 condition (PCC). Our findings provide new evidence of altered passive and TRPM3‐mediated Ca2+ influx, significantly impacting cytoplasmic and mitochondrial Ca2+ mobilization in PCC. [graphic not represented as text]
+
+Abbreviations
+
+ATPadenosine triphosphate
+
+BMIbody mass index
+
+Ca2+calcium
+
+CaMcalmodulin
+
+CNScentral nervous system
+
+COVID‐19coronavirus disease 2019
+
+CRACcalcium‐release‐activated channel
+
+ER/SRendoplasmic/sarcoplasmic reticulum
+
+F0minimum fluorescence
+
+FBCfull blood count
+
+FCCPcarbonyl cyanide 4‐(trifluoromethoxy)phenylhydrazone
+
+Fmaxfluorescence at maximum peak
+
+HChealthy control
+
+MCCManders’ colocalization coefficients
+
+ME/CFSmyalgic encephalomyelitis/chronic fatigue syndrome
+
+Nnumber of participants
+
+NCNEDNational Centre for Neuroimmunology and Emerging Diseases
+
+NK cellsnatural killer cells
+
+PCCpost‐COVID‐19 condition
+
+Pearson's rPearson's correlation coefficient
+
+PregSpregnenolone sulfate
+
+RFIrelative fluorescence intensity
+
+ROIregion of interest
+
+SARS‐CoV‐2severe acute respiratory syndrome coronavirus 2
+
+SDstandard deviation
+
+SERCAsarco/endoplasmic reticulum calcium‐ATPase
+
+SF‐3636‐item short‐form health survey
+
+SOCEstore operated Ca2+ entry
+
+SPSSstatistical package for the social sciences
+
+Stim1stromal interaction molecule 1
+
+T 1time at minimum fluorescence intensity
+
+T 1/2half‐time to peak Ca2+ influx
+
+T 2time at maximum fluorescence intensity
+
+TRPtransient receptor potential
+
+TRPM3transient receptor potential melastatin 3
+
+WHOWorld Health Organization
+
+## Background [source id: eji70240-sec-0010]
+
+1
+
+The repercussions of the coronavirus disease 2019 (COVID‐19) caused by the severe acute respiratory syndrome coronavirus 2 (SARS‐CoV‐2) remain a global public health concern [1, 2]. Although most people with COVID‐19 recover fully within 1 month after infection, approximately 6% of cases are reported to develop serious long‐term sequelae post‐infection [3]. Long COVID, post‐COVID‐19 condition (PCC), post‐acute sequelae of SARS‐CoV‐2 (PASC) and long‐haul COVID are interchangeably used to describe the persistent and chronic symptoms following acute infection [3, 4]. The World Health Organization (WHO) defined PCC as occurring in patients with a history of probable or confirmed SARS‐CoV‐2 infection, usually three months from the acute infection, with symptoms that last for two or more months and that an alternative diagnosis cannot explain [3]. Patients with PCC exhibit a constellation of symptoms such as chronic fatigue, shortness of breath, cognitive disturbances, sleep disturbances, dyspnoea, myalgia and post‐exertional malaise, which indicate interconnected consequences of disruptions in multiple body systems [5, 6, 7, 8, 9, 10, 11, 12, 13]. Currently, there is an absence of a universal standard laboratory‐based diagnostic tests, hence diagnosis for PCC is reliant on the fulfilment of clinical case definitions [1, 3, 14].
+
+Although the pathomechanism underlying the extended persistent symptoms exhibited in PCC is yet to be elucidated, research has demonstrated structural and functional dysregulation of neurological, immunological, cardiovascular, pulmonary and metabolic systems [5, 9, 15, 16, 17, 18, 19]. A key feature is immune dysregulation, potentially induced by numerous factors such as the presence of viral reservoirs, viral fragments, metabolic dysregulation and complex immune responses to SARS‐CoV‐2 infection [18, 20, 21]. Immunological dysregulations such as persistent activation of immune cells, such as neutrophils and monocytes, altered immune communication, exhausted T cells, altered B cell function, elevated cytokine levels and functionally impaired natural killer (NK) cells in PCC, have been reported in various studies [13, 18, 19, 22, 23, 24]. Furthermore, previous research in severely ill COVID‐19 patients has reported suppression of genes involved in cytotoxic activity in CD8 T lymphocytes and NK cells, which was associated with disease severity [25].
+
+In humans, NK cells are part of the innate immune system that form the first line of defence against viral infections by both lysing target cells and producing early immunoregulatory cytokines [26]. They are identified by the surface expression of the neural cell‐adhesion molecule CD56 (positive), the low‐affinity Fc IgG receptor III (FcγRIII, CD16) and negative expression of the CD3 T cell marker [27, 28]. Functionally, the CD3−CD56dimCD16bright subset has cytotoxic properties, and the CD3−CD56brightCD16dim subset has immunoregulatory roles [26, 29]. Persistent NK cell functional disturbances associated with disease severity were reported in patients with COVID‐19 [30]. The regulation of NK cell function is reliant on a synergistic network of receptors, proteins, cytolytic granules and the dynamic mitochondrial function, which all together influence their target killing potential through precise regulation of intracellular Ca2+ ions, that modulates their effector efficacy [27, 29, 31, 32]. In activated NK cells, Ca2+ drives signalling, making the ion essential for lytic granule polarisation, immune synapse formation and exocytosis of cytolytic proteins [33].
+
+Ca2+ ions serve as highly crucial cellular signalling messengers for various biological processes such as cell growth, metabolism, gene transcription, muscle contraction and cell death [34]. Importantly, maintaining Ca2+ homeostasis is crucial. Ca2+ permeable ion channels such as transient receptor potential (TRP) channels and calcium‐release‐activated calcium (CRAC) channels, together with a dynamic network of organelles such as the endoplasmic/sarcoplasmic reticulum (ER/SR) and the mitochondria, synergistically function to precisely mediate cytoplasmic Ca2+ entry and intracellular signalling processes [34, 35, 36]. The mitochondria play a key role as adenosine triphosphate (ATP) producers; in addition, they are also involved in various interconnected processes, including cell growth, information transmission, immune responses, Ca2+ storage and regulation [37, 38]. Intracellular Ca2+ entry is facilitated by various mechanisms including in response to receptor stimulation, depletion of Ca2+ stores, changes in membrane potential electrical signalling and binding of specific ligands; however, the depletion of intracellular Ca2+ stores induces the store operated Ca2+ entry (SOCE), a major Ca2+ signalling pathway that leads to activation and regulation of various Ca2+ sensitive ion channels in immune cells [39, 40]. During SOCE activation, the mitochondrial network regulates Ca2+ mobilization by actively taking up Ca2+, thereby indirectly inhibiting inactivation of Ca2+ permeable ion channels [41]. The process prolongs cytosolic Ca2+ influx, which is required for immune cell activation [32, 39, 41].
+
+Importantly, since NK cells require Ca2+ to exert their target effector cytotoxicity [42, 43, 44], in mylagic encephalomyelitis or chronic fatigue syndrome (ME/CFS), reduced NK cell cytotoxicity was linked to decreased Ca2+ influx via the transient receptor potential melastatin 3 (TRPM3) ion channel in previous studies [45, 46, 47]. ME/CFS is a complex multisystemic illness, and research over the past few years has reported a considerable overlap in clinical manifestations and pathomechanisms with PCC [48, 49, 50]. In addition, it is hypothesised that SARS‐CoV‐2 is a potential infectious trigger for ME/CFS [51, 52, 53], and more recently, electrophysiology investigations reported impairment of the TRPM3 ion channel in NK cells from patients with ME/CFS and PCC; however, further research is required [54].
+
+TRPM3 belongs to a family of transient receptor potential (TRP) ion channels, a large and diverse family of nonselective cation channels that respond to a wide range of chemical and physical stimuli [55]. TRPM3 is a Ca2+ permeable polymodal ion channel that is expressed in a wide variety of tissues and cells, but is highly expressed in the brain, spinal cord, eye, pituitary gland, kidney, adipose tissue and pancreatic beta cells [56, 57, 58]. TRP channels are involved in numerous critical physiological processes, including temperature sensing, taste, vision, nociception, epithelial ion transport, and mineral homeostasis [56, 57, 58]. Therefore, due to their biological roles and wide expression in the body, dysregulation of expression or activity of TRP channels has been linked to some disease onset, such as neuropathic pain, neurodegenerative diseases, and cancer, collectively referred to as TRP‐related channelopathies [59, 60, 61]. TRPM3 ion channel impairment has also been linked to various illnesses such as intellectual disability, epilepsy, musculoskeletal anomalies, altered pain perception, glaucoma and ME/CFS [62, 63, 64].
+
+The TRPM3 ion channel can be activated by both thermal and chemical stimuli, such as the endogenous neurosteroid pregnenolone sulfate (PregS), and reversibly inhibited by ononetin [65, 66]. Furthermore, the TRPM3 ion channel was indicated to form plasmalemmal Ca2+ channels with Orai1 and stromal interaction molecule 1 (Stim1) in white matter (WM) glia, contributing to increased Ca2+ influx in the central nervous system (CNS) cells [67, 68]. The TRPM3 ion channel senses the changes in Ca2+ concentration via calmodulin (CaM), a Ca2+ binding protein located on the N‐terminus of the channel, leading to either up‐ or downregulation of the channel's activity [69, 70]. Activation of the TRPM3 ion channel leads to a Ca2+ increase, engaging downstream transcriptional regulators such as nuclear factor of activated T cells (NFAT), nuclear factor kappa‐light‐chain‐enhancer of activated B cells (NF‐κB) and c‐Jun N‐terminal kinase (JNK) [71]. This coupling of membrane‐proximal ion flux to transcriptional activity underpins the role of TRPM3 in regulating Ca2+‐dependent immune gene expression and downstream immune responses [57, 71, 72].
+
+Given previous research reporting significant dysfunction of TRPM3 and calcium influx in NK cells of PCC patients compared with HCs, the aim of this current investigation was to determine TRPM3 ion channel function on Ca2+ influx into the cytoplasm and mitochondria in NK cells using fluorescence live cell imaging from PCC patients compared with HCs.
+
+## Materials and Methods [source id: eji70240-sec-0020]
+
+2
+
+### Study Participants [source id: eji70240-sec-0030]
+
+2.1
+
+This research was conducted in accordance with Griffith University's Human Research Ethics guidelines, the National Statement on Ethical Conduct in Human Research (2007, updated 2018), the Australian Code for the Responsible Conduct of Research (2018) and in accordance with the Declaration of Helsinki. The human research ethics application was approved by the Griffith University Human Research Ethics Committee (GU HREC 2022/666), and all participants provided informed and written consent before blood collection. PCC patients and HC were recruited by clinical referral or the National Centre for Neuroimmunology and Emerging Diseases (NCNED) patient database. Between May 2024 and May 2025, eight PCC patients and eight age and sex matched HC volunteered for this study. Patients with PCC were required to have received a clinical diagnosis and meet the clinical case definition by Delphi consensus published by the WHO [3], while HC participants were in good health without incidence of fatigue or evidence of illness. Participants were excluded from this study if pregnant, breastfeeding, reported previous alcohol abuse, obese (body mass index (BMI) ≥ 30), aged under 18 years or over 65 years, or suffered from chronic illness such as autoimmune diseases, cardiovascular disease, diabetes, metabolic syndrome, thyroid disease, malignancies, insomnia, chronic fatigue, or primary psychological disorders. Participants were excluded if they were routinely taking any pharmacological agents that directly or indirectly influence TRPM3 or Ca2+ signalling. Participants were provided with the option to cease any conflicting medications for a minimum of 14 days before blood donation after approval from their physician.
+
+All participants completed an online questionnaire providing sociodemographic background, medical history, medications taken, and quality of life (QoL) assessed using the 36‐item short form health survey (SF‐36) and the WHO Disability Assessment Schedule (DAS). The SF‐36 was scored across eight domains, including physical functioning, role limitations due to physical health problems, bodily pain, general health perceptions, energy/vitality, social functioning, role limitations due to personal or emotional problems, and emotional wellbeing/general mental health. Domains were scored on a scale of 0% to 100%, whereby 0 indicated very severe, and 100 indicated no symptom [73]. The WHO DAS assessed functional capacity across six domains of life: cognition, mobility, self‐care, getting along, work and school participation, general life activities, and participation in society. Each of the 36 items of the WHO DAS 2.0 was scored on a five‐point scale: none, mild, moderate, severe, and extreme or cannot do. The subscale scores were generated by first converting each item score into the corresponding, predefined weighted values as outlined in the WHO DAS 2.0 manual (available online at: https://apps.who.int/iris/handle/10665/43974.) [74]. Low percentage scores were associated with no disability, while a high degree of difficulty or greater disability was represented by higher percentages (0 = no symptom, 100 = very severe) [75]. Participants with PCC reported on the presence, frequency, and severity of symptoms. Symptoms were categorised in 10 diverse groups, including cognitive difficulties, pain, sleep disturbances, cardiovascular, gastrointestinal, respiratory, urinary, immunological, and thermoregulatory intolerances, and sensory disturbances.
+
+### Natural Killer Cells Isolation [source id: eji70240-sec-0040]
+
+2.2
+
+84 mL of whole blood was collected in ethylenediaminetetraacetic acid ([EDTA], Becton Dickinson, BD Biosciences, San Diego, CA, USA) tubes from the antecubital vein of each participant via venepuncture. All blood collections were performed between 6:30 am and 10:00 am at convenient locations for participants, including the Gold Coast campus of Griffith University, Robina Hospital, patient homes, or private laboratories in South East Queensland and North‐East New South Wales. Full blood count was performed within 4 h of collection for each participant, analysing red blood cell count, white blood cell count, and granulocyte cell count at Gold Coast University Hospital or private laboratories in Australia that are NATA certified.
+
+All samples were de‐identified using a unique alphanumeric code before arriving at the NCNED laboratories. PBMCs were isolated from 80 mL of whole blood samples by density gradient centrifugation (Ficoll Paque Plus (Cytiva), GE Healthcare, Uppsala, Sweden), as previously described [76, 77]. Cell counts and cell viability were determined using trypan blue stain (Invitrogen, Carlsbad, CA, USA) and an automatic cell counter (TC20 Automated cell counter, Bio‐Rad Laboratories, Hercules, CA, USA).
+
+NK cells were isolated from PBMCs by immunomagnetic selection using the EasySep human NK cell enrichment kit (Stem Cell Technologies, Vancouver, BC, Canada). The purity of isolated NK cells was determined by CD3−CD56+ phenotypic surface expression using flow cytometry. NK cells were incubated for 20 min at room temperature in the presence of CD3 PE‐Cy7 (5 µL/test) and CD56 APC (20 µL/test) monoclonal antibodies (BD, Biosciences). Cells were acquired at 10,000 events using the BD X20 flow cytometer (BD Biosciences). Acceptable NK cell purity was ≥75% (Figure S1).
+
+### Cell Staining [source id: eji70240-sec-0050]
+
+2.3
+
+Cells were initially prepared and washed in 0 mM Ca2+ EDTA‐free buffer, unless otherwise stated. The 0 mM Ca2+ buffer was prepared in milliQ water and contained Sodium chloride (NaCl) 140 mM, Potassium chloride (KCl) 5.4 mM, Magnesium chloride (MgCl) 2 1.0 mM, and HEPES 10 mM. The pH was adjusted to 7.40 ± 0.05 using NaOH, and the osmolality was adjusted to 300 ± 10 mOsm/L using D‐glucose.
+
+NK cells were adhered to 24‐well glass bottom plates (Celvis, P24‐1.5H‐N) using Corning Cell‐Tak cell and tissue adhesive (Bio‐Strategy, Campbellfield, Vic, Australia) as previously described [78]. For specific mitochondrial identification and Ca2+ indication, NK cells were stained with 1 µM Mito Tracker Green FM for 30 min at 37°C, washed, then stained with 1 µM Hoechst 33342 and 1 µM Rhod‐2 AM in the presence of 0.02 % Pluronic F127 (Thermofisher, Waltham, MA, USA) for 15 min at room temperature (RT). To promote sequestration of Rhod‐2 AM into the mitochondria, Rhod‐2 AM was first reduced to a colourless nonfluorescent dihydrorhod‐2 AM by adding a small solid excess of sodium borohydride (NaBH4). For cytosolic calcium determination, NK cells were stained with 1 µM Fluo‐8‐acetoxymethyl ester (AM) (Abcam, Cambridge, UK) in the presence of 0.02% Pluronic F127 for 30 min at 37°C. After a wash cycle, cells were pre‐depleted with 1 µM Thapsigargin (Sigma‐Aldrich) for 15 min at RT, then left for a further 15 min, allowing de‐esterification of Fuo‐8‐AM and Rhod 2‐AM, ready for imaging.
+
+### Live‐Cell Imaging [source id: eji70240-sec-0060]
+
+2.4
+
+To investigate TRPM3‐dependent intracellular Ca2+ mobilization, pharmacomodulations were administered via a continuous gravity perfusion system in 1.8 mM Ca2+ buffer. The 1.8 mM Ca2+ buffer was prepared in milliQ water and contained NaCl 140 mM, KCl 5.4 mM, Calcium chloride (CaCl2) 1.8 mM, MgCl2 1.0 mM, and HEPES 10 mM. The pH was adjusted to 7.40 ± 0.05 using NaOH, and the osmolality was adjusted to 300 ± 10 mOsm/L using d‐glucose. Stained NK cells adhered to 24‐well glass‐bottom plates were imaged using the Evident IXplore IX83 SpinSR Super Resolution microscope system (60× objective, oil immersion, spinning disk confocal configuration) with a Hamamatsu ORCA‐Fusion camera and Olympus Cellsens Dimension 4.2 acquisition software (Evident Corporation, Tokyo, Japan). Fluo‐8 fluorescence was acquired at excitation/emission (Ex/Em) 489/508 nm, Mito Tracker Green FM fluorescence at Ex/Em: 490/516 nm, Rhod‐2 fluorescence at 552/581 nm and Hoechst 33342 at Ex/Em: 341/542 nm wavelengths. Time‐lapse images were acquired at 15 s intervals. All experiments were performed at RT (20–25°C). For TRPM3 stimulation, three wells were recorded per participant (Fluo‐8 alone well, Fluo‐8 combined with Rhod‐2 well, Mitotracker Green + Rhod‐2 + Hoechst 33342), the baseline was recorded in 0 mM Ca2+ for 60 s, sequentially followed by addition (for 3 min each) of 1.8 mM Ca2+, then activation with 50 µM PregS (in vitro technology), ending the experiment by addition of 1 µM Carbonyl cyanide 4‐(trifluoromethoxy)phenylhydrazone (FCCP) to monitor and indicate mitochondrial uncoupling. The perfusion line was adequately washed with 0 mM Ca2+ solution between subsequent recordings. To confirm Ca2+ influx via TRPM3 ion channel mediation, Ononetin was used for TRPM3 inhibition, and the baseline was recorded in 0 mM Ca2+ for 60 s, sequentially followed by addition (all for 3 min each) of 1.8 mM Ca2+, inhibition by Ononetin alone, combined modulation using PregS and Ononetin, TRPM3 activation using PregS alone and ending the experiment with mitochondrial uncoupling using 1 µM FCCP (Figure S3).
+
+### Image Analysis [source id: eji70240-sec-0070]
+
+2.5
+
+Time‐lapse image data were extracted using Olympus cellSens Dimension Desktop 4.3 software by selecting regions of interest (ROIs) per well. The background was subtracted by drawing an ROI on an area without visible cells. Cells were selected based on good morphology (cells with intact membranes) and their presence throughout the duration of the recording. ROIs around Mito Tracker Green FM perimeter and Rhod‐2 colocalization were used to identify the mitochondrial network. For additional insights, colocalization of the two stains was measured using the ImageJ [JACop (Just Another Colocalization Plugin) software [79], using Pearson's correlation coefficient (Pearson's r) and Manders’ Colocalization Coefficients (MCC). Pearson's correlation coefficient was calculated on a pixel‐by‐pixel basis to assess the linear correlation between fluorescence intensity distributions in the two channels, yielding values ranging from −1 to +1, where higher positive values indicate stronger covariance of signal intensities. Manders’ coefficients (M1 and M2) were computed following intensity thresholding to determine the proportion of one fluorophore's signal overlapping with the other, independent of signal proportionality, thereby providing a measure of spatial co‐occurrence. M1 = red, fraction of Rhod‐2 overlapping green (Mitotracker Green); M2 = fraction of Mitotracker Green overlapping red (Rhod‐2). Fluorescence intensity raw data output was presented in excel spreadsheet format, then copied and analysed using programmable spreadsheets as illustrated in Figure 1 [baseline fluorescence: recorded from 0–60 s in 0 mM Ca2+ solution; F0: minimum fluorescence; Fmax: fluorescence at maximum peak; T 1: time at minimum fluorescence intensity; T2: time at maximum fluorescence intensity; relative fluorescence = F max/F 0; slope = [(F max− F 0)/(T 2−T 1)]; half‐time (T 1/2) of Ca2+ influx = T 1/2max].
+
+### Biological and Chemical Reagents [source id: eji70240-sec-0080]
+
+2.6
+
+EDTA Tubes (product code: 367839) for blood collection were purchased from BD Biosciences. Ficoll paque plus (product code: GEHE17‐1440‐03), used for PMBCs isolation and Cell‐Tak cell adhesion (product code: BDAA354240, Bio‐Strategy), was purchased from Bio‐Strategy, Australia. EasySep human NK cell enrichment kits (product code: 19055) and EasySep buffer (product code: 20144) were purchased from Stem Cell Technologies. The following reagents were purchased from Thermo Fisher Scientific: RPMI 1640 (product code: 11835030), HEPES, Mito Tracker TM Green FM (M7514), Rhod 2 AM (R1245MP), Hoechst 33342 (H3570) and Pluronic F‐127 (P3000MP). A 24‐well glass‐bottom plate with high‐performance #1.5 cover glass (product code: P24‐1.5H‐N) was purchased from Cellvis, USA. NaHCO3 (product: S5761‐500g), NaCl (product code: 793566‐500G), KCl (product code: 793590‐500G), CaCl2 (product code: C5670‐100G), MgCl2 (product code: 63069–100ML), NaBH4 (product code: 452882‐100g), FCCP (product code: C2920), Thapsigargin (product code: T9033‐1MG), DMSO (product code: D2650‐5×10 mL) were purchased from Sigma‐Aldrich. PregS (product code: RDS537650) and Ononetin (product code: RDS514350) were purchased from In Vitro Technologies. Stock solutions for PregS, Ononetin, Thapsigargin, Fluo‐8 AM, Mitotracker Green, and Rhod‐2 AM were prepared in dimethylsulfoxide (DMSO) (product code: D2650, Sigma‐Aldrich).
+
+### Statistical Analysis [source id: eji70240-sec-0090]
+
+2.7
+
+Participant demographics data were analysed using Statistical Package for the Social Sciences (SPSS) v26 (IBM Corp, Version 29, Armonk, NY, USA). Flow cytometry data were exported from the BD X20 flow cytometer and analysed for purity using GraphPad Prism, version 9 (GraphPad software Inc., CA, USA). Extracted time‐lapse fluorescence intensity imaging data were analysed using a programmable Excel sheet, Origin software version 2024b (OriginLab Corporation, Massachusetts, USA) for quality analysis check, and GraphPad Prism for statistical analyses. The robust regression and outlier removal (ROUT) method was used to identify and remove outliers from the analysis. For statistical comparison, the normality of distribution of parameters was assessed using the Shapiro–Wilk test. The Mann–Whitney U test was performed on nested nonparametric data. The data are presented as median (Mdn) values and mean ± standard deviation (SD) for descriptive statistics. Significance was set at p < 0.05.
+
+## Results [source id: eji70240-sec-0100]
+
+3
+
+### Participants Demographics [source id: eji70240-sec-0110]
+
+3.1
+
+Sixteen participants were included in this study: N = 8 HC and N = 8 PCC patients who met the WHO clinical case definition [3] and did not report other fatigue‐related illnesses that explained their symptoms. Demographic data are presented in Table 1. For PCC patients, the average age and SD were 42.50 ± 15.57 years and 45.00 ± 14.83 years for HC. Three HC and three PCC were female participants. Five HC and five PCC were male participants. There was no significant difference in gender, age, and BMI among groups.
+
+[TABLE 1; source id: eji70240-tbl-0001]
+
+Variations in QoL and disability scores between HC and PCC patients, based on WHO DAS and SF‐36 surveys.
+
+R1C1-C2 [header]: [empty cell]
+R1C3 [header]: HC
+R1C4 [header]: PCC
+R1C5 [header]: p‐value
+R2C1-C2: Age (years)
+R2C3: 45.00 ± 14.83
+R2C4: 42.50 ± 15.57
+R2C5: 0.951
+R3C1 [spans through row 4]: Gender
+R3C2: Male
+R3C3: 5 (62.5)
+R3C4: 5 (62.5)
+R3C5: [empty cell]
+R4C2: Female
+R4C3: 3 (37.5)
+R4C4: 3 (37.5)
+R4C5: [empty cell]
+R5C1-C2: BMI (kg/m2)
+R5C3: 25.12 ± 5.29
+R5C4: 24.38 ± 3.73
+R5C5: 0.957
+R6C1-C2: SF‐36 (%)
+R6C3: [empty cell]
+R6C4: [empty cell]
+R6C5: [empty cell]
+R7C1-C2: Physical functioning
+R7C3: 98.57 ± 2.44
+R7C4: 49.36 ± 26.25
+R7C5: 0.001
+R8C1-C2: Physical role
+R8C3: 100.00 ± 0.00
+R8C4: 16.41 ± 25.65
+R8C5: 0.001
+R9C1-C2: Pain
+R9C3: 94.29 ± 5.35
+R9C4: 44.38 ± 33.29
+R9C5: 0.001
+R10C1-C2: General health
+R10C3: 73.81 ± 20.37
+R10C4: 34.38 ± 17.92
+R10C5: 0.001
+R11C1-C2: Social functioning
+R11C3: 92.86 ± 18.90
+R11C4: 25.00 ± 21.13
+R11C5: 0.001
+R12C1-C2: Emotional role
+R12C3: 100.00 ± 0.00
+R12C4: 67.71 ± 37.12
+R12C5: 0.008
+R13C1-C2: Emotional wellbeing
+R13C3: 80.71 ± 9.32
+R13C4: 53.75 ± 27.22
+R13C5: 0.004
+R14C1-C2: Vitality
+R14C3: 70.54 ± 8.63
+R14C4: 21.09 ± 19.75
+R14C5: 0.001
+R15C1-C2: WHODAS (%)
+R15C3: [empty cell]
+R15C4: [empty cell]
+R15C5: [empty cell]
+R16C1-C2: Communication and understanding
+R16C3: 6.77 ± 9.94
+R16C4: 34.90 ± 31.34
+R16C5: 0.022
+R17C1-C2: Mobility
+R17C3: 3.13 ± 8.84
+R17C4: 36.88 ± 27.25
+R17C5: 0.004
+R18C1-C2: Self‐care
+R18C3: 0.78 ± 2.21
+R18C4: 20.31 ± 26.46
+R18C5: 0.035
+R19C1-C2: Interpersonal relationships
+R19C3: 7.03 ± 7.04
+R19C4: 35.94 ± 34.19
+R19C5: 0.023
+R20C1-C2: Life activities
+R20C3: 3.13 ± 8.84
+R20C4: 51.56 ± 33.53
+R20C5: 0.001
+R21C1-C2: Work/school participation
+R21C3: 10.94 ± 12.83
+R21C4: 37.50 ± 40.78
+R21C5: 0.132
+R22C1-C2: Participation in society
+R22C3: 5.04 ± 6.58
+R22C4: 35.98 ± 28.68
+R22C5: 0.008
+
+Note: High SF‐36 scores reflected good QoL, and low scores suggested poor QoL (0 = severe symptoms and 100 = no symptoms). Low WHO DAS scores were associated with no functional limitations, and high scores reflected severe functional impairments (0 = no symptom, 100 = very severe). Data is presented as mean ± SD or N (%). Values of p < 0.05 are bolded.
+
+Abbreviations: BMI, body mass index; HC, healthy controls; PCC, post‐COVID‐19 condition; SF‐36, 36‐item short‐form health survey; WHODAS, World Health Organization disability assessment schedule.
+
+John Wiley & Sons, Ltd.
+
+WHO DAS and SF‐36 surveys were used to assess the QoL and disability for all participants. Data are shown in Table 1. There was a significant difference identified between HC and PCC patients in all domains of SF‐36, including physical functioning, physical role, social functioning and vitality (p = 0.001), general health (p = 0.001), pain (p = 0.001), emotional wellbeing (p = 0.004) and emotional role (p = 0.008). WHO DAS scores were significantly different between the two groups in all domains except work/school participation (p = 0.132). Communication and understanding (p = 0.022), mobility (p = 0.004), life activities (p = 0.001), self‐care (p = 0.035), interpersonal relationships (p = 0.023) and participation in society (p = 0.008).
+
+#### Participant Demographics Quality of Life and Disability Scores (SF‐36 and WHODAS) [source id: eji70240-sec-0120]
+
+3.1.1
+
+#### Symptoms and Onset Details From Post‐COVID‐19 Group [source id: eji70240-sec-0130]
+
+3.1.2
+
+The average age and SD of illness onset for PCC patients were 40.13 ± 15.45 years, with 2.68 ± 0.51 years as the average and SD for disease duration. All 8 (100.0%) PCC patients reported experiencing fatigue and sleep disturbances, while 7 (87.5%) reported experiencing cognitive difficulties and pain. Sensory, immune, gastrointestinal, and cardiovascular disturbances were declared by 6 (75.0%), respiratory problems were reported by 4 (50.0%) and thermostatic intolerance by 5 (62.5%) of PCC patients. Only 1(12.5%) PCC patient reported experiencing urinary disturbances. All symptoms and frequency data are detailed in Table 2.
+
+[TABLE 2; source id: eji70240-tbl-0002]
+
+The symptoms and onset details from the PCC group.
+
+R1C1 [header]: [empty cell]
+R1C2 [header]: [empty cell]
+R1C3 [header]: PCC
+R2C1: Age of onset (years [mean ± SD])
+R2C2: [empty cell]
+R2C3: 40.13 ± 15.45
+R3C1: Disease duration (years [mean ±SD])
+R3C2: [empty cell]
+R3C3: 2.68 ± 0.51
+R4C1: Fatigue
+R4C2: Yes No
+R4C3: 8 (100.0%) 0 (0.0%)
+R5C1: Cognitive difficulties
+R5C2: Yes No
+R5C3: 7 (87.5%) 1 (12.5%)
+R6C1: Pain
+R6C2: Yes No
+R6C3: 7 (87.5%) 1 (12.5%)
+R7C1: Sleep disturbances
+R7C2: Yes No
+R7C3: 8 (100.00%) 0 (0.0%)
+R8C1: Sensory disturbances
+R8C2: Yes No
+R8C3: 6 (75.0%) 2 (25.0%)
+R9C1: Immune disturbances
+R9C2: Yes No
+R9C3: 6 (75.0%) 2 (25.0%)
+R10C1: Gastrointestinal disturbances
+R10C2: Yes No
+R10C3: 6 (75.0%) 2 (25.0%)
+R11C1: Cardiovascular disturbances
+R11C2: Yes No
+R11C3: 6 (75.0%) 2 (25.0%)
+R12C1: Respiratory
+R12C2: Yes No
+R12C3: 4 (50.0%) 4 (50.0%)
+R13C1: Thermostatic intolerance
+R13C2: Yes No
+R13C3: 5 (62.5%) 3 (37.5%)
+R14C1: Urinary disturbances
+R14C2: Yes No
+R14C3: 1 (12.5%) 7 (87.5%)
+
+Note: Data presented as mean ± SD or N (%).
+
+Abbreviations: N, number of participants; PCC, post‐COVID‐19 condition; SD, standard deviation.
+
+John Wiley & Sons, Ltd.
+
+#### Full Blood Count Parameters [source id: eji70240-sec-0140]
+
+3.1.3
+
+A full blood count was performed for all participants. The results were within the normal range for all cases, as defined by pathology service providers that were a NATA‐accredited laboratory. However, PCC patients had significantly elevated haematocrit (p = 0.027) and haemoglobin (p = 0.031) levels. We concluded this could have been due to dehydration in some of the participants. Full blood count results are shown in Table 3.
+
+[TABLE 3; source id: eji70240-tbl-0003]
+
+Full blood count parameters.
+
+R1C1 [header]: [empty cell]
+R1C2 [header]: [empty cell]
+R1C3 [header]: HC
+R1C4 [header]: PCC
+R1C5 [header]: p‐value
+R2C1: Full blood count
+R2C2: White Cell Count (4.0–11.0 × 109/L)
+R2C3: 5.69 ± 1.15
+R2C4: 5.81 ± 1.26
+R2C5: 0.844
+R3C1: [empty cell]
+R3C2: Lymphocytes (1.0–4.0 × 109/L)
+R3C3: 1.75 ± 0.52
+R3C4: 1.67 ± 0.34
+R3C5: 0.754
+R4C1: [empty cell]
+R4C2: Neutrophils (2.0–8.0 × 109/L)
+R4C3: 3.15 ± 0.54
+R4C4: 3.42 ± 1.04
+R4C5: 0.527
+R5C1: [empty cell]
+R5C2: Monocytes (0.1–1.0 × 109/L)
+R5C3: 0.51 ± 0.21
+R5C4: 0.45 ± 0.15
+R5C5: 0.556
+R6C1: [empty cell]
+R6C2: Eosinophils (< 0.6 × 109/L)
+R6C3: 0.24 ± 0.17
+R6C4: 0.23 ± 0.08
+R6C5: 0.954
+R7C1: [empty cell]
+R7C2: Basophils (< 0.2 × 109/L)
+R7C3: 0.05 ± 0.02
+R7C4: 0.03 ± 0.02
+R7C5: 0.319
+R8C1: [empty cell]
+R8C2: Platelets (140–400 × 109/L)
+R8C3: 244.00 ± 29.77
+R8C4: 253.38 ± 56.51
+R8C5: 0.674
+R9C1: [empty cell]
+R9C2: Red Cell Count (3.8–5.2 × 1012/L)
+R9C3: 4.79 ± 0.44
+R9C4: 5.14 ± 0.44
+R9C5: 0.086
+R10C1: [empty cell]
+R10C2: Haematocrit (0.33–0.47)
+R10C3: 0.42 ± 0.03
+R10C4: 0.45 ± 0.03
+R10C5: 0.027
+R11C1: [empty cell]
+R11C2: Haemoglobin (115–160 g/L)
+R11C3: 140.13 ± 12.52
+R11C4: 150.00 ± 10.47
+R11C5: 0.031
+
+Note: Data are presented as mean ± SD. Reference ranges for full blood count parameters have been included in the table.
+
+Abbreviations: FBC, full blood count; HC, healthy controls; N, number of participants; PCC, post‐COVID‐19 condition.
+
+John Wiley & Sons, Ltd.
+
+### Changes in Cytosolic Calcium Influx in Response to PregS Stimulation in NK Cells in Post‐COVID‐19 Condition Patients [source id: eji70240-sec-0150]
+
+3.2
+
+Fluorescence live cell imaging measured the relative amount of Ca2+ influx and rate of response using Fluo‐8 AM Ca2+ indicator, as illustrated in Figure 1. Results are presented in Figure 2. Cytosolic Ca2+ influx data are presented as the relative change in fluorescence intensity (Fmax/F0) of Fluo‐8 AM, as shown in Figure 2a. The average Ca2+ influx amplitude into the cytosol was significantly reduced in NK cells from PCC patients (Mdn = 5.26, 3.31–8.16) compared with HC (Mdn = 8.62 (7.11–17.0) (Figure 2b, p < 0.0001) after depletion of Ca2+ stores using 1 µM thapsigargin, followed by addition of 1.8 mM Ca2+ buffer. Although there was no significant difference in the rate of response (slope, p = 0.2209, Figure 2d) to 1.8 mM Ca2+ buffer, the time to half‐maximal (T 1/2) response was significantly longer in PCC patients compared with HC (Figure 2e, p = 0.0016). Stimulation of the TRPM3 ion channel with 50 µM PregS successfully induced a significantly higher rate of response (Figure 2d, slope, p < 0.0001) in HC compared with PCC patients. In contrast, following PregS stimulation, the slope (Figure 2d) and cytosolic Ca2+ influx amplitude (Figure 2c, p < 0.0001) were significantly reduced in PCC (Mdn = 1.06, 1.00–1.19) compared with HC (Mdn = 1.11, 1.01–1.39), indicating altered channel function. The T 1/2 response to PregS stimulation was comparable between groups (Figure 2e, p = 0.1017). Representative time‐lapse fluorescence intensity responses of NK cells in HC are shown in Figure 2f,g, respectively.
+
+[FIGURE 1; source id: eji70240-fig-0001]
+
+Illustration of analysis of cytosolic and mitochondrial Ca2+ influx in NK cells. Measurements were performed during different conditions. Baseline fluorescence was first measured at resting conditions for 60 s, followed by measurement of passive Ca2+ influx for 3 min, TRPM3‐dependent Ca2+ influx for 3 min, and Ca2+ release from the mitochondria following FCCP treatment for another 3 min. The dotted lines indicate F0s and corresponding T 1s for each stimulation phase (black, baseline; magenta, F 1/2max; blue, 1.8 mM Ca2+response; orange, PregS response; and green, FCCP response. Fluorescence intensity raw data output was presented in Excel spreadsheet format, then copied and analysed using programmable spreadsheets as illustrated in Figure 1. Relative fluorescence = F max/F 0; slope = [(F max− F 0)/(T 2−T 1)]; half‐time (T 1/2) of Ca2+ influx = T 1/2max]. AU, arbitrary units; Ca2+, calcium; F 0, minimum fluorescence: T 0: time at baseline; F max: fluorescence at maximum peak; T 1: Time at minimum fluorescence intensity; T 2: Time at maximum fluorescence intensity; F max, maximum fluorescence; F 0, minimum fluorescence; PregS, pregnenolone sulfate; FCCP, carbonyl cyanide 4‐(trifluoromethoxy) phenylhydrazone; RFI, relative fluorescence intensity; Slp, slope.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[FIGURE 2; source id: eji70240-fig-0002]
+
+Cytosolic Ca2+ influx response in freshly isolated NK cells. (a) Examples of NK cells from a PCC patient stained with Fluo‐8 AM intracellular calcium indicator imaged at 60×, at the start of the experiment and after stimulation with PregS and FCCP, respectively. Group comparisons for pooled data (b–e) were performed with unadjusted two‐sided Mann–Whitney U tests on nested data. The violin plots show median (central line) and quartile levels for pooled data. *Represents significant differences after group comparison. (b) Comparison of pooled cytosolic Ca2+ influx in PCC (N = 8, n = 552 NK cells) and HC (N = 8, n = 540 NK cells) following addition of 1.8 mM Ca2+ to NK cells. Fluorescence intensity is shown as the ratio of measured intensity (Fmax) and the minimum fluorescence value (F0). (c) Response to 50 µM PregS stimulation in HC (N = 8, n = 415 NK cells) and PPC (N = 8, n = 393 NK cells), (d) the rate (slope) of response to 1.8 mM Ca2+ and PregS. (e) T 1/2 response for 1.8 mM Ca2+ and PregS. (f) Example of Fluo‐8 AM time lapse fluorescence intensity curves for NK cells from an HC, (g) time lapse fluorescence intensity curves for ROI 1 and ROI 2 shown in (a) from a PCC patient. The dotted lines indicate F 0s and corresponding T 1s for each stimulation condition (f: Light blue, baseline; black and orange, PregS responses; blue and magenta, FCCP responses; g: green, baseline; light blue and green, PregS response and black and orange, FCCP responses). Ca2+, calcium; HC, healthy control; PCC, post‐COVID‐19 condition; ROI, region of interest; FCCP, carbonyl cyanide 4‐(trifluoromethoxy) phenylhydrazone; F max, maximum fluorescence; F 0, minimum fluorescence; PregS, pregnenolone sulfate. Imaging analysis was performed using cellSens Dimension Desktop by drawing perimeters around ROIs, then edited using Adobe Illustrator. Time‐lapse fluorescence Graphs were constructed using Origin software.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+### Changes in Calcium Mobilization in the Mitochondria in Response to PregS Stimulation in NK Cells in Post‐COVID‐19 Patients [source id: eji70240-sec-0160]
+
+3.3
+
+The downstream effect of TRPM3 ion channel impairment on Ca2+ influx into the mitochondria was examined using mitochondrial Ca2+ indicator Rhod‐2. Results are illustrated in Figure 3. Mitochondrial Ca2+ influx data are expressed as the relative change in fluorescence intensity (Fmax/F0) of Rhod‐2 as presented in Figure 3a. Following depletion of internal Ca2+ stores, addition of 1.8 mM Ca2+ buffer resulted in a significantly faster rate of response (Figure 3b, slope, p < 0.0001) and higher mitochondrial Ca2+ influx amplitude (Figure 3c, p < 0.0001 in PCC (Mdn = 2.30, 1.76–2.83) compared with HC (Mdn = 1.77, 1.42–2.49). However, the T 1/2 response (Figure 3e, p = 0.2845) was comparable. Meanwhile, although the slope for PregS response was significantly higher (Figure 3b, slope, p = 0.0001) in PCC, the TRPM3‐dependent Ca2+ influx amplitude (Figure 3d, p = 0.0036) into the mitochondria was significantly reduced in PCC (Mdn = 1.21, 1.07–140) compared with HC (Mdn = 1.24, 1.11–1.50). The T 1/2 response (Figure 3e, p = 0.0042) to PregS stimulation was significantly shorter in PCC patients, indicating altered channel function. Figure 2f,g shows representative time‐lapse fluorescence intensity responses of NK cells from an HC and a PCC, respectively. As a monitor to indicate mitochondrial uncoupling signals, the mitochondrial Ca2+ influx response in both groups was significantly attenuated when NK cells were treated with the mitochondrial uncoupling agent FCCP (1 µM). To demonstrate a potential downstream signalling of TRPM3‐dependent Ca2+ influx into the mitochondria, NK cells stained with Fluo‐8 and Rhod‐2 were imaged simultaneously (Figure S2). We successfully detected TRPM3‐dependent Ca2+ influx response and the downstream signalling into the mitochondria in HC, whereby the responses in PCC were highly altered. To confirm Ca2+ influx via TRPM3 ion channel mediation, ononetin successfully inhibited TRPM3 activity, which was successfully activated again by PregS stimulation (Figure S3). TRPM3 inhibition and activation in NK cells were apparent when cytosolic and mitochondrial Ca2+ responses were plotted against each other. The Ca2+ responses from single dye wells (Fluo‐8 alone and Rhod‐2 + Mitotracker Green) were consistent with combined dye wells (Fluo‐8 + Rhod‐2) responses.
+
+[FIGURE 3; source id: eji70240-fig-0003]
+
+Fluorescence imaging of calcium influx into the mitochondria in NK cells. (a) Representative images of NK cells from an HC participant stained with Mitotracker Green FM (green), Rhod‐2 AM (red), and Hoechst 33342 (blue) taken at the start of the experiment, after PregS and FCCP stimulation, respectively, at 60×. Arrows indicate ROI perimeter around mitochondrial network, indicating change in Rhod‐2 fluorescence intensity overtime (increased yellow spots overtime). Group comparisons for pooled nested data (b–e) were performed with unadjusted two‐sided Mann–Whitney U tests. The violin plots show median (central line) and quartile levels for pooled data. *Represents significant differences after group comparison. (b) Comparison of pooled rate (slope) of responses to 1.8 mM Ca2+ and PregS, in HC and PCC, respectively, (c) 1.8 mM Ca2+ influx amplitude in HC (N = 8, n = 336 NK cells) and PCC (N = 8, n = 290 NK cells), and (d) PregS stimulation in HC (N = 8, n = 336 NK cells) and PCC (N = 8, n = 289 NK cells), respectively. (e) T 1/2 response to 1.8 mM Ca2+ and PregS, respectively. (f) Examples of Rhod‐2 time‐lapse fluorescence intensity curves for NK cells from an HC are shown in (a). The dotted lines indicate F 0s and corresponding T 1s for each stimulation condition (blue, baseline; black and orange, PregS response and black, FCCP response). (g) Examples of Rhod‐2 time‐lapse fluorescence intensity curves for NK cells from a PCC patient (magenta and black, baseline; magenta and blue, PregS response and green, FCCP response). Abbreviations: Ca2+, calcium; HC, healthy control; PCC, post‐COVID‐19 condition; ROI, region of interest; 4‐(FCCP, carbonyl cyanide trifluoromethoxy) phenylhydrazone; F max, maximum fluorescence; F0, minimum fluorescence; PregS, Pregnenolone sulate. Imaging analysis was performed using cellSens Dimension Desktop by drawing perimeters around ROIs, then edited using Adobe Illustrator. Time‐lapse fluorescence Graphs were constructed using Origin software.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+### Colocalization of Mitotracker Green and Rhod‐2 Signals Over Time in NK Cells in Post‐COVID‐19 Patients [source id: eji70240-sec-0170]
+
+3.4
+
+For additional insights into a downstream signal into the mitochondria, Ca2+ influx into the mitochondria was confirmed using scatterplots demonstrating Mitotracker Green and Rhod‐2 overlay, and changes in Rhod‐2 fluorescence intensity overtime. Pearson's r provided a pixel‐by‐pixel linear correlation between fluorescence intensity distributions in the two channels, while Manders’ coefficients (M1 and M2) provided a measure of spatial co‐occurrence overtime. Changes in the distribution and colocalization of Rhod‐2 with Mitotracker Green in the mitochondria were visible overtime, as illustrated in Figure 4a for PCC and Figure S4 for HC. The degree of colocalization between Rhod‐2 (M1 = red) and Mitotracker Green (M2 = green) over time is presented in Figure 4. The scatterplots (Figure 4b–d) display the intensity range of Mitotracker Green and Rhod‐2. At resting conditions, the distribution of the two stains was positively mapped, with a Pearson's r of 0.799, M1 = 0.517, and M2 = 0.705 (Figure 4b). Increased Rhod‐2 fluorescence intensity and overlapping of the two stains were observed following stimulation of NK cells with PregS (Pearson's r = 0.847, M1 = 0.821, and M2 = 0.762) (Figure 4c), indicating PregS induced Ca2+ influx into the mitochondria. Hence, a change in slope by the fitted line, movement of more dotted points toward the fitted line, and rotation of the dotted cloud toward the Rhod‐2 axis as shown in the scatterplot in Figure 4c. The Ca2+ signal of Rhod‐2 was attenuated when NK cells were treated with the mitochondrial uncoupling agent FCCP (1 µM) (Pearson's r = 0.799, M1 = 0.536 and M2 = 0.742). Consequently, a change in the slope and separation of the dotted cloud was observed (Figure 4d). A summary of Pearson's r indicating strong coordinated signal variation and Manders’ colocalization coefficients showing changes in spatial overlap between fluorescence signals overtime, respectively, is presented in Figure 4e. Together, these complementary metrics enabled a robust quantitative assessment of both signal correlation and subcellular colocalization overtime. Collectively, despite evidence of TRPM3 dysfunction in NK cells from PCC patients, PregS may facilitate compensatory mitochondrial Ca2+ uptake, potentially through activation of residual TRPM3 channels or via unknown pathways.
+
+[FIGURE 4; source id: eji70240-fig-0004]
+
+Colocalization analysis with JACop; Pearson and Manders, scatter plots and correlation coefficients. (a) Representative grey scale images of NK cells from a PCC patient stained with Mitotracker Green FM and Rhod‐2 AM exhibiting similar changes in Rhod‐2 fluorescence intensity over time, at 60×, shown in Figure 3. Arrows indicate mitochondrial networks in two cells containing both stains, showing a change in fluorescence intensity overtime. Scatter plots (b–d) correspond to the colocalization of Mitotracker Green FM and Rhod‐2 in response to changes in Ca2+ influx in the mitochondria. (b) Corresponding scatterplot of Mitotracker Green and Rhod‐2 fluorescence intensities of NK cells at resting conditions. (c) Corresponding scatterplot of Mitotracker Green and Rhod 2 fluorescence intensities of NK cells after stimulation with PregS, showing increased Rhod‐2 fluorescence intensity, indicating Ca2+ mobilization into the mitochondria, consequently, a change in slope by the fitted line and rotation of the dotted cloud toward Mitotracker Green axis. (d) Corresponding scatterplot of Mitotracker Green and Rhod 2 fluorescence intensities of NK cells after treatment with FCCP, showing decreased Rhod‐2 fluorescence intensity as Ca2+ efflux from the mitochondria into the cytoplasm, resulting in a change of the slope toward the Rhod‐2 axis and separation of the dotted cloud. (e) Summary of the Pearson's r and Manders’ coefficients. Ca2+, calcium; Pearson's r, Pearson correlation coefficient; PCC, post‐COVID‐19 condition; M1 = Rhod‐2 and M2 = Mitotracker Green, MCC, Manders correlation coefficients; PregS, pregnenolone sulate; 4‐(FCCP, carbonyl cyanide trifluoromethoxy) phenylhydrazone.
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+## Discussion [source id: eji70240-sec-0180]
+
+4
+
+This recent study investigated TRPM3‐dependent Ca2+ influx into the mitochondria in NK cells freshly isolated from patients with PCC and HC. We report for the first time the significant decrease in TRPM3‐dependent Ca2+ influx into the mitochondria in NK cells from PCC. Results from this study further highlight the role of ion channel dysfunction and consequential decreased Ca2+ influx into the mitochondria, suggesting further evidence of TRPM3 dysfunction and Ca2+ influx in the pathomechanism of PCC and their adverse impact on cellular organelles, in this instance, the mitochondria. Importantly, these current findings support recent electrophysiological findings of TRPM3 ion channel dysfunction ex vivo in NK cells from PCC patients [54] and further support a common pathomechanism identified in PCC and ME/CFS [45, 46, 47, 54].
+
+Immune dysregulation is reported as a key feature in patients recovering from COVID‐19 disease, with various studies reporting altered immune cell populations, increased presence of inflammatory mediators and reduced cytotoxicity by NK cells [19, 22, 23, 80, 81, 82]. The function and cytotoxicity of NK cells are dependent upon a stable supply of Ca2+ ions, with SOCE representing the principal pathway for Ca2+ entry [83]. Accordingly, the distribution and functional states of Ca2+ permeable ion channels, receptors, pumps and Ca2+ storage organelles fundamentally impact Ca2+ mobilization across cells [32, 67, 84, 85]. Hence, we initially assessed NK cell responses to the addition of 1.8 mM extracellular Ca2+ following depletion of ER Ca2+ stores using 1 µM thapsigargin. The addition of 1.8 mM Ca2+ led to a slow, sustained, and higher cytosolic Ca2+ rise in NK cells from HC compared with PCC, successfully demonstrating a reintroduction of Ca2+ to intracellular stores expected in healthy cells. Depletion of intracellular Ca2+ stores and inhibition of the sarco/endoplasmic reticulum calcium‐ATPase (SERCA) pump by thapsigargin activate the SOCE and subsequently additional Ca2+ permeable channels to replenish the Ca2+ stores [86]. Notably, TRP channels, including TRPM3, are proposed to contribute to SOCE, acting as modulators of intracellular Ca2+ homeostasis [57, 87]. Thus, a significant reduction in cytosolic Ca2+ influx observed in NK cells from individuals with PCC suggests impaired SOCE responses.
+
+The ability of cells to maintain a stable Ca2+ homeostasis across cells is vital for activation and initiation of both the innate and adaptive immune response; therefore, the efficiency and speed of Ca2+ signalling is crucial for maintaining homeostasis [84]. Over the last few years, various studies have reported persistent immune dysregulation such as compromised B‐cell function, impaired memory T cell responses and reduced NK cell cytotoxicity in PCC [18, 22, 88]. The reduced reintroduction of Ca2+ into the cytoplasm of NK cells in PCC after depletion of ER stores found in this study could potentially contribute to previously reported reduced cytotoxicity by NK cells [22, 24, 88, 89]. As Ca2+ ions are vital for many vital biological processes, a disturbance to Ca2+ signalling could contribute to pathological outcomes involving other body systems, including the immune system, metabolism and neurological dysfunction exhibited in PCC, thus supporting the above claim [90].
+
+Recently, TRPM3 ion channel impairment in NK cells from PCC and ME/CFS was demonstrated using the patch‐clamp technique [54]. TRP channels function as critical sensors of physical and chemical stimuli, regulating inflammatory responses and immune cell function through Ca2+‐dependent signalling pathways, thereby shaping and maintaining intracellular and extracellular Ca2+ homeostasis [84, 87]. Notably, these channels are expressed in virus‐susceptible host cells, where viral pathogens can alter their expression and activity to exploit TRP‐mediated Ca2+ influx for key stages of the viral life cycle, including entry, replication, and egress [91]. This hijacking of host Ca2+ signalling machinery frequently results in dysregulated intracellular Ca2+ concentrations, contributing to cellular dysfunction [92]. Mutations within TRP channel genes are associated with a spectrum of channelopathies characterised by either gain or loss‐of‐function phenotype, including neurological, metabolic, and immunological disorders [93]. In this context, impaired TRPM3 activity in NK cells from individuals with PCC was first reported using the patch clamp technique, highlighting potential dysfunctional similarities with ME/CFS [54]. Hence, we examined the effect of TRPM3‐dependent Ca2+ influx into the cytoplasm. Activation of the TRPM3 ion channel with 50 µM PregS successfully evoked a significantly higher response rate (p < 0.0001) in HC, triggering a significantly higher cytosolic Ca2+ influx. In contrast, the amplitude (p < 0.0001) and rate of Ca2+ influx were significantly reduced in PCC compared with HC. These results support previous findings that reported TRPM3 dysfunction in PCC using the electrophysiology technique [54]. The decreased TRPM3 activity observed in NK cells from individuals with PCC may arise from multiple converging mechanisms involving isoform dysregulation and inflammatory modulation. TRPM3 functional integrity is highly dependent on its primary amino acid sequence and structural domains; specifically, alterations within exon 24, which encodes the pore‐forming region of TRPM3, can significantly alter ionic selectivity and reduce Ca2+ permeability by modifying electrostatic properties within the channel pore [94]. Additionally, deletions or mutations within exon 13, encoding a critical TRPM3 structural and functional domain known as the region indispensable for channel function (ICF), result in the generation of nonfunctional TRPM3 isoforms [95]. These altered isoforms can exert dominant‐negative effects, interfering with the activity of fully functional channels and thereby attenuating overall TRPM3‐mediated Ca2+ influx [95].
+
+TRPM3‐mediated Ca2+ mobilization engages broader signalling networks, including phosphorylation and activation of phosphatidylinositol 3‐kinase (PI3K) and mitogen‐activated protein kinases (MAPKs) such as rapidly accelerated fibrosarcoma (Raf), extracellular signal‐related kinases (ERK1/2) and c‐Jun N‐terminal kinase (JNK), which are implicated in the regulation of NK cell activation, degranulation and inflammatory cytokine release [71, 96]. In parallel, ligand binding on natural killer group (NKG) family or natural cytotoxicity receptors (NCR) family receptors evokes Ca2+ entry through the SOCE pathway and Ca2+‐permeable channels, including TRPM3, activating Ca2+‐dependent immune responses [32, 97]. Thus, reduced Ca2+ influx rate correlates with lower cell activation and diminished effector functions. Accordingly, impaired TRPM3 function may blunt Ca2+ signalling, weaken MAPK/PI3K pathway activation and impair Ca2+‐dependent processes required for effective NK cell cytotoxicity. While outside the scope of the current investigation, future research should aim to elucidate the downstream consequences of protein kinase phosphorylation following NK cell activation.
+
+In addition to their role as active Ca2+ ion channels, TRP ion channels in the plasma membrane contribute to changes in cytosolic Ca2+ by modulating alternative Ca2+‐permeable ion channels and driving force pathways, including the SOCE process, voltage‐gated Ca2+ channels and changing the membrane potential [85, 98]. Therefore, alteration to their optimal functioning has a potential downstream cumulative effect leading to detrimental cellular consequences, is this instance decrement in Ca2+ mobilization in NK cells, potentially contributing to reduced cytotoxicity properties and other disturbances reported in PCC. Further, since TRPM3 is highly expressed in various tissue organs and cells, including the brain, spinal cord, eye, pituitary gland, kidney, adipose tissue and pancreatic beta cells [56, 57, 58], the impaired TRPM3‐dependent Ca2+ mobilization may potentially be present in other tissues, contributing to cognitive dysfunction, chronic fatigue and other disturbances exhibited in PCC.
+
+Further, attributable to their dynamic function, the mitochondria have the ability to accumulate and store Ca2+ ions, contributing to a stable intracellular homeostasis [35, 99]. Recently, TRPM3 activation was found to trigger mitochondrial Ca2+ loading in nociceptive dorsal root ganglion (DRG) neurons, highlighting dynamic mitochondrial activity downstream of TRPM3 activation [100]. Given that these proteins and organelles are functionally coupled, it was deemed relevant to investigate TRPM3‐dependent Ca2+ influx into the mitochondria in NK cells from PCC patients. Following depletion of internal Ca2+ stores, addition of 1.8 mM Ca2+ led to significantly higher Ca2+ influx amplitude into the mitochondria, response rate (slope) and T 1/2 response in PCC compared with HC (p < 0.0001). Although stimulation of NK cells with PregS pronouncedly activated the TRPM3 ion channel (p < 0.0001) in HC, and triggered significant Ca2+ influx, Ca2+ loading into the mitochondria and T 1/2 response (p = 0.0001) was significantly reduced in PCC patients compared with HC. On the other hand, NK cells from PCC had a faster rate of Ca2+ influx (slope, p = 0.0001) into the mitochondria, and the TRPM3 activation T 1/2 was shorter compared with HC. The rapid and higher Ca2+ rise into the mitochondria in NK cells from PCC contrasts with the slower and lower Ca2+ rise observed in the cytoplasm. Based on our current results, given that Ca2+ influx into the cytoplasm was significantly reduced in NK cells from PCC patients, it is possible that Ca2+ storage amount in the mitochondria is reduced, consequently causing rapid (increased slope) Ca2+ uptake for a longer time (longer T 1/2 response) to replenish Ca2+ stores. Indeed, a compensatory mechanism to rapidly replenish Ca2+ stores and buffering by the mitochondria is proposed [90, 101]. In addition, alterations in the Ca2+ flux pathways and speed were found to subsequently increase the Ca2+ influx speed into the mitochondria and amount via the mitochondrial calcium uniporter (MCU), even at relatively low cytosolic Ca2+, potentially leading to mitochondrial Ca2+ overload [102]. Although the mitochondria possess the ability to accumulate substantial amounts of Ca2+ in their matrix, stockpiling high levels of Ca2+ has detrimental consequences, particularly the collapse of energy homeostasis [103]. Disturbances in mitochondrial Ca2+ handling are linked to neurodegenerative diseases such as Alzheimer's disease, Parkinson's disease and Huntington's disease [37, 104, 105]. Under conditions that disturb cytosolic Ca2+ homeostasis, the MCU rapidly load Ca2+ into the matrix at a rate that exceeds the mitochondrial sodium/calcium/lithium exchanger (NCLX) Ca2+ clearance [101]. This excessive rise in Ca2+ concentration in the mitochondria leads to increased permeability of the inner mitochondrial membrane (IMM), provoking IMM depolarisation and matrix swelling, eventually leading to compromised cell function and cell death [90, 104].
+
+Ca2+ modulates the activity of TRP ion channels, which generates positive or negative feedback, moulding overall intracellular Ca2+ concentration [98]. As mentioned above, changes in the activity of ion channels and pumps that regulate Ca2+ have a central role in some disease onset and progression, including Alzheimer's, Parkinson's, Huntington's, and myopathies; hence, maintaining Ca2+ at a homeostatic balance is very important for optimal cell function [39, 61, 104, 105]. Given the vital role Ca2+ ions play in various important biological processes, more research focusing on exploring the potential implications of TRP channels and Ca2+ dysregulation to PCC onset and progression is required. The upstream disruptions, in this case, TRPM3 ion channel impairment in both PCC and ME/CFS [54], are believed to potentially lead to downstream disturbances in bioenergetics, such as the mitochondria, thus contributing to loss of cell activity. Accordingly, future investigations should investigate the functional consequences of impaired TRPM3 activity and associated downstream Ca2+ dysregulation in NK cells from individuals with PCC. In particular, it will be essential to determine the mechanistic link between TRPM3 dysfunction, Ca2+ signalling abnormalities, mitochondrial impairment, and reduced NK cell function reported in PCC. Given the central role of Ca2+ in regulating mitochondrial bioenergetics and immune cell effector functions, this may be further explored through assessment of mitochondrial reactive oxygen species (ROS) production, intracellular ATP levels, mitochondrial membrane potential, metabolic activity, and respiratory capacity using approaches such as Seahorse extracellular flux analysis.
+
+The use of patient‐derived NK cells in this study enhances the biological and clinical relevance of the findings; however, the limited yield of primary cells per participant constrained the number of experimental conditions that could be performed. Moreover, in vitro expansion was not feasible due to the limited proliferative capacity of primary NK cells relative to immortalised lines, as prolonged culture is associated with cellular stress, phenotypic drift, senescence, and reduced viability, thereby limiting large‐scale expansion without compromising biological integrity.
+
+This study used an extremely strict participant selection criterion; for instance, participants were excluded if diagnosed with other chronic illnesses or were extensively using medications that directly or indirectly influence TRPM3 or Ca2+ activity, hence our sample size was small. To mitigate this limitation, methodological steps were taken to increase the population of NK cells analysed per participant, strategically increasing the total number of cells analysed per group. Additionally, to mitigate potential technical limitations, protocol optimizations were performed, and six separate wells were imaged per participant, including single dye control wells. Further, previously optimized concentrations of PregS and ononetin were applied to limit potential off‐target effects. Inhibition of TRPM3 activity using ononetin, sequentially followed by activation using PregS, was performed to confirm TRPM3 channel activity. Further, to monitor and confirm mitochondrial uncoupling, FCCP was used at the end of each experiment.
+
+In conclusion, research from this study provided new evidence that demonstrate that TRPM3 ion channel dysfunction has a significant impact on cytoplasmic and Ca2+ mobilization in the mitochondria in PCC. In addition, this study highlighted potential overcompensatory mechanisms in the mitochondria, possibly arising from altered Ca2+ signalling processes. Altered Ca2+ signalling can lead to broader systemic issues, impacting both the immune system and bioenergetic processes. Collectively, these findings provide an avenue for further studies on the physiological functions of the TRPM3 ion channel and its role in PCC and similar chronic illnesses. Further, the combination of electrophysiology and Ca2+ imaging protocols provides a comprehensive characterisation and analysis of Ca2+ influx via TRPM3 in NK cells of PCC and similar illnesses, such as ME/CFS patients. Recently, research has reported considerable overlap in symptom presentations predominantly associated with neurological, metabolic, and immunological disturbances between PCC and ME/CFS patients. In addition, a proportion of PCC patients meet the diagnostic criteria for ME/CFS. For this reason, it is crucial to employ a multidisciplinary approach for the investigation of both conditions. Further, considering both conditions have a significant impact on quality of life and an enormous impact on public health, more research focusing on understanding the pathomechanisms involved is required.
+
+## Author Contributions [source id: eji70240-sec-0190]
+
+C.T.M. performed all the experiments, data analysis and writing of the manuscript. S.M.‐G. conceived the project and study coordination. C.T.M., N.E.‐F., K.M., and S.M.‐G. contributed to the experimental design. C.T.M., N.E.‐F., K.M., and S.M.‐G. contributed to the critical analysis of the data. All the authors critically reviewed this manuscript and approved the final version.
+
+## Resource Availability [source id: eji70240-sec-0210]
+
+Requests for further information and resources should be directed to and will be fulfilled by the lead contact, Chandi Tabeth Magawa (chandi.magawa@griffithuni.edu.au; c.magawa@griffith.edu.au). This study did not generate new, unique reagents.
+
+## Ethics Approval and Consent to Participate [source id: eji70240-sec-0220]
+
+This project was approved by Griffith University Human Research Ethics Committee (GU: 2022/666). All participants provided written consent before participation.
+
+## Consent for Publication [source id: eji70240-sec-0230]
+
+All participants provided informed and written consent before participation.
+
+## Conflicts of Interest [source id: eji70240-sec-0240]
+
+The authors declare no conflicts of interest.
+
+## Supporting information
+
+[Supplementary material pointer; external file not included]
+
+
+[Supplementary material pointer; external file not included]
+Supporting File: eji70240‐sup‐0001‐SuppMat.pdf.
+Source link or filename: EJI-56-e70240-s001.pdf
+
+## Acknowledgements [source id: eji70240-sec-0200]
+
+The authors are grateful to those who volunteered their time and blood samples for this project. We acknowledge the NCNED team members Prof Sonya Marshall‐Gradisnik, Dr Natalie Eaton‐Fitch, Kay Schwarz, Dr Kiran Thapaliya, Dr Leighton Barnden, Dr Etianne Martini Sasso, Tania Manning, Jessica Dwyer, Jacob Batham, Maira Inderyas, Sofia Jimenez Sanchez, Breanna Weigel, Tuong Huynh, Urooj Ishrat and Tanoj Singh. The authors would like to further extend their gratitude to the funding bodies. We thank the Steering Committee Members, Mr Ross Humphreys (Chair), and Mrs Christine Hunter. We appreciate the specialist clinical collaborators at GU, Dr Peter Smith, MBBS FRACP PhD and Dr Jennifer Ng, MBBS MRCP FRACP. We are grateful to the CHIME Collaborators Prof Katsuhiko Muraki, Aichi‐Gakuin University, Japan, Prof John Stenos, ARRL, Geelong, Australia, Prof James Baraniuk, Georgetown University, USA, and Prof Pawel Zalewski, Nicolaus Copernicus University, Poland. Our sincere gratitude to the funding bodies: the Stafford Fox Medical Research Foundation (489798), National Health and Medical Research Council (1199502), McCusker Charitable Foundation (49979), Henty Community (4879), Henty Lions Club (4880), Blake Beckett Trust Foundation (4579), Alison Hunter Memorial Foundation (4570), Talei Stewart (0000)
+
+Open access publishing facilitated by Griffith University, as part of the Wiley – Griffith University agreement via the Council of Australasian University Librarians
+
+## Data Availability Statement [source id: eji70240-sec-0260]
+
+All relevant data are present within the manuscript. The datasets from this study are not publicly available due to confidentiality agreements, but could be available on reasonable request. Any request should be submitted to the Chair, Griffith University Human Research Ethics Committee, by email at research-ethics@griffith.edu.au.
+
+## References — cited literature, not original study results
+
+[eji70240-bib-0001] 1J. B. Soriano, S. Murthy, J. C. Marshall, P. Relan, and J. V. Diaz, “A Clinical Case Definition of Post‐COVID‐19 Condition by a Delphi Consensus,” The Lancet Infectious Diseases 22, no. 4 (2022): e102–e107.34951953 10.1016/S1473-3099(21)00703-9PMC8691845
+
+[eji70240-bib-0002] 2Y. Miyah, et al., “COVID‐19 Impact on Public Health, Environment, Human Psychology, Global Socioeconomy, and Education,” The Scientific World Journal 2022, no. 1 (2022): 5578284.35069037 10.1155/2022/5578284PMC8767375
+
+[eji70240-bib-0003] 3World Health Organization . A Clinical Case Definition of Post‐COVID‐19 Condition by a Delphi Consensus, 6 October 2021. 2021 [cited 2025 02 September]; https://www.who.int/publications/i/item/WHO‐2019‐nCoV‐Post_COVID‐19_condition‐Clinical_case_definition‐2021.1.
+
+[eji70240-bib-0004] 4A. Nalbandian, K. Sehgal, A. Gupta, et al., “Post‐acute COVID‐19 Syndrome,” Nature Medicine 27, no. 4 (2021): 601–615.10.1038/s41591-021-01283-zPMC889314933753937
+
+[eji70240-bib-0005] 5V. Tsampasian, H. Elghazaly, R. Chattopadhyay, et al., “Risk Factors Associated With Post‐COVID‐19 Condition: A Systematic Review and Meta‐analysis,” JAMA Internal Medicine 183, no. 6 (2023): 566–580.36951832 10.1001/jamainternmed.2023.0750PMC10037203
+
+[eji70240-bib-0006] 6A. Nalbandian, A. Desai, and E. Wan, “Post‐COVID‐19 Condition,” Annual Review of Medicine 74, no. 1 (2023): 55–64.10.1146/annurev-med-043021-03063535914765
+
+[eji70240-bib-0007] 7C. Chen, S. R. Haupert, L. Zimmermann, X. Shi, L. G. Fritsche, and B. Mukherjee, “Global Prevalence of Post‐Coronavirus Disease 2019 (COVID‐19) Condition or Long COVID: A Meta‐Analysis and Systematic Review,” The Journal of Infectious Diseases 226, no. 9 (2022): 1593–1607.35429399 10.1093/infdis/jiac136PMC9047189
+
+[eji70240-bib-0008] 8R. A. Evans, O. C. Leavy, M. Richardson, et al., “Clinical Characteristics With Inflammation Profiling of Long COVID and Association With 1‐Year Recovery Following Hospitalisation in the UK: A Prospective Observational Study,” The Lancet Respiratory Medicine 10, no. 8 (2022): 761–775.35472304 10.1016/S2213-2600(22)00127-8PMC9034855
+
+[eji70240-bib-0009] 9L. Tabacof, J. Tosto‐Mancuso, J. Wood, et al., “Post‐Acute COVID‐19 Syndrome Negatively Impacts Physical Function, Cognitive Function, Health‐related Quality of Life, and Participation,” American Journal of Physical Medicine & Rehabilitation 101, no. 1 (2022): 48–52.34686631 10.1097/PHM.0000000000001910PMC8667685
+
+[eji70240-bib-0010] 10S. Lopez‐Leon, T. Wegman‐Ostrosky, C. Perelman, et al., “More Than 50 Long‐term Effects of COVID‐19: A Systematic Review and Meta‐Analysis,” Scientific Reports 11, no. 1 (2021): 16144.34373540 10.1038/s41598-021-95565-8PMC8352980
+
+[eji70240-bib-0011] 11T. J. Hartung, C. Neumann, T. Bahmer, et al., “Fatigue and Cognitive Impairment After COVID‐19: A Prospective Multicentre Study,” EClinicalMedicine 53 (2022): 101651.10.1016/j.eclinm.2022.101651PMC948233136133318
+
+[eji70240-bib-0012] 12H. E. Davis, G. S. Assaf, L. McCorkell, et al., “Characterizing Long COVID in an International Cohort: 7 Months of Symptoms and Their Impact,” EClinicalMedicine 38 (2021): 101019.10.1016/j.eclinm.2021.101019PMC828069034308300
+
+[eji70240-bib-0013] 13P. Glynne, N. Tahmasebi, V. Gant, and R. Gupta, “Long COVID Following Mild SARS‐CoV‐2 Infection: Characteristic T Cell Alterations and Response to Antihistamines,” Journal of Investigative Medicine 70, no. 1 (2022): 61–67.34611034 10.1136/jim-2021-002051PMC8494538
+
+[eji70240-bib-0014] 14National Institute for Health and Care Excellence, N . COVID‐19 Rapid Guideline: Managing the Long‐Term Effects of COVID‐19. NG188 2020 [cited 2025 02 September 2025]; https://www.nice.org.uk/guidance/ng188/chapter/1‐Identification#case‐definition.
+
+[eji70240-bib-0015] 15K. Thapaliya, S. Marshall‐Gradisnik, N. Eaton‐Fitch, Z. Eftekhari, M. Inderyas, and L. Barnden, “Imbalanced Brain Neurochemicals in Long COVID and ME/CFS: A Preliminary Study Using MRI,” American Journal of Medicine 138, no. 3 (2025): 567–574.38588934 10.1016/j.amjmed.2024.04.007
+
+[eji70240-bib-0016] 16C. Scheibenbogen and K. Wirth, “Key Pathophysiological Role of Skeletal Muscle Disturbance in Post‐COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS): Accumulated Evidence,” Journal of Cachexia, Sarcopenia and Muscle 16, no. 1 (2025): e13669.39727052 10.1002/jcsm.13669PMC11671797
+
+[eji70240-bib-0017] 17J. W. Guarnieri, J. M. Dybas, H. Fazelinia, et al., “Core Mitochondrial Genes Are Down‐Regulated During SARS‐CoV‐2 Infection of Rodent and Human Hosts,” Science Translational Medicine 15, no. 708 (2023): eabq1533.37556555 10.1126/scitranslmed.abq1533PMC11624572
+
+[eji70240-bib-0018] 18H. E. Davis, L. McCorkell, J. M. Vogel, and E. J. Topol, “Long COVID: Major Findings, Mechanisms and Recommendations,” Nature Reviews Microbiology 21, no. 3 (2023): 133–146.36639608 10.1038/s41579-022-00846-2PMC9839201
+
+[eji70240-bib-0019] 19C. Phetsouphanh, D. R. Darley, D. B. Wilson, et al., “Immunological Dysfunction Persists for 8 Months Following Initial Mild‐to‐Moderate SARS‐CoV‐2 Infection,” Nature Immunology 23, no. 2 (2022): 210–216.35027728 10.1038/s41590-021-01113-x
+
+[eji70240-bib-0020] 20A. Proal and M. VanElzakker, “Long COVID or Post‐acute Sequelae of COVID‐19 (PASC): An Overview of Biological Factors That May Contribute to Persistent Symptoms,” Frontiers in Microbiology 12 (2021): 698169.34248921 10.3389/fmicb.2021.698169PMC8260991
+
+[eji70240-bib-0021] 21Z. Swank, Y. Senussi, Z. Manickas‐Hill, et al., “Persistent Circulating Severe Acute Respiratory Syndrome Coronavirus 2 Spike Is Associated With Post‐acute Coronavirus Disease 2019 Sequelae,” Clinical Infectious Diseases 76, no. 3 (2023): e487–e490.36052466 10.1093/cid/ciac722PMC10169416
+
+[eji70240-bib-0022] 22T. Tsao, A. M. Buck, L. Grimbert, et al., “Long COVID Is Associated With Lower Percentages of Mature, Cytotoxic NK Cell Phenotypes,” The Journal of Clinical Investigation 135, no. 4 (2025): 188182.10.1172/JCI188182PMC1182789039688913
+
+[eji70240-bib-0023] 23K. Yin, M. J. Peluso, X. Luo, et al., “Long COVID Manifests With T Cell Dysregulation, Inflammation and an Uncoordinated Adaptive Immune Response to SARS‐CoV‐2,” Nature Immunology 25, no. 2 (2024): 218–225.38212464 10.1038/s41590-023-01724-6PMC10834368
+
+[eji70240-bib-0024] 24M. Osman, R. M. Faridi, W. Sligl, et al., “Impaired Natural Killer Cell Counts and Cytolytic Activity in Patients With Severe COVID‐19,” Blood Advances 4, no. 20 (2020): 5035–5039.33075136 10.1182/bloodadvances.2020002650PMC7594380
+
+[eji70240-bib-0025] 25C. Yao, S. A. Bora, T. Parimon, et al., “Cell‐Type‐Specific Immune Dysregulation in Severely Ill COVID‐19 Patients,” Cell Reports 34, no. 1 (2021): 108590.10.1016/j.celrep.2020.108590PMC774401233357411
+
+[eji70240-bib-0026] 26M. Robertson and J. Ritz, “Biology and Clinical Relevance of Human Natural Killer Cells,” Blood 76, no. 12 (1990): 2421–2438.2265240
+
+[eji70240-bib-0027] 27M. Caligiuri, “Human Natural Killer Cells,” Blood 112, no. 3 (2008): 461–469.18650461 10.1182/blood-2007-09-077438PMC2481557
+
+[eji70240-bib-0028] 28M. Cooper, T. Fehniger, and M. Caligiuri, “The Biology of human Natural Killer‐cell Subsets,” Trends in Immunology 22, no. 11 (2001): 633–640.11698225 10.1016/s1471-4906(01)02060-9
+
+[eji70240-bib-0029] 29E. Vivier, E. Tomasello, M. Baratin, T. Walzer, and S. Ugolini, “Functions of Natural Killer Cells,” Nature Immunology 9, no. 5 (2008): 503–510.18425107 10.1038/ni1582
+
+[eji70240-bib-0030] 30B. Krämer, R. Knoll, L. Bonaguro, et al., “Early IFN‐α Signatures and Persistent Dysfunction Are Distinguishing Features of NK Cells in Severe COVID‐19,” Immunity 54, no. 11 (2021): 2650–2669.34592166 10.1016/j.immuni.2021.09.002PMC8416549
+
+[eji70240-bib-0031] 31D. Clapham, “Calcium Signaling,” Cell 131, no. 6 (2007): 1047–1058.18083096 10.1016/j.cell.2007.11.028
+
+[eji70240-bib-0032] 32X. Zhou, K. S. Friedmann, H. Lyrmann, et al., “A Calcium Optimum for Cytotoxic T Lymphocyte and Natural Killer Cell Cytotoxicity,” The Journal of Physiology 596, no. 14 (2018): 2681–2698.29368348 10.1113/JP274964PMC6046087
+
+[eji70240-bib-0033] 33E. O. Long, H. Sik Kim, D. Liu, M. E. Peterson, and S. Rajagopalan, “Controlling Natural Killer Cell Responses: Integration of Signals for Activation and Inhibition,” Annual Review of Immunology 31 (2013): 227–258.10.1146/annurev-immunol-020711-075005PMC386834323516982
+
+[eji70240-bib-0034] 34M. Berridge, P. Lipp, and M. Bootman, “The Versatility and Universality of Calcium Signalling,” Nature Reviews Molecular Cell Biology 1, no. 1 (2000): 11–21.11413485 10.1038/35036035
+
+[eji70240-bib-0035] 35R. Rizzuto, D. De Stefani, A. Raffaello, and C. Mammucari, “Mitochondria as Sensors and Regulators of Calcium Signalling,” Nature Reviews Molecular Cell Biology 13, no. 9 (2012): 566–578.22850819 10.1038/nrm3412
+
+[eji70240-bib-0036] 36D. Prins and M. Michalak, “Organellar Calcium Buffers,” Cold Spring Harbor Perspectives in Biology 3, no. 3 (2011): a004069.21421925 10.1101/cshperspect.a004069PMC3039927
+
+[eji70240-bib-0037] 37D. Matuz‐Mares, M. González‐Andrade, M. G. Araiza‐Villanueva, M. M. Vilchis‐Landeros, and H. Vázquez‐Meza, “Mitochondrial Calcium: Effects of Its Imbalance in Disease,” Antioxidants 11, no. 5 (2022): 801.35624667 10.3390/antiox11050801PMC9138001
+
+[eji70240-bib-0038] 38T. Verhezen, et al., “Powering Immunity: Mitochondrial Dynamics in Natural Killer Cells,” Trends in Molecular Medicine (2025): 49‐64.10.1016/j.molmed.2025.04.00440393875
+
+[eji70240-bib-0039] 39S. Feske, “Calcium Signalling in Lymphocyte Activation and Disease,” Nature Reviews Immunology 7, no. 9 (2007): 690–702.10.1038/nri215217703229
+
+[eji70240-bib-0040] 40R. Lewis, “Store‐Operated Calcium Channels: From Function to Structure and Back Again,” Cold Spring Harbor Perspectives in Biology 12, no. 5 (2020): a035055.10.1101/cshperspect.a035055PMC710353931570335
+
+[eji70240-bib-0041] 41S. Romero‐Garcia and H. Prado‐Garcia, “Mitochondrial Calcium: Transport and Modulation of Cellular Processes in Homeostasis and Cancer,” International Journal of Oncology 54, no. 4 (2019): 1155–1167.30720054 10.3892/ijo.2019.4696
+
+[eji70240-bib-0042] 42E. Schwarz, B. Qu, and M. Hoth, “Calcium, Cancer and Killing: The Role of Calcium in Killing Cancer Cells by Cytotoxic T Lymphocytes and Natural Killer Cells,” Biochimica et Biophysica Acta (BBA)‐Molecular Cell Research 1833, no. 7 (2013): 1603–1611.23220009 10.1016/j.bbamcr.2012.11.016
+
+[eji70240-bib-0043] 43C. Anasetti, P. J. Martin, C. H. June, et al., “Induction of Calcium Flux and Enhancement of Cytolytic Activity in Natural Killer Cells by Cross‐Linking of the Sheep Erythrocyte Binding Protein (CD2) and the Fc‐Receptor (CD16),” Journal of Immunology (Baltimore, MD: 1950) 139, no. 6 (1987): 1772–1779.2957436
+
+[eji70240-bib-0044] 44P. Henkart, “Mechanism of Lymphocyte‐Mediated Cytotoxicity,” Annual Review of Immunology 3, no. 1 (1985): 31–58.10.1146/annurev.iy.03.040185.0003353904772
+
+[eji70240-bib-0045] 45H. Cabanas, K. Muraki, C. Balinas, N. Eaton‐Fitch, D. Staines, and S. Marshall‐Gradisnik, “Validation of Impaired Transient Receptor Potential Melastatin 3 Ion Channel Activity in Natural Killer Cells From Chronic Fatigue Syndrome/Myalgic Encephalomyelitis Patients,” Molecular Medicine 25 (2019): 1–15.31014226 10.1186/s10020-019-0083-4PMC6480905
+
+[eji70240-bib-0046] 46H. Cabanas, K. Muraki, N. Eaton, C. Balinas, D. Staines, and S. Marshall‐Gradisnik, “Loss of Transient Receptor Potential Melastatin 3 Ion Channel Function in Natural Killer Cells From Chronic Fatigue Syndrome/Myalgic Encephalomyelitis Patients,” Molecular Medicine 24, no. 1 (2018): 44.30134818 10.1186/s10020-018-0046-1PMC6092868
+
+[eji70240-bib-0047] 47T. Nguyen, S. Johnston, L. Clarke, P. Smith, D. Staines, and S. Marshall‐Gradisnik, “Impaired Calcium Mobilization in Natural Killer Cells From Chronic Fatigue Syndrome/Myalgic Encephalomyelitis Patients Is Associated With Transient Receptor Potential Melastatin 3 Ion Channels,” Clinical and Experimental Immunology 187, no. 2 (2017): 284–293.27727448 10.1111/cei.12882PMC5217865
+
+[eji70240-bib-0048] 48A. Komaroff and W. Lipkin, “ME/CFS and Long COVID Share Similar Symptoms and Biological Abnormalities: Road Map to the Literature,” Frontiers in Medicine 10 (2023): 1187163.37342500 10.3389/fmed.2023.1187163PMC10278546
+
+[eji70240-bib-0049] 49T. Wong and D. Weitzer, “Long COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS)—A Systemic Review and Comparison of Clinical Presentation and Symptomatology,” Medicina 57, no. 5 (2021): 418.33925784 10.3390/medicina57050418PMC8145228
+
+[eji70240-bib-0050] 50E. Mantovani, S. Mariotto, D. Gabbiani, et al., “Chronic Fatigue Syndrome: An Emerging Sequela in COVID‐19 Survivors?,” Journal of Neurovirology 27, no. 4 (2021): 631–637.34341960 10.1007/s13365-021-01002-xPMC8328351
+
+[eji70240-bib-0051] 51S. Poenaru, S. J. Abdallah, V. Corrales‐Medina, and J. Cowan, “COVID‐19 and Post‐Infectious Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Narrative Review,” Therapeutic advances in infectious disease 8 (2021): 20499361211009385.33959278 10.1177/20499361211009385PMC8060761
+
+[eji70240-bib-0052] 52C. Kedor, et al., “Chronic COVID‐19 Syndrome and Chronic Fatigue Syndrome (ME/CFS) Following the First Pandemic Wave in Germany–a First Analysis of a Prospective Observational Study,” MedRxiv (2021): 2021‐02.
+
+[eji70240-bib-0053] 53D. Araja, U. Berkis, A. Lunga, and M. Murovska, “Shadow Burden of Undiagnosed Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) on Society: Retrospective and Prospective—In Light of COVID‐19,” Journal of Clinical Medicine 10, no. 14 (2021): 3017.34300183 10.3390/jcm10143017PMC8303374
+
+[eji70240-bib-0054] 54E. M. Sasso, K. Muraki, N. Eaton‐Fitch, et al., “Transient Receptor Potential Melastatin 3 Dysfunction in Post‐COVID‐19 Condition and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome Patients,” Molecular Medicine 28, no. 1 (2022): 98.35986236 10.1186/s10020-022-00528-yPMC9388968
+
+[eji70240-bib-0055] 55K. Venkatachalam and C. Montell, “TRP Channels,” Annual Review of Biochemistry 76 (2007): 387–417.10.1146/annurev.biochem.75.103004.142819PMC419687517579562
+
+[eji70240-bib-0056] 56E. FONFRIA, P. R. MURDOCK, F. S. CUSDIN, C. D. BENHAM, R. E. KELSELL, and S. MCNULTY, “Tissue Distribution Profiles of the human TRPM Cation Channel family,” Journal of Receptors and Signal Transduction 26, no. 3 (2006): 159–178.16777713 10.1080/10799890600637506
+
+[eji70240-bib-0057] 57N. Lee, J. Chen, L. Sun, et al., “Expression and Characterization of human Transient Receptor Potential Melastatin 3 (hTRPM3),” Journal of Biological Chemistry 278, no. 23 (2003): 20890–20897.12672827 10.1074/jbc.M211232200
+
+[eji70240-bib-0058] 58C. Grimm, R. Kraft, S. Sauerbruch, G. Schultz, and C. Harteneck, “Molecular and Functional Characterization of the Melastatin‐Related Cation Channel TRPM3,” Journal of Biological Chemistry 278, no. 24 (2003): 21493–21501.12672799 10.1074/jbc.M300945200
+
+[eji70240-bib-0059] 59T. Woudenberg‐Vrenken, R. Bindels, and J. Hoenderop, “The Role of Transient Receptor Potential Channels in Kidney Disease,” Nature Reviews Nephrology 5, no. 8 (2009): 441–449.19546862 10.1038/nrneph.2009.100
+
+[eji70240-bib-0060] 60B. Nilius, G. Owsianik, and T. Voets, “Transient Receptor Potential Channels Meet Phosphoinositides,” The EMBO Journal 27, no. 21 (2008): 2809–2816.18923420 10.1038/emboj.2008.217PMC2570475
+
+[eji70240-bib-0061] 61B. Nilius, “TRP Channels in Disease,” Biochimica et Biophysica Acta (BBA)‐Molecular Basis of Disease 1772, no. 8 (2007): 805–812.17368864 10.1016/j.bbadis.2007.02.002
+
+[eji70240-bib-0062] 62K. Held and B. Tóth, “TRPM3 in Brain (Patho)Physiology,” Frontiers in Cell and Developmental Biology 9, no. 353 (2021): 635659.10.3389/fcell.2021.635659PMC795972933732703
+
+[eji70240-bib-0063] 63A. Shiels, “TRPM3_miR‐204: A Complex Locus for Eye Development and Disease,” Human Genomics 14, no. 1 (2020): 7.10.1186/s40246-020-00258-4PMC702728432070426
+
+[eji70240-bib-0064] 64D. A. Dyment, P. A. Terhal, C. F. Rustad, et al., “De Novo Substitutions of TRPM3 Cause Intellectual Disability and Epilepsy,” European Journal of Human Genetics 27, no. 10 (2019): 1611–1618.31278393 10.1038/s41431-019-0462-xPMC6777445
+
+[eji70240-bib-0065] 65I. Straub, U. Krügel, F. Mohr, et al., “Flavanones That Selectively Inhibit TRPM3 Attenuate Thermal Nociception in Vivo,” Molecular Pharmacology 84, no. 5 (2013): 736–750.24006495 10.1124/mol.113.086843
+
+[eji70240-bib-0066] 66T. F. Wagner, S. Loch, S. Lambert, et al., “Transient Receptor Potential M3 Channels Are Ionotropic Steroid Receptors in Pancreatic β Cells,” Nature Cell Biology 10, no. 12 (2008): 1421–1430.18978782 10.1038/ncb1801
+
+[eji70240-bib-0067] 67G. H. Souza Bomfim, B. A. Niemeyer, R. S. Lacruz, and A. Lis, “On the Connections Between TRPM Channels and SOCE,” Cells 11, no. 7 (2022): 1190.35406753 10.3390/cells11071190PMC8997886
+
+[eji70240-bib-0068] 68M. Papanikolaou, A. Lewis, and A. Butt, “Store‐Operated Calcium Entry Is Essential for Glial Calcium Signalling in CNS White Matter,” Brain Structure and Function 222, no. 7 (2017): 2993–3005.28247021 10.1007/s00429-017-1380-8PMC5585307
+
+[eji70240-bib-0069] 69J. Przibilla, S. Dembla, O. Rizun, et al., “Ca2+‐Dependent Regulation and Binding of Calmodulin to Multiple Sites of Transient Receptor Potential Melastatin 3 (TRPM3) Ion Channels,” Cell Calcium 73 (2018): 40–52.29880196 10.1016/j.ceca.2018.03.005
+
+[eji70240-bib-0070] 70B. Holendova, L. Grycova, M. Jirku, and J. Teisinger, “PtdIns (4, 5) P 2 Interacts With CaM Binding Domains on TRPM3 N‐Terminus,” Channels 6, no. 6 (2012): 479–482.22989896 10.4161/chan.22177PMC3536735
+
+[eji70240-bib-0071] 71G. Thiel, S. Rubil, A. Lesch, L. A. Guethlein, and O. G. Rössler, “Transient Receptor Potential TRPM3 Channels: Pharmacology, Signaling, and Biological Functions,” Pharmacological Research 124 (2017): 92–99.28720517 10.1016/j.phrs.2017.07.014
+
+[eji70240-bib-0072] 72T. F. J. Wagner, A. Drews, S. Loch, et al., “TRPM3 Channels Provide a Regulated Influx Pathway for Zinc in Pancreatic Beta Cells,” Pflügers Archiv‐European Journal of Physiology 460 (2010): 755–765.20401728 10.1007/s00424-010-0838-9
+
+[eji70240-bib-0073] 73C. Stevenson, SF‐36: Interim Norms for Australian Data (Australian Institute of Health and Welfare, 1996).
+
+[eji70240-bib-0074] 74T. Ustun, Measuring Health and Disability: Manual for WHO Disability Assessment Schedule (WHODAS 2.0), ed. Üstün, T.B., Kostanjsek, N., Chatterji, S., and Rehm, J. (World Health Organization: Geneva, 2010).
+
+[eji70240-bib-0075] 75G. Andrews, A. Kemp, M. Sunderland, M. Von Korff, and T. B. Ustun, “Normative Data for the 12 Item WHO Disability Assessment Schedule 2.0,” PLoS ONE 4, no. 12 (2009): e8343.20020047 10.1371/journal.pone.0008343PMC2791224
+
+[eji70240-bib-0076] 76E. W. Brenu, M. L. van Driel, D. R. Staines, et al., “Immunological Abnormalities as Potential Biomarkers in Chronic Fatigue Syndrome/Myalgic Encephalomyelitis,” Journal of Translational Medicine 9, no. 1 (2011): 1–9.10.1186/1479-5876-9-81PMC312069121619669
+
+[eji70240-bib-0077] 77C. T. Magawa, N. Eaton‐Fitch, C. Balinas, et al., “Identification of Transient Receptor Potential Melastatin 3 Proteotypic Peptides Employing an Efficient Membrane Protein Extraction Method for Natural Killer Cells,” Frontiers in Physiology 13 (2022): 947723.36213251 10.3389/fphys.2022.947723PMC9540229
+
+[eji70240-bib-0078] 78H. Cabanas, et al., “Naltrexone Restores Impaired Transient Receptor Potential Melastatin 3 Ion Channel Function in Natural Killer Cells From Myalgic encephalomyelitis/Chronic fatigue Syndrome Patients,” Frontiers in Immunology 10, no. OCT (2019): 2545.10.3389/fimmu.2019.02545PMC683464731736966
+
+[eji70240-bib-0079] 79S. Bolte and F. Cordelières, “A Guided Tour Into Subcellular Colocalization Analysis in Light Microscopy,” Journal of Microscopy 224, no. 3 (2006): 213–232.17210054 10.1111/j.1365-2818.2006.01706.x
+
+[eji70240-bib-0080] 80F. J. Ryan, C. M. Hope, M. G. Masavuli, et al., “Long‐Term Perturbation of the Peripheral Immune System Months After SARS‐CoV‐2 Infection,” BMC Medicine 20, no. 1 (2022): 1–23.35027067 10.1186/s12916-021-02228-6PMC8758383
+
+[eji70240-bib-0081] 81M. J. Peluso, A. N. Deitchman, L. Torres, et al., “Long‐Term SARS‐CoV‐2‐Specific Immune and Inflammatory Responses in Individuals Recovering From COVID‐19 With and Without Post‐Acute Symptoms,” Cell Reports 36, no. 6 (2021): 109518.10.1016/j.celrep.2021.109518PMC834297634358460
+
+[eji70240-bib-0082] 82L. Tang, R. R. Swezey, C. E. Green, and J. C. Mirsalis, “Correction to: Enhancement of Sensitivity and Quantification Quality in the LC‐MS/MS Measurement of Large Biomolecules With Sum of MRM (SMRM),” Analytical and Bioanalytical Chemistry 414, no. 8 (2022): 2787.35133454 10.1007/s00216-022-03957-0
+
+[eji70240-bib-0083] 83F. Reddish, C. Miller, R. Gorkhali, and J. Yang, “Calcium Dynamics Mediated by the Endoplasmic/Sarcoplasmic Reticulum and Related Diseases,” International Journal of Molecular Sciences 18, no. 5 (2017): 1024.28489021 10.3390/ijms18051024PMC5454937
+
+[eji70240-bib-0084] 84M. Trebak and J. Kinet, “Calcium Signalling in T Cells,” Nature Reviews Immunology 19, no. 3 (2019): 154–169.10.1038/s41577-018-0110-7PMC678879730622345
+
+[eji70240-bib-0085] 85Q. Yan, C. Gao, M. Li, et al., “TRP Ion Channels in Immune Cells and Their Implications for Inflammation,” International Journal of Molecular Sciences 25, no. 5 (2024): 2719.38473965 10.3390/ijms25052719PMC10932085
+
+[eji70240-bib-0086] 86M. Cahalan, “STIMulating Store‐Operated Ca2+ Entry,” Nature Cell Biology 11, no. 6 (2009): 669–677.19488056 10.1038/ncb0609-669PMC2721799
+
+[eji70240-bib-0087] 87L. Vangeel and T. Voets, “Transient Receptor Potential Channels and Calcium Signaling,” Cold Spring Harbor Perspectives in Biology 11, no. 6 (2019): a035048.30910771 10.1101/cshperspect.a035048PMC6546042
+
+[eji70240-bib-0088] 88K. Dizaji Asl, Z. Mazloumi, G. Majidi, H. Kalarestaghi, S. Sabetkam, and A. Rafat, “NK Cell Dysfunction Is Linked With Disease Severity in SARS‐CoV‐2 Patients,” Cell Biochemistry and Function 40, no. 6 (2022): 559–568.35833321 10.1002/cbf.3725PMC9350078
+
+[eji70240-bib-0089] 89J. Bi, “NK Cell Dysfunction in Patients With COVID‐19,” Cellular & Molecular Immunology 19, no. 2 (2022): 127–129.35022604 10.1038/s41423-021-00825-2PMC8755515
+
+[eji70240-bib-0090] 90L. Modesti, A. Danese, V. Angela Maria Vitto, et al., “Mitochondrial Ca2+ Signaling in Health, Disease and Therapy,” Cells 10, no. 6 (2021): 1317.10.3390/cells10061317PMC823007534070562
+
+[eji70240-bib-0091] 91W. Qi, et al., “Transient Receptor Potential Channels in Viral Infectious Diseases: Biological Characteristics and Regulatory Mechanisms,” Journal of Advanced Research (2024): 119‐133.10.1016/j.jare.2024.11.022PMC1279375739551130
+
+[eji70240-bib-0092] 92P. S. Kumar, A. Radhakrishnan, T. Mukherjee, S. Khamaru, S. Chattopadhyay, and S. Chattopadhyay, “Understanding the Role of Ca2+ via Transient Receptor Potential (TRP) Channel in Viral Infection: Implications in Developing Future Antiviral Strategies,” Virus Research 323 (2023): 198992.36309316 10.1016/j.virusres.2022.198992PMC10194134
+
+[eji70240-bib-0093] 93D. Liao, S. Jiang, T. Wu, et al., “TRP Channels at the Crossroads of Metabolism and Immunity: Ion–Metabolite Coupling in Inflammation and Disease,” Metabolism 176 (2026): 156486.41475593 10.1016/j.metabol.2025.156486
+
+[eji70240-bib-0094] 94J. Oberwinkler, A. Lis, K. M. Giehl, V. Flockerzi, and S. E. Philipp, “Alternative Splicing Switches the Divalent Cation Selectivity of TRPM3 Channels,” Journal of Biological Chemistry 280, no. 23 (2005): 22540–22548.15824111 10.1074/jbc.M503092200
+
+[eji70240-bib-0095] 95J. Frühwald, J. Camacho Londoño, S. Dembla, et al., “Alternative Splicing of a Protein Domain Indispensable for Function of Transient Receptor Potential Melastatin 3 (TRPM3) Ion Channels,” Journal of Biological Chemistry 287, no. 44 (2012): 36663–36672.22961981 10.1074/jbc.M112.396663PMC3481270
+
+[eji70240-bib-0096] 96X. Chen, P. P. Trivedi, B. Ge, K. Krzewski, and J. L. Strominger, “Many NK Cell Receptors Activate ERK2 and JNK1 to Trigger Microtubule Organizing Center and Granule Polarization and Cytotoxicity,” Proceedings of the National Academy of Sciences 104, no. 15 (2007): 6329–6334.10.1073/pnas.0611655104PMC185105417395718
+
+[eji70240-bib-0097] 97S. Chen, H. Zhu, and Y. Jounaidi, “Comprehensive Snapshots of Natural Killer Cells Functions, Signaling, Molecular Mechanisms and Clinical Utilization,” Signal Transduction and Targeted Therapy 9, no. 1 (2024): 302.39511139 10.1038/s41392-024-02005-wPMC11544004
+
+[eji70240-bib-0098] 98M. Gees, B. Colsoul, and B. Nilius, “The Role of Transient Receptor Potential Cation Channels in Ca2+ Signaling,” Cold Spring Harbor Perspectives in Biology 2, no. 10 (2010): a003962.20861159 10.1101/cshperspect.a003962PMC2944357
+
+[eji70240-bib-0099] 99G. Szabadkai, A. Simoni, K. Bianchi, et al., “Mitochondrial Dynamics and Ca2+ Signaling,” Biochimica Et Biophysica Acta 1763, no. 5‐6 (2006): 442–449.16750865 10.1016/j.bbamcr.2006.04.002
+
+[eji70240-bib-0100] 100D. Wang, Q. Gao, I. Schaefer, et al., “TRPM3‐mediated Dynamic Mitochondrial Activity in Nerve Growth Factor‐Induced Latent Sensitization of Chronic Low Back Pain,” Pain 163, no. 11 (2022): e1115–e1128.35384915 10.1097/j.pain.0000000000002642
+
+[eji70240-bib-0101] 101L. Walkon, J. Strubbe‐Rivera, and J. Bazil, “Calcium Overload and Mitochondrial Metabolism,” Biomolecules 12, no. 12 (2022): 1891.36551319 10.3390/biom12121891PMC9775684
+
+[eji70240-bib-0102] 102E. Basso, G. Rigotto, A. E. Zucchetti, and T. Pozzan, “Slow Activation of Fast Mitochondrial Ca2+ Uptake by Cytosolic Ca2+,” Journal of Biological Chemistry 293, no. 44 (2018): 17081–17094.30228190 10.1074/jbc.RA118.002332PMC6222101
+
+[eji70240-bib-0103] 103B. Glancy and R. Balaban, “Role of Mitochondrial Ca2+ in the Regulation of Cellular Energetics,” Biochemistry 51, no. 14 (2012): 2959–2973.22443365 10.1021/bi2018909PMC3332087
+
+[eji70240-bib-0104] 104C. Giorgi, C. Agnoletto, A. Bononi, et al., “Mitochondrial Calcium Homeostasis as Potential Target for Mitochondrial Medicine,” Mitochondrion 12, no. 1 (2012): 77–85.21798374 10.1016/j.mito.2011.07.004PMC3281195
+
+[eji70240-bib-0105] 105E. Benarroch, “TRP Channels: Functions and Involvement in Neurologic Disease,” Neurology 70, no. 8 (2008): 648–652.18285540 10.1212/01.wnl.0000300643.95736.b4

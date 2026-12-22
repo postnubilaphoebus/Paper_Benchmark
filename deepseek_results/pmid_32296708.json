@@ -1,0 +1,423 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:32296708",
+  "measurements": [
+    {
+      "marker": "anti-PDC IgG",
+      "property": "antibody positivity",
+      "compartment": null,
+      "readout": "absorbance at 492 nm; positive above 0.370 nm (mean OD + 3 SD)",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Antibodies against human PDC (hPDC) were measured by in-house ELISA, as previously described (27).",
+        "Absorbance was recorded at 492 nm, and any values over 0.370 nm (mean OD value +3 SD) were regarded as positive for IgG anti-PDC, 0.211 nm for IgM and 0.0152 nm for IgA."
+      ],
+      "specimen": "plasma",
+      "assay": "in-house ELISA with human PDC-coated plates and goat anti-human IgG peroxidase conjugate",
+      "conditions": "plasma diluted 1:500",
+      "location": "Methods, Detection of Anti-PDC Antibodies",
+      "notes": "The owned Methods range establishes the assay and positivity threshold but supplies no group-level result; the result-bearing Results passage is outside the owned range."
+    },
+    {
+      "marker": "anti-PDC IgM",
+      "property": "antibody positivity",
+      "compartment": null,
+      "readout": "absorbance at 492 nm; positive above 0.211 nm (mean OD + 3 SD)",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Antibodies against human PDC (hPDC) were measured by in-house ELISA, as previously described (27).",
+        "Absorbance was recorded at 492 nm, and any values over 0.370 nm (mean OD value +3 SD) were regarded as positive for IgG anti-PDC, 0.211 nm for IgM and 0.0152 nm for IgA."
+      ],
+      "specimen": "plasma",
+      "assay": "in-house ELISA with human PDC-coated plates and goat anti-human IgM peroxidase conjugate",
+      "conditions": "plasma diluted 1:500",
+      "location": "Methods, Detection of Anti-PDC Antibodies",
+      "notes": "The owned Methods range establishes the assay and positivity threshold but supplies no group-level result; the result-bearing Results passage is outside the owned range."
+    },
+    {
+      "marker": "anti-PDC IgA",
+      "property": "antibody positivity",
+      "compartment": null,
+      "readout": "absorbance at 492 nm; positive above 0.0152 nm (mean OD + 3 SD)",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Antibodies against human PDC (hPDC) were measured by in-house ELISA, as previously described (27).",
+        "Absorbance was recorded at 492 nm, and any values over 0.370 nm (mean OD value +3 SD) were regarded as positive for IgG anti-PDC, 0.211 nm for IgM and 0.0152 nm for IgA."
+      ],
+      "specimen": "plasma",
+      "assay": "in-house ELISA with human PDC-coated plates and goat anti-human IgA peroxidase conjugate",
+      "conditions": "plasma diluted 1:500",
+      "location": "Methods, Detection of Anti-PDC Antibodies",
+      "notes": "The owned Methods range establishes the assay and positivity threshold but supplies no group-level result; the result-bearing Results passage is outside the owned range."
+    },
+    {
+      "marker": "anti-PDC IgG",
+      "property": "antibody binding",
+      "compartment": null,
+      "readout": "immunoblot band detection",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Extracted human PDC was resolved with 10% SDS PAGE and immunoblotting was performed as previously described (24, 27).",
+        "The membrane was blocked with 5% (w/v) skimmed milk powder and then probed with patient plasma from three ME/CFS and one ME/CFS/FM, all diluted 1:500 in 0.5% w/v of BSA in PBS–T."
+      ],
+      "specimen": "plasma",
+      "assay": "SDS-PAGE immunoblotting with extracted human PDC and goat anti-human IgG peroxidase conjugate",
+      "conditions": "plasma diluted 1:500",
+      "location": "Methods, Validation of Anti-PDC Antibodies",
+      "notes": "The owned Methods range establishes the validation assay but supplies no individual or group-level result; the result-bearing Results passage is outside the owned range."
+    },
+    {
+      "marker": "anti-mitochondrial autoantibodies",
+      "property": "antibody positivity",
+      "compartment": null,
+      "readout": "immunofluorescence on fixed tissue sections",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "Plasma samples from 29 randomly selected ME/CFS patients were screened using Multi-spot slides, with fixed tissue sections (NOVA Lite® Rat Stomach, Liver, Kidney, San Diego, CA)."
+      ],
+      "specimen": "plasma",
+      "assay": "Multi-spot immunofluorescence on fixed rat stomach, liver and kidney tissue sections (NOVA Lite)",
+      "sample_size": "29 randomly selected ME/CFS patients",
+      "location": "Methods, Detection of Anti-mitochondrial Autoantibodies (AMA)",
+      "notes": "The owned Methods range establishes the screening assay but supplies no result; the result-bearing Results passage is outside the owned range."
+    },
+    {
+      "marker": "anti-cardiolipin IgG",
+      "property": "antibody level",
+      "compartment": null,
+      "readout": "fluoro-enzyme-immunoassay signal",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "IgG and IgM anti-cardiolipin antibodies were analyzed in the Clinical Immunology Laboratory, Linköping University Hospital, Sweden using the ELiAtex™ cardiolipin IgG and IgM fluoro-enzyme-immunoassay with the Phadia-250 instrument (Thermo-Fisher Scientific Phadia AB, Uppsala, Sweden)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgG fluoro-enzyme-immunoassay on Phadia-250",
+      "location": "Methods, Detection of Anti-cardiolipin Autoantibodies (ACA)",
+      "notes": "The owned Methods range establishes the assay but supplies no group-level result; the result-bearing Results passage is outside the owned range."
+    },
+    {
+      "marker": "anti-cardiolipin IgM",
+      "property": "antibody level",
+      "compartment": null,
+      "readout": "fluoro-enzyme-immunoassay signal",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "IgG and IgM anti-cardiolipin antibodies were analyzed in the Clinical Immunology Laboratory, Linköping University Hospital, Sweden using the ELiAtex™ cardiolipin IgG and IgM fluoro-enzyme-immunoassay with the Phadia-250 instrument (Thermo-Fisher Scientific Phadia AB, Uppsala, Sweden)."
+      ],
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgM fluoro-enzyme-immunoassay on Phadia-250",
+      "location": "Methods, Detection of Anti-cardiolipin Autoantibodies (ACA)",
+      "notes": "The owned Methods range establishes the assay but supplies no group-level result; the result-bearing Results passage is outside the owned range."
+    },
+    {
+      "marker": "anti-cardiolipin IgA",
+      "property": "antibody level",
+      "compartment": null,
+      "readout": "ELISA signal",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "not_reported",
+      "result": null,
+      "evidence": [
+        "For IgA anti-cardiolipin antibodies, samples were examined with the Inova QUANTA Lite ACA IgA III ELISA (Inova, Altenhostrasse, Germany)."
+      ],
+      "specimen": "plasma",
+      "assay": "Inova QUANTA Lite ACA IgA III ELISA",
+      "location": "Methods, Detection of Anti-cardiolipin Autoantibodies (ACA)",
+      "notes": "The owned Methods range establishes the assay but supplies no group-level result; the result-bearing Results passage is outside the owned range."
+    },
+    {
+      "marker": "anti-PDC IgG antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": "ELISA absorbance at 492 nm; positive above 0.370",
+      "group": "primary biliary cholangitis patients",
+      "comparator": "healthy blood donors and other patient groups",
+      "direction": "higher",
+      "result": "All 15 PBC patients were positive for IgG anti-PDC antibodies; group differences were statistically significant (p < 0.0001).",
+      "evidence": [
+        "PBC patient plasma samples were all positive for IgG, IgM, and IgA anti-PDC antibodies and hence presented with statistically significant differences (p < 0.0001).",
+        "Anti-pyruvate dehydrogenase complex (anti-PDC) IgG antibody levels in the plasma of healthy blood donors (BD, n = 44), primary biliary cholangitis patients (PBC, n = 15)"
+      ],
+      "specimen": "plasma",
+      "assay": "in-house ELISA with human PDC-coated wells and anti-human IgG peroxidase conjugate",
+      "conditions": "plasma diluted 1:500",
+      "sample_size": "PBC n = 15; healthy blood donors n = 44",
+      "nominal_p": "p < 0.0001",
+      "location": "Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS; Figure 1 caption",
+      "notes": "The p-value is reported for the multiple-group comparison; the figure graphics are unavailable."
+    },
+    {
+      "marker": "anti-PDC IgM antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": "ELISA absorbance at 492 nm; positive above 0.211",
+      "group": "primary biliary cholangitis patients",
+      "comparator": "healthy blood donors and other patient groups",
+      "direction": "higher",
+      "result": "All 15 PBC patients were positive for IgM anti-PDC antibodies; group differences were statistically significant (p < 0.0001).",
+      "evidence": [
+        "PBC patient plasma samples were all positive for IgG, IgM, and IgA anti-PDC antibodies and hence presented with statistically significant differences (p < 0.0001).",
+        "(C,D) Anti-PDC antibody levels of IgM and IgA subclass in the same samples as in panel (A)."
+      ],
+      "specimen": "plasma",
+      "assay": "in-house ELISA with human PDC-coated wells and anti-human IgM peroxidase conjugate",
+      "conditions": "plasma diluted 1:500",
+      "sample_size": "PBC n = 15; healthy blood donors n = 44",
+      "nominal_p": "p < 0.0001",
+      "location": "Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS; Figure 1 caption",
+      "notes": "The p-value is reported for the multiple-group comparison; the figure graphics are unavailable."
+    },
+    {
+      "marker": "anti-PDC IgA antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": "ELISA absorbance at 492 nm; positive above 0.0152",
+      "group": "primary biliary cholangitis patients",
+      "comparator": "healthy blood donors and other patient groups",
+      "direction": "higher",
+      "result": "All 15 PBC patients were positive for IgA anti-PDC antibodies; group differences were statistically significant (p < 0.0001).",
+      "evidence": [
+        "PBC patient plasma samples were all positive for IgG, IgM, and IgA anti-PDC antibodies and hence presented with statistically significant differences (p < 0.0001).",
+        "(C,D) Anti-PDC antibody levels of IgM and IgA subclass in the same samples as in panel (A)."
+      ],
+      "specimen": "plasma",
+      "assay": "in-house ELISA with human PDC-coated wells and anti-human IgA peroxidase conjugate",
+      "conditions": "plasma diluted 1:500",
+      "sample_size": "PBC n = 15; healthy blood donors n = 44",
+      "nominal_p": "p < 0.0001",
+      "location": "Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS; Figure 1 caption",
+      "notes": "The p-value is reported for the multiple-group comparison; the figure graphics are unavailable."
+    },
+    {
+      "marker": "anti-PDC antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": "ELISA absorbance at 1:500 dilution",
+      "group": "ME/CFS patients",
+      "comparator": "PBC patients and healthy blood donors",
+      "direction": "not_detected",
+      "result": "ME/CFS samples were negative for anti-PDC autoantibodies, with exceptions in three ME/CFS patients: #43 (A = 1.217), #69 (A = 0.406), and #166 (A = 0.418) at 1:500.",
+      "evidence": [
+        "In contrast to our hypothesis, ME/CFS samples were negative for autoantibodies against PDC, with the exception of three ME/CFS patients: #43 (A = 1.217 at 1:500); ME/CFS patient #69 (A = 0.406 at 1:500); ME/CFS patient #166 (A = 0.418 at 1:500)"
+      ],
+      "specimen": "plasma",
+      "assay": "in-house anti-PDC ELISA",
+      "conditions": "plasma diluted 1:500",
+      "sample_size": "ME/CFS cohorts: C1 n = 46, C2 n = 61, C3 n = 18",
+      "location": "Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS",
+      "notes": "The three listed ME/CFS patients were exceptions to the otherwise negative ME/CFS samples; the text does not specify the immunoglobulin subclass for these individual absorbance values."
+    },
+    {
+      "marker": "anti-PDC antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": "ELISA absorbance at 1:500 dilution",
+      "group": "ME/CFS patient with fibromyalgia comorbidity (#21)",
+      "comparator": "ME/CFS patients without fibromyalgia comorbidity",
+      "direction": "detected",
+      "result": "Patient #21 was weakly/intermediately positive (A = 1.658 at 1:500).",
+      "evidence": [
+        "and #21, a ME/CFS patient with FM comorbidity (A =1.658 at 1:500) that was found weakly/intermediately positive."
+      ],
+      "specimen": "plasma",
+      "assay": "in-house anti-PDC ELISA",
+      "conditions": "plasma diluted 1:500",
+      "sample_size": "one ME/CFS+FM patient (#21)",
+      "location": "Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS",
+      "notes": "The text describes this sample as weakly/intermediately positive."
+    },
+    {
+      "marker": "anti-PDC antibodies",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": "immunoblot positivity",
+      "group": "ME/CFS+FM patient #21",
+      "comparator": "ME/CFS patients #43, #69, and #166",
+      "direction": "detected",
+      "result": "Only sample from patient #21 (ME/CFS+FM) was positive on immunoblot validation; the other samples were negative.",
+      "evidence": [
+        "These plasma samples were tested additionally by immunoblot analysis for validation. Only sample from patient #21 (ME/CFS+FM) was positive, whereas the other samples were negative (Figure 2)."
+      ],
+      "specimen": "plasma",
+      "assay": "immunoblotting against extracted human PDC with anti-human IgG peroxidase conjugate and ECL",
+      "conditions": "plasma diluted 1:500",
+      "sample_size": "four ME/CFS or ME/CFS+FM plasma samples",
+      "location": "Results, Autoantibodies Against Mitochondrial Pyruvate Dehydrogenase Complex (PDC) Not Detected in ME/CFS",
+      "notes": "The figure reference in the source text is Figure 2, although the Figure 1 caption describes the corresponding immunoblot panel."
+    },
+    {
+      "marker": "PDC-E2 and PDC-E3BP",
+      "property": "antibody reactivity",
+      "compartment": null,
+      "readout": "immunoblot positivity",
+      "group": "ME/CFS+FM patient #21",
+      "comparator": "ME/CFS patient #43",
+      "direction": "detected",
+      "result": "Patient #21 was positive for the major autoreactive PDC proteins E2 and E3BP, whereas patient #43 was negative.",
+      "evidence": [
+        "Pooled PBC sample and patient #21 (ME/CFS+FM) were found positive for the major autoreactive proteins within the PDC complex, dihydrolipoamide acetyltransferase (E2) and the E3-binding protein (E3BP), whereas patient #43 (ME/CFS) was found negative."
+      ],
+      "specimen": "plasma",
+      "assay": "immunoblotting against extracted human PDC",
+      "conditions": "plasma diluted 1:500",
+      "sample_size": "one ME/CFS+FM patient (#21) and one ME/CFS patient (#43)",
+      "location": "Figure 1 caption, panel B",
+      "notes": "The figure graphics are unavailable; the result is taken from the caption."
+    },
+    {
+      "marker": "anti-mitochondrial autoantibodies",
+      "property": "antibody reactivity",
+      "compartment": "inner and outer mitochondrial membrane",
+      "readout": "immunofluorescence screening on fixed tissue sections",
+      "group": "ME/CFS patients",
+      "comparator": null,
+      "direction": "not_detected",
+      "result": "The ME/CFS patient group did not exhibit AMAs against inner and outer mitochondrial membrane or other mitochondrial structures.",
+      "evidence": [
+        "The ME/CFS patient group did not exhibit AMAs, against inner and outer mitochondrial membrane, nor antibodies against other mitochondrial structures, nor other structures (nuclear, smooth muscle, gastric parietal cell)."
+      ],
+      "specimen": "plasma",
+      "assay": "Multi-spot immunofluorescence on fixed rat stomach, liver, and kidney tissue sections (NOVA Lite)",
+      "sample_size": "29 randomly selected ME/CFS patients",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients",
+      "notes": "The text reports no AMAs against the listed mitochondrial and other structures; no comparator group is stated for this screening."
+    },
+    {
+      "marker": "anti-cardiolipin IgG antibodies",
+      "property": "antibody level",
+      "compartment": null,
+      "readout": "GPL phospholipid units",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant difference was noted between ME/CFS patients and healthy blood donors.",
+      "evidence": [
+        "Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2).",
+        "For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39)"
+      ],
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgG fluoro-enzyme-immunoassay on Phadia-250",
+      "sample_size": "ME/CFS n = 39; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2 caption",
+      "notes": "The figure graphics are unavailable; no numerical group values or p-value are reported in the text."
+    },
+    {
+      "marker": "anti-cardiolipin IgM antibodies",
+      "property": "antibody level",
+      "compartment": null,
+      "readout": "MPL phospholipid units",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant difference was noted between ME/CFS patients and healthy blood donors.",
+      "evidence": [
+        "Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2).",
+        "For IgG and IgM the analysis included samples from healthy blood donors (BD, n = 24), myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS patients, n = 39)"
+      ],
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgM fluoro-enzyme-immunoassay on Phadia-250",
+      "sample_size": "ME/CFS n = 39; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2 caption",
+      "notes": "The figure graphics are unavailable; no numerical group values or p-value are reported in the text."
+    },
+    {
+      "marker": "anti-cardiolipin IgA antibodies",
+      "property": "antibody level",
+      "compartment": null,
+      "readout": "APL phospholipid units",
+      "group": "ME/CFS patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant difference was noted between ME/CFS patients and healthy blood donors.",
+      "evidence": [
+        "Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2).",
+        "For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39)"
+      ],
+      "specimen": "plasma",
+      "assay": "Inova QUANTA Lite ACA IgA III ELISA",
+      "sample_size": "ME/CFS n = 39; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2 caption",
+      "notes": "The figure graphics are unavailable; no numerical group values or p-value are reported in the text."
+    },
+    {
+      "marker": "anti-cardiolipin IgG antibodies",
+      "property": "antibody level",
+      "compartment": null,
+      "readout": "GPL phospholipid units",
+      "group": "fibromyalgia patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant difference was noted between fibromyalgia patients and healthy blood donors.",
+      "evidence": [
+        "Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2).",
+        "myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients."
+      ],
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgG fluoro-enzyme-immunoassay on Phadia-250",
+      "sample_size": "FM n = 8; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2 caption",
+      "notes": "The figure graphics are unavailable; no numerical group values or p-value are reported in the text."
+    },
+    {
+      "marker": "anti-cardiolipin IgM antibodies",
+      "property": "antibody level",
+      "compartment": null,
+      "readout": "MPL phospholipid units",
+      "group": "fibromyalgia patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant difference was noted between fibromyalgia patients and healthy blood donors.",
+      "evidence": [
+        "Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2).",
+        "myalgic encephalomyelitis/chronic fatigue syndrome with fibromyalgia (ME/CFS+FM, n = 8) and fibromyalgia (FM, n = 8) patients."
+      ],
+      "specimen": "plasma",
+      "assay": "ELiAtex cardiolipin IgM fluoro-enzyme-immunoassay on Phadia-250",
+      "sample_size": "FM n = 8; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2 caption",
+      "notes": "The figure graphics are unavailable; no numerical group values or p-value are reported in the text."
+    },
+    {
+      "marker": "anti-cardiolipin IgA antibodies",
+      "property": "antibody level",
+      "compartment": null,
+      "readout": "APL phospholipid units",
+      "group": "fibromyalgia patients",
+      "comparator": "healthy blood donors",
+      "direction": "no_detected_difference",
+      "result": "No statistically significant difference was noted between fibromyalgia patients and healthy blood donors.",
+      "evidence": [
+        "Anti-cardiolipin antibody (IgG, IgM, IgA) levels were not significantly different in plasma of ME/CFS or FM patients compared with blood donors (Figure 2).",
+        "For IgA ACA analysis samples included BD (n = 24), ME/CFS patients (n = 39), ME/CSF+FM patients (n = 9), and FM (n = 8) patients."
+      ],
+      "specimen": "plasma",
+      "assay": "Inova QUANTA Lite ACA IgA III ELISA",
+      "sample_size": "FM n = 8; healthy blood donors n = 24",
+      "location": "Results, AMA and ACA Not Detected in ME/CFS Patients; Figure 2 caption",
+      "notes": "The figure graphics are unavailable; no numerical group values or p-value are reported in the text."
+    }
+  ],
+  "limitations": "Batched extraction; scientific accuracy and completeness have not been independently established. Batches with gaps (no automatic repair): {\"rejected\": 1}"
+}

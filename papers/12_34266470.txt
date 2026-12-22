@@ -1,0 +1,715 @@
+[PACKAGING NOTE: Text rendered from the downloaded JATS XML. Table coordinates and bracketed availability notes are packaging annotations. Cell spans are retained; blank cells are not inferred. Figure graphics and external supplementary files are not included.]
+
+# The effect of IL-2 stimulation and treatment of TRPM3 on channel co-localisation with PIP2 and NK cell function in myalgic encephalomyelitis/chronic fatigue syndrome patients
+
+Authors: Eaton-FitchNatalie; CabanasHélène; du PreezStanley; StainesDonald; Marshall-GradisnikSonya
+
+Source DOI: 10.1186/s12967-021-02974-4
+
+## Abstract [source id: Abs1]
+
+### Background
+
+Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) is a serious multifactorial disorder. The origin remains ambiguous, however reduced natural killer (NK) cell cytotoxicity is a consistent immunological feature of ME/CFS. Impaired transient receptor potential melastatin 3 (TRPM3), a phosphatidylinositol dependent channel, and impaired calcium mobilisation have been implicated in ME/CFS pathology. This investigation aimed to examine the localisation of TRPM3 at the NK cell plasma membrane and co-localisation with phosphatidylinositol 4,5-bisphosphate (PIP2). The effect of IL-2 priming and treatment using pregnenolone sulfate (PregS) and ononetin on TRPM3 co-localisation and NK cell cytotoxicity in ME/CFS patients and healthy controls (HC) was also investigated.
+
+### Methods
+
+NK cells were isolated from 15 ME/CFS patients and 15 age- and sex-matched HC. Immunofluorescent technique was used to determine co-localisation of TRPM3 with the NK cell membrane and with PIP2 of ME/CFS patients and HC. Flow cytometry was used to determine NK cell cytotoxicity. Following IL-2 stimulation and treatment with PregS and ononetin changes in co-localisation and NK cell cytotoxicity were measured.
+
+### Results
+
+Overnight treatment of NK cells with PregS and ononetin resulted in reduced co-localisation of TRPM3 with PIP2 and actin in HC. Co-localisation of TRPM3 with PIP2 in NK cells was significantly reduced in ME/CFS patients compared with HC following priming with IL-2. A significant increase in co-localisation of TRPM3 with PIP2 was reported following overnight treatment with ononetin within ME/CFS patients and between groups. Baseline NK cell cytotoxicity was significantly reduced in ME/CFS patients; however, no changes were observed following overnight incubation with IL-2, PregS and ononetin between HC and ME/CFS patients. IL-2 stimulation significantly enhanced NK cell cytotoxicity in HC and ME/CFS patients.
+
+### Conclusion
+
+Significant changes in co-localisation suggest PIP2-dependent TRPM3 function may be impaired in ME/CFS patients. Stimulation of NK cells with IL-2 significantly enhanced cytotoxic function in ME/CFS patients demonstrating normal function compared with HC. A crosstalk exists between IL-2 and TRPM3 intracellular signalling pathways which are dependent on Ca2+ influx and PIP2. While IL-2R responds to IL-2 binding in vitro, Ca2+ dysregulation and impaired intracellular signalling pathways impede NK cell function in ME/CFS patients.
+
+### Supplementary Information
+
+The online version contains supplementary material available at 10.1186/s12967-021-02974-4.
+
+## Background [source id: Sec1]
+
+Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS) is a highly debilitating and multifactorial condition that is of unknown origin [1]. Diagnosis is currently based on the use of case definitions collectively referred to as the Fukuda criteria (1994), Canadian Consensus Criteria (CCC) (2003) and the International Consensus Criteria (ICC) (2011) [2–4]. Under these criteria a case of ME/CFS is diagnosed by the concurrent presence of symptoms within categories of post-exertional neuroimmune exhaustion, neurological, cardiovascular, autonomic, and neuroendocrine manifestations. While the aetiology remains elusive, ME/CFS may be described as a transient receptor potential (TRP) channelopathy with recent investigations having reported impaired TRPM3 (melastatin) ion channel function [5–8].
+
+TRPM3 belongs to a superfamily of TRP ion channels that are widely expressed in a variety of cells and tissues including the sensory ganglia, central nervous system (CNS), pancreatic beta islets, cardiovascular cells, skeletal muscle cells, genitourinary and immune cells [7, 9]. Due to their widespread expression in the body and their role in biological pathways, TRP ion channel dysfunction is implicated in diverse pathological states that may be categorised as channelopathies. [10, 11]. In 2016, five single nucleotide polymorphisms (SNPs) were identified within the TRPM3 gene (rs6560200, rs1106948, rs12350232, rs11142822, rs1891301) in natural killer (NK) cells from ME/CFS patients [6]. Subsequently, flow cytometry experiments revealed a significant reduction in TRPM3 surface expression and calcium (Ca2+) mobilisation in NK cells isolated from ME/CFS patients compared with healthy controls (HC) [7, 12]. More recently, electrophysiology investigations reported a significant loss of TRPM3 ion channel function in NK cells from ME/CFS patients compared with HC [5, 13, 14]. Thus, these data highlight that mutations in the TRPM3 gene and TRPM3 ion channel dysfunction may provide a potential biomarker or therapeutic target for ME/CFS.
+
+TRPM3 acts as a non-selective cation channel permeable to manganese (Mn2+), sodium (Na+) and magnesium (Mg2+), however it possesses higher permeability for Ca2+ [15, 16]. The activation of TRPM3 channels results in a transient increase in Ca2+ leading to a cascade of events that enhances cell function in both excitable and non-excitable cells [12–14]. Calmodulin (CaM), a Ca2+ binding protein located at the N-terminus of TRPM3 senses changes in intracellular Ca2+ concentration ([Ca2+]I) to either up- or down-regulate TRPM3 activity [17, 18]. Multiple classes of stimuli enhance TRPM3 function including cell swelling, natural chemicals, toxins and synthetic compounds [16, 19, 20]. For example, pregnenolone sulfate (PregS), an endogenous neurosteroid, has been reported to stimulate TRPM3 ion channel activity (EC50 = 12–32 μM) [21] while ononetin rapidly and reversibly inhibits PregS-evoked ionic currents (IC50 = 0.2–2 μM) [22].
+
+TRPM3 is also regulated by the recruitment of signalling proteins such as phosphatidylinositol 4,5-bisphosphate (PIP2) [23]. PIP2 represents less than 1% of membrane phospholipids, but is considered a pleiotropic regulator and key modulator of numerous fundamental cellular processes including ion channel activation [24]. Specifically, upon the activation of phospholipase C (PLC), changes in PIP2 lead to the formation of inositol 1,4,5-trisphosphate (IP3) and diacylglycerol (DAG) [25]. IP3 acts as a secondary messenger whereby upon interaction with its receptor (IP3R), on the endoplasmic reticulum (ER), releases Ca2+ into the cytosol [26]. Electrophysiology experiments in HEK293 cells overexpressing TRPM3, have suggested that TRPM3 is reliant on the presence of PIP2 and inhibition occurs following PIP2 depletion [23]. However, the mechanism for how this regulation is achieved is poorly understood as the binding site of PIP2 on TRPM3 remains unknown and structural rearrangement of the channel upon PIP2 binding is yet to be identified [18, 27, 28].
+
+Lymphocytes, and more specifically NK cells, rely on long-term, sustained Ca2+ influx to drive interactions with target antigen peptides which lead to effector functions such as cytotoxicity or cytokine production [29]. Specifically, Ca2+ is vital for NK cell cytotoxic function by enabling microtubule rearrangement leading to cytolytic granule polarisation, release of lytic proteins, formation of the perforin pore and granzyme-dependent target cell death [30, 31]. Disturbances in Ca2+ homeostasis in lymphocytes can negatively impact immune cell functions and consequently facilitate immune diseases and immunodeficiencies [32]. Meanwhile, the involvement of Ca2+ in interleukin-2 (IL-2) signalling, expression and production have been elucidated [33]. IL-2 is known to rapidly enhance NK cell interaction with target cells and enhance cytotoxic activity when the response has previously been weak [34]. Additionally, binding of IL-2 to its receptor promotes enzyme activation of Janus tyrosine kinase (JAK) 1 and 3, and induces multiple pathways such as mitogen activated protein kinase (MAPK), phosphoinositide 3-kinase (PI3K) and signal transducer and activator of transcription (STAT) [35]. Reduced NK cell cytotoxicity has been consistently reported in ME/CFS compared with HC [36–40]. Therefore, these findings suggest that impaired NK cell cytotoxicity is a reliable and appropriate cellular model for continued research on dysregulated Ca2+ signalling and impaired TRPM3 ion channel function to elucidate the pathomechanism of ME/CFS [41].
+
+The aim of this investigation was to characterise, for the first time, the co-localisation of TRPM3 with the Ca2+-dependent regulator, PIP2, using immunofluorescent technique. Following overnight treatment of NK cells with PregS and ononetin, the implications of TRPM3 activation or inhibition on co-localisation with PIP2 was determined. Furthermore, to investigate whether NK cell cytotoxicity is impaired due to TRPM3 dysfunction, the effects of overnight IL-2 stimulation and treatment using PregS and ononetin on NK cell cytotoxicity was characterised using flow cytometry. This current investigation is novel as it provides insight into the potential role of Ca2+- and PIP2-dependent IL-2 and TRPM3 cellular pathways and the effect on NK cell function.
+
+## Methods [source id: Sec2]
+
+### Recruitment [source id: Sec3]
+
+ME/CFS patients and HC were contacted using the National Centre for Neuroimmunology and Emerging Diseases (NCNED) patient database which consists of approximately 600 participants. Participants were screened in accordance with the CCC and ICC case definitions for ME/CFS using a comprehensive online questionnaire. ME/CFS patients were included if they met CCC, and subsequently the Fukuda, case definitions for diagnosis and reported being diagnosed by a physician. 50 ME/CFS patients from South-East Queensland and Melbourne were determined eligible and were invited to volunteer in this project. Of those contacted, 15 ME/CFS patients responded and agreed to participate. ME/CFS patients were then age- and sex-matched with HC. The HC group were defined as those who have not been diagnosed with any underlying illness and are non-fatigued. All participants were required to be aged between 18 and 60 years, had a BMI between 18.5 and 29.9 (kg/m2) and were non-smokers. BMI was determine using the World Health Organisation categories for BMI: underweight < 18.5; normal weight 18.5–24.9; overweight 25.0–29.9; and obese > 30 [42].
+
+Participants were excluded if they reported a history of alcohol abuse, cardiovascular disease, diabetes, metabolic syndrome, thyroid disease, malignancies, insomnia, and if they were pregnant or breastfeeding. Furthermore, all participants were excluded if they reported the use of pharmacological agents that directly or indirectly interfere with TRPM3 ion channel function as well as Ca2+ signalling and immune cell activity. Participants were provided with the option to cease any conflicting medications for a minimum of 14 days prior to blood donation with the approval of their physician. This investigation was approved by the Gold Coast Human Research Ethics Committee (HREC/2019/56469) and Griffith University Human Research Ethics Committee (GU/2019/1005).
+
+### Participant data collection and sample collection [source id: Sec4]
+
+All participants completed an online questionnaire to provide sociodemographic background, medical history, medications, and symptom history for ME/CFS patients. ME/CFS symptom survey responses were grouped into 10 symptom categories including: (i) cognitive difficulties (slowed thought, impaired concentration and memory consolidation issues); (ii) pain (headaches, muscle pain and multi-joint pain); (iii) sleep disturbances (reversed sleep cycle, disturbed sleep cycle, unrefreshing sleep); (iv) sensory disturbances (sensitivity to touch, vibration, taste, odour and sound, poor coordination or balance); (v) immune disturbances (flu-like symptoms, sore throat, tender lymph nodes); (vi) gastrointestinal disturbances (abdominal pain, nausea, bloating); (vii) cardiovascular disturbances (orthostatic intolerances, light headedness, heart palpitations); (viii) respiratory disturbances (difficulty breathing and air hunger); (ix) thermostatic instability (abnormal sweating episodes, hot flushes and cold extremities); and (x) urinary disturbances (changed urination frequency and painful bladder). The 36-item short form health survey (SF-36) and World Health Organization (WHO) Disability Assessment Schedule (DAS) were used to determine level of disability and quality of life [43, 44].
+
+After obtaining written consent, a total of 85 ml of whole, non-fasted blood was collected into ethylenediaminetetraacetic acid (EDTA) tubes via venepuncture by a qualified phlebotomist from each participant between 7:00am and 11:00am at collection locations including Royal Melbourne Hospital, Griffith University, Royal Brisbane and Women’s Hospital, Robina Hospital, Toowoomba Base Hospital, Sunshine Coast University Hospital and Tweed Hospital. Five ml of EDTA whole blood was used for red blood cell count, white blood cell count and granulocyte cell count within 4 h of blood collection for each participant.
+
+### Peripheral blood mononuclear cell and natural killer cell isolation [source id: Sec5]
+
+Samples were delivered to the laboratory de-identified using a unique code by an independent blood collector. Eighty ml of blood was used for peripheral blood mononuclear cells (PBMC) isolation by density gradient centrifugation using Ficoll (GE Healthcare, Uppsala, Sweden) as previously described [45]. Isolated PBMCs were adjusted to a final concentration of 5 × 107 cells/ml for NK cell isolation.
+
+NK cells were isolated by immunomagnetic selection using the EasySep Negative Human NK cell Enrichment Kit (Stem Cell Technologies, Vancouver, BC, Canada). NK cell purity was defined by CD3−CD56+ surface expression using flow cytometry (Additional file 1: Fig. S1). Specifically, NK cells were incubated for 20 min at room temperature in the presence of CD3 PE-Cy7 (5 µl/test) and CD56 APC (20 µl/test) monoclonal antibodies (Becton Dickinson [BD] Biosciences, San Jose, CA, USA). Cells were acquired at 10,000 events using the Accuri C6 flow cytometer (BD Biosciences, San Diego, CA, USA). Acceptable NK cell purity was ≥ 90% (Additional file 1: Fig. S2).
+
+### Interleukin-2 stimulation and in vitro drug treatment [source id: Sec6]
+
+Freshly isolated NK cells (4.5 × 106 cells) were stimulated with 20 IU/ml of recombinant human IL-2 (specific activity 5 × 106 IU/mg) (Miltenyi Biotech, BG, Germany). NK cells (7.5 × 105 cells/condition) were also treated with the following drug combinations: (i) 30 µM PregS (Tocris Bioscience, Bristol, UK); (ii) 30 µM PregS and 3 µM Ononetin (Tocris Bioscience, Bristol, UK). These drug concentrations were determined using dose response analysis (Additional file 1: Figs. S3 and S4). NK cells were stimulated with IL-2 and treated with the above-mentioned drug combinations for 24 h at 37 °C with 5% CO2 in Roswell Park Memorial Institute Medium (RPMI)-1640 (Invitrogen Life Technologies, Carlsbad, CA, USA) supplemented with 10% fetal bovine serum (FBS) (Invitrogen Life Technologies, Carlsbad, CA, USA). The treatment of NK cells with PregS and Ononetin for 24 h was to correspond with recommended duration of pre-activation of NK cells by cytokines.
+
+### Immunofluorescence [source id: Sec7]
+
+Confocal microscopy imaging techniques were used to determine co-localisation of TRPM3 (Alomone, Jerusalem, Israel) with PIP2 and actin (Abcam, Cambridge, UK). Freshly isolated NK cells were immobilized on Corning® Cell-Tak™ Cell and Tissue Adhesive coated coverslips (BD Biosciences, San Jose, CA, USA). Fixation was completed using phosphate-buffered saline (PBS) 1X (Invitrogen Life Technologies, Carlsbad, CA, USA) with 3% Paraformaldehyde (Sigma-Aldrich, St. Louis, MO, USA) for 20 min at room temperature (RT). NK cells were permeabilised using PBS 1X + 0.02% Tween 20 (Sigma-Aldrich, St. Louis, MO, USA) for 30 min at RT. Non-specific staining was blocked for 1 h using 3% bovine serum albumin (BSA) (Sigma-Aldrich, St. Louis, MO, USA) in PBS 1X at RT. NK cells were incubated overnight (16 h) at 4 °C with primary antibodies for TRPM3 (1:6,000) (Alomone, Jerusalem, Israel) and PIP2 (1:3,000) (Abcam, Cambridge, UK) in PBS 1X + 3% BSA. NK cells were incubated with secondary antibodies for 30 min at RT protected from light (anti-Mouse Alexa Fluor 594 [1:2,000] and anti-Rabbit Alexa Fluor 488 [1:2,000]) in PBS 1X + 3% BSA. Phalloidin Alexa Fluor 647 (1:500) (Invitrogen, Massachusetts, USA) was added for 1 h at RT. The adenine–thymine base pairs were stained using DAPI (300 nM) (Invitrogen Life Technologies, Carlsbad, CA, USA) for 5 min at RT. Following each step, NK cells were washed three times with sterile PBS 1X for five minutes. The final wash was completed with distilled water. PIP2 immunofluorescence was confirmed by using non-permeabilised cells while TRPM3 immunofluorescence was confirmed using the corresponding blocking peptide (Alomone, Jerusalem, Israel). Fluorescence was observed using an inverted confocal microscope, Nikon A1R (Nikon, NIS-Elements V5.2, Tokyo, Japan), with a 60 × oil immersion objective. Co-localisation of TRPM3, PIP2 and actin was assessed by NIS-Elements Advanced Research software (Nikon, NIS-Elements V5.2, Tokyo, Japan) by measuring the Pearson’s correlation coefficient (PCC), Mander’s overlap coefficient (MOC) and K1/K2 co-localisation coefficients. Specifically, PCC was used to measure co-variance between two colours (+ 1 [positive correlation] and − 1 [negative correlation]). While MOC ranges from 0 to + 1 to represent the percentage of pixels which overlap. K1 and K2 coefficients were derived from MOC to separately represent the fraction of total fluorescence by two channels.
+
+### Natural killer cell cytotoxic activity [source id: Sec8]
+
+NK cell cytotoxicity was conducted as previously described methods [46]. NK cells were labelled with Paul Karl Horan (PKH)-26 (3.5 µl/test) for 5 min (Sigma-Aldrich, St. Louis. MO, USA) and incubated with K562 cells for 4 h at 37 °C with 5% CO2 in RPMI-1640 supplemented with 10% FBS. NK cells and target K562 cells were combined at effector to target (E:T) ratio of 12.5:1 and 6.25:1 while K562 alone was plated as a control. Following incubation for 4 h, cells were stained using Annexin V (2.5 µl/test) and 7-amino-actinomycin (7-AAD) (2.5 µl/test) (BD Biosciences, San Jose, CA, USA). Cytotoxic activity was determined by measuring K562 cell death using the Accuri C6 flow cytometer (Additional file 1: Fig. S5). 20,000 events were recorded for each experiment. For the two ratios, the percentage of target cell lysis was calculated as previously described [46] and outlined below:\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\mathrm{Cytotoxicity }\left(\mathrm{\%}\right)= \frac{(\mathrm{early stage apoptosis}+\mathrm{late stage apoptosis}+\mathrm{necrotic cells}}{\mathrm{All K}562\mathrm{ cell events}}\times 100$$\end{document}Cytotoxicity%=(earlystageapoptosis+latestageapoptosis+necroticcellsAllK562cellevents×100 [graphic not represented as text]
+
+### Biological and chemical reagents [source id: Sec9]
+
+PregS (product code: RDS537650) and ononetin (product code: RDS514350) were purchased from In Vitro Technologies. PregS and ononetin were prepared at 100 mM stock solution in 100% DMSO for up to one month. Human, premium grade IL-2 was purchased from Miltenyi Biotechnologies (product code: 130–097-744) stored at 100,000 IU stock in distilled water for up to one month. Flow cytometry antibodies were purchased from BD Biosciences, CD3 PE-Cy7 (product code: 563423), CD56 APC (product code: 555518), 7-AAD (product code: 559925) and Annexin V (product code: 550474) were stored and used following manufacturers recommendations. Anti-PIP2 was purchased from Abcam (product code: ab11039) while anti-TRPM3 was purchased from Alomone Labs (Product code: ACC-050) and reconstituted at 0.8 mg/ml in distilled water. Secondary antibodies: goat anti-rabbit alexa fluor 488 (product code: A1034) and goat anti-mouse alexa fluor 594 (product code: A11032) were purchased from Thermofisher.
+
+### Statistical analysis [source id: Sec10]
+
+Visual and computed methods were used to determine normality of independent data. Histogram plots and Shapiro–Wilk test were used to assess normality of distribution of investigated parameters. Differences were analysed by Mann–Whitney U non-parametric T test or independent samples T test depending on normality. PCC, MOC and K1/K2 co-localisation coefficient were used to analyse the co-localisation between TRPM3, PIP2 and actin. The values p < 0.05 were considered statistically significant. Flow cytometry data was exported from Accuri C6 software and confocal data was analysed using NIS-Elements Advanced Research version 5.2. Statistical analysis was done using GraphPad Prism V8 (GraphPad Software Inc., Version 8, La Jolla, CA, USA) and SPSS v26 (IBM Corp, USA). Data were presented as mean ± standard error of mean (SEM) unless otherwise stated. Significance was set at p < 0.05.
+
+## Results [source id: Sec11]
+
+### Participant and disease characteristics [source id: Sec12]
+
+During the study period of December 2019 to December 2020, 15 ME/CFS patients and 15 age- and sex-matched HC participated in this project. All ME/CFS patients reported symptoms fulfilling the CCC and no other fatigue related illness that may account for their symptoms. Table 1 includes demographic data of the participants. The mean BMI of HC were within normal range (18.5–24.9) while ME/CFS patients were slightly elevated (24.95 ± 1.07). [see table-wrap Tab1]
+
+[Table 1; source id: Tab1]
+
+Participant demographics
+
+R1C1 [header]: [empty cell]
+R1C2 [header]: HC
+R1C3 [header]: ME/CFS
+R1C4 [header]: P-value
+R2C1: Age (years)
+R2C2: 44.2 ± 3.14
+R2C3: 43.93 ± 2.94
+R2C4: 0.951
+R3C1-C4: Gender n (%)
+R4C1: Female
+R4C2: 9 (60%)
+R4C3: 9 (60%)
+R4C4 [spans through row 5]: 1.000
+R5C1: Male
+R5C2: 6 (40%)
+R5C3: 6 (40%)
+R6C1: BMI (kg/m2)
+R6C2: 23.8 ± 0.67
+R6C3: 24.95 ± 1.07
+R6C4: 0.374
+R7C1-C4: Work status
+R8C1: Full time
+R8C2: 10 (66.7%)
+R8C3: 3 (20%)
+R8C4 [spans through row 12]: < 0.001
+R9C1: Part time
+R9C2: 4 (26.7%)
+R9C3: 3 (20%)
+R10C1: Casual
+R10C2: 0 (0%)
+R10C3: 1 (6.7%)
+R11C1: Unemployed
+R11C2: 1 (6.7%)
+R11C3: 2 (13.3%)
+R12C1: Illness/disability
+R12C2: 0 (0%)
+R12C3: 6 (40%)
+R13C1-C4: Education
+R14C1: Primary education
+R14C2: 0 (0%)
+R14C3: 0 (0%)
+R14C4 [spans through row 18]: 0.751
+R15C1: High school
+R15C2: 1 (6.7%)
+R15C3: 3 (20%)
+R16C1: Undergraduate
+R16C2: 5 (33.3%)
+R16C3: 6 (40%)
+R17C1: Postgraduate/doctoral
+R17C2: 7 (46.7%)
+R17C3: 5 (33.3%)
+R18C1: Other
+R18C2: 2 (13.3%)
+R18C3: 1 (6.7%)
+
+Values in bold indicate statistical significance
+
+HC healthy controls, ME Myalgic encephalomyelitis, CFS chronic fatigue syndrome, BMI body mass index
+
+The SF-36 and WHO DAS surveys were used to assess quality of life (QoL) in ME/CFS patients compared with HC. As reported in Table 2, mean scores were significantly reduced in ME/CFS patients across all SF-36 domains excluding limitations due to emotional role. Lowest scores were reported in ME/CFS patients for the limitations due to physical role domain (28.33 ± 6.87). Mean scores obtained from the WHO DAS survey report a significant increase in ME/CFS patient disability scores across all domains. Highest disability scores were recorded for the life activities domain (56.25 ± 8.09). Comparison of blood parameters between ME/CFS patients and HC found no significant differences other than eosinophil count, however individual blood parameters were within normal range according to Queensland Health Pathology and Victorian Pathology. [see table-wrap Tab2]
+
+[Table 2; source id: Tab2]
+
+Participant quality of life, disability scores and serology
+
+R1C1 [header]: [empty cell]
+R1C2 [header]: HC
+R1C3 [header]: ME/CFS
+R1C4 [header]: P-value
+R2C1-C4: SF-36 (%)
+R3C1: Physical functioning
+R3C2: 96.33 ± 2.89
+R3C3: 44.00 ± 7.24
+R3C4: < 0.001
+R4C1: Physical role
+R4C2: 93.33 ± 2.89
+R4C3: 28.33 ± 6.87
+R4C4: < 0.001
+R5C1: Pain
+R5C2: 89.33 ± 3.022
+R5C3: 42.833 ± 6.70
+R5C4: < 0.001
+R6C1: General health
+R6C2: 79.43 ± 3.48
+R6C3: 34.71 ± 4.64
+R6C4: < 0.001
+R7C1: Social functioning
+R7C2: 94.16 ± 2.95
+R7C3: 34.17 ± 6.03
+R7C4: < 0.001
+R8C1: Emotional role
+R8C2: 93.33 ± 3.02
+R8C3: 70.00 ± 6.44
+R8C4: 0.007
+R9C1: Emotional wellbeing
+R9C2: 74.07 ± 4.48
+R9C3: 43.82 ± 3.92
+R9C4: < 0.001
+R10C1-C4: WHO DAS (%)
+R11C1: Communication & understanding
+R11C2: 7.19 ± 1.96
+R11C3: 40.81 ± 4.49
+R11C4: < 0.001
+R12C1: Mobility
+R12C2: 2.67 ± 0.83
+R12C3: 40.67 ± 7.44
+R12C4: < 0.001
+R13C1: Self-care
+R13C2: 0 ± 0
+R13C3: 20.41 ± 5.37
+R13C4: 0.004
+R14C1: Interpersonal relationships
+R14C2: 7.92 ± 2.69
+R14C3: 32.91 ± 4.97
+R14C4: < 0.001
+R15C1: Life activities
+R15C2: 6.67 ± 2.23
+R15C3: 56.25 ± 8.09
+R15C4: < 0.001
+R16C1: Participation in society
+R16C2: 3.12 ± 1.55
+R16C3: 50.62 ± 5.86
+R16C4: < 0.001
+R17C1-C4: Full blood count
+R18C1: White cell count (× 109/L)
+R18C2: 5.40 ± 0.32
+R18C3: 6.07 ± 0.48
+R18C4: 0.262
+R19C1: Lymphocytes (× 109/L)
+R19C2: 1.76 ± 0.15
+R19C3: 1.88 ± 0.11
+R19C4: 0.517
+R20C1: Neutrophils (× 109/L)
+R20C2: 3.07 ± 0.26
+R20C3: 3.51 ± 0.38
+R20C4: 0.345
+R21C1: Monocytes (× 109/L)
+R21C2: 0.40 ± 0.03
+R21C3: 0.43 ± 0.04
+R21C4: 0.598
+R22C1: Eosinophils (× 109/L)
+R22C2: 0.12 ± 0.02
+R22C3: 0.18 ± 0.02
+R22C4: 0.033
+R23C1: Basophils (× 109/L)
+R23C2: 0.04 ± 0.01
+R23C3: 0.04 ± 0.004
+R23C4: 0.631
+R24C1: Platelets (× 109/L)
+R24C2: 239.67 ± 14.59
+R24C3: 254.20 ± 11.10
+R24C4: 0.435
+R25C1: Red Cell Count (× 1012/L)
+R25C2: 4.82 ± 0.13
+R25C3: 4.67 ± 0.10
+R25C4: 0.356
+R26C1: Haematocrit
+R26C2: 0.43 ± 0.01
+R26C3: 0.42 ± 0.01
+R26C4: 0.806
+R27C1: Haemoglobin (g/L)
+R27C2: 143.07 ± 4.10
+R27C3: 141.0 ± 2.76
+R27C4: 0.680
+
+Values in bold indicate statistical significance
+
+HC healthy controls, ME Myalgic encephalomyelitis, CFS chronic fatigue syndrome, SF-36 36-item short form survey, WHO world health organization, DAS disability assessment schedule
+
+All ME/CFS patients successfully completed the NCNED registry questionnaire that encompasses questions pertaining to the Fukuda, CCC and ICC diagnostic criteria. On average, patients were 29.6 years of age at diagnosis and have experienced symptoms of ME/CFS for 14.93 years (Table 3). Moreover, 86.7% of patients reported an infection prior to onset of symptoms. All ME/CFS patients (100%) reported experiencing symptoms including cognitive difficulties, body pain, sleep disturbances, sensory disturbances, and cardiovascular disturbances (100%). Immune disturbances (93.3%) and gastrointestinal disturbances (93.3%) were consistently reported. [see table-wrap Tab3]
+
+[Table 3; source id: Tab3]
+
+ME/CFS symptom characteristics
+
+R1C1: Age of diagnosis (years [mean ± SEM])
+R1C2: 29.6 ± 3.05
+R2C1: Disease duration (years [mean ± SEM])
+R2C2: 14.93 ± 3.17
+R3C1: Infectious onset, n(%)
+R3C2: 13 (86.7%)
+R4C1-C2: Cognitive difficulties
+R5C1: Yes
+R5C2: 15 (100%)
+R6C1: No
+R6C2: 0 (0%)
+R7C1-C2: Pain
+R8C1: Yes
+R8C2: 15 (100%)
+R9C1: No
+R9C2: 0 (0%)
+R10C1-C2: Sleep disturbances
+R11C1: Yes
+R11C2: 15 (100%)
+R12C1: No
+R12C2: 0 (0%)
+R13C1-C2: Sensory disturbances
+R14C1: Yes
+R14C2: 15 (100%)
+R15C1: No
+R15C2: 0 (0%)
+R16C1-C2: Immune disturbances
+R17C1: Yes
+R17C2: 14 (93.3%)
+R18C1: No
+R18C2: 1 (6.7%)
+R19C1-C2: Gastrointestinal disturbances
+R20C1: Yes
+R20C2: 14 (93.3%)
+R21C1: No
+R21C2: 1 (6.7%)
+R22C1-C2: Cardiovascular disturbances
+R23C1: Yes
+R23C2: 15 (100%)
+R24C1: No
+R24C2: 0 (0%)
+R25C1-C2: Respiratory disturbances
+R26C1: Yes
+R26C2: 8 (53.3%)
+R27C1: No
+R27C2: 7 (46.7%)
+R28C1-C2: Thermostatic instability
+R29C1: Yes
+R29C2: 11 (73.3%)
+R30C1: No
+R30C2: 4 (26.7%)
+R31C1-C2: Urinary disturbances
+R32C1: Yes
+R32C2: 5 (33.3%)
+R33C1: No
+R33C2: 10 (66.7%)
+
+ME Myalgic encephalomyelitis, CFS chronic fatigue syndrome, SEM standard error of mean, n number
+
+### Co-localisation of TRPM3 at the NK cell membrane in HC following modulation with PregS and ononetin [source id: Sec13]
+
+Confocal immunofluorescent technique was used to visualise TRPM3 at the NK cell membrane. Quantitative co-localisation values demonstrated a weak to moderate degree of co-localisation (MOC > 0.3 and < 0.5) of TRPM3 with actin of the NK cell membrane in HC (Fig. 1A). There was a significant reduction in the overlap, or co-localisation of TRPM3 with the plasma membrane in PregS (30 µM) treated cells (PCC = 0.365, p = 0.007: MOC = 0.428, p=0.0004) and PregS (30 µM) + ononetin (3 µM) treated cells (PCC = 0.323, p = < 0.0001: MOC = 0.383, p = < 0.0001) compared with the untreated cells (PCC = 0.409: MOC = 0.471) (Fig. 1B). Moreover, there was a significant reduction in co-localisation of TRPM3 with actin in PregS (30 µM) + ononetin (3 µM) treated cells compared with PregS treated cells (PCC, p = 0.0022: MOC, p = 0.0008). [see fig Fig1]
+
+[Fig. 1; source id: Fig1]
+
+Co-localisation and immunofluorescent images of TRPM3 with actin in NK cells of HC. A Example of immunostaining of actin (phalloidin, red), nucleus (DAPI, blue), TRPM3 (green) in an NKLa cell under control IL-2 conditions. Cells were stimulated overnight with IL-2 (20 IU) (control) and treated with PregS (30 µM) and ononetin (3 µM). Images taken using Nikon A1R + confocal microscopy. B Bar graphs represent correlation between target antigens using Pearson’s correlation coefficient and the degree of overlap between target antigens using Mander’s overlap coefficient. Co-localisation coefficients K1 (TRPM3) and K2 (actin) were used to determine contribution to co-localisation. Number of cells analysed are included within bar graphs: Control n = 260; PregS n = 277; and PregS + Ono n = 219. Data presented as mean ± SEM and *p < 0.05; **p < 0.01. TRPM3, transient receptor potential Melastatin; PregS, pregnenolone sulfate; Ono, ononetin; SEM, standard error of mean; IL-2, interleukin 2
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+Using co-localisation coefficients K1 and K2 it showed the impact of TRPM3 contribution (K1) to co-localisation in comparison with actin (K2). The highest contribution to co-localisation by TRPM3 was reported in the control condition (K1 = 1.98). There was a slight decline reported in TRPM3 contribution to co-localisation following treatment with PregS (K1 = 1.859) and PregS + ononetin (K1 = 1.688) (Fig. 1B). The contribution to co-localisation by actin fluorescence was similar between the control (K2 = 0.220) and PregS (30 µM) condition (K2 = 0.237) with a decline following PregS (30 µM) + ononetin (3 µM) treatment (K2 = 0.183).
+
+### Co-localisation of TRPM3 at the NK cell membrane in ME/CFS patients following modulation with PregS and ononetin [source id: Sec14]
+
+Quantitative co-localisation values demonstrated a weak to moderate degree of co-localisation (MOC > 0.3 and < 0.5) of TRPM3 with actin at the NK cell membrane in ME/CFS patients (Fig. 2A). There was no significance reported in co-localisation values PCC and MOC for PregS (30 µM) (PCC = 0.346, MOC = 0.403) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.344, MOC = 0.404) treated cells (Fig. 2B). [see fig Fig2]
+
+[Fig. 2; source id: Fig2]
+
+Co-localisation and immunofluorescent images of TRPM3 with actin in NK cells of ME/CFS patients. A Example of immunostaining of actin (phalloidin, red), nucleus (DAPI, blue), TRPM3 (green) in NK cell under control IL-2 condition. Cells were stimulated overnight with IL-2 (20 IU) (control) and treated with PregS (30 µM) and ononetin (3 µM). Images taken using Nikon A1R + confocal microscopy. B Bar graphs represent correlation between target antigens using Pearson’s correlation coefficient and the degree of overlap between target antigens using Mander’s overlap coefficient. Co-localisation coefficients K1 (TRPM3) and K2 (actin) were used to determine contribution to co-localisation. Number of cells analysed are included within bar graphs: Control n = 185; PregS n = 193; and PregS + Ono n = 197. Data presented as mean ± SEM. TRPM3, transient receptor potential Melastatin; PregS, pregnenolone sulfate; Ono, ononetin; IL-2, interleukin 2
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+Inversely, the contribution of TRPM3 to co-localisation declined following PregS (30 µM) (K1 = 2.05) and PregS (30 µM) + ononetin (3 µM) (K1 = 1.52) treatments when compared with control (K1 = 2.25) (Fig. 2B). The contribution to co-localisation by actin fluorescence was similar between the control, (K2 = 0.145) and PregS (30 µM) condition (K2 = 0.84) followed by an incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.296).
+
+### Co-localisation of TRPM3 with PIP2 in healthy controls following modulation with PregS and ononetin [source id: Sec15]
+
+Quantitative co-localisation values demonstrated a moderate degree of co-localisation of TRPM3 with PIP2 at the NK cell membrane in HC (Fig. 3A). There was a significant reduction in the co-localisation of TRPM3 with PIP2 following PregS (30 µM) (PCC = 0.356, p = 0.0465: MOC = 0.408, p = 0.0447) and PregS (30 µM) + ononetin (3 µM) (PCC = 0.337, p = 0.0126: MOC = 0.390, p = 0.0096) treated cells compared with untreated cells (Fig. 3B). [see fig Fig3]
+
+[Fig. 3; source id: Fig3]
+
+Co-localisation and immunofluorescent images of TRPM3 with PIP2 in NK cells of HC. A Example of immunostaining of PIP2 (red), nucleus (DAPI, blue), TRPM3 (green)) in an NK cell under control IL-2 conditions. Images taken using Nikon A1R + confocal microscopy. B Bar graphs represent correlation between target antigens using Pearson’s correlation coefficient and the degree of overlap between target antigens using Mander’s overlap coefficient. Co-localisation coefficients K1 (TRPM3) and K2 (PIP2) were used to determine contribution to co-localisation. Number of cells analysed are included within bar graphs: Control n = 287; PregS n = 292; and PregS + Ono n = 237. Data presented as mean ± SEM and *p < 0.05; **p < 0.01. TRPM3, transient receptor potential Melastatin; PIP2, phosphatidylinositol 4,5-bisphosphate; PregS, pregnenolone sulfate; Ono, ononetin; IL-2, interleukin 2
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+The contribution of TRPM3 to co-localisation yielded similar results following PregS (30 µM) (K1 = 0.914) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.818) treatments when compared with control condition (K1 = 0.877) (Fig. 3B). The contribution to co-localisation by PIP2 fluorescence was similar between the control (K2 = 0.365) and PregS (K2 = 0.340) conditions followed by a slight incline following PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.382).
+
+### Co-localisation of TRPM3 with PIP2 in ME/CFS patients following modulation with PregS and ononetin [source id: Sec16]
+
+Quantitative co-localisation values demonstrated a moderate degree of co-localisation of TRPM3 with PIP2 at the NK cell membrane in ME/CFS patients (Fig. 4A). There was a significant increase in the co-localisation of TRPM3 with PIP2 following PregS (30 µM) + ononetin (3 µM) treated cells (PCC = 0.376, p = 0.0133: MOC = 0.421, p = 0.0364) compared with untreated cells (PCC = 0.329, MOC = 0.382) (Fig. 4B). [see fig Fig4]
+
+[Fig. 4; source id: Fig4]
+
+Co-localisation and immunofluorescent images of TRPM3 with PIP2 in NK cells of ME/CFS. patients. A Example of immunostaining of PIP2 (red), nucleus (DAPI, blue), TRPM3 (green) in NK cell under control IL-2 conditions. Cells were stimulated overnight with IL-2 (20 IU) (control) and treated with PregS (30 µM) and ononetin (3 µM). Images taken using Nikon A1R + confocal microscopy. B Bar graphs represent correlation between target antigens using Pearson’s correlation coefficient and the degree of overlap between target antigens using Mander’s overlap coefficient. Co-localisation coefficients K1 (TRPM3) and K2 (PIP2) were used to determine contribution to co-localisation. Number of cells analysed are included within bar graphs: Control n = 214; PregS n = 225; and PregS + Ono n = 220. Data presented as mean ± SEM and *p < 0.05. TRPM3, transient receptor potential Melastatin; PIP2, phosphatidylinositol 4,5-bisphosphate; PregS, pregnenolone sulfate; Ono, ononetin; IL-2, interleukin 2
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+The contribution of TRPM3 to co-localisation slightly decreased following PregS (K1 = 0.959) and PregS (30 µM) + ononetin (3 µM) (K1 = 0.850) treatments when compared with control condition (K1 = 0.996) (Fig. 4B). The contribution to co-localisation by PIP2 fluorescence increased after PregS (30 µM) (K2 = 0.378) and PregS (30 µM) and ononetin (3 µM) treatment (K2 = 0.390) in comparison with control condition (K2 = 0.253).
+
+### Co-localisation of TRPM3 in ME/CFS compared with HC [source id: Sec17]
+
+There was a significant decrease in co-localisation of TRPM3 with actin in control NK cells in ME/CFS patients compared with HC (PCC, p = 0.0002: MOC, p = < 0.0001) (Fig. 5A). There was a significant decrease in co-localisation values for TRPM3 with PIP2 in control NK cells in ME/CFS patients compared with HC (PCC, p = 0.0018: MOC, p = 0.0021) (Fig. 5B). There was a significant increase in co-localisation values for TRPM3 with PIP2 in PregS (30 µM) + ononetin (3 µM) treated NK cells in ME/CFS patients compared with HC (PCC, p = 0.0408) (Fig. 6). No other significance was reported between groups. [see fig Fig5] [see fig Fig6]
+
+[Fig. 5; source id: Fig5]
+
+A Mann Whitney U test using PCC and MOC co-localisation values of TRPM3 with actin on NK cells of ME/CFS patients and HC. B Mann Whitney U test using PCC and MOC co-localisation values of TRPM3 with PIP2 on NK cells of ME/CFS patients and HC. Co-localisation values obtained following IL-2 stimulation (20 IU) (control) and pharmacological treatment using PregS (30 µM) and PregS + Ononetin (3 µM). Bar graphs represent correlation between target antigens using PCC represent degree of overlap between target antigens using MOC. Data presented as mean ± SEM and *p < 0.05; **p < 0.01; ***p < 0.001; ****p < 0.0001. HC, healthy control; ME/CFS, Myalgic encephalomyelitis/chronic fatigue syndrome; PregS, pregnenolone sulfate; Ono, ononetin
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+[Fig. 6; source id: Fig6]
+
+A. Baseline NK cell cytotoxicity. B. Enhanced NK cell cytotoxicity following overnight IL-2 stimulation compared with baseline. Bar graphs represent percentage of K562 cell death for all effector:target ratios; 12.5:1 and 6.25:1. Data presented as mean ± SEM and *p < 0.05; ***p < 0.0001. HC, healthy controls; ME/CFS, Myalgic encephalomyelitis/chronic fatigue syndrome; IL-2, interleukin-2
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+### Impaired baseline NK cell cytotoxicity in ME/CFS patients enhanced following IL-2 stimulation [source id: Sec18]
+
+Cytotoxic activity was determined using flow cytometry to assess NK cell lysis of tumour target K562 cell line for both HC and ME/CFS patients. A significant decrease in cytotoxicity was reported at 6.25:1 ratio in ME/CFS patients compared with HC (p = 0.0362) (Fig. 6A). No other significance in cytotoxicity were reported between HC and ME/CFS patients. The effect of 24-h IL-2 (20 IU) stimulation on NK cell cytotoxicity was determined using flow cytometry (Fig. 6B). There was a significant increase in NK cell cytotoxicity in HC and ME/CFS patients following overnight stimulation with IL-2 across all E:T ratios.
+
+### NK cell cytotoxicity modulation with PregS and ononetin [source id: Sec19]
+
+The effect of PregS (30 µM) and PregS + ononetin (3 µM) on NK cell cytotoxicity was determined using flow cytometry in HC. Stimulation of NK cells using IL-2 was done in conjunction with pharmacological agents. There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in HC across all E:T ratios (Fig. 7A). The effect of PregS (30 µM) and PregS + ononetin (3 µM) on NK cell cytotoxicity was determined using flow cytometry in ME/CFS patients. Stimulation of NK cells using IL-2 (20 IU) was done in conjunction with pharmacological agents. There were no significant differences in NK cell cytotoxicity between the control (IL-2) alone and pharmacological agents in ME/CFS patients across all E:T ratios (Fig. 7B). Non-parametric T test was used to determine significance in NK cell cytotoxicity following TRPM3 treatment and IL-2 (20 IU) stimulation in HC and ME/CFS patients. While a decrease in cytotoxicity was noted for ME/CFS patients, this did not reach significance (Fig. 7C). [see fig Fig7]
+
+[Fig. 7; source id: Fig7]
+
+A NK cell cytotoxicity in HC following treatment with PregS and PregS + Ono. B NK cell cytotoxicity in ME/CFS patients following overnight treatment with PregS and PregS + Ono. C Mann Whitney U test comparison NK cell cytotoxicity between ME/CFS patients and HC following overnight treatment with PregS and PregS + Ono. Bar graphs represent percentage of K562 cell death for effector:target ratios 12.5:1 and 6.25:1. Data presented as mean ± SEM. HC, healthy control; ME/CFS, Myalgic encephalomyelitis/chronic fatigue syndrome; IL-2, interleukin-2; PregS, pregnenolone sulfate; Ono, ononetin
+
+[Figure graphics are not included; this is the available caption, not visual measurements.]
+
+## Discussion [source id: Sec20]
+
+In recent years, research has demonstrated that TRPM3 channel dysfunction and impaired Ca2+ mobilisation in the pathology of ME/CFS using a validated NK cell model [5, 7, 12–14, 41]. In the present study, we used a novel immunofluorescent technique to determine co-localisation of TRPM3 with PIP2 in NK cells following overnight treatment with PregS and ononetin. For the first time, we report significant changes in co-localisation both within participant groups and between groups. To the authors knowledge, this investigation is novel as it is the first to report on the co-localisation of TRPM3 with PIP2 in NK cells in HC and ME/CFS patients. Flow cytometry was used to determine NK cell cytotoxicity in HC and ME/CFS patients prior to and following overnight incubation with IL-2 with PregS and ononetin. This current investigation reports on the potential crosstalk between IL-2-dependent and TRPM3-dependent intracellular signalling pathways may be implicated in impaired NK cell cytotoxic function in ME/CFS patients.
+
+Surface expression of TRPM3 on NK cells was first identified using flow cytometry in both HC and ME/CFS patients whereby changes in TRPM3 expression were reported within and between participant groups following stimulation with PregS [7]. In this current investigation we reported significant changes in co-localisation of TRPM3 with actin of NK cells in HC and ME/CFS patients following overnight treatment with PregS and/or ononetin. Changes in surface ion channel expression is dependent on homeostatic regulation where diminished channel insertion in the plasma membrane is linked to loss of amino acid residues which encodes a region known as the indispensable channel function, a region required for TRPM3 function [47]. Therefore, TRPM3 isoforms may utilise different mechanisms to insert into the plasma membrane [48]. Mechanistically, protein-to-protein interactions ensure the efficient delivery of vesicle cargo to the membrane [49]. Vesicle trafficking relies on a superfamily of proteins present in all organelles referred to as SNARE proteins (soluble N-ethylmaleimide-sensitive-factor accessory protein-receptor) [49]. The regulation of SNARE-mediate fusion is reliant on a significant increase in Ca2+. Thus, translocation of TRP channels is controlled by increases in Ca2+ influx.
+
+Previous investigations have reported no significant differences in TRPM3 expression following treatment with PregS on NK cells of ME/CFS patients [12]. A finding consistent with this current investigation. Moreover, previous findings have shown significantly reduced TRPM3 expression on CD56Bright NK cells of ME/CFS patients compared with HC using flow cytometry [7]. We too reported a significant reduction in co-localisation of TRPM3 with actin in ME/CFS patients compared with HC under control conditions using a novel immunofluorescent technique. Future investigations may aim to determine whether the loss of Ca2+ mobilisation in ME/CFS patients consequentially leads to a loss in protein translocation. Interestingly, CaM may participate in channel protein trafficking in TRP channels as reports have demonstrated that a loss in CaM binding sites reduces surface expression of TRPC3 [50]. Overall, mechanisms involved in assembly and trafficking of TRP channels control their plasma membrane expression and impact their function and/or regulation. It is noteworthy that we are unable to determine if loss of co-localisation is attributable to reduced TRPM3 expression on NK cells without further investigation. However, we can hypothesise that poor Ca2+ signalling may reflect changes in TRPM3 expression that contribute to the pathomechanism of ME/CFS.
+
+While TRPM3 regulation is dependent on external stimuli and changes in intracellular Ca2+ levels, phosphatidylinositol (PPI) proteins represent an important mechanism in TRP channel modulation and downstream stimulation [23]. Specifically, the CaM binding site of TRPM3 is believed to convey intracellular signals through PIP2 resulting in activation of protein kinases, a rise in intracellular Ca2+ and regulation of cell function [51–53]. This current manuscript is novel as we investigated, for the first time, the co-localisation of TRPM3 with PIP2. The levels of PIP2 in the cell can be rapidly altered by the activity of PPI-directed kinases and phosphatases resulting in the modulation of TRP channel activity [54, 55]. PLC activation catalyses the degradation of PIP2 resulting in the generation of DAG and IP3. It has been shown that activation of PLC regulates TRPM3 by limiting the availability of PIP2 [23]. This signalling cascade modulates many intracellular pathways to regulate recruitment and activation of signalling proteins, reorganisation of cytoskeleton, intracellular Ca2+ mobilisation and activation of cell effector functions. Potentially, cell variations in the level of regulatory proteins may explain these effects on TRP channel activity [56].
+
+This current project hypothesised that changes in PIP2 co-localisation may contribute to TRPM3 channel dysfunction in ME/CFS patients. PIP2 plays an essential role in NK cell cytotoxicity through store-operated Ca2+ entry pathways that ultimately stimulates the phosphorylation and activation of protein kinases, microtubule rearrangement for cytolytic granule polarisation, release of lytic proteins, formation of the perforin pore and granzyme-dependent target cell death [29, 57, 58]. Therefore, changes in PIP2 levels can either impede or increase lymphocyte function. Interestingly, in the absence of Ca2+, PIP2 can undergo conformational changes and act as an anchor required for plasma membrane rearrangement during immune effector functions [24]. Previous investigations have suggested that the presence of PIP2 is required to enhance TRPM3 channel activity [23, 59]. It is interesting that ononetin, a TRPM3 antagonist, resulted in a significant increase in co-localisation with PIP2. However, ononetin is a poorly characterised compound and is known to inhibit not only TRPM3, but other TRP channels as well as confer antioxidant properties [22, 60]. Therefore, changes in PIP2 levels in ME/CFS patients after ononetin may be due to uncharacterised off-target effects. Moreover, pharmacological tools may not effectively enhance channel activity, potentially due to reduced channel sensitivity which has been observed in ME/CFS patients using patch clamp experiments [5, 13]. Investigating the effect of PIP2 on channel expression and NK cell function in ME/CFS patients may provide insight into any potential feedback mechanism that offers protection to impaired cells.
+
+While the pathology of ME/CFS is relatively unknown, impaired NK cell cytotoxicity is consistently documented [41], a result we also report in this current investigation. Stimulation of NK cells with IL-2 is known to greatly enhance cytotoxicity compared with naïve NK cells [61, 62]. This is consistent with our findings as we report a significant increase in NK cell cytotoxicity following overnight stimulation with IL-2 in both HC and ME/CFS patients. Thus, this current investigation is the first to report that IL-2 stimulation may improve NK cell cytotoxicity in vitro in ME/CFS patients. However, we cannot conclude on the effect of IL-2 on NK cell cytotoxicity in vivo without further investigation. Moreover, as IL-2 stimulation efficiently primes NK cell function in both HC and ME/CFS patients, the effect of PregS and ononetin may be lessened. Regulation of NK cell cytotoxic function relies on equilibrium between multiple synergistic or even opposing pathways [63–65]. The expression and signalling pathways of TRPM3 channels and IL-2 receptors (IL-2R) have been elucidated [12, 33]. An investigation by Ross et al. reported that IL-2 dependent Jak activity and the control of PI3K-protein kinase B (PKB) pathways are important for immune function through the integration of signalling pathways and protein phosphorylation [66]. Therefore, the priming effect of IL-2 on NK cell cytotoxicity is attributable to the activation and crosstalk between multiple signalling pathways including Ras-MAPK, JAK-STAT and PI3K-PKB [66–70] which is believed to be facilitated by PPIs [71]. Thus, there is an intracellular bridge between IL-2 and TRPM3 signalling proteins.
+
+A previous investigation reported a significant reduction in the phosphorylation of ERK1/2 and MEK1/2 in NK cells of ME/CFS patients compared with HC [72]. Moreover, intracellular pathways which provide energy in response to cytokine activation are reduced in ME/CFS patients [73, 74] and as a consequence, this is believed to contribute to changes in NK cell degranulation and release of lytic proteins resulting in impaired cytotoxic function [40, 75–77]. Moreover, nuclear factor kappa B (NF-ĸB) is responsible for the regulation of genes encoding cytokine and cytokine receptors [78]. Aberrations in NF-ĸB have been reported in ME/CFS patients thus believed to influence cytokine expression [39, 79]. Significant reductions in T-lymphocyte production of IL-2 have been reported in ME/CFS patients [80] while serum or plasma cytokine concentration for IL-2 has been reported as significantly higher in ME/CFS patients compared with HC [81]. Increases in serum IL-2 may be a pathway which attempts to compensate for the loss of protein kinase phosphorylation and TRPM3-dependent cell dysfunction in ME/CFS patients. IL-2 and TRPM3-dependent pathways are reliant on Ca2+ to effectively activate cell function through recruitment and activation of signalling proteins [82, 83]. As Ca2+ mobilisation is impaired in ME/CFS patients, this may further impair IL-2 ability to enhance function. The activation of TRPM3 and IL-2R provides an example for the integration of separate signalling pathways through a phenomenon described as “crosstalk”. Thus, under normal conditions, pathways involved in TRPM3 and IL-2 signalling may work synergistically to achieve function in NK cells. To the authors knowledge, this current investigation is the first to demonstrate a possible interaction between IL-2 and TRPM3 pathways in isolated NK cells. Further investigation into IL-2-dependent and TRPM3-dependent expression and phosphorylation in ME/CFS patients is required.
+
+The results in this current investigation are considered preliminary due to the small sample size. Therefore, the findings of this publication warrant further investigation with a larger cohort. It is important to note that co-localisation does not necessarily reflect TRPM3 surface expression and further investigation assessing splice variants of TRPM3 that are not activated by PregS may be required for further TRMP3-colocalisation characterisation [10]. Moreover, further investigation using electrophysiology and western blot techniques would provide further insight into the potential relationship between IL-2, TRPM3 and PIP2 in the pathomechanism of ME/CFS. Investigating differences in TRPM3 expression in various severity states of ME/CFS could elucidate the involvement of TRPM3 in the pathology of ME/CFS.
+
+## Conclusion [source id: Sec21]
+
+TRPM3 ion channels are significant contributors to Ca2+ signalling and sustained Ca2+ influx is required to drive many biological pathways: for example, NK cell cytotoxic function. Therefore, we postulate that impaired TRPM3 channel function may impede Ca2+ signalling in NK cells of ME/CFS patients resulting in reduced NK cell function. These findings support the use of NK cell cytotoxicity as a cellular model for continued research on impaired TRPM3 ion channel function which is believed to contribute to loss of NK cell effector function in ME/CFS patients. For the first time, we report changes in co-localisation which suggest PIP2-dependent TRPM3 function may be impaired in ME/CFS patients and future research could elucidate this hypothesis. Overnight stimulation with IL-2 enhanced cytotoxicity function in HC and enhanced cytotoxicity in ME/CFS patients. A crosstalk exists between IL-2 and TRPM3 intracellular signalling pathways which are dependent on Ca2+ influx and PIP2. While IL-2R responds to IL-2 binding in vitro, Ca2+ dysregulation and impaired intracellular signalling pathways impede NK cell function in ME/CFS patients. This crosstalk provides a potential investigative target for future research in ME/CFS pathomechanism.
+
+## Supplementary Information
+
+Additional file 1:Figure S1. NK cells were stained with CD3 APH-H7 (5µl/test) and CD56 BV650 (20µl/test) monoclonal antibodies (Becton Dickinson [BD] Biosciences, San Jose, CA, USA). Cells were acquired at 10,000 events using the Accuri C6 flow cytometer (BD Biosciences, San Diego, CA, USA). Gating strategy is as follows: (A) lymphocytes were gated based of SSC and FSC. (B) CD3 negative population was gated from selected lymphocyte population. Gating was determined using isotype controls. (C) NK cell purity was determined based on CD56 positive cells using the CD3 negative population. Figure S2. Bar graphs representing NK cell purity (%) determined using flow cytometry methods. Data presented as mean ± SEM. Figure S3. NK cell cytotoxicity was used to determine EC50 of PregS. Figure S4. NK cell cytotoxicity was used to determine IC50 of ononetin. Figure S5. (A) NK cells and K562 cells were gated based on SSC and FSC. (B) NK cells were labelled with Paul Karl Horan (PKH)-26 (3.5µl/test) and are presented in the lower right quadrant. K562 cells were PKH negative and are presented in the upper left quadrant. (C) K562 cell death was determined by selecting PKH- cells above 200,000 SSC. Live cells were 7-AAD and Annexin V negative (lower left quadrant). Cells in early apoptosis were negative for 7-AAD, but positive for Annexin V (upper left quadrant). Cells in late apoptosis were positive for both Annexin V and 7-AAD (upper right quadrant). Necrotic or dead cells were positive for 7-AAD and negative for Annexin V (lower right quadrant). Cytotoxicity (%) was determined using the below equation: \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\text{Cytotoxicity }}\left( {\text{\% }} \right) = { }\frac{{({\text{early stage apoptosis}} + {\text{late stage apoptosis}} + {\text{necrotic cells}}}}{{{\text{All K}}562{\text{ cell events}}}} \times 100.$$\end{document}Cytotoxicity\%=(early stage apoptosis+late stage apoptosis+necrotic cellsAll K562cell events×100. [graphic not represented as text]
+
+## Abbreviations
+
+μORsMu-opioid receptors
+
+7-AAD7-Amino-actinomycin
+
+AP-1Activator protein-1
+
+BMIBody mass index
+
+BDBecton Dickinson
+
+Ca2+Calcium
+
+[Ca2+]IIntercellular calcium
+
+CaMCalmodulin
+
+CCCCanadian Consensus Criteria
+
+CFSChronic fatigue syndrome
+
+DAGDiacylglycerol
+
+EDTAEthylenediaminetetraacetic acid
+
+EREndoplasmic reticulum
+
+FBSFetal bovine serum
+
+FITCFluorescein isothiocyanate
+
+HCHealthy control
+
+IL-2Interleukin 2
+
+ICCInternational Consensus Criteria
+
+IP3Inositol 1,4,5-trisphosphate
+
+IP3RInositol 1,4,5-trisphosphate receptor
+
+JAKJanus tyrosine kinase
+
+MAPKMitogen activated protein kinase
+
+MEMyalgic encephalomyelitis
+
+Mg2+Magnesium
+
+Mn2+Manganese
+
+Na2+Sodium
+
+NKNatural killer
+
+PI3KPhosphoinositide 3-kinase
+
+PPIPhosphatidylinositol
+
+PIP2Phosphatidylinositol 4,5-bisphosphate
+
+PKBProtein kinase B
+
+PKH-26Paul Karl horan-26
+
+PLCPhospholipase C
+
+PregSPregnenolone sulfate
+
+RPMIRoswell park memorial institute medium
+
+STATSignal transducer and activator of transcription
+
+SF-3636 Item short form survey
+
+SNARESoluble N-ethylmaleimide-sensitive-factor accessory protein-receptor
+
+SNPsSingle nucleotide polymorphism
+
+TRPM3Transient receptor potential melastatin 3
+
+WHO DASWorld health organization disability assessment schedule
+
+Publisher's NoteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+## Acknowledgements
+
+The authors would like to acknowledge those who volunteered their time for this project. The authors would also like to acknowledge Professor John Stenos and the researchers at the Australian Rickettsial Reference Laboratory in Geelong, Victoria for providing a space for this research to be completed. We acknowledge Dr Cameron Flegg for his expertise in confocal microscopy.
+
+## Authors' contributions
+
+NEF performed all experiments, data analysis and writing of the manuscript. NEF, SDP, HC, DS and SMG designed the project. HC, DS, SMG and SDP participated in study coordination and critically reviewed this manuscript. All authors read and approved the final manuscript.
+
+## Funding
+
+Funding bodies included: the Stafford Fox Medical Research Foundation (489798), Ian and Talei Stewart, McCusker Charitable Foundation (49979), Buxton Foundation (4676), Henty Community (4879), Henty Lions Club (4880), Mason Foundation (47107), Mr Douglas Stutt, Blake Beckett Trust Foundation (4579), Alison Hunter Memorial Foundation (4570) and the Change for ME Charity (4575).
+
+## Availability of data and materials
+
+Datasets analysed and/or generated during the current study are not publicly available due to confidentiality agreements but are available from the corresponding author upon reasonable request.
+
+## Declarations
+
+### Ethics and consent to participant [source id: FPar1]
+
+This project was approved by Griffith University Human Research Ethics Committee (GU:2019/1005) and Gold Coast University Hospital Human Research Ethics Committee (HREC/2019/QGC/56469). All participants provided written consent prior to participation.
+
+### Consent for publications [source id: FPar2]
+
+All participants provided written consent prior to participation.
+
+### Competing interests [source id: FPar3]
+
+The authors declare that they have no competing interests.
+
+## References — cited literature, not original study results
+
+[CR1] 1.Cortes RiveraMMastronardiCSilva-AldanaCTArcos-BurgosMLidburyBAMyalgic encephalomyelitis/chronic fatigue syndrome: a comprehensive reviewDiagnostics201910.3390/diagnostics903009131394725PMC6787585
+
+[CR2] 2.CarruthersBMJainAKMeirleirKLDPetersonDLKlimasNGLernerAMMyalgic encephalomyelitis/chronic fatigue syndromeJ Chronic Fatigue Syndr200311711510.1300/J092v11n01_02
+
+[CR3] 3.CarruthersBMvan de SandeMIMeirleirKLDKlimasNGBroderickGMitchellTMyalgic encephalomyelitis: International Consensus CriteriaJ Intern Med201127032733810.1111/j.1365-2796.2011.02428.x21777306PMC3427890
+
+[CR4] 4.FukudaKThe chronic fatigue syndrome: a comprehensive approach to its definition and studyAnn Intern Med199412195310.7326/0003-4819-121-12-199412150-000097978722
+
+[CR5] 5.CabanasHMurakiKEatonNBalinasCStainesDMarshall-GradisnikSLoss of Transient Receptor Potential Melastatin 3 ion channel function in natural killer cells from Chronic Fatigue Syndrome/Myalgic Encephalomyelitis patientsMol Med2018244410.1186/s10020-018-0046-130134818PMC6092868
+
+[CR6] 6.Marshall-GradisnikSHuthTChackoAJohnstonSSmithPStainesDNatural killer cells and single nucleotide polymorphisms of specific ion channels and receptor genes in myalgic encephalomyelitis/chronic fatigue syndromeAppl Clin Genet20169394710.2147/TACG.S9940527099524PMC4821384
+
+[CR7] 7.NguyenTStainesDNiliusBSmithPMarshall-GradisnikSNovel identification and characterisation of Transient receptor potential melastatin 3 ion channels on Natural Killer cells and B lymphocytes: effects on cell signalling in Chronic fatigue syndrome/Myalgic encephalomyelitis patientsBiol Res2016492710.1186/s40659-016-0087-227245705PMC4888729
+
+[CR8] 8.BalinasCCabanasHStainesDMarshall-GradisnikSTransient receptor potential melastatin 2 channels are overexpressed in myalgic encephalomyelitis/chronic fatigue syndrome patientsJ Transl Med201910.1186/s12967-019-02155-431796045PMC6891975
+
+[CR9] 9.MontellCBirnbaumerLFlockerziVThe TRP channels, a remarkably functional familyCell200210859559810.1016/s0092-8674(02)00670-011893331
+
+[CR10] 10.NiliusBOwsianikGTransient receptor potential channelopathiesPflugers Arch201046043745010.1007/s00424-010-0788-220127491
+
+[CR11] 11.KimJ-BChannelopathies. KoreanJ Pediatr20145711810.3345/kjp.2014.57.1.1PMC393510724578711
+
+[CR12] 12.NguyenTJohnstonSClarkeLSmithPStainesDMarshall-GradisnikSImpaired calcium mobilization in natural killer cells from chronic fatigue syndrome/myalgic encephalomyelitis patients is associated with transient receptor potential melastatin 3 ion channelsClin Exp Immunol201718728429310.1111/cei.1288227727448PMC5217865
+
+[CR13] 13.CabanasHMurakiKBalinasCEaton-FitchNStainesDMarshall-GradisnikSValidation of impaired Transient Receptor Potential Melastatin 3 ion channel activity in natural killer cells from Chronic Fatigue Syndrome/ Myalgic Encephalomyelitis patientsMol Med2019251410.1186/s10020-019-0083-431014226PMC6480905
+
+[CR14] 14.CabanasHMurakiKStainesDMarshall-GradisnikSNaltrexone restores impaired transient receptor potential melastatin 3 ion channel function in natural killer cells from myalgic encephalomyelitis/chronic fatigue syndrome patientsFront Immunol201910.3389/fimmu.2019.0254531736966PMC6834647
+
+[CR15] 15.OberwinklerJLisAGiehlKMFlockerziVPhilippSEAlternative splicing switches the divalent cation selectivity of TRPM3 channelsJ Biol Chem2005280225402254810.1074/jbc.M50309220015824111
+
+[CR16] 16.GrimmCKraftRSauerbruchSSchultzGHarteneckCMolecular and functional characterization of the melastatin-related cation channel TRPM3J Biol Chem2003278214932150110.1074/jbc.M30094520012672799
+
+[CR17] 17.PrzibillaJDemblaSRizunOLisAJungMOberwinklerJCa2+-dependent regulation and binding of calmodulin to multiple sites of Transient Receptor Potential Melastatin 3 (TRPM3) ion channelsCell Calcium201873405210.1016/j.ceca.2018.03.00529880196
+
+[CR18] 18.HolendovaBGrycovaLJirkuMTeisingerJPtdIns(4,5)P2 interacts with CaM binding domains on TRPM3 N-terminusChannels2012647948210.4161/chan.2217722989896PMC3536735
+
+[CR19] 19.PatapoutianAPeierAMStoryGMViswanathVThermoTRP channels and beyond: mechanisms of temperature sensationNat Rev Neurosci2003452953910.1038/nrn114112838328
+
+[CR20] 20.SmithCCGibbsTTFarbDHPregnenolone sulfate as a modulator of synaptic plasticityPsychopharmacology20142313537355610.1007/s00213-014-3643-x24997854PMC4625978
+
+[CR21] 21.WagnerTFJLochSLambertSStraubIMannebachSMatharITransient receptor potential M3 channels are ionotropic steroid receptors in pancreatic beta cellsNat Cell Biol2008101421143010.1038/ncb180118978782
+
+[CR22] 22.StraubIMohrFStabJKonradMPhilippSEOberwinklerJCitrus fruit and fabacea secondary metabolites potently and selectively block TRPM3Br J Pharmacol20131681835185010.1111/bph.1207623190005PMC3623054
+
+[CR23] 23.TóthBIKonradMGhoshDMohrFHalaszovichCRLeitnerMGRegulation of the transient receptor potential channel TRPM3 by phosphoinositidesJ Gen Physiol2015146516310.1085/jgp.20141133926123194PMC4485019
+
+[CR24] 24.CzechMPPIP2 and PIP3: complex roles at the cell surfaceCell200010060360610.1016/s0092-8674(00)80696-010761925
+
+[CR25] 25.HaoJ-JLiuYKruhlakMDebellKERellahanBLShawSPhospholipase C–mediated hydrolysis of PIP2 releases ERM proteins from lymphocyte membraneJ Cell Biol200918445146210.1083/jcb.20080704719204146PMC2646552
+
+[CR26] 26.BerridgeMJBootmanMDRoderickHLCalcium: calcium signalling: dynamics, homeostasis and remodellingNat Rev Mol Cell Biol2003451752910.1038/nrm115512838335
+
+[CR27] 27.CaoCZakharianEBorbiroIRohacsTInterplay between calmodulin and phosphatidylinositol 4,5-bisphosphate in Ca2+-induced inactivation of Transient Receptor Potential Vanilloid 6 channelsJ Biol Chem201310.1074/jbc.M112.40948223300090PMC3581402
+
+[CR28] 28.TobelaimWSDvirMLebelGCuiMBukiTPeretzACa2+-Calmodulin and PIP2 interactions at the proximal C-terminus of Kv7 channelsChannels20171168669510.1080/19336950.2017.138847828976808PMC5786183
+
+[CR29] 29.Oh-horaMRaoACalcium signaling in lymphocytesCurr Opin Immunol20082025025810.1016/j.coi.2008.04.00418515054PMC2574011
+
+[CR30] 30.KlocMKubiakJZLiXCGhobrialRMThe newly found functions of MTOC in immunological responseJ Leukoc Biol20149541743010.1189/jlb.081346824295827
+
+[CR31] 31.OrreniusSZhivotovskyBNicoteraPRegulation of cell death: the calcium-apoptosis linkNat Rev Mol Cell Biol2003455256510.1038/nrm115012838338
+
+[CR32] 32.BerridgeMJCalcium signalling remodelling and diseaseBiochem Soc Trans20124029730910.1042/BST2011076622435804
+
+[CR33] 33.MillsGBCheungRKGrinsteinSGelfandEWInterleukin 2-induced lymphocyte proliferation is independent of increases in cytosolic-free calcium concentrationsJ Immunol1985134243124353919094
+
+[CR34] 34.GasteigerGHemmersSFirthMALe-Floc’hAHuseMSunJCIL-2–dependent tuning of NK cell sensitivity for target cells is controlled by regulatory T cellsJ Exp Med20132101167117810.1084/jem.2012246223650441PMC3674692
+
+[CR35] 35.SeifFKhoshmirsafaMAazamiHMohsenzadeganMSedighiGBaharMThe role of JAK-STAT signaling pathway and its regulators in the fate of T helper cellsCell Commun Signal2017152310.1186/s12964-017-0177-y28637459PMC5480189
+
+[CR36] 36.KlimasNGSalvatoFRMorganRFletcherMAImmunologic abnormalities in chronic fatigue syndromeJ Clin Microbiol1990281403141010.1128/jcm.28.6.1403-1410.19902166084PMC267940
+
+[CR37] 37.BrenuEWvan DrielMLStainesDRAshtonKJRamosSBKeaneJImmunological abnormalities as potential biomarkers in Chronic Fatigue Syndrome/Myalgic EncephalomyelitisJ Transl Med201198110.1186/1479-5876-9-8121619669PMC3120691
+
+[CR38] 38.HardcastleSLBrenuEWJohnstonSNguyenTHuthTRamosSLongitudinal analysis of immune abnormalities in varying severities of Chronic Fatigue Syndrome/Myalgic Encephalomyelitis patientsJ Transl Med201510.1186/s12967-015-0653-326370228PMC4568602
+
+[CR39] 39.FletcherMAZengXRMaherKLevisSHurwitzBAntoniMBiomarkers in chronic fatigue syndrome: evaluation of natural killer cell function and dipeptidyl peptidase IV/CD26PLoS ONE20105e1081710.1371/journal.pone.001081720520837PMC2876037
+
+[CR40] 40.MaherKJKlimasNGFletcherMAChronic fatigue syndrome is associated with diminished intracellular perforinClin Exp Immunol200514250551110.1111/j.1365-2249.2005.02935.x16297163PMC1440524
+
+[CR41] 41.Eaton-FitchNdu PreezSCabanasHStainesDMarshall-GradisnikSA systematic review of natural killer cells profile and cytotoxic function in myalgic encephalomyelitis/chronic fatigue syndromeSyst Rev2019827910.1186/s13643-019-1202-631727160PMC6857215
+
+[CR42] 42.NuttallFQBody Mass IndexNutr Today20155011712810.1097/NT.000000000000009227340299PMC4890841
+
+[CR43] 43.WareJESF-36 health survey updateSpine2000253130313910.1097/00007632-200012150-0000811124729
+
+[CR44] 44.WHO | WHO Disability Assessment Schedule 2.0 (WHODAS 2.0). WHO n.d. http://www.who.int/classifications/icf/whodasii/en/. Accessed 8 May 2020.
+
+[CR45] 45.Panda SK, Ravindran B. Isolation of human PBMCs. Bio-Protoc 2013. 10.21769/BioProtoc.323.
+
+[CR46] 46.AubryJPBlaeckeALecoanet-HenchozSJeanninPHerbaultNCaronGAnnexin V used for measuring apoptosis in the early events of cellular cytotoxicityCytometry19993719720410.1002/(sici)1097-0320(19991101)37:3<197::aid-cyto6>3.0.co;2-l10520200
+
+[CR47] 47.FrühwaldJCamacho LondoñoJDemblaSMannebachSLisADrewsAAlternative splicing of a protein domain indispensable for function of transient receptor potential melastatin 3 (TRPM3) ion channelsJ Biol Chem2012287366633667210.1074/jbc.M112.39666322961981PMC3481270
+
+[CR48] 48.Ferrandiz-HuertasCMathivananSWolfCJDevesaIFerrer-MontielATrafficking of ThermoTRP ChannelsMembranes2014452556410.3390/membranes403052525257900PMC4194048
+
+[CR49] 49.KavalaliETSNARE interactions in membrane trafficking: a perspective from mammalian central synapsesBioEssays News Rev Mol Cell Dev Biol20022492693610.1002/bies.1016512325125
+
+[CR50] 50.WedelBJVazquezGMcKayRRBirdGSJPutneyJWA Calmodulin/Inositol 1,4,5-trisphosphate (IP3) receptor-binding region targets TRPC3 to the plasma membrane in a calmodulin/IP3 receptor-independent processJ Biol Chem2003278257582576510.1074/jbc.M30389020012730194
+
+[CR51] 51.BaukrowitzTSchulteUOliverDHerlitzeSKrauterTTuckerSJPIP2 and PIP as determinants for ATP inhibition of KATP channelsScience19982821141114410.1126/science.282.5391.11419804555
+
+[CR52] 52.SuiJLPetit-JacquesJLogothetisDEActivation of the atrial KACh channel by the βγ subunits of G proteins or intracellular Na+ ions depends on the presence of phosphatidylinositol phosphatesProc Natl Acad Sci1998951307131210.1073/pnas.95.3.13079448327PMC18753
+
+[CR53] 53.TobelaimWSDvirMLebelGCuiMBukiTPeretzACompetition of calcified calmodulin N lobe and PIP2 to an LQT mutation site in Kv71 channelProc Natl Acad Sci2017114E869E87810.1073/pnas.161262211428096388PMC5293103
+
+[CR54] 54.NiliusBOwsianikGVoetsTTransient receptor potential channels meet phosphoinositidesEMBO J2008272809281610.1038/emboj.2008.21718923420PMC2570475
+
+[CR55] 55.RohacsTNiliusBRegulation of transient receptor potential (TRP) channels by phosphoinositidesPflüg Arch - Eur J Physiol200745515716810.1007/s00424-007-0275-617479281
+
+[CR56] 56.GeesMColsoulBNiliusBThe role of transient receptor potential cation channels in Ca2+ signalingCold Spring Harb Perspect Biol201010.1101/cshperspect.a00396220861159PMC2944357
+
+[CR57] 57.ShawPJFeskeSRegulation of lymphocyte function by ORAI and STIM proteins in infection and autoimmunityJ Physiol20125904157416710.1113/jphysiol.2012.23322122615435PMC3473275
+
+[CR58] 58.ColonnaMBelow the NK-cell surface: PIP2Blood2008111391610.1182/blood-2008-01-13151618434964PMC2288712
+
+[CR59] 59.UchidaKDemirkhanyanLAsuthkarSCohenATominagaMZakharianEStimulation-dependent gating of TRPM3 channel in planar lipid bilayersFASEB J2016301306131610.1096/fj.15-28157626655382PMC4750417
+
+[CR60] 60.NgL-TKoH-HLuT-MPotential antioxidants and tyrosinase inhibitors from synthetic polyphenolic deoxybenzoinsBioorg Med Chem2009174360436610.1016/j.bmc.2009.05.01919481947
+
+[CR61] 61.LotzováESavaryCAHerbermanRBInduction of NK cell activity against fresh human leukemia in culture with interleukin 2J Immunol Baltim Md19501987138271827273494084
+
+[CR62] 62.BironCAYoungHAKasaianMTInterleukin 2-induced proliferation of murine natural killer cells in vivoJ Exp Med199017117318810.1084/jem.171.1.1731688606PMC2187657
+
+[CR63] 63.LanierLLNatural killer cell receptor signalingCurr Opin Immunol20031530831410.1016/s0952-7915(03)00039-612787756
+
+[CR64] 64.TomaselloEBléryMVélyFVivierESignaling pathways engaged by NK cell receptors: double concerto for activating receptors, inhibitory receptors and NK cellsSemin Immunol20001213914710.1006/smim.2000.021610764622
+
+[CR65] 65.BrycesonYTChiangSCCDarmaninSFauriatCSchlumsHTheorellJMolecular mechanisms of natural killer cell activationJ Innate Immun2011321622610.1159/00032526521454962
+
+[CR66] 66.RossSHRollingsCAndersonKEHawkinsPTStephensLRCantrellDAPhosphoproteomic analyses of interleukin 2 signaling reveal integrated JAK kinase-dependent and -independent networks in CD8+ T cellsImmunity20164568570010.1016/j.immuni.2016.07.02227566939PMC5040828
+
+[CR67] 67.WuYTianZWeiHDevelopmental and functional control of natural killer cells by cytokinesFront Immunol201710.3389/fimmu.2017.0093028824650PMC5543290
+
+[CR68] 68.FanMYTurkaLAImmunometabolism and PI(3)k signaling as a link between IL-2, foxp3 expression, and suppressor function in regulatory T cellsFront Immunol201810.3389/fimmu.2018.0006929434595PMC5796885
+
+[CR69] 69.MendozaMCErEEBlenisJThe Ras-ERK and PI3K-mTOR pathways: cross-talk and compensationTrends Biochem Sci20113632032810.1016/j.tibs.2011.03.00621531565PMC3112285
+
+[CR70] 70.YuT-KCaudellEGSmidCGrimmEAIL-2 activation of NK cells: involvement of MKK1/2/ERK but not p38 kinase pathwayJ Immunol20001646244625110.4049/jimmunol.164.12.624410843677
+
+[CR71] 71.NajafovAShpiroNAlessiDAkt is efficiently activated by PIF-pocket- and PtdIns(3,4,5)P3-dependent mechanisms leading to resistance to PDK1 inhibitorsBiochem J201210.1042/BJ2012128723030823
+
+[CR72] 72.HuthTKStainesDMarshall-GradisnikSERK1/2, MEK1/2 and p38 downstream signalling molecules impaired in CD56dimCD16+ and CD56brightCD16dim/− natural killer cells in Chronic Fatigue Syndrome/Myalgic Encephalomyelitis patientsJ Transl Med201610.1186/s12967-016-0859-z27098723PMC4839077
+
+[CR73] 73.MandaranoAHMayaJGiloteauxLPetersonDLMaynardMGottschalkCGMyalgic encephalomyelitis/chronic fatigue syndrome patients exhibit altered T cell metabolism and cytokine associationsJ Clin Invest20201301491150510.1172/JCI13218531830003PMC7269566
+
+[CR74] 74.Nguyen T, Staines D, Johnston S, Marshall-Gradisnik S. Reduced glycolytic reserve in isolated natural killer cells from Myalgic encephalomyelitis/chronic fatigue syndrome patients: a preliminary investigation. Asian Pac J Allergy Immunol 2019;37:102–8. 10.12932/AP-011117-0188.10.12932/AP-011117-018829981562
+
+[CR75] 75.Huth TK, Brenu EW, Nguyen T, Hardcastle SL, Staines D, Marshall-Gradisnik. Characterization of natural killer cell phenotypes in chronic fatigue syndrome/myalgic encephalomyelitis. J Clin Cell Immunol 2014. 10.4172/2155-9899.1000223.
+
+[CR76] 76.BrenuEWHuthTKHardcastleSLFullerKKaurMJohnstonSRole of adaptive and innate immune cells in chronic fatigue syndrome/myalgic encephalomyelitisInt Immunol20142623324210.1093/intimm/dxt06824343819
+
+[CR77] 77.MorrisGMaesMIncreased nuclear factor-κB and loss of p53 are key mechanisms in Myalgic Encephalomyelitis/chronic fatigue syndrome (ME/CFS)Med Hypotheses20127960761310.1016/j.mehy.2012.07.03422951418
+
+[CR78] 78.BohuslavJKravchenkoVVParryGCErlichJHGerondakisSMackmanNRegulation of an essential innate immune response by the p50 subunit of NF-kappaBJ Clin Invest19981021645165210.1172/JCI38779802878PMC509112
+
+[CR79] 79.BroderickGFuiteJKreitzAVernonSDKlimasNFletcherMAA formal analysis of cytokine networks in chronic fatigue syndromeBrain Behav Immun2010241209121710.1016/j.bbi.2010.04.01220447453PMC2939140
+
+[CR80] 80.BrenuEWvan DrielMLStainesDRAshtonKJHardcastleSLKeaneJLongitudinal investigation of natural killer cells and cytokines in chronic fatigue syndrome/myalgic encephalomyelitisJ Transl Med2012108810.1186/1479-5876-10-8822571715PMC3464733
+
+[CR81] 81.BlundellSRayKKBucklandMWhitePDChronic fatigue syndrome and circulating cytokines: a systematic reviewBrain Behav Immun20155018619510.1016/j.bbi.2015.07.00426148446
+
+[CR82] 82.SaitoSUozumiNCalcium-regulated phosphorylation systems controlling uptake and balance of plant nutrientsFront Plant Sci202010.3389/fpls.2020.0004432117382PMC7026023
+
+[CR83] 83.QuBAl-AnsaryDKummerowCHothMSchwarzECORAI-mediated calcium influx in T cell proliferation, apoptosis and toleranceCell Calcium20115026126910.1016/j.ceca.2011.05.01521665274

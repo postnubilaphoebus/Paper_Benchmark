@@ -1,0 +1,696 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:36182629",
+  "measurements": [
+    {
+      "marker": "12 differentially expressed plasma proteins",
+      "property": "molecular degree of perturbation (MDP)",
+      "group": "PCR-positive HCW at first positive PCR test, stratified by symptom severity index",
+      "comparator": "uninfected HCW at baseline",
+      "direction": "higher",
+      "result": "MDP was accentuated in those with more symptoms during acute infection; pairwise Mann-Whitney tests versus uninfected HCW: * p = 0.016; ** p = 0.005. Differences between low and high symptom index PCR-positive groups were not significant (p value not shown).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry",
+      "timepoint": "first positive PCR test",
+      "conditions": "symptom severity index calculated as sum of reported symptoms divided by total symptom duration in days",
+      "sample_size": "uninfected HCW n=102; PCR-positive HCW n=29",
+      "location": "Results, Perturbation of the plasma proteome in the weeks following infection; Figure 2a,b",
+      "notes": "The 12 proteins were not individually named in the available text. Figure 2 caption states FDR by pairwise Mann-Whitney tests with post hoc correction; the displayed p values are reported as shown. Caption reports post hoc correction; values retained in result without assigning them to a particular severity stratum.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The combined molecular degree of perturbation (MDP, see General Statistical Methods) caused by this 12-biomarker panel was accentuated in those who had more symptoms during their acute SARS-CoV-2 infection (Figure 2a,b).",
+        "Violin plots depict median (black horizontal lines), IQR (red horizontal lines) and frequency distributions (FDR by pairwise Mann-Whitney tests with post hoc correction for each group compared to uninfected HCW, * p = 0.016; ** p = 0.005; non-significant p value for differences between low and high symptom index PCR positive groups not shown)."
+      ]
+    },
+    {
+      "marker": "12 differentially expressed plasma proteins",
+      "property": "molecular degree of perturbation (MDP)",
+      "group": "PCR-positive HCW serially sampled after first positive PCR test",
+      "comparator": "uninfected HCW at baseline",
+      "direction": "higher",
+      "result": "Perturbed expression of the 12 proteins persisted for up to 6 weeks from the date of first positive PCR test.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry",
+      "timepoint": "up to 6 weeks after first positive PCR test",
+      "sample_size": "uninfected HCW n=102; PCR-positive HCW n=29",
+      "location": "Results, Perturbation of the plasma proteome in the weeks following infection; Figure 2c",
+      "notes": "No numerical MDP values or p values are reported in the available text for the serial time course.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Perturbed expression of these 12 proteins persisted for up to 6 weeks from the date of first positive PCR test (Figure 2c)."
+      ]
+    },
+    {
+      "marker": "91-protein plasma proteome",
+      "property": "principal component analysis separation",
+      "group": "PCR-positive HCW",
+      "comparator": "uninfected HCW",
+      "direction": "detected",
+      "result": "Overlapping signatures at week -1 and week 0, progressive divergence thereafter, and complete separation of groups from week 3 onwards.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; principal component analysis",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "uninfected HCW n=102; PCR-positive HCW n=29",
+      "location": "Results, Perturbation of the plasma proteome in the weeks following infection; Figure 2d",
+      "notes": "The Discussion states complete separation from week-five onwards, whereas the Figure 2 caption states from week 3 onwards; both are retained as reported.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Concentration ellipses of uninfected and infected HCW progressively diverge starting at week 0 (first PCR positive test), leading to complete separation of groups from week 3 onwards.",
+        "resulting in complete separation of groups from week-five onwards."
+      ]
+    },
+    {
+      "marker": "HPX",
+      "property": "principal component variance driver score",
+      "group": "plasma proteome across infection timepoints",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "HPX was the top driver of variance across all timepoints, score 3.777.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; principal component analysis",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "location": "Results, Perturbation of the plasma proteome in the weeks following infection",
+      "notes": "Descriptive ranking; no group comparison.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The top five drivers of this variance across all timepoints were Hemopexin (HPX, 3.777), Fibroblast growth factor 21 (FGF21, 3.754), Sulfhydryl oxidase 1 (QSOX1, 3.692), Neural cell adhesion molecule 2 (NCAM2, 3.665), and Mannan binding lectin serine peptidase 2 (MAPS2, 3.639)."
+      ]
+    },
+    {
+      "marker": "FGF21",
+      "property": "principal component variance driver score",
+      "group": "plasma proteome across infection timepoints",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "FGF21 was the second top driver of variance across all timepoints, score 3.754.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; principal component analysis",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "location": "Results, Perturbation of the plasma proteome in the weeks following infection",
+      "notes": "Descriptive ranking; no group comparison.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The top five drivers of this variance across all timepoints were Hemopexin (HPX, 3.777), Fibroblast growth factor 21 (FGF21, 3.754), Sulfhydryl oxidase 1 (QSOX1, 3.692), Neural cell adhesion molecule 2 (NCAM2, 3.665), and Mannan binding lectin serine peptidase 2 (MAPS2, 3.639)."
+      ]
+    },
+    {
+      "marker": "QSOX1",
+      "property": "principal component variance driver score",
+      "group": "plasma proteome across infection timepoints",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "QSOX1 was the third top driver of variance across all timepoints, score 3.692.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; principal component analysis",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "location": "Results, Perturbation of the plasma proteome in the weeks following infection",
+      "notes": "Descriptive ranking; no group comparison.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The top five drivers of this variance across all timepoints were Hemopexin (HPX, 3.777), Fibroblast growth factor 21 (FGF21, 3.754), Sulfhydryl oxidase 1 (QSOX1, 3.692), Neural cell adhesion molecule 2 (NCAM2, 3.665), and Mannan binding lectin serine peptidase 2 (MAPS2, 3.639)."
+      ]
+    },
+    {
+      "marker": "NCAM2",
+      "property": "principal component variance driver score",
+      "group": "plasma proteome across infection timepoints",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "NCAM2 was the fourth top driver of variance across all timepoints, score 3.665.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; principal component analysis",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "location": "Results, Perturbation of the plasma proteome in the weeks following infection",
+      "notes": "Descriptive ranking; no group comparison.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The top five drivers of this variance across all timepoints were Hemopexin (HPX, 3.777), Fibroblast growth factor 21 (FGF21, 3.754), Sulfhydryl oxidase 1 (QSOX1, 3.692), Neural cell adhesion molecule 2 (NCAM2, 3.665), and Mannan binding lectin serine peptidase 2 (MAPS2, 3.639)."
+      ]
+    },
+    {
+      "marker": "MAPS2",
+      "property": "principal component variance driver score",
+      "group": "plasma proteome across infection timepoints",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "MAPS2 was the fifth top driver of variance across all timepoints, score 3.639.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; principal component analysis",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "location": "Results, Perturbation of the plasma proteome in the weeks following infection",
+      "notes": "Marker name is reported as MAPS2 in the paper; descriptive ranking, no group comparison.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "The top five drivers of this variance across all timepoints were Hemopexin (HPX, 3.777), Fibroblast growth factor 21 (FGF21, 3.754), Sulfhydryl oxidase 1 (QSOX1, 3.692), Neural cell adhesion molecule 2 (NCAM2, 3.665), and Mannan binding lectin serine peptidase 2 (MAPS2, 3.639)."
+      ]
+    },
+    {
+      "marker": "SELE",
+      "property": "correlation of plasma protein trajectory with symptom burden",
+      "group": "infected HCW",
+      "comparator": "symptom burden over time",
+      "direction": "positive_association",
+      "result": "r = 0.97, p = 0.00007 (Pearson's correlation coefficient).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; Pearson correlation",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29",
+      "location": "Results, Plasma proteome trajectories track symptoms, antibody titer and PCR status during infection; Figure 3",
+      "notes": "Correlation, not a group difference.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Individual plasma protein trajectories that most strongly correlated (Figure 3) with symptom burden were: E-selectin (SELE, r = 0.97 p = 0.00007, Pearson's correlation coefficient), Cathepsin B (CTSB r = 0.87 p = 0.0005) and Migration and invasion enhancer 1 (MIEN1 r = 0.87 p = 0.005); with PCR positive status: Neurofilament medium polypeptide (NEFM r = –0.90 p = 0.003) and Serum amyloid A-1 protein (SAA1, r = –0.73 p = 0.042); and with anti-S1/NP antibody titer: Alpha-2-antiplasmin (SERPINF2, r = 093 p = 0.0008); Phosphatidylethanolamine-binding protein 1 (PEBP1, r = 0.93 p = 0.0009); and Alpha-1-antichymotrypsin (SERPINA3, r = 0.81 p = 0.0006)."
+      ]
+    },
+    {
+      "marker": "CTSB",
+      "property": "correlation of plasma protein trajectory with symptom burden",
+      "group": "infected HCW",
+      "comparator": "symptom burden over time",
+      "direction": "positive_association",
+      "result": "r = 0.87, p = 0.0005 (Pearson's correlation coefficient).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; Pearson correlation",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29",
+      "location": "Results, Plasma proteome trajectories track symptoms, antibody titer and PCR status during infection; Figure 3",
+      "notes": "Correlation, not a group difference.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Individual plasma protein trajectories that most strongly correlated (Figure 3) with symptom burden were: E-selectin (SELE, r = 0.97 p = 0.00007, Pearson's correlation coefficient), Cathepsin B (CTSB r = 0.87 p = 0.0005) and Migration and invasion enhancer 1 (MIEN1 r = 0.87 p = 0.005); with PCR positive status: Neurofilament medium polypeptide (NEFM r = –0.90 p = 0.003) and Serum amyloid A-1 protein (SAA1, r = –0.73 p = 0.042); and with anti-S1/NP antibody titer: Alpha-2-antiplasmin (SERPINF2, r = 093 p = 0.0008); Phosphatidylethanolamine-binding protein 1 (PEBP1, r = 0.93 p = 0.0009); and Alpha-1-antichymotrypsin (SERPINA3, r = 0.81 p = 0.0006)."
+      ]
+    },
+    {
+      "marker": "MIEN1",
+      "property": "correlation of plasma protein trajectory with symptom burden",
+      "group": "infected HCW",
+      "comparator": "symptom burden over time",
+      "direction": "positive_association",
+      "result": "r = 0.87, p = 0.005 (Pearson's correlation coefficient).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; Pearson correlation",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29",
+      "location": "Results, Plasma proteome trajectories track symptoms, antibody titer and PCR status during infection; Figure 3",
+      "notes": "Correlation, not a group difference.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Individual plasma protein trajectories that most strongly correlated (Figure 3) with symptom burden were: E-selectin (SELE, r = 0.97 p = 0.00007, Pearson's correlation coefficient), Cathepsin B (CTSB r = 0.87 p = 0.0005) and Migration and invasion enhancer 1 (MIEN1 r = 0.87 p = 0.005); with PCR positive status: Neurofilament medium polypeptide (NEFM r = –0.90 p = 0.003) and Serum amyloid A-1 protein (SAA1, r = –0.73 p = 0.042); and with anti-S1/NP antibody titer: Alpha-2-antiplasmin (SERPINF2, r = 093 p = 0.0008); Phosphatidylethanolamine-binding protein 1 (PEBP1, r = 0.93 p = 0.0009); and Alpha-1-antichymotrypsin (SERPINA3, r = 0.81 p = 0.0006)."
+      ]
+    },
+    {
+      "marker": "NEFM",
+      "property": "correlation of plasma protein trajectory with PCR-positive status",
+      "group": "infected HCW",
+      "comparator": "PCR-positive status over time",
+      "direction": "negative_association",
+      "result": "r = –0.90, p = 0.003 (Pearson's correlation coefficient).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; Pearson correlation",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29",
+      "location": "Results, Plasma proteome trajectories track symptoms, antibody titer and PCR status during infection; Figure 3",
+      "notes": "Correlation, not a group difference.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Individual plasma protein trajectories that most strongly correlated (Figure 3) with symptom burden were: E-selectin (SELE, r = 0.97 p = 0.00007, Pearson's correlation coefficient), Cathepsin B (CTSB r = 0.87 p = 0.0005) and Migration and invasion enhancer 1 (MIEN1 r = 0.87 p = 0.005); with PCR positive status: Neurofilament medium polypeptide (NEFM r = –0.90 p = 0.003) and Serum amyloid A-1 protein (SAA1, r = –0.73 p = 0.042); and with anti-S1/NP antibody titer: Alpha-2-antiplasmin (SERPINF2, r = 093 p = 0.0008); Phosphatidylethanolamine-binding protein 1 (PEBP1, r = 0.93 p = 0.0009); and Alpha-1-antichymotrypsin (SERPINA3, r = 0.81 p = 0.0006)."
+      ]
+    },
+    {
+      "marker": "SAA1",
+      "property": "correlation of plasma protein trajectory with PCR-positive status",
+      "group": "infected HCW",
+      "comparator": "PCR-positive status over time",
+      "direction": "negative_association",
+      "result": "r = –0.73, p = 0.042 (Pearson's correlation coefficient).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; Pearson correlation",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29",
+      "location": "Results, Plasma proteome trajectories track symptoms, antibody titer and PCR status during infection; Figure 3",
+      "notes": "Correlation, not a group difference.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Individual plasma protein trajectories that most strongly correlated (Figure 3) with symptom burden were: E-selectin (SELE, r = 0.97 p = 0.00007, Pearson's correlation coefficient), Cathepsin B (CTSB r = 0.87 p = 0.0005) and Migration and invasion enhancer 1 (MIEN1 r = 0.87 p = 0.005); with PCR positive status: Neurofilament medium polypeptide (NEFM r = –0.90 p = 0.003) and Serum amyloid A-1 protein (SAA1, r = –0.73 p = 0.042); and with anti-S1/NP antibody titer: Alpha-2-antiplasmin (SERPINF2, r = 093 p = 0.0008); Phosphatidylethanolamine-binding protein 1 (PEBP1, r = 0.93 p = 0.0009); and Alpha-1-antichymotrypsin (SERPINA3, r = 0.81 p = 0.0006)."
+      ]
+    },
+    {
+      "marker": "SERPINF2",
+      "property": "correlation of plasma protein trajectory with anti-S1/NP antibody titer",
+      "group": "infected HCW",
+      "comparator": "anti-S1/NP antibody titer over time",
+      "direction": "positive_association",
+      "result": "r = 093, p = 0.0008 (Pearson's correlation coefficient).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; Pearson correlation",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29",
+      "location": "Results, Plasma proteome trajectories track symptoms, antibody titer and PCR status during infection; Figure 3",
+      "notes": "The correlation coefficient is printed as '093' in the source; retained without repair. Correlation, not a group difference.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Individual plasma protein trajectories that most strongly correlated (Figure 3) with symptom burden were: E-selectin (SELE, r = 0.97 p = 0.00007, Pearson's correlation coefficient), Cathepsin B (CTSB r = 0.87 p = 0.0005) and Migration and invasion enhancer 1 (MIEN1 r = 0.87 p = 0.005); with PCR positive status: Neurofilament medium polypeptide (NEFM r = –0.90 p = 0.003) and Serum amyloid A-1 protein (SAA1, r = –0.73 p = 0.042); and with anti-S1/NP antibody titer: Alpha-2-antiplasmin (SERPINF2, r = 093 p = 0.0008); Phosphatidylethanolamine-binding protein 1 (PEBP1, r = 0.93 p = 0.0009); and Alpha-1-antichymotrypsin (SERPINA3, r = 0.81 p = 0.0006)."
+      ]
+    },
+    {
+      "marker": "PEBP1",
+      "property": "correlation of plasma protein trajectory with anti-S1/NP antibody titer",
+      "group": "infected HCW",
+      "comparator": "anti-S1/NP antibody titer over time",
+      "direction": "positive_association",
+      "result": "r = 0.93, p = 0.0009 (Pearson's correlation coefficient).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; Pearson correlation",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29",
+      "location": "Results, Plasma proteome trajectories track symptoms, antibody titer and PCR status during infection; Figure 3",
+      "notes": "Correlation, not a group difference.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Individual plasma protein trajectories that most strongly correlated (Figure 3) with symptom burden were: E-selectin (SELE, r = 0.97 p = 0.00007, Pearson's correlation coefficient), Cathepsin B (CTSB r = 0.87 p = 0.0005) and Migration and invasion enhancer 1 (MIEN1 r = 0.87 p = 0.005); with PCR positive status: Neurofilament medium polypeptide (NEFM r = –0.90 p = 0.003) and Serum amyloid A-1 protein (SAA1, r = –0.73 p = 0.042); and with anti-S1/NP antibody titer: Alpha-2-antiplasmin (SERPINF2, r = 093 p = 0.0008); Phosphatidylethanolamine-binding protein 1 (PEBP1, r = 0.93 p = 0.0009); and Alpha-1-antichymotrypsin (SERPINA3, r = 0.81 p = 0.0006)."
+      ]
+    },
+    {
+      "marker": "SERPINA3",
+      "property": "correlation of plasma protein trajectory with anti-S1/NP antibody titer",
+      "group": "infected HCW",
+      "comparator": "anti-S1/NP antibody titer over time",
+      "direction": "positive_association",
+      "result": "r = 0.81, p = 0.0006 (Pearson's correlation coefficient).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; Pearson correlation",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29",
+      "location": "Results, Plasma proteome trajectories track symptoms, antibody titer and PCR status during infection; Figure 3",
+      "notes": "Correlation, not a group difference.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Individual plasma protein trajectories that most strongly correlated (Figure 3) with symptom burden were: E-selectin (SELE, r = 0.97 p = 0.00007, Pearson's correlation coefficient), Cathepsin B (CTSB r = 0.87 p = 0.0005) and Migration and invasion enhancer 1 (MIEN1 r = 0.87 p = 0.005); with PCR positive status: Neurofilament medium polypeptide (NEFM r = –0.90 p = 0.003) and Serum amyloid A-1 protein (SAA1, r = –0.73 p = 0.042); and with anti-S1/NP antibody titer: Alpha-2-antiplasmin (SERPINF2, r = 093 p = 0.0008); Phosphatidylethanolamine-binding protein 1 (PEBP1, r = 0.93 p = 0.0009); and Alpha-1-antichymotrypsin (SERPINA3, r = 0.81 p = 0.0006)."
+      ]
+    },
+    {
+      "marker": "91-protein plasma proteome",
+      "property": "differentially detected proteins",
+      "group": "infected participants",
+      "comparator": "uninfected controls at baseline",
+      "direction": "mixed",
+      "result": "83 differentially detected proteins using a log2 fold change threshold of 1.5 and FDR threshold of 0.05.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29; uninfected controls n=52",
+      "location": "Results, Pathways of activation in mild/asymptomatic SARS-CoV-2 infection; Figure 4a",
+      "notes": "Individual protein identities and directions are not available in the text; the 83-protein count is reported in the Figure 4 caption. The FDR threshold is a selection criterion, not an observed q value. The cohort-level report gives 102 uninfected HCW; caption specifies 52 without explaining the subset.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Using this 91-protein multi-marker assay that was enriched from the outset for neuroinflammatory analytes, we observed 83 differentially detected proteins, log2 fold change threshold of 1.5 and FDR threshold of 0.05, between the plasma of infected participants (n=29) from 1 week prior to 6 weeks post first PCR positive test when compared to uninfected controls at baseline (n=52)"
+      ]
+    },
+    {
+      "marker": "KEGG pathways enriched from differentially abundant plasma proteins",
+      "property": "derived pathway enrichment",
+      "group": "infected participants",
+      "comparator": "uninfected controls at baseline",
+      "direction": "detected",
+      "result": "Differentially abundant proteins were mostly coordinated around lipid, atherosclerosis and cholesterol metabolism pathways, complement and coagulation cascades, autophagy, and lysosomal function.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; PathfindR active-subnetwork-oriented enrichment analysis",
+      "timepoint": "1 week before to 6 weeks after first positive PCR test",
+      "sample_size": "infected participants n=29; uninfected controls n=52",
+      "location": "Results, Pathways of activation in mild/asymptomatic SARS-CoV-2 infection; Figure 4b,c",
+      "notes": "Derived pathway enrichment, not direct measurement of every pathway member. Ranked pathway lists are in unavailable Supplementary Data. The caption describes 52 uninfected controls, whereas the study cohort includes 102; the subset is unexplained.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Notably, differentially abundant proteins were mostly coordinated around lipid, atherosclerosis and cholesterol metabolism pathways as well as around complement and coagulation cascades, autophagy, and lysosomal function."
+      ]
+    },
+    {
+      "marker": "HSCB",
+      "property": "random forest biomarker ranking for persistent symptoms at 12 months",
+      "group": "seropositive HCW with persistent symptoms out to 12 months",
+      "comparator": "seropositive HCW without persistent symptoms",
+      "direction": "detected",
+      "result": "HSCB was among the circulating plasma protein biomarkers at seroconversion most strongly associated with persistent symptoms; the most predictive biomarker according to the Gini coefficient.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; random forest",
+      "timepoint": "first seroconversion; persistent symptoms assessed out to 12 months",
+      "sample_size": "seropositive HCW n=52; persistent symptoms n=11",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months; Figure 5a",
+      "notes": "No individual effect size or p value is reported in the available text.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Circulating plasma protein biomarkers at the time of seroconversion that most strongly associated with persistent symptoms included Iron-sulfur cluster co-chaperone protein HscB (HSCB), Heat shock protein HSP 90-beta (HSP90AB1), Amyloid-beta precursor protein (APP), Phospholipase D Family Member 3 (PLD3), Cystatin-C (CST3) and Calprotectin (S100-A9)."
+      ]
+    },
+    {
+      "marker": "HSP90AB1",
+      "property": "random forest biomarker ranking for persistent symptoms at 12 months",
+      "group": "seropositive HCW with persistent symptoms out to 12 months",
+      "comparator": "seropositive HCW without persistent symptoms",
+      "direction": "detected",
+      "result": "HSP90AB1 was among the circulating plasma protein biomarkers at seroconversion most strongly associated with persistent symptoms.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; random forest",
+      "timepoint": "first seroconversion; persistent symptoms assessed out to 12 months",
+      "sample_size": "seropositive HCW n=52; persistent symptoms n=11",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months; Figure 5a",
+      "notes": "No individual effect size or p value is reported in the available text.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Circulating plasma protein biomarkers at the time of seroconversion that most strongly associated with persistent symptoms included Iron-sulfur cluster co-chaperone protein HscB (HSCB), Heat shock protein HSP 90-beta (HSP90AB1), Amyloid-beta precursor protein (APP), Phospholipase D Family Member 3 (PLD3), Cystatin-C (CST3) and Calprotectin (S100-A9)."
+      ]
+    },
+    {
+      "marker": "APP",
+      "property": "random forest biomarker ranking for persistent symptoms at 12 months",
+      "group": "seropositive HCW with persistent symptoms out to 12 months",
+      "comparator": "seropositive HCW without persistent symptoms",
+      "direction": "detected",
+      "result": "APP was among the circulating plasma protein biomarkers at seroconversion most strongly associated with persistent symptoms.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; random forest",
+      "timepoint": "first seroconversion; persistent symptoms assessed out to 12 months",
+      "sample_size": "seropositive HCW n=52; persistent symptoms n=11",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months; Figure 5a",
+      "notes": "No individual effect size or p value is reported in the available text.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Circulating plasma protein biomarkers at the time of seroconversion that most strongly associated with persistent symptoms included Iron-sulfur cluster co-chaperone protein HscB (HSCB), Heat shock protein HSP 90-beta (HSP90AB1), Amyloid-beta precursor protein (APP), Phospholipase D Family Member 3 (PLD3), Cystatin-C (CST3) and Calprotectin (S100-A9)."
+      ]
+    },
+    {
+      "marker": "PLD3",
+      "property": "random forest biomarker ranking for persistent symptoms at 12 months",
+      "group": "seropositive HCW with persistent symptoms out to 12 months",
+      "comparator": "seropositive HCW without persistent symptoms",
+      "direction": "detected",
+      "result": "PLD3 was among the circulating plasma protein biomarkers at seroconversion most strongly associated with persistent symptoms.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; random forest",
+      "timepoint": "first seroconversion; persistent symptoms assessed out to 12 months",
+      "sample_size": "seropositive HCW n=52; persistent symptoms n=11",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months; Figure 5a",
+      "notes": "No individual effect size or p value is reported in the available text.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Circulating plasma protein biomarkers at the time of seroconversion that most strongly associated with persistent symptoms included Iron-sulfur cluster co-chaperone protein HscB (HSCB), Heat shock protein HSP 90-beta (HSP90AB1), Amyloid-beta precursor protein (APP), Phospholipase D Family Member 3 (PLD3), Cystatin-C (CST3) and Calprotectin (S100-A9)."
+      ]
+    },
+    {
+      "marker": "CST3",
+      "property": "random forest biomarker ranking for persistent symptoms at 12 months",
+      "group": "seropositive HCW with persistent symptoms out to 12 months",
+      "comparator": "seropositive HCW without persistent symptoms",
+      "direction": "detected",
+      "result": "CST3 was among the circulating plasma protein biomarkers at seroconversion most strongly associated with persistent symptoms.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; random forest",
+      "timepoint": "first seroconversion; persistent symptoms assessed out to 12 months",
+      "sample_size": "seropositive HCW n=52; persistent symptoms n=11",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months; Figure 5a",
+      "notes": "No individual effect size or p value is reported in the available text.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Circulating plasma protein biomarkers at the time of seroconversion that most strongly associated with persistent symptoms included Iron-sulfur cluster co-chaperone protein HscB (HSCB), Heat shock protein HSP 90-beta (HSP90AB1), Amyloid-beta precursor protein (APP), Phospholipase D Family Member 3 (PLD3), Cystatin-C (CST3) and Calprotectin (S100-A9)."
+      ]
+    },
+    {
+      "marker": "S100-A9",
+      "property": "random forest biomarker ranking for persistent symptoms at 12 months",
+      "group": "seropositive HCW with persistent symptoms out to 12 months",
+      "comparator": "seropositive HCW without persistent symptoms",
+      "direction": "detected",
+      "result": "S100-A9 was among the circulating plasma protein biomarkers at seroconversion most strongly associated with persistent symptoms.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; random forest",
+      "timepoint": "first seroconversion; persistent symptoms assessed out to 12 months",
+      "sample_size": "seropositive HCW n=52; persistent symptoms n=11",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months; Figure 5a",
+      "notes": "No individual effect size or p value is reported in the available text.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Circulating plasma protein biomarkers at the time of seroconversion that most strongly associated with persistent symptoms included Iron-sulfur cluster co-chaperone protein HscB (HSCB), Heat shock protein HSP 90-beta (HSP90AB1), Amyloid-beta precursor protein (APP), Phospholipase D Family Member 3 (PLD3), Cystatin-C (CST3) and Calprotectin (S100-A9)."
+      ]
+    },
+    {
+      "marker": "multi-marker plasma proteomic panel",
+      "property": "prediction of persistent symptoms at 12 months",
+      "group": "seropositive HCW with persistent symptoms out to 12 months",
+      "comparator": "seropositive HCW without persistent symptoms",
+      "direction": "detected",
+      "result": "AUC = 1 (accuracy: 1; 95% CI: 0.9, 1).",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; random forest",
+      "timepoint": "first seroconversion; persistent symptoms assessed out to 12 months",
+      "sample_size": "seropositive HCW n=52; persistent symptoms n=11",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months; Figure 5b",
+      "notes": "Internal cohort performance; no external validation.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Considering the plasma proteome of 52 HCW at the time of their first positive anti-S1/NP antibody test, 11 of whom reported persistent symptoms out to 12 months (21%), we identified a proteomic profile (Figure 5a) that predicted persistent symptoms with and area under the curve (AUC) = 1 (accuracy: 1; 95% confidence intervals [CI]: 0.9, 1; Figure 5b)."
+      ]
+    },
+    {
+      "marker": "multi-marker plasma proteomic panel",
+      "property": "linear discriminant analysis classification of persistent symptoms at 12 months",
+      "group": "seropositive HCW with persistent symptoms out to 12 months",
+      "comparator": "seropositive HCW without persistent symptoms",
+      "direction": "detected",
+      "result": "Percentage correctly classified = 94%; apparent error rate = 0.06; two symptomatic cases misclassified.",
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring mass spectrometry; linear discriminant analysis",
+      "timepoint": "first seroconversion; persistent symptoms assessed out to 12 months",
+      "sample_size": "seropositive HCW n=52; persistent symptoms n=11",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months; Figure 5c,d",
+      "notes": "Internal validation in the same cohort; confusion matrix is in unavailable Table S4.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "From the confusion matrix (Table S4) the apparent error rate for the LDA is 0.06 and the percentage of correctly classified (PCC) for LDA was 94%."
+      ]
+    },
+    {
+      "marker": "Calprotectin",
+      "property": "concentration",
+      "group": "HCW with persistent symptoms out to 12 months",
+      "comparator": "HCW without persistent symptoms",
+      "direction": "no_detected_difference",
+      "result": "1072 ± 273 ng/mL vs 964 ± 327 ng/mL, p = 0.150.",
+      "specimen": "plasma or serum",
+      "assay": "ELISA",
+      "timepoint": "first seroconversion",
+      "sample_size": "52 seropositive HCW; 11 with persistent symptoms",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months",
+      "notes": "Reported as a trend for higher levels; the p value is not significant. The text calls the samples plasma in the preceding sentence but the ELISA methods specify serum. Uncertainty following ± is not identified in Results.",
+      "compartment": null,
+      "readout": "ELISA concentration (ng/mL)",
+      "evidence": [
+        "For Calprotectin–one of the top predictors of persistent symptoms in our assay–we additionally undertook a separate ELISA on these plasma samples and noted a trend for higher levels in HCW with persistent symptoms vs those without (1072 ± 273 ng/mL vs 964 ± 327 ng/mL, p = 0.150)."
+      ]
+    },
+    {
+      "marker": "anti-S1 antibody level",
+      "property": "association with persistent symptoms out to 12 months",
+      "group": "HCW with persistent symptoms out to 12 months",
+      "comparator": "HCW without persistent symptoms",
+      "direction": "no_detected_difference",
+      "result": "β 0.01, p = 0.334 (logistic regression).",
+      "specimen": "plasma",
+      "assay": "Euroimmun anti-S1 spike protein assay; logistic regression",
+      "timepoint": "baseline; persistent symptoms assessed out to 12 months",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months",
+      "notes": "No significant association reported.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Separately we also tested whether symptom index, symptom duration, and anti-S1, anti-NP or total antibody levels at baseline associated with persistent symptoms out to 12 months, but found no significant associations (respectively: β -0.03, p = 0.680; β 0.18, p = 0.244; β 0.01, p = 0.334; β 1.76, p = 0.255; β 0.03, p = 0.096, logistic regression)."
+      ]
+    },
+    {
+      "marker": "anti-NP antibody level",
+      "property": "association with persistent symptoms out to 12 months",
+      "group": "HCW with persistent symptoms out to 12 months",
+      "comparator": "HCW without persistent symptoms",
+      "direction": "no_detected_difference",
+      "result": "β 1.76, p = 0.255 (logistic regression).",
+      "specimen": "plasma",
+      "assay": "Roche anti-nucleocapsid protein assay; logistic regression",
+      "timepoint": "baseline; persistent symptoms assessed out to 12 months",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months",
+      "notes": "No significant association reported.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Separately we also tested whether symptom index, symptom duration, and anti-S1, anti-NP or total antibody levels at baseline associated with persistent symptoms out to 12 months, but found no significant associations (respectively: β -0.03, p = 0.680; β 0.18, p = 0.244; β 0.01, p = 0.334; β 1.76, p = 0.255; β 0.03, p = 0.096, logistic regression)."
+      ]
+    },
+    {
+      "marker": "total antibody level",
+      "property": "association with persistent symptoms out to 12 months",
+      "group": "HCW with persistent symptoms out to 12 months",
+      "comparator": "HCW without persistent symptoms",
+      "direction": "positive_association",
+      "result": "β 0.03, p = 0.096 (logistic regression).",
+      "specimen": "plasma",
+      "assay": "logistic regression",
+      "timepoint": "baseline; persistent symptoms assessed out to 12 months",
+      "location": "Results, Plasma proteome at seroconversion predicts persistent symptoms out to 12 months",
+      "notes": "No significant association reported; p = 0.096 is borderline under the fallback rule.",
+      "compartment": null,
+      "readout": null,
+      "evidence": [
+        "Separately we also tested whether symptom index, symptom duration, and anti-S1, anti-NP or total antibody levels at baseline associated with persistent symptoms out to 12 months, but found no significant associations (respectively: β -0.03, p = 0.680; β 0.18, p = 0.244; β 0.01, p = 0.334; β 1.76, p = 0.255; β 0.03, p = 0.096, logistic regression)."
+      ]
+    },
+    {
+      "marker": "Cystatin-C",
+      "property": "protein abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "SARS-CoV-2 infected healthcare workers",
+      "comparator": "uninfected healthcare workers",
+      "direction": "higher",
+      "result": "Increased abundance reported.",
+      "evidence": [
+        "We previously described Cystatin-C as being raised after SARS-CoV-2 infection7 which we confirm in this larger cohort"
+      ],
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring proteomics",
+      "location": "Discussion",
+      "notes": "The text provides no individual numerical result or p value."
+    },
+    {
+      "marker": "α2-macroglobulin",
+      "property": "protein abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "SARS-CoV-2 infected healthcare workers",
+      "comparator": "uninfected healthcare workers",
+      "direction": "higher",
+      "result": "Increased abundance reported.",
+      "evidence": [
+        "We found greater abundance in plasma of molecules such as α2-macroglobulin."
+      ],
+      "specimen": "plasma",
+      "assay": "targeted multiple-reaction monitoring proteomics",
+      "location": "Discussion",
+      "notes": "The text provides no individual numerical result or p value."
+    },
+    {
+      "marker": "C-reactive protein",
+      "property": "protein abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "SARS-CoV-2 infected healthcare workers at six weeks",
+      "comparator": "uninfected healthcare workers",
+      "direction": "higher",
+      "result": "Reported as persistently elevated at six weeks.",
+      "evidence": [
+        "Some of our persistent symptoms signature biomarkers were persistently elevated at 6 weeks (Figure S3). These can be broadly divided into two categories: proteins related to inflammation and those related to the stress response. An ongoing elevated C-reactive protein suggests a residual systematic inflammatory response.67 However, the upregulation of collagen (e.g., COL6A3) and metalloproteases genes (e.g., MMP3) suggests concomitant activation of the repair pathway via fibrotic remodelling. Increased expression of S100A9 was previously related to neurodegenerative amyloid disease.68 Continued mitochondrial PRDX3 expression at 6 weeks suggests a continued oxidative stress response, while persistent upregulation of glycolysis-related genes such as ALDOA indicate a catabolic stress response,69"
+      ],
+      "specimen": "plasma",
+      "assay": "targeted proteomics",
+      "timepoint": "6 weeks",
+      "location": "Discussion; Figure S3",
+      "notes": "Authors use gene/expression wording for some analytes although assay measures plasma proteins; individual values and significance unavailable."
+    },
+    {
+      "marker": "COL6A3",
+      "property": "protein abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "SARS-CoV-2 infected healthcare workers at six weeks",
+      "comparator": "uninfected healthcare workers",
+      "direction": "higher",
+      "result": "Reported as persistently elevated at six weeks.",
+      "evidence": [
+        "Some of our persistent symptoms signature biomarkers were persistently elevated at 6 weeks (Figure S3). These can be broadly divided into two categories: proteins related to inflammation and those related to the stress response. An ongoing elevated C-reactive protein suggests a residual systematic inflammatory response.67 However, the upregulation of collagen (e.g., COL6A3) and metalloproteases genes (e.g., MMP3) suggests concomitant activation of the repair pathway via fibrotic remodelling. Increased expression of S100A9 was previously related to neurodegenerative amyloid disease.68 Continued mitochondrial PRDX3 expression at 6 weeks suggests a continued oxidative stress response, while persistent upregulation of glycolysis-related genes such as ALDOA indicate a catabolic stress response,69"
+      ],
+      "specimen": "plasma",
+      "assay": "targeted proteomics",
+      "timepoint": "6 weeks",
+      "location": "Discussion; Figure S3",
+      "notes": "Authors use gene/expression wording for some analytes although assay measures plasma proteins; individual values and significance unavailable."
+    },
+    {
+      "marker": "MMP3",
+      "property": "protein abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "SARS-CoV-2 infected healthcare workers at six weeks",
+      "comparator": "uninfected healthcare workers",
+      "direction": "higher",
+      "result": "Reported as persistently elevated at six weeks.",
+      "evidence": [
+        "Some of our persistent symptoms signature biomarkers were persistently elevated at 6 weeks (Figure S3). These can be broadly divided into two categories: proteins related to inflammation and those related to the stress response. An ongoing elevated C-reactive protein suggests a residual systematic inflammatory response.67 However, the upregulation of collagen (e.g., COL6A3) and metalloproteases genes (e.g., MMP3) suggests concomitant activation of the repair pathway via fibrotic remodelling. Increased expression of S100A9 was previously related to neurodegenerative amyloid disease.68 Continued mitochondrial PRDX3 expression at 6 weeks suggests a continued oxidative stress response, while persistent upregulation of glycolysis-related genes such as ALDOA indicate a catabolic stress response,69"
+      ],
+      "specimen": "plasma",
+      "assay": "targeted proteomics",
+      "timepoint": "6 weeks",
+      "location": "Discussion; Figure S3",
+      "notes": "Authors use gene/expression wording for some analytes although assay measures plasma proteins; individual values and significance unavailable."
+    },
+    {
+      "marker": "PRDX3",
+      "property": "protein abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "SARS-CoV-2 infected healthcare workers at six weeks",
+      "comparator": "uninfected healthcare workers",
+      "direction": "higher",
+      "result": "Reported as persistently elevated at six weeks.",
+      "evidence": [
+        "Some of our persistent symptoms signature biomarkers were persistently elevated at 6 weeks (Figure S3). These can be broadly divided into two categories: proteins related to inflammation and those related to the stress response. An ongoing elevated C-reactive protein suggests a residual systematic inflammatory response.67 However, the upregulation of collagen (e.g., COL6A3) and metalloproteases genes (e.g., MMP3) suggests concomitant activation of the repair pathway via fibrotic remodelling. Increased expression of S100A9 was previously related to neurodegenerative amyloid disease.68 Continued mitochondrial PRDX3 expression at 6 weeks suggests a continued oxidative stress response, while persistent upregulation of glycolysis-related genes such as ALDOA indicate a catabolic stress response,69"
+      ],
+      "specimen": "plasma",
+      "assay": "targeted proteomics",
+      "timepoint": "6 weeks",
+      "location": "Discussion; Figure S3",
+      "notes": "Authors use gene/expression wording for some analytes although assay measures plasma proteins; individual values and significance unavailable."
+    },
+    {
+      "marker": "ALDOA",
+      "property": "protein abundance",
+      "compartment": null,
+      "readout": null,
+      "group": "SARS-CoV-2 infected healthcare workers at six weeks",
+      "comparator": "uninfected healthcare workers",
+      "direction": "higher",
+      "result": "Reported as persistently elevated at six weeks.",
+      "evidence": [
+        "Some of our persistent symptoms signature biomarkers were persistently elevated at 6 weeks (Figure S3). These can be broadly divided into two categories: proteins related to inflammation and those related to the stress response. An ongoing elevated C-reactive protein suggests a residual systematic inflammatory response.67 However, the upregulation of collagen (e.g., COL6A3) and metalloproteases genes (e.g., MMP3) suggests concomitant activation of the repair pathway via fibrotic remodelling. Increased expression of S100A9 was previously related to neurodegenerative amyloid disease.68 Continued mitochondrial PRDX3 expression at 6 weeks suggests a continued oxidative stress response, while persistent upregulation of glycolysis-related genes such as ALDOA indicate a catabolic stress response,69"
+      ],
+      "specimen": "plasma",
+      "assay": "targeted proteomics",
+      "timepoint": "6 weeks",
+      "location": "Discussion; Figure S3",
+      "notes": "Authors use gene/expression wording for some analytes although assay measures plasma proteins; individual values and significance unavailable."
+    }
+  ],
+  "limitations": "Figure graphics and supplementary data, including individual protein values, are unavailable. Named findings in the accessible text were extracted; individual unnamed members of the panel cannot be recovered."
+}

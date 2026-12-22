@@ -1,0 +1,1768 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "pmid:42196466",
+  "measurements": [
+    {
+      "marker": "M2-like monocytes (CD14+CD3−HLA-DR+CD206highCD163high)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population (median)",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Median 0.20% in LC versus 0.1% in HC; statistically significant increase in LC compared with HC.",
+      "evidence": [
+        "The proportion of M2-like monocytes (CD14+CD3−HLA-DR+CD206highCD163high) increased in chronic fatigue syndrome patients (median 0.10%), and even more so in LC patients (median 0.20%), with a statistically significant increase in LC as compared to HC (median 0.1%) (Figure 1A)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.2, Figure 1A",
+      "notes": "CFS median 0.10% is also reported; no p-value given in text."
+    },
+    {
+      "marker": "CD69+CD38",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Median MFI 135155 in LC versus 193425 in HC; significantly lower in LC. CFS median 193851.",
+      "evidence": [
+        "Analysis of activation markers (Figure 1B) showed that the MFI of CD69+CD38 M2-like monocytes was significantly lower in LC (median 135155), while comparable levels were observed between HC (median 193425) and CFS (median 193851)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.2, Figure 1B"
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "long COVID",
+      "comparator": "chronic fatigue syndrome",
+      "direction": "higher",
+      "result": "Median MFI 230 in LC versus 137.1 in CFS; statistically exceeding CFS. HC intermediate at 143.4.",
+      "evidence": [
+        "Specifically, CD80 MFI on M2-like monocytes was highest in LC (median 230), statistically exceeding CFS (median 137.1), while HC showed intermediate levels (median 143.4) (Figure 1C)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.2, Figure 1C"
+    },
+    {
+      "marker": "CD197 (CCR7)",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "chronic fatigue syndrome",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "MFI 345 in CFS versus 458 in HC and 408 in LC; difference did not reach statistical significance.",
+      "evidence": [
+        "CD197 expression was lowest in CFS (MFI 345), as compared to LC (408) and HC (458), without reaching statistical significance."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.2"
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Median MFI 157.8 in LC versus 118.4 in HC and 112.2 in CFS; p < 0.05.",
+      "evidence": [
+        "A similar trend was observed for M1-like monocytes (CD14+CD3−HLA-DR+CD206low) in terms of CD80 MFI, which was increased in LC (median 157.8), as compared to HC (median 118.4) and CFS (median 112.2, p < 0.05) (Figure 2A)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes",
+      "assay": "multiparameter flow cytometry",
+      "nominal_p": "<0.05",
+      "location": "Results 2.3, Figure 2A"
+    },
+    {
+      "marker": "CD197 (CCR7)",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "chronic fatigue syndrome",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Median MFI 236 in CFS versus 315 in HC; significantly decreased. LC median 280.",
+      "evidence": [
+        "LC and CFS were distinguished with a significantly decreased CD197 (CCR7) expression on M1-like cells: (median MFI) 236 and 280 for CFS and LC, vs. 315 for HC (Figure 2B)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.3, Figure 2B"
+    },
+    {
+      "marker": "CD197 (CCR7)",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Median MFI 280 in LC versus 315 in HC; significantly decreased. CFS median 236.",
+      "evidence": [
+        "LC and CFS were distinguished with a significantly decreased CD197 (CCR7) expression on M1-like cells: (median MFI) 236 and 280 for CFS and LC, vs. 315 for HC (Figure 2B)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.3, Figure 2B"
+    },
+    {
+      "marker": "CD69+CD38",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "chronic fatigue syndrome",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "MFI 11841 in CFS versus 12508 in HC and 10249 in LC; difference did not reach statistical significance.",
+      "evidence": [
+        "Likewise, CD69+CD38 expression decreased in CFS (11841), and LC (10249) as compared to HC (12508), without reaching statistical significance."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.3"
+    },
+    {
+      "marker": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population (median)",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Median 9.7% in LC versus 7.5% in HC; significantly exceeding HC. CFS median 7%.",
+      "evidence": [
+        "The highest levels were detected in LC patients (median 9.7%), significantly exceeding CFS (median 7%) and HC (median 7.5%)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.4, Figure 3A"
+    },
+    {
+      "marker": "CD38+CD69+",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "chronic fatigue syndrome",
+      "comparator": "long COVID",
+      "direction": "lower",
+      "result": "MFI 2941 in CFS versus 5532 in LC.",
+      "evidence": [
+        "Activation marker analysis revealed that the expression of activation markers on dendritic cells was lower in CFS as compared to LC (CD38+CD69+ MFI) 2941 vs. 5532."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.4, Figure 3B"
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "chronic fatigue syndrome",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "MFI 380 in CFS versus 483 in HC and 438 in LC; lowest in CFS.",
+      "evidence": [
+        "Likewise, CD80 expression was lowest in CFS (MFI) 380 vs. 438 and 483 for LC and HC. (Figure 3B)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.4, Figure 3B"
+    },
+    {
+      "marker": "CD197 (CCR7)",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Median MFI 263 in LC versus 308.5 in HC; CFS 266.5.",
+      "evidence": [
+        "A similar trend was observed for CD197 expression which was decreased in LC (median MFI 263) and CFS (266.5) as compared to HC (308.5)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "multiparameter flow cytometry",
+      "location": "Results 2.4"
+    },
+    {
+      "marker": "CD3+CD4+CD62L+ T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population (median)",
+      "group": "moderate chronic fatigue syndrome",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Median 16.20% in moderate CFS versus 11.3% in HC; significantly higher. Moderate LC median 17.0%.",
+      "evidence": [
+        "Patients with moderate disease exhibited significantly higher percentages of CD3+CD4+CD62L+ T cells (median for CFS 16.20%, median for LC 17.0%) compared with HC (median 11.3%) (Figure 4A)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+CD62L+ T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "moderate disease (composite questionnaire score above 50)",
+      "location": "Results 2.5, Figure 4A"
+    },
+    {
+      "marker": "CD3+CD4+CD62L+ T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population (median)",
+      "group": "moderate long COVID",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Median 17.0% in moderate LC versus 11.3% in HC; significantly higher. Moderate CFS median 16.20%.",
+      "evidence": [
+        "Patients with moderate disease exhibited significantly higher percentages of CD3+CD4+CD62L+ T cells (median for CFS 16.20%, median for LC 17.0%) compared with HC (median 11.3%) (Figure 4A)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+CD62L+ T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "moderate disease (composite questionnaire score above 50)",
+      "location": "Results 2.5, Figure 4A"
+    },
+    {
+      "marker": "CD3+CD4+CD45RA+ T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population (median)",
+      "group": "moderate chronic fatigue syndrome",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Median 20.05% in moderate CFS versus 24.1% in HC; significantly lower. Moderate LC median 17.7%.",
+      "evidence": [
+        "Conversely, the proportion of CD3+CD4+CD45RA+ T cells was significantly lower in moderate CFS and LC (medians CFS 20.05%, and LC 17.7% respectively) as compared to HC (median 24.1%) (Figure 4B)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+CD45RA+ T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "moderate disease (composite questionnaire score above 50)",
+      "location": "Results 2.5, Figure 4B"
+    },
+    {
+      "marker": "CD3+CD4+CD45RA+ T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population (median)",
+      "group": "moderate long COVID",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Median 17.7% in moderate LC versus 24.1% in HC; significantly lower. Moderate CFS median 20.05%.",
+      "evidence": [
+        "Conversely, the proportion of CD3+CD4+CD45RA+ T cells was significantly lower in moderate CFS and LC (medians CFS 20.05%, and LC 17.7% respectively) as compared to HC (median 24.1%) (Figure 4B)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+CD45RA+ T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "moderate disease (composite questionnaire score above 50)",
+      "location": "Results 2.5, Figure 4B"
+    },
+    {
+      "marker": "composite symptom score (HAM-A, HAM-D, FibroFatigue)",
+      "property": "symptom severity score",
+      "compartment": null,
+      "readout": "total questionnaire score (median)",
+      "group": "chronic fatigue syndrome",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Median 51.50 in CFS versus 25.00 in HC; significantly higher. LC median 48.00.",
+      "evidence": [
+        "Both CFS (median 51.50) and LC (median 48.00) had significantly higher total scores, compared to HC (median 25.00) (Figure 5)."
+      ],
+      "specimen": null,
+      "cell_population": null,
+      "assay": "HAM-A, HAM-D and FibroFatigue questionnaires",
+      "location": "Results 2.6, Figure 5",
+      "notes": "Composite score is exploratory; threshold 50 used to define moderate versus mild symptomatology."
+    },
+    {
+      "marker": "composite symptom score (HAM-A, HAM-D, FibroFatigue)",
+      "property": "symptom severity score",
+      "compartment": null,
+      "readout": "total questionnaire score (median)",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Median 48.00 in LC versus 25.00 in HC; significantly higher. CFS median 51.50.",
+      "evidence": [
+        "Both CFS (median 51.50) and LC (median 48.00) had significantly higher total scores, compared to HC (median 25.00) (Figure 5)."
+      ],
+      "specimen": null,
+      "cell_population": null,
+      "assay": "HAM-A, HAM-D and FibroFatigue questionnaires",
+      "location": "Results 2.6, Figure 5",
+      "notes": "Composite score is exploratory; threshold 50 used to define moderate versus mild symptomatology."
+    },
+    {
+      "marker": "CD69+CD38",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "moderate long COVID",
+      "comparator": "mild long COVID",
+      "direction": "higher",
+      "result": "Median 6012 in moderate LC versus 1259.5 in mild LC and 3906 in HC; significantly increased.",
+      "evidence": [
+        "Additionally, patients with moderate LC showed significantly increased expression of CD69+CD38 activation markers on their DC as compared to mild cases and HC (median 6012 vs. 1259.5 and 3906)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "moderate versus mild disease (composite questionnaire score threshold 50)",
+      "location": "Results 2.6, Figure 6A"
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "moderate long COVID",
+      "comparator": "mild long COVID",
+      "direction": "lower",
+      "result": "Median 89.3 in moderate LC versus 222.5 in mild LC and 95.53 in HC; decreased.",
+      "evidence": [
+        "At the same time, CD80 expression was decreased on DC from moderate LC cases (median 89, 3) as compared to mild cases and HC (median 222.5 and 95.53 respectively)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "moderate versus mild disease (composite questionnaire score threshold 50)",
+      "location": "Results 2.6, Figure 6B",
+      "notes": "Value printed as '89, 3' in source; retained as reported."
+    },
+    {
+      "marker": "CD69+CD38+",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "moderate chronic fatigue syndrome",
+      "comparator": "mild chronic fatigue syndrome",
+      "direction": "higher",
+      "result": "Median 5486 in moderate CFS versus 84.10 in mild CFS and 95.53 in HC; significantly increased.",
+      "evidence": [
+        "The patients with moderate CFS also showed significantly increased MFI of CD69+CD38+ dendritic cells (median 5486) and decreased CD80 expression (median 79.9) as compared to mild cases, and HC (84.10 and 95.53) (Figure 6)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "moderate versus mild disease (composite questionnaire score threshold 50)",
+      "location": "Results 2.6, Figure 6A"
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "moderate chronic fatigue syndrome",
+      "comparator": "mild chronic fatigue syndrome",
+      "direction": "lower",
+      "result": "Median 79.9 in moderate CFS versus 84.10 in mild CFS and 95.53 in HC; decreased.",
+      "evidence": [
+        "The patients with moderate CFS also showed significantly increased MFI of CD69+CD38+ dendritic cells (median 5486) and decreased CD80 expression (median 79.9) as compared to mild cases, and HC (84.10 and 95.53) (Figure 6)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "moderate versus mild disease (composite questionnaire score threshold 50)",
+      "location": "Results 2.6, Figure 6B"
+    },
+    {
+      "marker": "HLA-DR",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "total M2-like monocyte numbers",
+      "direction": "positive_association",
+      "result": "HLA-DR expression on M1-like monocytes was strongly positively correlated with total M2-like monocyte numbers.",
+      "evidence": [
+        "Strong positive correlations were observed between HLA-DR expression on M1-like monocytes and total M2-like numbers, as well as between HLA-DR expression on M1-like and M2-like monocytes."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "HLA-DR",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "HLA-DR expression on M2-like monocytes",
+      "direction": "positive_association",
+      "result": "HLA-DR expression on M1-like monocytes was strongly positively correlated with HLA-DR expression on M2-like monocytes.",
+      "evidence": [
+        "Strong positive correlations were observed between HLA-DR expression on M1-like monocytes and total M2-like numbers, as well as between HLA-DR expression on M1-like and M2-like monocytes."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD69+CD38",
+      "property": "co-expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "CD69+CD38 expression on M2-like monocytes",
+      "direction": "positive_association",
+      "result": "CD69+CD38 expression on M1-like cells positively correlated with the same markers on M2-like cells.",
+      "evidence": [
+        "Activation markers were also coordinated across subsets, with CD69+CD38 expression on M1-like cells positively correlating with the same markers on M2-like cells."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD69+CD38",
+      "property": "co-expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "CD206 expression on M2-like monocytes",
+      "direction": "positive_association",
+      "result": "M2-like CD69+CD38 cells positively correlated with M2-like CD206 expression.",
+      "evidence": [
+        "In addition, M2-like CD69+CD38 cells positively correlated with both M2-like CD206 expression and total M1-like numbers."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes (CD14+CD3−HLA-DR+CD206highCD163high)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD69+CD38",
+      "property": "co-expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "total M1-like monocyte numbers",
+      "direction": "positive_association",
+      "result": "M2-like CD69+CD38 cells positively correlated with total M1-like monocyte numbers.",
+      "evidence": [
+        "In addition, M2-like CD69+CD38 cells positively correlated with both M2-like CD206 expression and total M1-like numbers."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes (CD14+CD3−HLA-DR+CD206highCD163high)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "HLA-DR expression across monocyte subsets",
+      "direction": "positive_association",
+      "result": "CD80 expression on M1-like cells positively correlated with HLA-DR expression across monocyte subsets.",
+      "evidence": [
+        "Costimulatory signaling showed strong associations, with CD80 expression on M1-like cells positively correlating with HLA-DR, CD206, and CD197 expression across monocyte subsets."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "CD206 expression across monocyte subsets",
+      "direction": "positive_association",
+      "result": "CD80 expression on M1-like cells positively correlated with CD206 expression across monocyte subsets.",
+      "evidence": [
+        "Costimulatory signaling showed strong associations, with CD80 expression on M1-like cells positively correlating with HLA-DR, CD206, and CD197 expression across monocyte subsets."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "CD197 expression across monocyte subsets",
+      "direction": "positive_association",
+      "result": "CD80 expression on M1-like cells positively correlated with CD197 expression across monocyte subsets.",
+      "evidence": [
+        "Costimulatory signaling showed strong associations, with CD80 expression on M1-like cells positively correlating with HLA-DR, CD206, and CD197 expression across monocyte subsets."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD197",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "CD197 expression on M2-like monocytes",
+      "direction": "positive_association",
+      "result": "CD197 expression was strongly correlated between M1-like and M2-like monocyte populations.",
+      "evidence": [
+        "Similarly, CD197 expression was strongly correlated between M1-like and M2-like populations."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like and M2-like monocytes",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "dendritic cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "total M2-like monocyte numbers",
+      "direction": "positive_association",
+      "result": "Total dendritic cell numbers positively correlated with total M2-like monocyte numbers.",
+      "evidence": [
+        "Total DC numbers positively correlated with total M2-like monocytes, HLA-DR expression on M1-like and M2-like cells, and CD80 expression across monocyte populations."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "dendritic cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "HLA-DR expression on M1-like and M2-like monocytes",
+      "direction": "positive_association",
+      "result": "Total dendritic cell numbers positively correlated with HLA-DR expression on M1-like and M2-like cells.",
+      "evidence": [
+        "Total DC numbers positively correlated with total M2-like monocytes, HLA-DR expression on M1-like and M2-like cells, and CD80 expression across monocyte populations."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "dendritic cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "CD80 expression across monocyte populations",
+      "direction": "positive_association",
+      "result": "Total dendritic cell numbers positively correlated with CD80 expression across monocyte populations.",
+      "evidence": [
+        "Total DC numbers positively correlated with total M2-like monocytes, HLA-DR expression on M1-like and M2-like cells, and CD80 expression across monocyte populations."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD69+CD38",
+      "property": "co-expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "HLA-DR and CD80 expression in M1-like and M2-like monocyte subsets",
+      "direction": "positive_association",
+      "result": "CD69+CD38 expression on dendritic cells correlated positively with activation markers HLA-DR and CD80 in both M1-like and M2-like monocyte subsets.",
+      "evidence": [
+        "Furthermore, CD69+CD38 DC expression correlated positively with activation markers (HLA-DR and CD80) in both M1-like and M2-like subsets."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "M1-like monocytes",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "HLA-DR expression on M1-like monocytes",
+      "direction": "negative_association",
+      "result": "Total M1-like monocyte numbers inversely correlated with M1-like HLA-DR expression.",
+      "evidence": [
+        "Total M1-like monocytes inversely correlated with M1-like HLA-DR, M2-like CD80, and M2-like CD197 expression."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "M1-like monocytes",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "CD80 expression on M2-like monocytes",
+      "direction": "negative_association",
+      "result": "Total M1-like monocyte numbers inversely correlated with M2-like CD80 expression.",
+      "evidence": [
+        "Total M1-like monocytes inversely correlated with M1-like HLA-DR, M2-like CD80, and M2-like CD197 expression."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "M1-like monocytes",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "CD197 expression on M2-like monocytes",
+      "direction": "negative_association",
+      "result": "Total M1-like monocyte numbers inversely correlated with M2-like CD197 expression.",
+      "evidence": [
+        "Total M1-like monocytes inversely correlated with M1-like HLA-DR, M2-like CD80, and M2-like CD197 expression."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "CD69+CD38 expression in M1-like and M2-like monocyte populations",
+      "direction": "negative_association",
+      "result": "CD80 expression on M2-like cells negatively correlated with CD69+CD38 expression in both M1-like and M2-like populations.",
+      "evidence": [
+        "Additionally, CD80 expression on M2-like cells negatively correlated with CD69+CD38 expression in both M1-like and M2-like populations."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes (CD14+CD3−HLA-DR+CD206highCD163high)",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "pHAM-D score",
+      "direction": "negative_association",
+      "result": "pHAM-D scores correlated negatively with CD80 expression on dendritic cells and M1-like monocytes.",
+      "evidence": [
+        "pHAM-D scores correlated negatively with CD80 on DC and M1-like monocytes, HLA-DR on both M1 and M2-like monocytes."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells and M1-like monocytes",
+      "assay": "multiparameter flow cytometry; Spearman correlation",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "HLA-DR",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "pHAM-D score",
+      "direction": "negative_association",
+      "result": "pHAM-D scores correlated negatively with HLA-DR expression on both M1-like and M2-like monocytes.",
+      "evidence": [
+        "pHAM-D scores correlated negatively with CD80 on DC and M1-like monocytes, HLA-DR on both M1 and M2-like monocytes."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like and M2-like monocytes",
+      "assay": "multiparameter flow cytometry; Spearman correlation",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD206",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "pHAM-D score",
+      "direction": "positive_association",
+      "result": "pHAM-D scores correlated positively with CD206 expression on M2-like monocytes.",
+      "evidence": [
+        "Positive correlations were reported with CD206 on M2-like monocytes, as well as with CD69+CD38 on both M1 and M2-like monocytes."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes (CD14+CD3−HLA-DR+CD206highCD163high)",
+      "assay": "multiparameter flow cytometry; Spearman correlation",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD69+CD38",
+      "property": "co-expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "pHAM-D score",
+      "direction": "positive_association",
+      "result": "pHAM-D scores correlated positively with CD69+CD38 expression on both M1-like and M2-like monocytes.",
+      "evidence": [
+        "Positive correlations were reported with CD206 on M2-like monocytes, as well as with CD69+CD38 on both M1 and M2-like monocytes."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like and M2-like monocytes",
+      "assay": "multiparameter flow cytometry; Spearman correlation",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "CD69+CD38",
+      "property": "co-expression",
+      "compartment": "cell surface",
+      "readout": "Spearman correlation coefficient",
+      "group": "long COVID",
+      "comparator": "pHAM-A score",
+      "direction": "positive_association",
+      "result": "pHAM-A scores correlated positively with CD69+CD38 expression on dendritic cells.",
+      "evidence": [
+        "pHAM-A scores correlated positively with CD69+CD38 on DC."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "assay": "multiparameter flow cytometry; Spearman correlation",
+      "conditions": "long COVID correlation network",
+      "location": "Results 2.7 Correlation Analysis",
+      "notes": "Correlation coefficient not reported in text; Figure 7B not available."
+    },
+    {
+      "marker": "immune biomarker correlation matrix",
+      "property": "sampling adequacy",
+      "compartment": null,
+      "readout": "Kaiser–Meyer–Olkin measure",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Kaiser–Meyer–Olkin measure of sampling adequacy was 0.774.",
+      "evidence": [
+        "The Kaiser–Meyer–Olkin measure of sampling adequacy was 0.774, indicating good suitability for factor analysis."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "principal component analysis",
+      "conditions": "selected immune biomarkers across all participants",
+      "location": "Results 2.8 Principal Component Analysis",
+      "notes": "Descriptive statistic; no comparator."
+    },
+    {
+      "marker": "immune biomarker correlation matrix",
+      "property": "sphericity",
+      "compartment": null,
+      "readout": "Bartlett's test of sphericity p value",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Bartlett's test of sphericity was significant (p < 0.001).",
+      "evidence": [
+        "Bartlett’s test of sphericity was significant (p < 0.001), confirming that the correlation matrix was appropriate for PCA."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "principal component analysis",
+      "conditions": "selected immune biomarkers across all participants",
+      "nominal_p": "<0.001",
+      "location": "Results 2.8 Principal Component Analysis",
+      "notes": "Descriptive test; no comparator."
+    },
+    {
+      "marker": "PCA-derived immune Component 1 (innate immune activation axis)",
+      "property": "association with anxiety symptoms",
+      "compartment": null,
+      "readout": "standardized regression coefficient (β)",
+      "group": "all participants",
+      "comparator": "HAM-A anxiety score",
+      "direction": "negative_association",
+      "result": "Component 1 was inversely associated with anxiety (β = −0.23, p = 0.015).",
+      "evidence": [
+        "The model revealed that Component 1 (innate immune activation axis) was significantly and inversely associated with anxiety (β = −0.23, p = 0.015), while Component 2 (T cell differentiation axis) was positively associated with anxiety (β = 0.20, p = 0.035)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "principal component analysis; multiple regression",
+      "conditions": "controlling for age and sex",
+      "nominal_p": "0.015",
+      "location": "Results 2.9 Associations Between Immune Components and Clinical Symptoms",
+      "notes": "Derived PCA component, not a direct measurement of individual pathway members."
+    },
+    {
+      "marker": "PCA-derived immune Component 2 (T cell differentiation axis)",
+      "property": "association with anxiety symptoms",
+      "compartment": null,
+      "readout": "standardized regression coefficient (β)",
+      "group": "all participants",
+      "comparator": "HAM-A anxiety score",
+      "direction": "positive_association",
+      "result": "Component 2 was positively associated with anxiety (β = 0.20, p = 0.035).",
+      "evidence": [
+        "The model revealed that Component 1 (innate immune activation axis) was significantly and inversely associated with anxiety (β = −0.23, p = 0.015), while Component 2 (T cell differentiation axis) was positively associated with anxiety (β = 0.20, p = 0.035)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "principal component analysis; multiple regression",
+      "conditions": "controlling for age and sex",
+      "nominal_p": "0.035",
+      "location": "Results 2.9 Associations Between Immune Components and Clinical Symptoms",
+      "notes": "Derived PCA component, not a direct measurement of individual pathway members."
+    },
+    {
+      "marker": "PCA-derived immune Component 1 (innate immune activation axis)",
+      "property": "association with depressive symptoms",
+      "compartment": null,
+      "readout": "standardized regression coefficient (β)",
+      "group": "all participants",
+      "comparator": "HAM-D depression score",
+      "direction": "negative_association",
+      "result": "Component 1 showed a strong negative association with depression (β = −0.50, p < 0.001).",
+      "evidence": [
+        "Component 1 showed a strong negative association with depression (β = −0.50, p < 0.001), whereas Component 2 was positively associated with depression severity (β = 0.31, p < 0.001)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "principal component analysis; multiple regression",
+      "conditions": "controlling for age and sex",
+      "nominal_p": "<0.001",
+      "location": "Results 2.9 Associations Between Immune Components and Clinical Symptoms",
+      "notes": "Derived PCA component, not a direct measurement of individual pathway members."
+    },
+    {
+      "marker": "PCA-derived immune Component 2 (T cell differentiation axis)",
+      "property": "association with depressive symptoms",
+      "compartment": null,
+      "readout": "standardized regression coefficient (β)",
+      "group": "all participants",
+      "comparator": "HAM-D depression score",
+      "direction": "positive_association",
+      "result": "Component 2 was positively associated with depression severity (β = 0.31, p < 0.001).",
+      "evidence": [
+        "Component 1 showed a strong negative association with depression (β = −0.50, p < 0.001), whereas Component 2 was positively associated with depression severity (β = 0.31, p < 0.001)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "principal component analysis; multiple regression",
+      "conditions": "controlling for age and sex",
+      "nominal_p": "<0.001",
+      "location": "Results 2.9 Associations Between Immune Components and Clinical Symptoms",
+      "notes": "Derived PCA component, not a direct measurement of individual pathway members."
+    },
+    {
+      "marker": "PCA-derived immune Component 2 (T cell differentiation axis)",
+      "property": "association with fatigue severity",
+      "compartment": null,
+      "readout": "standardized regression coefficient (β)",
+      "group": "all participants",
+      "comparator": "FibroFatigue (FF) score",
+      "direction": "positive_association",
+      "result": "Component 2 was a significant positive predictor of fatigue severity (β = 0.26, p = 0.007); the overall regression model was not statistically significant.",
+      "evidence": [
+        "For fatigue (FF), the overall regression model was not statistically significant. However, Component 2 (T cell differentiation axis) remained a significant positive predictor of fatigue severity (β = 0.26, p = 0.007)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "principal component analysis; multiple regression",
+      "conditions": "controlling for age and sex",
+      "nominal_p": "0.007",
+      "location": "Results 2.9 Associations Between Immune Components and Clinical Symptoms",
+      "notes": "Derived PCA component; overall model not statistically significant."
+    },
+    {
+      "marker": "selected immune biomarkers",
+      "property": "group classification goodness-of-fit",
+      "compartment": null,
+      "readout": "R2Y",
+      "group": "participants with total questionnaire scores above 50",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "PLS-DA model R2Y = 0.393, explaining approximately 39% of variance in group classification.",
+      "evidence": [
+        "The model demonstrated moderate goodness-of-fit (R2Y = 0.393), indicating that approximately 39% of the variance in group classification was explained by the model."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "partial least squares discriminant analysis",
+      "conditions": "clinically more homogeneous subgroup with total questionnaire scores above 50",
+      "location": "Results 2.9 Associations Between Immune Components and Clinical Symptoms",
+      "notes": "Derived multivariate model statistic."
+    },
+    {
+      "marker": "selected immune biomarkers",
+      "property": "group classification predictive ability",
+      "compartment": null,
+      "readout": "Q2 (7-fold cross-validation)",
+      "group": "participants with total questionnaire scores above 50",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "PLS-DA model Q2 = 0.113 with 7-fold cross-validation.",
+      "evidence": [
+        "However, the predictive ability was limited (Q2 = 0.113, 7-fold cross-validation), suggesting modest generalizability to unseen data (Figure 8B)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "partial least squares discriminant analysis",
+      "conditions": "clinically more homogeneous subgroup with total questionnaire scores above 50",
+      "location": "Results 2.9 Associations Between Immune Components and Clinical Symptoms",
+      "notes": "Derived multivariate model statistic."
+    },
+    {
+      "marker": "selected immune biomarkers",
+      "property": "group classification discrimination",
+      "compartment": null,
+      "readout": "area under the ROC curve (AUC)",
+      "group": "participants with total questionnaire scores above 50",
+      "comparator": "chance discrimination",
+      "direction": "detected",
+      "result": "Permutation testing showed the model performed significantly better than chance (empirical p < 0.01); ROC AUC was 0.758 (95% CI: 0.633–0.88).",
+      "evidence": [
+        "Permutation testing confirmed that the model performed significantly better than chance (empirical p < 0.01), indicating that the observed class discrimination was not due to random variation (Figure 8C).",
+        "Additionally, receiver operating characteristic (ROC) analysis yielded an area under the curve (AUC) of 0.758 (95% CI: 0.633–0.88), indicating moderate discriminatory performance (Figure 8D)."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "assay": "partial least squares discriminant analysis; permutation testing; ROC analysis",
+      "conditions": "clinically more homogeneous subgroup with total questionnaire scores above 50",
+      "nominal_p": "empirical p < 0.01",
+      "location": "Results 2.9 Associations Between Immune Components and Clinical Symptoms",
+      "notes": "Derived multivariate model statistic; empirical p from permutation testing."
+    },
+    {
+      "marker": "CD197 (CCR7)",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Decreased M1-like monocyte CD197 (CCR7) expression in both pathological states, most pronounced in CFS; median MFI 236 in CFS and 280 in LC versus 315 in HC.",
+      "evidence": [
+        "Our finding of decreased M1+CD197 (CCR7) in both pathological states, but more important in CFS represents a critical distinction in immune cell trafficking capacity between these conditions."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry with CD197-PE-Cy5.5 (clone G043H7)",
+      "location": "Discussion, paragraph on CCR7; values from Results 2.3",
+      "notes": "Discussion statement; numeric medians reported in Results 2.3 (outside owned range)."
+    },
+    {
+      "marker": "CD197 (CCR7)",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Decreased M1-like monocyte CD197 (CCR7) expression in both pathological states, most pronounced in CFS; median MFI 280 in LC versus 315 in HC.",
+      "evidence": [
+        "Our finding of decreased M1+CD197 (CCR7) in both pathological states, but more important in CFS represents a critical distinction in immune cell trafficking capacity between these conditions."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry with CD197-PE-Cy5.5 (clone G043H7)",
+      "location": "Discussion, paragraph on CCR7; values from Results 2.3",
+      "notes": "Discussion statement; numeric medians reported in Results 2.3 (outside owned range)."
+    },
+    {
+      "marker": "CD197 (CCR7)",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "long COVID",
+      "comparator": "ME/CFS",
+      "direction": "higher",
+      "result": "Intermediate CCR7 expression in LC compared with CFS, but still impaired relative to healthy controls; median MFI 280 in LC versus 236 in CFS.",
+      "evidence": [
+        "The intermediate CCR7 expression in LC may reflect a partial recovery of the migratory capacity compared to CFS, but still represents significant impairment compared to healthy controls."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes (CD14+CD3−HLA-DR+CD206low)",
+      "assay": "multiparameter flow cytometry with CD197-PE-Cy5.5 (clone G043H7)",
+      "location": "Discussion, paragraph on CCR7; values from Results 2.3",
+      "notes": "Discussion statement; numeric medians reported in Results 2.3 (outside owned range)."
+    },
+    {
+      "marker": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "long COVID",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Elevated DC numbers in LC, characterized by DC expansion and elevated costimulatory molecule expression; median 9.7% in LC versus 7.5% in HC.",
+      "evidence": [
+        "The elevated DC numbers in LC may reflect an ongoing process of antigen presentation and immune activation.",
+        "Our cohort appears to represent the latter phenotype, characterized by DC expansion and elevated costimulatory molecule expression."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "assay": "multiparameter flow cytometry",
+      "location": "Discussion, paragraph on DC numbers; values from Results 2.4",
+      "notes": "Discussion statement; numeric medians reported in Results 2.4 (outside owned range)."
+    },
+    {
+      "marker": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "no_detected_difference",
+      "result": "Intermediate DC numbers in CFS between healthy controls and long COVID; median 7% in CFS versus 7.5% in HC.",
+      "evidence": [
+        "In CFS, the intermediate DC numbers suggest a different trajectory of immune dysregulation."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells (CD3−CD14−HLA-DR+)",
+      "assay": "multiparameter flow cytometry",
+      "location": "Discussion, paragraph on DC numbers; values from Results 2.4",
+      "notes": "Discussion describes intermediate levels; no formal equivalence test reported. Numeric medians from Results 2.4 (outside owned range)."
+    },
+    {
+      "marker": "CD3+CD4+CD62L+CD45RA− T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "moderate ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Moderate CFS and long COVID had significantly higher CD4+CD62L+CD45RA− cells; median 16.20% in CFS versus 11.3% in HC.",
+      "evidence": [
+        "Our results show that moderate CFS and long COVID have significantly higher CD4+CD62L+CD45-RA- cells and lower CD4+CD45RA+CD62L- cells provide important insights into T cell dynamics in these conditions."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "multiparameter flow cytometry with CD4-BUV496, CD3-BUV-395, CD62L-PE-Cy7 and CD45RA-BV605",
+      "location": "Discussion, paragraph on T cell dynamics; values from Results 2.5",
+      "notes": "Discussion statement; numeric medians reported in Results 2.5 (outside owned range)."
+    },
+    {
+      "marker": "CD3+CD4+CD62L+CD45RA− T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "moderate long COVID",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Moderate CFS and long COVID had significantly higher CD4+CD62L+CD45RA− cells; median 17.0% in LC versus 11.3% in HC.",
+      "evidence": [
+        "Our results show that moderate CFS and long COVID have significantly higher CD4+CD62L+CD45-RA- cells and lower CD4+CD45RA+CD62L- cells provide important insights into T cell dynamics in these conditions."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "multiparameter flow cytometry with CD4-BUV496, CD3-BUV-395, CD62L-PE-Cy7 and CD45RA-BV605",
+      "location": "Discussion, paragraph on T cell dynamics; values from Results 2.5",
+      "notes": "Discussion statement; numeric medians reported in Results 2.5 (outside owned range)."
+    },
+    {
+      "marker": "CD3+CD4+CD45RA+CD62L− T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "moderate ME/CFS",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Moderate CFS and long COVID had lower CD4+CD45RA+CD62L− cells; median 20.05% in CFS versus 24.1% in HC.",
+      "evidence": [
+        "Our results show that moderate CFS and long COVID have significantly higher CD4+CD62L+CD45-RA- cells and lower CD4+CD45RA+CD62L- cells provide important insights into T cell dynamics in these conditions."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "multiparameter flow cytometry with CD4-BUV496, CD3-BUV-395, CD62L-PE-Cy7 and CD45RA-BV605",
+      "location": "Discussion, paragraph on T cell dynamics; values from Results 2.5",
+      "notes": "Discussion statement; numeric medians reported in Results 2.5 (outside owned range)."
+    },
+    {
+      "marker": "CD3+CD4+CD45RA+CD62L− T cells",
+      "property": "frequency",
+      "compartment": null,
+      "readout": "percentage of parent population",
+      "group": "moderate long COVID",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Moderate CFS and long COVID had lower CD4+CD45RA+CD62L− cells; median 17.7% in LC versus 24.1% in HC.",
+      "evidence": [
+        "Our results show that moderate CFS and long COVID have significantly higher CD4+CD62L+CD45-RA- cells and lower CD4+CD45RA+CD62L- cells provide important insights into T cell dynamics in these conditions."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "multiparameter flow cytometry with CD4-BUV496, CD3-BUV-395, CD62L-PE-Cy7 and CD45RA-BV605",
+      "location": "Discussion, paragraph on T cell dynamics; values from Results 2.5",
+      "notes": "Discussion statement; numeric medians reported in Results 2.5 (outside owned range)."
+    },
+    {
+      "marker": "CD4+CD62L+CD45RA- T cells",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of CD3+CD4+ T cells",
+      "group": "moderate disease (CFS and LC)",
+      "comparator": "naïve CD45RA+ T cells",
+      "direction": "higher",
+      "result": "The authors describe increased CD4+CD62L+CD45RA- cells in moderate disease alongside reduced CD45RA+ naïve cells; no numerical value is reported in this passage.",
+      "evidence": [
+        "The increased CD4+CD62L+CD45-RA- cells in moderate disease may represent central memory T cells that have differentiated from naïve precursors.",
+        "The expansion of CD62L+ cells despite reduced CD45RA+ naïve cells suggests active T cell differentiation and memory formation."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "multiparameter flow cytometry",
+      "conditions": "moderate disease severity",
+      "location": "Discussion",
+      "notes": "Interpretive discussion of the study's own finding; the numerical group comparison is reported in Section 2.5 and Figure 4, outside the owned range."
+    },
+    {
+      "marker": "CD4+CD62L+CD45RA+ T cells",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of CD3+CD4+ T cells",
+      "group": "long COVID",
+      "comparator": "CD4+CD95+ T cells",
+      "direction": "negative_association",
+      "result": "A negative correlation was reported between CD4+CD62L+CD45RA+ naïve/central memory cells and CD4+CD95+ apoptosis-prone cells in LC; no correlation coefficient is given in this passage.",
+      "evidence": [
+        "The negative correlation between CD4+CD62L+CD45RA+ naïve/central memory cells and CD4+CD95+ apoptosis-prone cells in LC suggests that naïve T cell depletion is associated with increased T cell apoptosis."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "multiparameter flow cytometry with Spearman correlation analysis",
+      "conditions": "long COVID",
+      "location": "Discussion",
+      "notes": "Correlation described in Discussion; the corresponding correlation matrix is in Figure 7, whose graphics are unavailable."
+    },
+    {
+      "marker": "CD4+CD62L+CD45RA+ T cells",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of CD3+CD4+ T cells",
+      "group": "CFS",
+      "comparator": "CD8+CD62L+CD45RA+ T cells",
+      "direction": "positive_association",
+      "result": "CD8+CD62L+CD45RA+ and CD4+CD62L+CD45RA+ cells were reported to correlate in CFS; no correlation coefficient is given in this passage.",
+      "evidence": [
+        "The correlation between CD8+CD62L+CD45RA+ and CD4+CD62L+CD45RA+ cells in CFS, and the negative correlation between CD4+CD62L+CD45RA+ and CD4+CD95+ in LC, highlight different patterns of T cell regulation."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ and CD3+CD8+ T cells",
+      "assay": "multiparameter flow cytometry with Spearman correlation analysis",
+      "conditions": "CFS",
+      "location": "Discussion",
+      "notes": "Correlation described in Discussion; the corresponding correlation matrix is in Figure 7, whose graphics are unavailable."
+    },
+    {
+      "marker": "CD4+CD95+ T cells",
+      "property": "frequency",
+      "compartment": "cell surface",
+      "readout": "percentage of CD3+CD4+ T cells",
+      "group": "long COVID",
+      "comparator": "CD4+CD62L+CD45RA+ T cells",
+      "direction": "negative_association",
+      "result": "CD4+CD95+ apoptosis-prone cells were negatively correlated with CD4+CD62L+CD45RA+ naïve/central memory cells in LC; no correlation coefficient is given in this passage.",
+      "evidence": [
+        "The negative correlation between CD4+CD62L+CD45RA+ naïve/central memory cells and CD4+CD95+ apoptosis-prone cells in LC suggests that naïve T cell depletion is associated with increased T cell apoptosis."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "multiparameter flow cytometry with Spearman correlation analysis",
+      "conditions": "long COVID",
+      "location": "Discussion",
+      "notes": "Correlation described in Discussion; the corresponding correlation matrix is in Figure 7, whose graphics are unavailable."
+    },
+    {
+      "marker": "dendritic cells",
+      "property": "cell number",
+      "compartment": null,
+      "readout": "total dendritic cell number",
+      "group": "long COVID",
+      "comparator": "M2-like monocytes",
+      "direction": "positive_association",
+      "result": "Total DC numbers were strongly positively correlated with M2-like monocyte populations in LC; no correlation coefficient is given in this passage.",
+      "evidence": [
+        "In LC, the strong positive correlations between DC total numbers and M2-like populations, along with extensive correlations between CD80 expression across myeloid cell types, suggest coordinated activation of the myeloid compartment."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3-CD14-HLA-DR+ dendritic cells and M2-like monocytes",
+      "assay": "multiparameter flow cytometry with Spearman correlation analysis",
+      "conditions": "long COVID",
+      "location": "Discussion",
+      "notes": "Correlation described in Discussion; the corresponding correlation matrix is in Figure 7, whose graphics are unavailable."
+    },
+    {
+      "marker": "CD80",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "long COVID",
+      "comparator": "myeloid cell types",
+      "direction": "positive_association",
+      "result": "CD80 expression was extensively positively correlated across myeloid cell types in LC; no correlation coefficient is given in this passage.",
+      "evidence": [
+        "In LC, the strong positive correlations between DC total numbers and M2-like populations, along with extensive correlations between CD80 expression across myeloid cell types, suggest coordinated activation of the myeloid compartment."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells and monocyte subsets",
+      "assay": "multiparameter flow cytometry with Spearman correlation analysis",
+      "conditions": "long COVID",
+      "location": "Discussion",
+      "notes": "Correlation described in Discussion; the corresponding correlation matrix is in Figure 7, whose graphics are unavailable."
+    },
+    {
+      "marker": "M1-like and M2-like monocytes",
+      "property": "cell number",
+      "compartment": null,
+      "readout": "total cell number",
+      "group": "long COVID",
+      "comparator": "HLA-DR and CD80 expression",
+      "direction": "negative_association",
+      "result": "Total M1/M2-like cell numbers were negatively correlated with their activation markers HLA-DR and CD80 in LC; no correlation coefficient is given in this passage.",
+      "evidence": [
+        "The negative correlations between total M1/M2-like cell numbers and their activation markers (HLA-DR, CD80) in LC suggest a homeostatic mechanism where increased cell numbers are associated with decreased per-cell activation."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like and M2-like monocytes",
+      "assay": "multiparameter flow cytometry with Spearman correlation analysis",
+      "conditions": "long COVID",
+      "location": "Discussion",
+      "notes": "Correlation described in Discussion; the corresponding correlation matrix is in Figure 7, whose graphics are unavailable."
+    },
+    {
+      "marker": "dendritic cells",
+      "property": "cell number",
+      "compartment": null,
+      "readout": "total dendritic cell number",
+      "group": "CFS",
+      "comparator": "M1-like monocytes",
+      "direction": "negative_association",
+      "result": "Total DC numbers were negatively correlated with total M1-like monocyte numbers in CFS; no correlation coefficient is given in this passage.",
+      "evidence": [
+        "In CFS, the correlation network reveals different patterns of immune dysregulation. The negative correlation between total DC and total M1 cells may reflect competitive differentiation pathways or reciprocal regulation between these cell types."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3-CD14-HLA-DR+ dendritic cells and M1-like monocytes",
+      "assay": "multiparameter flow cytometry with Spearman correlation analysis",
+      "conditions": "CFS",
+      "location": "Discussion",
+      "notes": "Correlation described in Discussion; the corresponding correlation matrix is in Figure 7, whose graphics are unavailable."
+    },
+    {
+      "marker": "CD80 and CD197",
+      "property": "expression",
+      "compartment": "cell surface",
+      "readout": "median fluorescence intensity (MFI)",
+      "group": "CFS",
+      "comparator": "CD69+CD38 expression",
+      "direction": "negative_association",
+      "result": "CD80 and CD197 expression were negatively correlated with CD69+CD38 expression in M2-like monocytes in CFS; no correlation coefficient is given in this passage.",
+      "evidence": [
+        "The negative correlations between CD80/CD197 and CD69+CD38 in M2 cells suggest that activated cells have reduced costimulatory capacity and migratory potential, potentially contributing to impaired immune responses."
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes",
+      "assay": "multiparameter flow cytometry with Spearman correlation analysis",
+      "conditions": "CFS",
+      "location": "Discussion",
+      "notes": "Correlation described in Discussion; the corresponding correlation matrix is in Figure 7, whose graphics are unavailable."
+    },
+    {
+      "marker": "Age",
+      "property": "age distribution",
+      "compartment": null,
+      "readout": "median (IQR), years",
+      "group": "HC",
+      "comparator": "CFS and LC",
+      "direction": "lower",
+      "result": "Median age was 27 years (IQR 22) in HC, 48 years (IQR 20) in CFS, and 48 years (IQR 19) in LC; p < 0.001.",
+      "evidence": [
+        "R4C1: Age, median (IQR)\nR4C2: 27 (22)\nR4C3: 48 (20)\nR4C4: 48 (19)\nR4C5: <0.001"
+      ],
+      "specimen": "participants",
+      "cell_population": null,
+      "assay": null,
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "HC n = 41; CFS n = 103; LC n = 63",
+      "nominal_p": "<0.001",
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 1, Age row",
+      "notes": "Demographic characteristic; included because it is a reported cohort measurement in the owned table range."
+    },
+    {
+      "marker": "Selected immune biomarkers (PCA component 1)",
+      "property": "variance explained by principal component",
+      "compartment": null,
+      "readout": "eigenvalue and percentage of variance",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Component 1 had an initial eigenvalue of 4.737 and explained 31.577% of variance (cumulative 31.577%).",
+      "evidence": [
+        "R3C1: 1\nR3C2: 4.737\nR3C3: 31.577\nR3C4: 31.577\nR3C5: 4.737\nR3C6: 31.577\nR3C7: 31.577"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": null,
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 2, component 1 row",
+      "notes": "Derived multivariate statistic, not a direct measurement of an individual biomarker."
+    },
+    {
+      "marker": "Selected immune biomarkers (PCA component 2)",
+      "property": "variance explained by principal component",
+      "compartment": null,
+      "readout": "eigenvalue and percentage of variance",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Component 2 had an initial eigenvalue of 2.562 and explained 17.079% of variance (cumulative 48.656%).",
+      "evidence": [
+        "R4C1: 2\nR4C2: 2.562\nR4C3: 17.079\nR4C4: 48.656\nR4C5: 2.562\nR4C6: 17.079\nR4C7: 48.656"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": null,
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 2, component 2 row",
+      "notes": "Derived multivariate statistic."
+    },
+    {
+      "marker": "Selected immune biomarkers (PCA component 3)",
+      "property": "variance explained by principal component",
+      "compartment": null,
+      "readout": "eigenvalue and percentage of variance",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Component 3 had an initial eigenvalue of 1.769 and explained 11.796% of variance (cumulative 60.452%).",
+      "evidence": [
+        "R5C1: 3\nR5C2: 1.769\nR5C3: 11.796\nR5C4: 60.452\nR5C5: 1.769\nR5C6: 11.796\nR5C7: 60.452"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": null,
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 2, component 3 row",
+      "notes": "Derived multivariate statistic."
+    },
+    {
+      "marker": "Selected immune biomarkers (PCA component 4)",
+      "property": "variance explained by principal component",
+      "compartment": null,
+      "readout": "eigenvalue and percentage of variance",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Component 4 had an initial eigenvalue of 1.095 and explained 7.298% of variance (cumulative 67.750%).",
+      "evidence": [
+        "R6C1: 4\nR6C2: 1.095\nR6C3: 7.298\nR6C4: 67.750"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": null,
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 2, component 4 row",
+      "notes": "Derived multivariate statistic."
+    },
+    {
+      "marker": "Selected immune biomarkers (PCA components 5–15)",
+      "property": "variance explained by principal component",
+      "compartment": null,
+      "readout": "eigenvalue and percentage of variance",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Components 5–15 had initial eigenvalues 0.940, 0.767, 0.629, 0.506, 0.454, 0.375, 0.345, 0.249, 0.224, 0.193, and 0.157, with cumulative variance reaching 100.000%.",
+      "evidence": [
+        "R7C1: 5\nR7C2: 0.940\nR7C3: 6.270\nR7C4: 74.020",
+        "R17C1: 15\nR17C2: 0.157\nR17C3: 1.044\nR17C4: 100.000"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": null,
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 2, components 5–15 rows",
+      "notes": "Derived multivariate statistics; components 5–15 had eigenvalues below 1 and were not retained under the Kaiser criterion."
+    },
+    {
+      "marker": "DC+CD80",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were 0.520 on component 1, −0.151 on component 2, and 0.055 on component 3.",
+      "evidence": [
+        "R4C1: DC+CD80\nR4C2: 0.520\nR4C3: −0.151\nR4C4: 0.055"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, DC+CD80 row",
+      "notes": "Derived PCA loading, not a direct CD80 expression measurement."
+    },
+    {
+      "marker": "M2-like+HLA-DR",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were 0.741 on component 1, −0.017 on component 2, and −0.239 on component 3.",
+      "evidence": [
+        "R5C1: M2-like+HLA-DR\nR5C2: 0.741\nR5C3: −0.017\nR5C4: −0.239"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, M2-like+HLA-DR row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "M1-like+HLA-DR",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were 0.680 on component 1, −0.004 on component 2, and −0.273 on component 3.",
+      "evidence": [
+        "R6C1: M1-like+HLA-DR\nR6C2: 0.680\nR6C3: −0.004\nR6C4: −0.273"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, M1-like+HLA-DR row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "M2-like+CD69+CD38+",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were −0.738 on component 1, 0.297 on component 2, and 0.189 on component 3.",
+      "evidence": [
+        "R7C1: M2-like+CD69+CD38+\nR7C2: −0.738\nR7C3: 0.297\nR7C4: 0.189"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M2-like monocytes",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, M2-like+CD69+CD38+ row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "M1-like+CD69+CD38+",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were −0.799 on component 1, 0.181 on component 2, and 0.250 on component 3.",
+      "evidence": [
+        "R8C1: M1-like+CD69+CD38+\nR8C2: −0.799\nR8C3: 0.181\nR8C4: 0.250"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, M1-like+CD69+CD38+ row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "M1-like+CD80",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were 0.783 on component 1, −0.199 on component 2, and −0.137 on component 3.",
+      "evidence": [
+        "R9C1: M1-like+CD80\nR9C2: 0.783\nR9C3: −0.199\nR9C4: −0.137"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "M1-like monocytes",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, M1-like+CD80 row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "CD3+CD4+CD95",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were −0.328 on component 1, 0.288 on component 2, and −0.767 on component 3.",
+      "evidence": [
+        "R10C1: CD3+CD4+CD95\nR10C2: −0.328\nR10C3: 0.288\nR10C4: −0.767"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, CD3+CD4+CD95 row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "CD3+CD4+CD62L+CD45-RA-",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were 0.136 on component 1, 0.797 on component 2, and −0.238 on component 3.",
+      "evidence": [
+        "R11C1: CD3+CD4+CD62L+CD45-RA-\nR11C2: 0.136\nR11C3: 0.797\nR11C4: −0.238"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, CD3+CD4+CD62L+CD45-RA- row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "CD3+CD4+CD62L+CD45-RA+",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were 0.614 on component 1, 0.268 on component 2, and 0.594 on component 3.",
+      "evidence": [
+        "R12C1: CD3+CD4+CD62L+CD45-RA+\nR12C2: 0.614\nR12C3: 0.268\nR12C4: 0.594"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, CD3+CD4+CD62L+CD45-RA+ row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "CD3+CD4+45RA+CD62L-",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were −0.217 on component 1, −0.858 on component 2, and 0.249 on component 3.",
+      "evidence": [
+        "R13C1: CD3+CD4+45RA+CD62L-\nR13C2: −0.217\nR13C3: −0.858\nR13C4: 0.249"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD4+ T cells",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, CD3+CD4+45RA+CD62L- row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "CD3+CD8+CD62L+CD45-RA+",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were 0.626 on component 1, 0.323 on component 2, and 0.543 on component 3.",
+      "evidence": [
+        "R14C1: CD3+CD8+CD62L+CD45-RA+\nR14C2: 0.626\nR14C3: 0.323\nR14C4: 0.543"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "CD3+CD8+ T cells",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, CD3+CD8+CD62L+CD45-RA+ row",
+      "notes": "Derived PCA loading."
+    },
+    {
+      "marker": "DC+CD69+CD38+",
+      "property": "principal component loading",
+      "compartment": null,
+      "readout": "component loading",
+      "group": "all participants",
+      "comparator": null,
+      "direction": "not_applicable",
+      "result": "Loadings were −0.516 on component 1, 0.141 on component 2, and 0.319 on component 3.",
+      "evidence": [
+        "R15C1: DC+CD69+CD38+\nR15C2: −0.516\nR15C3: 0.141\nR15C4: 0.319"
+      ],
+      "specimen": "peripheral blood mononuclear cells",
+      "cell_population": "dendritic cells",
+      "assay": "principal component analysis of selected immune biomarkers",
+      "timepoint": null,
+      "conditions": null,
+      "sample_size": "207 participants overall",
+      "nominal_p": null,
+      "adjusted_p": null,
+      "q_value": null,
+      "location": "Table 3, DC+CD69+CD38+ row",
+      "notes": "Derived PCA loading."
+    }
+  ],
+  "limitations": "Batched extraction; scientific accuracy and completeness have not been independently established. Batches with gaps (no automatic repair): {\"rejected\": 1}"
+}
