@@ -1,0 +1,1942 @@
+{
+  "schema_version": "q15.bundle.v1",
+  "bundle_id": "q15_20_papers_2026-12-21",
+  "question_id": "q15",
+  "created_date": "2026-12-21",
+  "extraction_policy_id": "q15_measurements_simple_v2",
+  "task": "measurement_extraction",
+  "statistical_selection_policy": {
+    "priority": "paper-declared criterion and reported effect-size/adjustment gates first",
+    "fallback_significant": "reported appropriate p or adjusted p/q < 0.05",
+    "fallback_borderline": "0.05 <= reported appropriate p or adjusted p/q < 0.10",
+    "adjustment": "Prefer the adjusted metric governing that contrast; retain nominal and adjusted values separately.",
+    "scope": "High-dimensional panels prioritize significant/borderline signals; targeted measurements retain null and unreported results.",
+    "bounds": "Inequalities must establish interval membership; p < 0.10 alone does not establish borderline status."
+  },
+  "source_policy": {
+    "files": "UTF-8 text only; no PDFs, XML source files, images or external supplements included.",
+    "versions": "Use supplied source version as benchmark truth; bibliographic publication identifiers are not proof that the supplied source is that version.",
+    "coverage": "Available article text and embedded tables/captions; completeness beyond supplied files is not claimed.",
+    "annotations": "Bracketed packaging notes and table/page coordinates are not study findings."
+  },
+  "paper_count": 20,
+  "papers": [
+    {
+      "ordinal": 1,
+      "paper_id": "pmid:35401523",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/35401523/",
+      "requested_title": "Persistent Overactive Cytotoxic Immune Response in a Spanish Cohort of Individuals With Long-COVID: Identification of Diagnostic Biomarkers.",
+      "identifiers": {
+        "doi": "10.3389/fimmu.2022.848886",
+        "pmid": "35401523",
+        "pmcid": "PMC8990790"
+      },
+      "source_file": "papers/01_35401523.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.3389/fimmu.2022.848886",
+      "source_title": "Persistent Overactive Cytotoxic Immune Response in a Spanish Cohort of Individuals With Long-COVID: Identification of Diagnostic Biomarkers",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "a3210102b8db1addafed0aeedf6eed1c3d378681cf4d9190a08726b9d02a0a37",
+        "archive_member": "papers/pmid_35401523_52ea24656e/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Presentation_1.pptx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Presentation_1.pptx",
+          "linked_files": [
+            "Presentation_1.pptx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Presentation_2.pptx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Presentation_2.pptx",
+          "linked_files": [
+            "Presentation_2.pptx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Presentation_3.pptx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Presentation_3.pptx",
+          "linked_files": [
+            "Presentation_3.pptx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Presentation_4.pptx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Presentation_4.pptx",
+          "linked_files": [
+            "Presentation_4.pptx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Table_1.docx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Table_1.docx",
+          "linked_files": [
+            "Table_1.docx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Table_2.docx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Table_2.docx",
+          "linked_files": [
+            "Table_2.docx"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 2,
+      "embedded_figure_caption_count": 6,
+      "text_sha256": "9e7109a237a2b5378f2eddf4a84e325f8d88c4f5a10ba16755205926795df9eb",
+      "text_bytes": 67736,
+      "text_characters": 67444,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_35401523.json",
+          "sha256": "e23ff0ac491ab345773984414d8cb745aaf1eb9a05da5f9948b8b8be63bc121f",
+          "measurement_count": 40
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_35401523.json",
+          "sha256": "523f8150c3a76ee74bd460dd068267fe9057ec3de7d537b5fa1544df1daf37b5",
+          "measurement_count": 79
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": true,
+            "finished": true,
+            "finished_with_gaps": false,
+            "outcome": "finished",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 14,
+          "batch_status_counts": {
+            "accepted": 12,
+            "split": 2
+          },
+          "journal_sha256": "f24ef472f27a1427f92d438d0aff27471869e72867d7b4671eed9394177a3049"
+        }
+      }
+    },
+    {
+      "ordinal": 2,
+      "paper_id": "pmid:42785801",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/42785801/",
+      "requested_title": "Single-cell multi-omics show disruption of blood and airway T cells in pulmonary long COVID.",
+      "identifiers": {
+        "doi": "10.1183/13993003.02001-2025",
+        "pmid": "42785801",
+        "pmcid": null
+      },
+      "source_file": "papers/02_42785801.txt",
+      "original_format": "pdf",
+      "source_version": "submittedVersion",
+      "source_doi": "10.1101/2025.09.18.25336101",
+      "source_title": "Single-cell multi-omics show disruption of blood and airway T-cells in pulmonary long COVID",
+      "source_version_date": "2025-09-19",
+      "source_version_note": "Downloaded medRxiv preprint dated 2025-09-19; requested PubMed record describes a later publication. Extract only this supplied version; results may differ from the published article.",
+      "flags": [
+        "preprint_version_of_requested_publication",
+        "supplements_partially_embedded",
+        "pdf_layout_and_figure_information_loss"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.pdf",
+        "sha256": "3ba660aba340a5d9813feffab78ec7e97880302b2ec73357e9c7adb5c528bf2c",
+        "archive_member": "papers/pmid_42785801_8321148062/article.pdf"
+      },
+      "external_supplement_pointers": [],
+      "preparation": "Existing downloader article.txt retained with page-break labels; no OCR or numeric corrections.",
+      "source_extracted_text_sha256": "f79e2c39e6366c5d1b8eda7c7d52ad66aad436c4caa925a1f5b714dfd60b1db2",
+      "text_sha256": "d06d022d265cf592eecf8187157fd503af36ec62231256100a61a552e7fd65ec",
+      "text_bytes": 142801,
+      "text_characters": 142475,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_42785801.json",
+          "sha256": "018b70c55d8062a24501832d9740faad6987cb3d3e673a37cf0e7c2c34d00367",
+          "measurement_count": 109
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_42785801.json",
+          "sha256": "fc67aeea62b4116ab2e9bdcee7b99c6dd02708b127704e5441d799fda890a358",
+          "measurement_count": 119
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": true,
+            "finished": true,
+            "finished_with_gaps": false,
+            "outcome": "finished",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 19,
+          "batch_status_counts": {
+            "accepted": 19
+          },
+          "journal_sha256": "cf0b6039fe2abce5ef52fbf0d79643ec9fb95a939e09c8b87c791b9af79ac92d"
+        }
+      }
+    },
+    {
+      "ordinal": 3,
+      "paper_id": "pmid:38359836",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/38359836/",
+      "requested_title": "Complement dysregulation is a prevalent and therapeutically amenable feature of long COVID.",
+      "identifiers": {
+        "doi": "10.1016/j.medj.2024.01.011",
+        "pmid": "38359836",
+        "pmcid": null
+      },
+      "source_file": "papers/03_38359836.txt",
+      "original_format": "pdf",
+      "source_version": "submittedVersion",
+      "source_doi": "10.1101/2023.10.26.23297597",
+      "source_title": "Complement dysregulation is a predictive and therapeutically amenable feature of long COVID",
+      "source_version_date": "2023-10-28",
+      "source_version_note": "Downloaded medRxiv preprint dated 2023-10-28, with predictive in the title; requested published title says prevalent. Extract only this supplied version; results may differ.",
+      "flags": [
+        "preprint_version_of_requested_publication",
+        "title_variant",
+        "external_supplements_not_in_package",
+        "pdf_layout_and_figure_information_loss"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.pdf",
+        "sha256": "ca7688ea053911b0307f5359998756419e570820004b97ac85952262dd56a987",
+        "archive_member": "papers/pmid_38359836_6a4747264e/article.pdf"
+      },
+      "external_supplement_pointers": [],
+      "preparation": "Existing downloader article.txt retained with page-break labels; no OCR or numeric corrections.",
+      "source_extracted_text_sha256": "87083b9b5f5dd7e5e7afb359f2bc7c755252f2c5391cf1debe5a5cf0e3e73fbc",
+      "text_sha256": "2bc93a2863eebe80dca579d157f2d85232ceab458efafcc2724168fd50044bf6",
+      "text_bytes": 154389,
+      "text_characters": 154102,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_38359836.json",
+          "sha256": "731d97fa1ae39238a1a9629cd0e31d0de189a3c6c2153ed8372b7e54fa3583be",
+          "measurement_count": 51
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_38359836.json",
+          "sha256": "58cd43f325dd40ad104cd5ed98dc0254860e5f1dd9ddb945c279d20b47fea206",
+          "measurement_count": 98
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 24,
+          "batch_status_counts": {
+            "accepted": 23,
+            "rejected": 1
+          },
+          "journal_sha256": "3169e3d68bf10615b8c3ef5c2a18de7ef01e14d9f4da3d382c756274f5dc0c1a"
+        }
+      }
+    },
+    {
+      "ordinal": 4,
+      "paper_id": "pmid:1850635",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/1850635/",
+      "requested_title": "Enteroviral RNA sequences detected by polymerase chain reaction in muscle of patients with postviral fatigue syndrome.",
+      "identifiers": {
+        "doi": "10.1136/bmj.302.6778.692",
+        "pmid": "1850635",
+        "pmcid": "PMC1669122"
+      },
+      "source_file": "papers/04_1850635.txt",
+      "original_format": "pdf",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1136/bmj.302.6778.692",
+      "source_title": "Enteroviral RNA sequences detected by polymerase chain reaction in muscle of patients with postviral fatigue syndrome.",
+      "source_version_date": null,
+      "source_version_note": "Older scanned article with OCR and column-order limitations. Adjacent-article material was removed using visually checked page/column boundaries; ambiguous numbers and symbols were not corrected.",
+      "flags": [
+        "ocr_numeric_symbol_corruption",
+        "visually_checked_column_reordering",
+        "manual_source_review_required"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.pdf",
+        "sha256": "c4d8f0b2462009531e3c46be4a10a2d3c8d50abbb3fc5c06eb29ca0a17fdb5c2",
+        "archive_member": "papers/pmid_1850635_3933400faa/article.pdf"
+      },
+      "external_supplement_pointers": [],
+      "preparation": {
+        "method": "existing_pdf_text_with_visually_verified_column_reordering",
+        "visual_review_pdf_pages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "removed_non_target_material": [
+          "preceding_article_references",
+          "final_page_radiography_correction",
+          "journal_footers_and_repeated_download_watermarks"
+        ],
+        "numeric_text_corrected": false,
+        "line_indexing": "One-based within form-feed-separated pages; character slices zero-based, end-exclusive.",
+        "page_blocks": {
+          "1": "Title/authors lines25-32; body lines34-90 columns31:112 then112:; affiliations lines60-90 columns:31.",
+          "2": "Body lines1-85 columns:80 then80:.",
+          "3": "Left body lines2-34 columns:117; right body lines49-87 columns117:; figure1 line1 andlines35-87 columns:117; figure2 lines1-48 columns117:.",
+          "4": "Left body lines1-35 columns:112; right body lines1-87 columns112:; figures3-4 lines36-87 columns:112.",
+          "5": "Left body lines1-118 columns:65; conclusion/acknowledgments/references lines1-73 columns65:."
+        },
+        "other_transformations": [
+          "Trimmed surrounding whitespace from selected lines",
+          "Collapsed three or more newlines to two",
+          "Added bracketed packaging/page/block labels"
+        ],
+        "limitations": [
+          "OCR numeric/symbol corruption preserved",
+          "Figures represented by available captions/OCR fragments, without images",
+          "Residual within-line OCR uncertainty"
+        ]
+      },
+      "source_extracted_text_sha256": "ecbcf2e097ab5f7deeff542459367f72ea9d0bde1ec2add5daf9a127d048c9bb",
+      "text_sha256": "9755f5efb27e2981813244e5c71f53ea638c3c9158d28695a973922350e072dc",
+      "text_bytes": 31972,
+      "text_characters": 31933,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_1850635.json",
+          "sha256": "0eaf3a17efa3ce3928ad5f4b1c0e0979cc9396d76b9fa397b626ca2a84e59f29",
+          "measurement_count": 17
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_1850635.json",
+          "sha256": "3cec6b505b2f0e0aa759b9e104eac7f07e5571d90e35bdfba06c7257149c709c",
+          "measurement_count": 21
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 7,
+          "batch_status_counts": {
+            "rejected": 2,
+            "accepted": 4,
+            "split": 1
+          },
+          "journal_sha256": "7ed179102da091beedf99b6f1d998f644a2f57d8395faba7f4d68924bd28a8d1"
+        }
+      }
+    },
+    {
+      "ordinal": 5,
+      "paper_id": "pmid:32296708",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/32296708/",
+      "requested_title": "Metabolic Dysfunction in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome Not Due to Anti-mitochondrial Antibodies.",
+      "identifiers": {
+        "doi": "10.3389/fmed.2020.00108",
+        "pmid": "32296708",
+        "pmcid": "PMC7136523"
+      },
+      "source_file": "papers/05_32296708.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.3389/fmed.2020.00108",
+      "source_title": "Metabolic Dysfunction in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome Not Due to Anti-mitochondrial Antibodies",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "a236f80019188586ad5bd340ec819dceb65fd87bb71e37429b662e408f0c11f7",
+        "archive_member": "papers/pmid_32296708_fb3341206d/article.xml"
+      },
+      "external_supplement_pointers": [],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 3,
+      "embedded_figure_caption_count": 2,
+      "text_sha256": "72f53ed752178681d373a06b05a5aa3016a25f6f742df66a6523e93b61401349",
+      "text_bytes": 34143,
+      "text_characters": 33997,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_32296708.json",
+          "sha256": "3eb4860fc601fa5555a9a5ec682e143717b26431127e9c21ebd60826a2bb9dad",
+          "measurement_count": 28
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_32296708.json",
+          "sha256": "ba24957473cd0fdcdf4022e3916b18f0081444eb19aa8b2a1760f187c9b8da3c",
+          "measurement_count": 22
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 4,
+          "batch_status_counts": {
+            "accepted": 3,
+            "rejected": 1
+          },
+          "journal_sha256": "634e6ebd661d32b1f65a5ac0cb48a67468fb788f9c5ef681bc258d609bfa04af"
+        }
+      }
+    },
+    {
+      "ordinal": 6,
+      "paper_id": "pmid:26097208",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/26097208/",
+      "requested_title": "Gene Expression Factor Analysis to Differentiate Pathways Linked to Fibromyalgia, Chronic Fatigue Syndrome, and Depression in a Diverse Patient Sample.",
+      "identifiers": {
+        "doi": "10.1002/acr.22639",
+        "pmid": "26097208",
+        "pmcid": "PMC4684820"
+      },
+      "source_file": "papers/06_26097208.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1002/acr.22639",
+      "source_title": "Gene expression factor analysis to differentiate pathways linked to fibromyalgia, chronic fatigue syndrome, and depression in a diverse patient sample",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "2d01838b2f2bbbe9fd10395c890c4829d8eeda91baf704caa197ef500fa7a55d",
+        "archive_member": "papers/pmid_26097208_871c1d4599/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "Supp TableS1",
+          "href": null,
+          "linked_files": [
+            "NIHMS702243-supplement-Supp_TableS1.docx"
+          ]
+        },
+        {
+          "label": "",
+          "href": "NIHMS702243-supplement-Supp_TableS1.docx",
+          "linked_files": [
+            "NIHMS702243-supplement-Supp_TableS1.docx"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 3,
+      "embedded_figure_caption_count": 1,
+      "text_sha256": "0aa4a0c20a9ecb1331880a0a547e65afe64e84e3383a23a36e58b73f735114f8",
+      "text_bytes": 52010,
+      "text_characters": 51848,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_26097208.json",
+          "sha256": "a61b24a78f7558b558798589532ba7f2251c3bfa637198d8ad84c0568583c25d",
+          "measurement_count": 104
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_26097208.json",
+          "sha256": "7ba033bd31edd955acc845dace7990acece8f4b358889b4bad3d893e6413ed8a",
+          "measurement_count": 53
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 16,
+          "batch_status_counts": {
+            "accepted": 9,
+            "split": 4,
+            "rejected": 3
+          },
+          "journal_sha256": "9eaf36c99dcd7dfe2c49b30f9930e756089563fd8d803688785734a6fad5ac81"
+        }
+      }
+    },
+    {
+      "ordinal": 7,
+      "paper_id": "pmid:42253978",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/42253978/",
+      "requested_title": "Multi-omics analysis of long COVID (post-COVID-19 condition) reveals persistent mitochondrial dysfunction, suppressed oxidative phosphorylation, and immune dysregulation.",
+      "identifiers": {
+        "doi": "10.3389/fimmu.2026.1776555",
+        "pmid": "42253978",
+        "pmcid": "PMC13234542"
+      },
+      "source_file": "papers/07_42253978.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.3389/fimmu.2026.1776555",
+      "source_title": "Multi-omics analysis of long COVID (post-COVID-19 condition) reveals persistent mitochondrial dysfunction, suppressed oxidative phosphorylation, and immune dysregulation",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "13f71da9e700870e81706ecbf0b0aefc4fa4096d9cfa462066086c10ca3dd0cd",
+        "archive_member": "papers/pmid_42253978_e72ff36df9/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "",
+          "href": null,
+          "linked_files": [
+            "SupplementaryFile1.docx"
+          ]
+        },
+        {
+          "label": "",
+          "href": "SupplementaryFile1.docx",
+          "linked_files": [
+            "SupplementaryFile1.docx"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 0,
+      "embedded_figure_caption_count": 7,
+      "text_sha256": "2d1ebe40e38378a4a94dbf5f516ebe667fd563012962cb209dfb34e651eca52b",
+      "text_bytes": 101373,
+      "text_characters": 100869,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_42253978.json",
+          "sha256": "116c99fe3d5d46b40c6f20766962aa882460a5a151dcca014a9036bd5e03dda4",
+          "measurement_count": 184
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_42253978.json",
+          "sha256": "c44c8736f317bf2506c77af353e196f526ceef350d003cbe207069af63afe6c3",
+          "measurement_count": 144
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": true,
+            "finished": true,
+            "finished_with_gaps": false,
+            "outcome": "finished",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 26,
+          "batch_status_counts": {
+            "accepted": 20,
+            "split": 5
+          },
+          "journal_sha256": "bd4b21250bed456a2d200c12171b9e01c1f26f2232c483b68205cb07aa58a3a9"
+        }
+      }
+    },
+    {
+      "ordinal": 8,
+      "paper_id": "pmid:43027675",
+      "requested_url": "https://www.mdpi.com/1422-0067/27/21/9422",
+      "requested_title": "Treg and Oxidative Stress Biomarker Profiles in Long COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome.",
+      "identifiers": {
+        "doi": "10.3390/ijms27219422",
+        "pmid": "43027675",
+        "pmcid": "PMC13763008"
+      },
+      "source_file": "papers/08_43027675.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.3390/ijms27219422",
+      "source_title": "Treg and Oxidative Stress Biomarker Profiles in Long COVID and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "ed58c5afa561085a8ece7984b2de257dac7f7292466c0e64d213517fa9df58e2",
+        "archive_member": "papers/pmid_43027675_ea6dd10440/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "",
+          "href": null,
+          "linked_files": [
+            "ijms-27-09422-s001.zip"
+          ]
+        },
+        {
+          "label": "",
+          "href": "ijms-27-09422-s001.zip",
+          "linked_files": [
+            "ijms-27-09422-s001.zip"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 7,
+      "embedded_figure_caption_count": 3,
+      "text_sha256": "77cf4ad018dac365737e4d348770f21ff9fe8509dcf6d2db03d820c514d92aa2",
+      "text_bytes": 106770,
+      "text_characters": 106295,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_43027675.json",
+          "sha256": "6d31b2d15b931d7bcd1c594b035c0006449ebb923bae071d8c48c2a332f23a5e",
+          "measurement_count": 197
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_43027675.json",
+          "sha256": "1ed2fd9a29748a128e3b709ebd2e6958fc0167babdfffbc06e4085b3ddb0fc6a",
+          "measurement_count": 165
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 26,
+          "batch_status_counts": {
+            "accepted": 18,
+            "rejected": 3,
+            "split": 5
+          },
+          "journal_sha256": "c1efea0db21322add2d0e625c9768b615d50fc1dbae602ec924881911c2071f1"
+        }
+      }
+    },
+    {
+      "ordinal": 9,
+      "paper_id": "pmid:32411717",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/32411717/",
+      "requested_title": "Intravenous Cyclophosphamide in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome. An Open-Label Phase II Study.",
+      "identifiers": {
+        "doi": "10.3389/fmed.2020.00162",
+        "pmid": "32411717",
+        "pmcid": "PMC7201056"
+      },
+      "source_file": "papers/09_32411717.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.3389/fmed.2020.00162",
+      "source_title": "Intravenous Cyclophosphamide in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome. An Open-Label Phase II Study",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "0a2c0de4b58f77fefbfe015c3d1f4f6a78307fcea49592191ffd1d4a91c9ee28",
+        "archive_member": "papers/pmid_32411717_95d7576b3b/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "Supplementary Figure 1SF-36 subscales (raw scores) and Fatigue Severity Scale during follow-up until 18 months, shown for the Intention-to-treat population (n = 40) in (A,C,E,G), and for responders (n = 22) vs. non-responders (n = 18) in (B,D,F,H). The SF-36 subscales for Vitality (A,B), Social Function (C,D), Bodily Pain (E,F), and Fatigue Severity Scale (G,H) are shown. SF-36 subscales with scale 0–100, higher number indicates better function. Fatigue Severity Scale with scores 7–63, higher score indicates more fatigue. SF-36, Short Form 36; CI, confidence intervals; SD, standard deviation.Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Image_1.TIFF"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Image_1.TIFF",
+          "linked_files": [
+            "Image_1.TIFF"
+          ]
+        },
+        {
+          "label": "Supplementary Table 1Medical history and concomitant diseases reported at baseline, shown by System Organ Class (SOC) and CTCAE term.Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Table_1.DOCX"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Table_1.DOCX",
+          "linked_files": [
+            "Table_1.DOCX"
+          ]
+        },
+        {
+          "label": "Supplementary Table 2Previous treatments for ME/CFS, reported at baseline.Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Table_2.docx"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Table_2.docx",
+          "linked_files": [
+            "Table_2.docx"
+          ]
+        },
+        {
+          "label": "Supplementary Table 3Concomitant medication during 18 months follow-up (shown by ATC-code).Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Table_3.DOCX"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Table_3.DOCX",
+          "linked_files": [
+            "Table_3.DOCX"
+          ]
+        },
+        {
+          "label": "Supplementary Table 4Serious Adverse Events during 18 months follow-up (System Organ Class, CTCAE term, SAE category and relation to treatment). Trial protocol.Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Table_4.DOCX"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Table_4.DOCX",
+          "linked_files": [
+            "Table_4.DOCX"
+          ]
+        },
+        {
+          "label": "Data Sheet 1Trial protocol.Click here for additional data file.",
+          "href": null,
+          "linked_files": [
+            "Data_Sheet_1.PDF"
+          ]
+        },
+        {
+          "label": "Click here for additional data file.",
+          "href": "Data_Sheet_1.PDF",
+          "linked_files": [
+            "Data_Sheet_1.PDF"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 2,
+      "embedded_figure_caption_count": 6,
+      "text_sha256": "f2c5a4cc720a5e27d7146772521cec1305fba404d18f0189dab0eeab2963339e",
+      "text_bytes": 74414,
+      "text_characters": 74020,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_32411717.json",
+          "sha256": "4056487f262637cc5e5c7cf018dc4d163031f609c117e4251efaddf3e9faf99c",
+          "measurement_count": 10
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_32411717.json",
+          "sha256": "ed61337c605c096faa1aed703fd34a009f0989937ccea211dbae1daec0d0fb37",
+          "measurement_count": 108
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 19,
+          "batch_status_counts": {
+            "accepted": 13,
+            "split": 4,
+            "rejected": 2
+          },
+          "journal_sha256": "b82f7d16e88212be9cc2d0f49cd84c5bb8df16ff7bad85c755c67cdf3f639b9a"
+        }
+      }
+    },
+    {
+      "ordinal": 10,
+      "paper_id": "pmid:36182629",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/36182629/",
+      "requested_title": "Plasma proteomic signature predicts who will get persistent symptoms following SARS-CoV-2 infection.",
+      "identifiers": {
+        "doi": "10.1016/j.ebiom.2022.104293",
+        "pmid": "36182629",
+        "pmcid": "PMC9515404"
+      },
+      "source_file": "papers/10_36182629.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1016/j.ebiom.2022.104293",
+      "source_title": "Plasma proteomic signature predicts who will get persistent symptoms following SARS-CoV-2 infection",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "add3120aa0b3dab4e2080100791378b94923b33fce61c5044d24d74f140601e6",
+        "archive_member": "papers/pmid_36182629_6cb799a8ae/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "Image, application 1",
+          "href": null,
+          "linked_files": [
+            "mmc1.docx"
+          ]
+        },
+        {
+          "label": "Image, application 1",
+          "href": "mmc1.docx",
+          "linked_files": [
+            "mmc1.docx"
+          ]
+        },
+        {
+          "label": "Image, application 2",
+          "href": null,
+          "linked_files": [
+            "mmc2.xlsx"
+          ]
+        },
+        {
+          "label": "Image, application 2",
+          "href": "mmc2.xlsx",
+          "linked_files": [
+            "mmc2.xlsx"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 1,
+      "embedded_figure_caption_count": 6,
+      "text_sha256": "4ec5a4aeb780fe1a7616afe60478bc7546d96a2723a019df51ab69800195cadd",
+      "text_bytes": 62856,
+      "text_characters": 62733,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_36182629.json",
+          "sha256": "9df02465d0bbbb32994cdb9936e37c57f364205d14f5ba0ea560deb6a4a2ca42",
+          "measurement_count": 37
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_36182629.json",
+          "sha256": "0f8fecb80efabaa340b265ad04e6e555028f782b40821f5f3f11ca049c64be25",
+          "measurement_count": 54
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": true,
+            "finished": true,
+            "finished_with_gaps": false,
+            "outcome": "finished",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 9,
+          "batch_status_counts": {
+            "accepted": 9
+          },
+          "journal_sha256": "1d391c499365338ff215cf4068f1e80384ec3053e86af6cbf29b7bbfa77163f4"
+        }
+      }
+    },
+    {
+      "ordinal": 11,
+      "paper_id": "pmid:40624584",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/40624584/",
+      "requested_title": "SMPDL3B a novel biomarker and therapeutic target in myalgic encephalomyelitis.",
+      "identifiers": {
+        "doi": "10.1186/s12967-025-06829-0",
+        "pmid": "40624584",
+        "pmcid": "PMC12236014"
+      },
+      "source_file": "papers/11_40624584.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1186/s12967-025-06829-0",
+      "source_title": "SMPDL3B a novel biomarker and therapeutic target in myalgic encephalomyelitis",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "557a370b473e2e835703f6aadffd5b7b5c45cc3f038fd5faa8c6aaa6ec6d646f",
+        "archive_member": "papers/pmid_40624584_5e917d4faf/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "Supplementary Material 1.",
+          "href": null,
+          "linked_files": [
+            "12967_2025_6829_MOESM1_ESM.docx"
+          ]
+        },
+        {
+          "label": "Supplementary Material 1.",
+          "href": "12967_2025_6829_MOESM1_ESM.docx",
+          "linked_files": [
+            "12967_2025_6829_MOESM1_ESM.docx"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 1,
+      "embedded_figure_caption_count": 5,
+      "text_sha256": "b8ed6c990bf38fcbb685c7ff0cdecddbae3e3e55100932c7840d170a770cdbce",
+      "text_bytes": 74883,
+      "text_characters": 74626,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_40624584.json",
+          "sha256": "d9cecc5dbb87c8a290f2d7cea2a81de38424df31daf3d70e29c7433892ea6c62",
+          "measurement_count": 104
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_40624584.json",
+          "sha256": "a9c594c4e72140d171c34eab7cd2122a145205161b209cdf6efbb862eacc4741",
+          "measurement_count": 84
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": true,
+            "finished": true,
+            "finished_with_gaps": false,
+            "outcome": "finished",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 14,
+          "batch_status_counts": {
+            "accepted": 13,
+            "split": 1
+          },
+          "journal_sha256": "43aa09146e7c67f42aa4415b5a67da7aa1fa0aeea9f82f52af54fbb1df297941"
+        }
+      }
+    },
+    {
+      "ordinal": 12,
+      "paper_id": "pmid:34266470",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/34266470/",
+      "requested_title": "The effect of IL-2 stimulation and treatment of TRPM3 on channel co-localisation with PIP<sub>2</sub> and NK cell function in myalgic encephalomyelitis/chronic fatigue syndrome patients.",
+      "identifiers": {
+        "doi": "10.1186/s12967-021-02974-4",
+        "pmid": "34266470",
+        "pmcid": "PMC8281618"
+      },
+      "source_file": "papers/12_34266470.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1186/s12967-021-02974-4",
+      "source_title": "The effect of IL-2 stimulation and treatment of TRPM3 on channel co-localisation with PIP2 and NK cell function in myalgic encephalomyelitis/chronic fatigue syndrome patients",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "8e9cb615ec728a13e210fd85468962f6d3e8692db42a598bcd96c5a20e349df1",
+        "archive_member": "papers/pmid_34266470_e0af9bc455/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "Additional file 1:Figure S1. NK cells were stained with CD3 APH-H7 (5µl/test) and CD56 BV650 (20µl/test) monoclonal antibodies (Becton Dickinson [BD] Biosciences, San Jose, CA, USA). Cells were acquired at 10,000 events using the Accuri C6 flow cytometer (BD Biosciences, San Diego, CA, USA). Gating strategy is as follows: (A) lymphocytes were gated based of SSC and FSC. (B) CD3 negative population was gated from selected lymphocyte population. Gating was determined using isotype controls. (C) NK cell purity was determined based on CD56 positive cells using the CD3 negative population. Figure S2. Bar graphs representing NK cell purity (%) determined using flow cytometry methods. Data presented as mean ± SEM. Figure S3. NK cell cytotoxicity was used to determine EC50 of PregS. Figure S4. NK cell cytotoxicity was used to determine IC50 of ononetin. Figure S5. (A) NK cells and K562 cells were gated based on SSC and FSC. (B) NK cells were labelled with Paul Karl Horan (PKH)-26 (3.5µl/test) and are presented in the lower right quadrant. K562 cells were PKH negative and are presented in the upper left quadrant. (C) K562 cell death was determined by selecting PKH- cells above 200,000 SSC. Live cells were 7-AAD and Annexin V negative (lower left quadrant). Cells in early apoptosis were negative for 7-AAD, but positive for Annexin V (upper left quadrant). Cells in late apoptosis were positive for both Annexin V and 7-AAD (upper right quadrant). Necrotic or dead cells were positive for 7-AAD and negative for Annexin V (lower right quadrant). Cytotoxicity (%) was determined using the below equation: \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\text{Cytotoxicity }}\\left( {\\text{\\% }} \\right) = { }\\frac{{({\\text{early stage apoptosis}} + {\\text{late stage apoptosis}} + {\\text{necrotic cells}}}}{{{\\text{All K}}562{\\text{ cell events}}}} \\times 100.$$\\end{document}Cytotoxicity\\%=(early stage apoptosis+late stage apoptosis+necrotic cellsAll K562cell events×100. [graphic not represented as text]",
+          "href": null,
+          "linked_files": [
+            "12967_2021_2974_MOESM1_ESM.docx",
+            "12967_2021_2974_Article_IEq1.gif"
+          ]
+        },
+        {
+          "label": "Additional file 1:Figure S1. NK cells were stained with CD3 APH-H7 (5µl/test) and CD56 BV650 (20µl/test) monoclonal antibodies (Becton Dickinson [BD] Biosciences, San Jose, CA, USA). Cells were acquired at 10,000 events using the Accuri C6 flow cytometer (BD Biosciences, San Diego, CA, USA). Gating strategy is as follows: (A) lymphocytes were gated based of SSC and FSC. (B) CD3 negative population was gated from selected lymphocyte population. Gating was determined using isotype controls. (C) NK cell purity was determined based on CD56 positive cells using the CD3 negative population. Figure S2. Bar graphs representing NK cell purity (%) determined using flow cytometry methods. Data presented as mean ± SEM. Figure S3. NK cell cytotoxicity was used to determine EC50 of PregS. Figure S4. NK cell cytotoxicity was used to determine IC50 of ononetin. Figure S5. (A) NK cells and K562 cells were gated based on SSC and FSC. (B) NK cells were labelled with Paul Karl Horan (PKH)-26 (3.5µl/test) and are presented in the lower right quadrant. K562 cells were PKH negative and are presented in the upper left quadrant. (C) K562 cell death was determined by selecting PKH- cells above 200,000 SSC. Live cells were 7-AAD and Annexin V negative (lower left quadrant). Cells in early apoptosis were negative for 7-AAD, but positive for Annexin V (upper left quadrant). Cells in late apoptosis were positive for both Annexin V and 7-AAD (upper right quadrant). Necrotic or dead cells were positive for 7-AAD and negative for Annexin V (lower right quadrant). Cytotoxicity (%) was determined using the below equation: \\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$${\\text{Cytotoxicity }}\\left( {\\text{\\% }} \\right) = { }\\frac{{({\\text{early stage apoptosis}} + {\\text{late stage apoptosis}} + {\\text{necrotic cells}}}}{{{\\text{All K}}562{\\text{ cell events}}}} \\times 100.$$\\end{document}Cytotoxicity\\%=(early stage apoptosis+late stage apoptosis+necrotic cellsAll K562cell events×100. [graphic not represented as text]",
+          "href": "12967_2021_2974_MOESM1_ESM.docx",
+          "linked_files": [
+            "12967_2021_2974_MOESM1_ESM.docx",
+            "12967_2021_2974_Article_IEq1.gif"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 3,
+      "embedded_figure_caption_count": 7,
+      "text_sha256": "dc00698c376e45b3a28b5a604f017b80776be8702ecc21c4e08abe19708639ee",
+      "text_bytes": 76843,
+      "text_characters": 76601,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_34266470.json",
+          "sha256": "0229fc7dadaf523f68c5a4ddf6f7f6f8160325a68cbdcfab89b1613cf68f900d",
+          "measurement_count": 72
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_34266470.json",
+          "sha256": "c00117bc6054aad8a81c44502a554d1eed31f9e46cc7ffa762a788db8be6d3e5",
+          "measurement_count": 78
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 17,
+          "batch_status_counts": {
+            "accepted": 12,
+            "split": 3,
+            "rejected": 2
+          },
+          "journal_sha256": "82dfac8eef00d6b35d5c8e6cfd307fa9d5d168289f7cb624a42c8f16e0e4fd34"
+        }
+      }
+    },
+    {
+      "ordinal": 13,
+      "paper_id": "pmid:41756785",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/41756785/",
+      "requested_title": "CD169<sup>+</sup> and HLA-DR<sup>+</sup> extracellular vesicles are highly represented in human plasma and dynamically expressed in SARS-CoV-2 infection and long COVID-associated sequelae.",
+      "identifiers": {
+        "doi": "10.3389/fcimb.2026.1686186",
+        "pmid": "41756785",
+        "pmcid": "PMC12932623"
+      },
+      "source_file": "papers/13_41756785.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.3389/fcimb.2026.1686186",
+      "source_title": "CD169+ and HLA-DR+ extracellular vesicles are highly represented in human plasma and dynamically expressed in SARS-CoV-2 infection and long COVID-associated sequelae",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "4814c2634167d9ba48e36a3a2984abb26205ef66e78d1cc57febdfd8debe9bea",
+        "archive_member": "papers/pmid_41756785_5463e4678f/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "",
+          "href": null,
+          "linked_files": [
+            "Table1.docx"
+          ]
+        },
+        {
+          "label": "",
+          "href": "Table1.docx",
+          "linked_files": [
+            "Table1.docx"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 15,
+      "embedded_figure_caption_count": 5,
+      "text_sha256": "4367e2e72dfce132a67e7d504c533ec11156df4f7302e18b0cec816da2ce7b55",
+      "text_bytes": 165197,
+      "text_characters": 163518,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_41756785.json",
+          "sha256": "e45f533af029ac2d26c387bb057788c5bb77a81b70bb29f5a81f3de8e7b4ff9b",
+          "measurement_count": 1212
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_41756785.json",
+          "sha256": "6302ae211686ccc68304de485dbbefdbef8f2010be5379399d723068a9c603cf",
+          "measurement_count": 554
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 52,
+          "batch_status_counts": {
+            "accepted": 34,
+            "split": 13,
+            "rejected": 5
+          },
+          "journal_sha256": "f29fdb42ec7a9713898b0999523a3b477292e06839e44493d0470e24282efc18"
+        }
+      }
+    },
+    {
+      "ordinal": 14,
+      "paper_id": "pmid:42196466",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/42196466/",
+      "requested_title": "Comprehensive Immunophenotyping of Monocytes and Dendritic Cells Suggests Distinct Pathophysiology in Chronic Fatigue Syndrome and Long COVID.",
+      "identifiers": {
+        "doi": "10.3390/ijms27104488",
+        "pmid": "42196466",
+        "pmcid": "PMC13206834"
+      },
+      "source_file": "papers/14_42196466.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.3390/ijms27104488",
+      "source_title": "Comprehensive Immunophenotyping of Monocytes and Dendritic Cells Suggests Distinct Pathophysiology in Chronic Fatigue Syndrome and Long COVID",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "3609098fb0504ee7cd7611ef5a76ee6ed4c1acb2a42270f3290f791dd682a31a",
+        "archive_member": "papers/pmid_42196466_1040d7acf8/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "",
+          "href": null,
+          "linked_files": [
+            "ijms-27-04488-s001.zip"
+          ]
+        },
+        {
+          "label": "",
+          "href": "ijms-27-04488-s001.zip",
+          "linked_files": [
+            "ijms-27-04488-s001.zip"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 3,
+      "embedded_figure_caption_count": 8,
+      "text_sha256": "c420957daf2cb987649290659bfadc2ed07f0e39f386b4552ae8a738a27f7d77",
+      "text_bytes": 86742,
+      "text_characters": 86530,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_42196466.json",
+          "sha256": "853bdb59dd0415a679206dda4403e65002ca51c1ac4a551445d103e19f9da033",
+          "measurement_count": 137
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_42196466.json",
+          "sha256": "07cf8619019560acff6a205b0bad3dbf400e03615b6a312081819745a02ce421",
+          "measurement_count": 90
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 12,
+          "batch_status_counts": {
+            "accepted": 11,
+            "rejected": 1
+          },
+          "journal_sha256": "24b8ac896deddaef9b1fb0d1e563b3df3a96d9ba663b73e1358dfb65d6571498"
+        }
+      }
+    },
+    {
+      "ordinal": 15,
+      "paper_id": "pmid:42484498",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/42484498/",
+      "requested_title": "Altered TRPM3-Dependent Cytosolic and Mitochondrial Calcium Influx in Natural Killer Cells of Post-COVID-19 Condition Patients.",
+      "identifiers": {
+        "doi": "10.1002/eji.70240",
+        "pmid": "42484498",
+        "pmcid": "PMC13390657"
+      },
+      "source_file": "papers/15_42484498.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1002/eji.70240",
+      "source_title": "Altered TRPM3‐Dependent Cytosolic and Mitochondrial Calcium Influx in Natural Killer Cells of Post‐COVID‐19 Condition Patients",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "2075c0a6a6d4df1d22ced85c1fcf22ef06d144c998c94bf69657ef6470f43d4c",
+        "archive_member": "papers/pmid_42484498_9058f3c9d9/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "",
+          "href": null,
+          "linked_files": []
+        },
+        {
+          "label": "Supporting File: eji70240‐sup‐0001‐SuppMat.pdf.",
+          "href": null,
+          "linked_files": [
+            "EJI-56-e70240-s001.pdf"
+          ]
+        },
+        {
+          "label": "",
+          "href": "EJI-56-e70240-s001.pdf",
+          "linked_files": [
+            "EJI-56-e70240-s001.pdf"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 3,
+      "embedded_figure_caption_count": 4,
+      "text_sha256": "c059afe63afa1729d9ffa9e94c47dac64b661167a8bed44786e4b31f05c18383",
+      "text_bytes": 96001,
+      "text_characters": 94482,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_42484498.json",
+          "sha256": "e902864b740d092a5cba0df95c4de4d066435fc7e8de2f1f7dd5801e9b8e2602",
+          "measurement_count": 34
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_42484498.json",
+          "sha256": "e147d7491088544a23ce8bfa363b40ca533cd3650a712bfc3577f0bcd9008ecc",
+          "measurement_count": 68
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": true,
+            "finished": true,
+            "finished_with_gaps": false,
+            "outcome": "finished",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 13,
+          "batch_status_counts": {
+            "accepted": 13
+          },
+          "journal_sha256": "9bdcf44107f849528b7d3970b7cb17a78ede0a8f885588a0d13bdac5a6a70a8c"
+        }
+      }
+    },
+    {
+      "ordinal": 16,
+      "paper_id": "pmid:42845473",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/42845473/",
+      "requested_title": "Multiomic and Spatial Profiling of Colorectal Tissue Reveals Viral Persistence and Immune Dysregulation in Long COVID.",
+      "identifiers": {
+        "doi": "10.64898/2026.08.07.743616",
+        "pmid": "42845473",
+        "pmcid": "PMC13640650"
+      },
+      "source_file": "papers/16_42845473.txt",
+      "original_format": "pdf",
+      "source_version": "submittedVersion",
+      "source_doi": "10.64898/2026.08.07.743616",
+      "source_title": "Multiomic and Spatial Profiling of Colorectal Tissue Reveals Viral Persistence and Immune Dysregulation in Long COVID.",
+      "source_version_date": "2026-08-10",
+      "source_version_note": "Downloaded bioRxiv preprint dated 2026-08-10; its DOI matches the requested record. This source is not labelled peer reviewed.",
+      "flags": [
+        "preprint",
+        "manuscript_line_numbers",
+        "external_supplements_not_in_package",
+        "pdf_layout_and_figure_information_loss"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.pdf",
+        "sha256": "931b68ed9dfc43a97692a6cb5f9e39cfa01308803c325e9506e2f541e0cd63e7",
+        "archive_member": "papers/pmid_42845473_95b54a98a7/article.pdf"
+      },
+      "external_supplement_pointers": [],
+      "preparation": "Existing downloader article.txt retained with page-break labels; no OCR or numeric corrections.",
+      "source_extracted_text_sha256": "b64615a3830e2bf116964591300c898c1bb078a58b6efdfb47b19561c1379bf9",
+      "text_sha256": "7a6d7fc81ea63f5cb0ad29464baa57a7b495154a7d49c45de23e77c4497459f2",
+      "text_bytes": 156487,
+      "text_characters": 156115,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_42845473.json",
+          "sha256": "d9504f1cff4038df99bc51538a31ae02d3096af6519c98413f9baf7edac660ed",
+          "measurement_count": 87
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_42845473.json",
+          "sha256": "996548aa4c741cbbf85007a7ad31e622fbfb9eb09cb4b89f30d23a07e65be147",
+          "measurement_count": 78
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 23,
+          "batch_status_counts": {
+            "accepted": 19,
+            "split": 2,
+            "rejected": 2
+          },
+          "journal_sha256": "27387da1a3f3e5fd63a300bac8639d626bc50b68bc2621e4612ceaf7facc8462"
+        }
+      }
+    },
+    {
+      "ordinal": 17,
+      "paper_id": "pmid:42809362",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/42809362/",
+      "requested_title": "Whole-genome methylation sequencing uncovers PASC signature elicited by T4 lymphocytes, shared with pulmonary fibrosis risk.",
+      "identifiers": {
+        "doi": "10.1172/jci.insight.210824",
+        "pmid": "42809362",
+        "pmcid": null
+      },
+      "source_file": "papers/17_42809362.txt",
+      "original_format": "pdf",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1172/jci.insight.210824",
+      "source_title": "Whole-genome methylation sequencing uncovers PASC signature elicited by T4 lymphocytes, shared with pulmonary fibrosis risk.",
+      "source_version_date": null,
+      "source_version_note": "Publisher PDF text; supplementary captions/table are partly embedded, but the described external data files are not included.",
+      "flags": [
+        "supplements_partially_embedded",
+        "external_data_tables_not_in_package",
+        "pdf_layout_and_figure_information_loss"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.pdf",
+        "sha256": "34b0b4d0dda4d01c8cabb62af771aaf096d1e3ccf072adb9e398744e4102afd5",
+        "archive_member": "papers/pmid_42809362_18ebe1de70/article.pdf"
+      },
+      "external_supplement_pointers": [],
+      "preparation": "Existing downloader article.txt retained with page-break labels; no OCR or numeric corrections.",
+      "source_extracted_text_sha256": "e94796b94e5ade793d7ece97a5e9c5261736b75a1e5baed3edd8c144e4bd2baa",
+      "text_sha256": "9b1313fc07f6f716e3fc98f8d8ee76009d0c89caf953198164345621f8dcd57d",
+      "text_bytes": 92029,
+      "text_characters": 91953,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_42809362.json",
+          "sha256": "2aba0b814871bf046305fdb43827c621a58abb356115a6365b3a4b1d337ae06c",
+          "measurement_count": 33
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_42809362.json",
+          "sha256": "9258273118b52d2e5cb71453847c7dfb4570df3dc4af6d36fb2820a5a387b8ab",
+          "measurement_count": 48
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 12,
+          "batch_status_counts": {
+            "accepted": 9,
+            "rejected": 3
+          },
+          "journal_sha256": "390805a2d056339866869b9393769f2f914aec9fc5da5611b45f8ba52dfd8da5"
+        }
+      }
+    },
+    {
+      "ordinal": 18,
+      "paper_id": "pmid:41561147",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/41561147/",
+      "requested_title": "Circulating angiogenic progenitor cell apoptosis in Post-COVID-19 syndrome.",
+      "identifiers": {
+        "doi": "10.1016/j.ijcha.2025.101866",
+        "pmid": "41561147",
+        "pmcid": "PMC12813573"
+      },
+      "source_file": "papers/18_41561147.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1016/j.ijcha.2025.101866",
+      "source_title": "Circulating angiogenic progenitor cell apoptosis in Post-COVID-19 syndrome",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "0dbde98abdbffbfed66222fcab7dad9afc6846539a948d79ef32abf65db5a488",
+        "archive_member": "papers/pmid_41561147_6f90136a27/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "Supplementary Data 1",
+          "href": null,
+          "linked_files": [
+            "mmc1.docx"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc1.docx",
+          "linked_files": [
+            "mmc1.docx"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 2,
+      "embedded_figure_caption_count": 4,
+      "text_sha256": "e2939a1aefde75a8d987258f045c5cd12752c4707daba7e4c726bde01f32ee99",
+      "text_bytes": 52640,
+      "text_characters": 52411,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_41561147.json",
+          "sha256": "c2bdba8ead5b49c449e32d2ed049ebe32e84ee56fc07a509f4c2394144cbbda5",
+          "measurement_count": 62
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_41561147.json",
+          "sha256": "62afe9da4b06da11dac4367b8b439113a3a6b7d153f74c8075a9e464e875cf62",
+          "measurement_count": 78
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": true,
+            "finished": true,
+            "finished_with_gaps": false,
+            "outcome": "finished",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 9,
+          "batch_status_counts": {
+            "accepted": 8,
+            "split": 1
+          },
+          "journal_sha256": "ff0025a365f125efe5c1494dac1c409d8f2dc5f38547580f51ac3a9d8918d9ad"
+        }
+      }
+    },
+    {
+      "ordinal": 19,
+      "paper_id": "pmid:38232699",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/38232699/",
+      "requested_title": "Single-cell transcriptomics of the immune system in ME/CFS at baseline and following symptom provocation.",
+      "identifiers": {
+        "doi": "10.1016/j.xcrm.2023.101373",
+        "pmid": "38232699",
+        "pmcid": "PMC10829790"
+      },
+      "source_file": "papers/19_38232699.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1016/j.xcrm.2023.101373",
+      "source_title": "Single-cell transcriptomics of the immune system in ME/CFS at baseline and following symptom provocation",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "6339edbc54a7b424ab4b7aa1ad2422a7865c30c4975c6827404706c838ebb9d8",
+        "archive_member": "papers/pmid_38232699_3c9d800cb0/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "Document S1. Figures S1‒S7",
+          "href": null,
+          "linked_files": [
+            "mmc1.pdf"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc1.pdf",
+          "linked_files": [
+            "mmc1.pdf"
+          ]
+        },
+        {
+          "label": "Data S1. Binned demographics of the enrolled subjects in this study, related to Figure 1",
+          "href": null,
+          "linked_files": [
+            "mmc2.xlsx"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc2.xlsx",
+          "linked_files": [
+            "mmc2.xlsx"
+          ]
+        },
+        {
+          "label": "Data S2. Summary of Cell Ranger Metrics for the scRNA-seq dataset, related to Figure 1",
+          "href": null,
+          "linked_files": [
+            "mmc3.csv"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc3.csv",
+          "linked_files": [
+            "mmc3.csv"
+          ]
+        },
+        {
+          "label": "Data S3. Number of cells per cluster from the Seurat object, related to Figure 1",
+          "href": null,
+          "linked_files": [
+            "mmc4.csv"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc4.csv",
+          "linked_files": [
+            "mmc4.csv"
+          ]
+        },
+        {
+          "label": "Data S4. Number of significant GSEA terms across the 14 largest clusters between cases and controls at BL and PC, related to Figure 2",
+          "href": null,
+          "linked_files": [
+            "mmc5.csv"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc5.csv",
+          "linked_files": [
+            "mmc5.csv"
+          ]
+        },
+        {
+          "label": "Data S5. GSEA results for the 3 monocyte clusters (2, 9, and 10) between cases and controls at BL and PC, related to Figure 2",
+          "href": null,
+          "linked_files": [
+            "mmc6.csv"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc6.csv",
+          "linked_files": [
+            "mmc6.csv"
+          ]
+        },
+        {
+          "label": "Data S6. List of the leading-edge genes in the chemokine and cytokine signaling gene sets, related to Figure 2",
+          "href": null,
+          "linked_files": [
+            "mmc7.csv"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc7.csv",
+          "linked_files": [
+            "mmc7.csv"
+          ]
+        },
+        {
+          "label": "Data S7. GSEA results for the RNA-seq of classical monocytes between cases and controls, related to Figure 3",
+          "href": null,
+          "linked_files": [
+            "mmc8.xlsx"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc8.xlsx",
+          "linked_files": [
+            "mmc8.xlsx"
+          ]
+        },
+        {
+          "label": "Data S8. GSEA results for the proteomic analysis of classical monocytes between cases and controls, related to Figure 3",
+          "href": null,
+          "linked_files": [
+            "mmc9.zip"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc9.zip",
+          "linked_files": [
+            "mmc9.zip"
+          ]
+        },
+        {
+          "label": "Data S9. GSEA results for the proteomic analysis of classical monocytes between cases and controls with outlier removed, related to Figure 3",
+          "href": null,
+          "linked_files": [
+            "mmc10.zip"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc10.zip",
+          "linked_files": [
+            "mmc10.zip"
+          ]
+        },
+        {
+          "label": "Data S10. Proteomics analysis of classical monocytes between cases and controls with outlier removed, related to Figure 3",
+          "href": null,
+          "linked_files": [
+            "mmc11.zip"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc11.zip",
+          "linked_files": [
+            "mmc11.zip"
+          ]
+        },
+        {
+          "label": "Data S11. List of ligand and receptor pairs from CellChat analysis, related to Figure 5",
+          "href": null,
+          "linked_files": [
+            "mmc12.xlsx"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc12.xlsx",
+          "linked_files": [
+            "mmc12.xlsx"
+          ]
+        },
+        {
+          "label": "Data S12. GSEA results for the platelet cluster from the scRNA-seq dataset, related to Figure 6",
+          "href": null,
+          "linked_files": [
+            "mmc13.csv"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc13.csv",
+          "linked_files": [
+            "mmc13.csv"
+          ]
+        },
+        {
+          "label": "Data S13. RNA-seq results for the plasma particles isolated from cases and controls at BL, related to Figure 6",
+          "href": null,
+          "linked_files": [
+            "mmc14.csv"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc14.csv",
+          "linked_files": [
+            "mmc14.csv"
+          ]
+        },
+        {
+          "label": "Data S14. GSEA results for the plasma particles isolated from cases and controls, related to Figure 6",
+          "href": null,
+          "linked_files": [
+            "mmc15.csv"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc15.csv",
+          "linked_files": [
+            "mmc15.csv"
+          ]
+        },
+        {
+          "label": "Document S2. Article plus supplemental information",
+          "href": null,
+          "linked_files": [
+            "mmc16.pdf"
+          ]
+        },
+        {
+          "label": "",
+          "href": "mmc16.pdf",
+          "linked_files": [
+            "mmc16.pdf"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 1,
+      "embedded_figure_caption_count": 7,
+      "text_sha256": "140fb007476ef4a0ff749bb3b6681ee82d00a80057137f4c5efe70c0a52830eb",
+      "text_bytes": 111345,
+      "text_characters": 111091,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_38232699.json",
+          "sha256": "15e0a7f10c19c5e2f17edf9db6c4da13f522dde035b0487474389d396dcaca1c",
+          "measurement_count": 96
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_38232699.json",
+          "sha256": "1da802f2f25a8e3cb5019401b83a79f8f14f046ea3a1b945da7a626a40ec8528",
+          "measurement_count": 104
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": false,
+            "finished": true,
+            "finished_with_gaps": true,
+            "outcome": "finished_with_gaps",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 16,
+          "batch_status_counts": {
+            "accepted": 15,
+            "rejected": 1
+          },
+          "journal_sha256": "b26d5aaed0527445ae83366e0548124373bfd4ec94500620929c03f9ace99114"
+        }
+      }
+    },
+    {
+      "ordinal": 20,
+      "paper_id": "pmid:33199820",
+      "requested_url": "https://pubmed.ncbi.nlm.nih.gov/33199820/",
+      "requested_title": "Deep phenotyping of myalgic encephalomyelitis/chronic fatigue syndrome in Japanese population.",
+      "identifiers": {
+        "doi": "10.1038/s41598-020-77105-y",
+        "pmid": "33199820",
+        "pmcid": "PMC7669873"
+      },
+      "source_file": "papers/20_33199820.txt",
+      "original_format": "xml",
+      "source_version": "publishedVersion",
+      "source_doi": "10.1038/s41598-020-77105-y",
+      "source_title": "Deep phenotyping of myalgic encephalomyelitis/chronic fatigue syndrome in Japanese population",
+      "source_version_date": null,
+      "source_version_note": null,
+      "flags": [
+        "external_supplements_not_in_package"
+      ],
+      "external_supplements_included": false,
+      "figure_graphics_included": false,
+      "coverage_scope": "supplied_article_text_and_embedded_tables_captions_only",
+      "source_artifact": {
+        "filename": "article.xml",
+        "sha256": "c4c00c4bae27c124373387d44bedba9cc3f77aec901fe4186d840f8430f569e2",
+        "archive_member": "papers/pmid_33199820_1e70c7d2f3/article.xml"
+      },
+      "external_supplement_pointers": [
+        {
+          "label": "Supplementary information.",
+          "href": null,
+          "linked_files": [
+            "41598_2020_77105_MOESM1_ESM.pdf"
+          ]
+        },
+        {
+          "label": "Supplementary information.",
+          "href": "41598_2020_77105_MOESM1_ESM.pdf",
+          "linked_files": [
+            "41598_2020_77105_MOESM1_ESM.pdf"
+          ]
+        }
+      ],
+      "preparation": "q15-jats-v1: deterministic section/paragraph rendering; explicit table cell coordinates with row/column spans; captions, references, and supplementary pointers retained.",
+      "embedded_table_count": 0,
+      "embedded_figure_caption_count": 5,
+      "text_sha256": "d68d9dc1adcab068412860b38df0acc543c416b0d0b7b412fe3dfb379c3aa22d",
+      "text_bytes": 55864,
+      "text_characters": 55752,
+      "benchmark_snapshot": {
+        "reference": {
+          "file": "reference/pmid_33199820.json",
+          "sha256": "f52051e37a0eb0c113c7141f2ab0f743b4d6c1a26f6629b1207d963290964a66",
+          "measurement_count": 51
+        },
+        "deepseek_results": {
+          "file": "deepseek_results/pmid_33199820.json",
+          "sha256": "9d3bdcc3e67718248e41c7f505cc6ddafb69b8dd42a0414de7055ba04db6fd48",
+          "measurement_count": 68
+        },
+        "deepseek_execution": {
+          "completion": {
+            "complete": true,
+            "finished": true,
+            "finished_with_gaps": false,
+            "outcome": "finished",
+            "meaning": "Only locally accepted records are exported. Finished is an execution status; completeness and accuracy of scientific findings are not assessed."
+          },
+          "calls_used": 8,
+          "batch_status_counts": {
+            "accepted": 8
+          },
+          "journal_sha256": "31ded8af93ac7c697acad7ae1129effae9894381d96fbf04cca68ca2025a2d7e"
+        }
+      }
+    }
+  ],
+  "output_schema_version": "q15.simple.v2",
+  "updated_date": "2026-12-22",
+  "output_layout": "One JSON file containing one paper object; the same schema applies independently to each paper.",
+  "model_input_scope": "Selected paper text and identity/version note, INSTRUCTIONS.md and schema.json. The full manifest is local provenance, not model input.",
+  "annotations_note": "Input package. Existing user run files are retained unchanged; this metadata does not certify their contents.",
+  "benchmark_snapshot": {
+    "packaged_date": "2026-12-22",
+    "reference_role": "Designated ground-truth reference: current best reference_v2 answers; scientific adjudication may still revise them.",
+    "reference_records": 2665,
+    "deepseek_records": 2113,
+    "source_folders": {
+      "reference": "reference_v2",
+      "deepseek_results": "results_entities_v2_run2"
+    },
+    "deepseek_calls_used": 340,
+    "deepseek_settings": {
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "model": "deepseek-flash",
+      "thinking": "disabled",
+      "max_tokens": 8192,
+      "batch_chars": 6000,
+      "max_split_depth": 2,
+      "max_calls_per_paper": 64,
+      "http_attempts": 2,
+      "timeout": 900
+    },
+    "original_deepseek_code_hashes": {
+      "deepseek.py": "b59f05f1802421bafd97b4c2063057f2837b567079541ccbbbc19c9f39198bc6",
+      "batches.py": "8eb6c6f8d013a4d7cfe084a4efc49bae4c8416ecbc7205036fb2f881afbf1674",
+      "validate.py": "8039dc91ea04d9e6c1b989130d9a690dc4e0fa63ee5f123b2eef4d1aec47ada8",
+      "source_text.py": "26a494d9c29618194325f4e9207c7c7396121f2692bad85646ed0e7e4fd8f56e"
+    },
+    "scorer_status": "experimental_not_calibrated; automatic F1 currently confounds extraction and alignment errors",
+    "provenance_note": "Original journals remain in the source project. Bundled result JSONs are snapshots, not resumable checkpoints. archive_member values elsewhere in this manifest refer to original acquisition artifacts, not bundled files."
+  }
+}

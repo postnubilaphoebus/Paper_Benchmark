@@ -1,0 +1,44 @@
+{
+  "schema_version": "q15.simple.v2",
+  "paper_id": "synthetic:example",
+  "measurements": [
+    {
+      "marker": "ExampleProtein",
+      "property": "concentration",
+      "group": "patients",
+      "comparator": "healthy controls",
+      "direction": "higher",
+      "result": "Mean concentrations were 8.0 ng/mL in patients and 5.0 ng/mL in controls.",
+      "specimen": "plasma",
+      "assay": "ELISA",
+      "nominal_p": "0.01",
+      "adjusted_p": "Benjamini-Hochberg adjusted p = 0.07",
+      "evidence": [
+        "Mean plasma ExampleProtein concentrations were 8.0 ng/mL in patients and 5.0 ng/mL in healthy controls (ELISA; p = 0.01; Benjamini-Hochberg adjusted p = 0.07)."
+      ],
+      "location": "Synthetic example, Results",
+      "notes": "Nominally significant; adjusted result is borderline under the benchmark fallback rule.",
+      "compartment": null,
+      "readout": "reported protein concentration (ng/mL)"
+    },
+    {
+      "marker": "Ca2+",
+      "property": "influx amplitude",
+      "compartment": "mitochondria",
+      "readout": "relative fluorescence intensity (Fmax/F0)",
+      "group": "patients",
+      "comparator": "healthy controls",
+      "direction": "lower",
+      "result": "Median fluorescence ratios were 1.6 in patients and 2.2 in controls; these are not calibrated calcium concentrations.",
+      "specimen": "isolated cells",
+      "cell_population": "NK cells",
+      "assay": "live-cell fluorescence imaging with Rhod-2",
+      "conditions": "calcium readdition following store depletion",
+      "evidence": [
+        "Mitochondrial calcium influx amplitude in isolated NK cells was assessed by Rhod-2 fluorescence (Fmax/F0) following calcium readdition after store depletion; median ratios were 1.6 in patients and 2.2 in healthy controls."
+      ],
+      "location": "Synthetic example, Results"
+    }
+  ],
+  "limitations": "Entirely synthetic example: invented source, marker, groups and numbers. Not a real study or gold annotation."
+}

@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Q15 simple single-paper measurement extraction",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "q15.simple.v2"
+    },
+    "paper_id": {
+      "type": "string",
+      "pattern": "^(pmid:[0-9]+|synthetic:example)$"
+    },
+    "measurements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/measurement"
+      }
+    },
+    "limitations": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "description": "Optional short note about unavailable material or an unfinished extraction; not a self-assessment score."
+    }
+  },
+  "required": [
+    "schema_version",
+    "paper_id",
+    "measurements"
+  ],
+  "$defs": {
+    "measurement": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "marker": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Biological entity assessed, as supported by the paper (e.g. Ca2+, CD38, or a cell population). Do not substitute its indicator dye, reagent, assay name or proposed mechanism. Keep entity-defining qualifiers and cell gates; put subcellular location in compartment. For measurements of probe signals themselves, name the probe explicitly and describe the measured signal without inventing a biological target."
+        },
+        "property": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Biological attribute assessed (e.g. concentration, influx amplitude, RNA abundance, frequency or activity). Do not equate activity with abundance, a proxy with direct concentration, or a mechanism with its measured endpoint. Put compartment, assay and direct signal in their own fields."
+        },
+        "compartment": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Reported subcellular location of the biological endpoint, e.g. mitochondria, cytosol, nucleus or cell surface. Tissue/fluid belongs in specimen; cell type belongs in cell_population. Null if unreported or not applicable; do not infer localization from general biological knowledge."
+        },
+        "readout": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Directly observed or reported assay quantity and its normalization, e.g. relative fluorescence intensity (Fmax/F0), median fluorescence intensity, percentage of parent cells, or calibrated concentration (ng/mL). For derived analyses identify the reported derived statistic. Null if unspecified. Do not invent a calibration, unit or direct physical concentration from a proxy signal."
+        },
+        "group": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Focal disease group, cohort or experimental condition."
+        },
+        "comparator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Reference group, baseline, range or associated variable; null when absent."
+        },
+        "direction": {
+          "enum": [
+            "higher",
+            "lower",
+            "no_detected_difference",
+            "positive_association",
+            "negative_association",
+            "detected",
+            "not_detected",
+            "equivalent",
+            "mixed",
+            "not_reported",
+            "not_applicable"
+          ]
+        },
+        "result": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Reported finding with available values, units, effect size and uncertainty; null if no result reported."
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Contiguous verbatim source excerpts; use separate entries for nonadjacent passages."
+        },
+        "specimen": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Sample or tissue."
+        },
+        "cell_population": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "assay": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Measurement method and reported reagents/reporters (e.g. live-cell fluorescence imaging with Rhod-2). A reagent is not an alias for its biological target."
+        },
+        "timepoint": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "conditions": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Stimulation, intervention, covariates, pairing or other relevant experimental details."
+        },
+        "sample_size": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Reported assay-specific numbers with group labels and unit, e.g. participants versus cells."
+        },
+        "nominal_p": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Unadjusted p-value as reported, preserving inequalities."
+        },
+        "adjusted_p": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Adjusted p-value as reported, with adjustment method when stated."
+        },
+        "q_value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "q-value or reported FDR as reported; retain its label and method."
+        },
+        "location": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Section, page, figure/table, row/column for the excerpts."
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1,
+          "description": "Necessary ambiguity, exploratory status, missing results or source qualification."
+        }
+      },
+      "required": [
+        "marker",
+        "property",
+        "compartment",
+        "readout",
+        "group",
+        "comparator",
+        "direction",
+        "result",
+        "evidence"
+      ]
+    }
+  }
+}

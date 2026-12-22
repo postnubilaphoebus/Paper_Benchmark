@@ -1,0 +1,7 @@
+# Install PyTorch separately if it is not already available; matching runs on CPU.
+numpy==1.26.3
+scipy==1.11.4
+transformers==4.44.2
+tokenizers==0.19.1
+huggingface_hub==0.36.0
+safetensors==0.8.0
